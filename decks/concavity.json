@@ -59,6 +59,7 @@
       "a local max"
      ],
      "answer": 2,
+     "hint": "The slope is 0. Does the graph bend like a cup or like a frown there?",
      "explain": "Concave down at a flat spot: max.",
      "id": "T12"
     },
@@ -71,6 +72,7 @@
       "a local min"
      ],
      "answer": 2,
+     "hint": "The slope is 0. Does the graph bend like a cup or like a frown there?",
      "explain": "Concave up at a flat spot: min.",
      "id": "T13"
     },
@@ -84,6 +86,7 @@
       "Local max"
      ],
      "answer": 2,
+     "hint": "The test needs $f''$ to be positive or negative. Is it?",
      "explain": "Examples: $x^3$ (neither), $x^4$ (min), $-x^4$ (max) all have this.",
      "id": "T14"
     },
@@ -91,6 +94,7 @@
      "type": "tf",
      "text": "If $f''(x) > 0$ on an interval, the graph is concave up there.",
      "answer": true,
+     "hint": "$f''$ tells you if the slopes are growing or shrinking.",
      "explain": "Cup shape.",
      "id": "T17"
     },
@@ -98,6 +102,7 @@
      "type": "tf",
      "text": "A function can be increasing and concave down at the same time.",
      "answer": true,
+     "hint": "Picture $sqrt(x)$: does it climb? Which way does it bend?",
      "explain": "Like $sqrt x$: rising, but leveling off.",
      "id": "T18"
     },
@@ -105,6 +110,7 @@
      "type": "tf",
      "text": "At an inflection point, $f'$ must be 0.",
      "answer": false,
+     "hint": "An inflection point is where the bend changes. Does the graph have to be flat there?",
      "explain": "$x^3 - 3x$ has an inflection at 0, where the slope is −3.",
      "id": "T19"
     }
@@ -124,6 +130,7 @@
       "$(0, ∞)$"
      ],
      "answer": 0,
+     "hint": "This is the graph of $f''$. $f$ is concave up where this graph is above the axis.",
      "explain": "$f'' > 0$ when the line is above the axis.",
      "graph": "c1",
      "id": "T7",
@@ -139,6 +146,7 @@
       "4"
      ],
      "answer": 1,
+     "hint": "This is the graph of $f''$. Count the places where it crosses the axis.",
      "explain": "$f''$ changes sign at −2 and 2.",
      "graph": "c2",
      "id": "T8",
@@ -149,6 +157,7 @@
      "text": "$f''(x) = 12x^2 - 12$. Where is $f$ concave down?",
      "answer": "(-1,1)",
      "label": "Concave down on",
+     "hint": "Find $f''(x)$ and where it is 0. Test one number in each interval: + is concave up, − is concave down.",
      "explain": "$12(x^2 - 1) < 0$ when $-1 < x < 1$.",
      "id": "T27",
      "level": 2
@@ -158,6 +167,7 @@
      "text": "$f''(x) = e^x(x + 2)$. Where is $f$ concave up?",
      "answer": "(-2,inf)",
      "label": "Concave up on",
+     "hint": "Find $f''(x)$ and where it is 0. Test one number in each interval: + is concave up, − is concave down.",
      "explain": "$e^x > 0$ always, so the sign is the sign of $x + 2$.",
      "id": "T28",
      "level": 2
@@ -171,6 +181,7 @@
      ],
      "var": "x",
      "label": "$x$ =",
+     "hint": "Find where $f'' = 0$ or does not exist. Keep only the places where its sign changes.",
      "explain": "$f''$ changes sign at 0 and 4.",
      "id": "T29",
      "level": 2
@@ -182,6 +193,7 @@
      "var": "x",
      "label": "$x$ =",
      "noneText": "There are no inflection points",
+     "hint": "Find where $f'' = 0$ or does not exist. Keep only the places where its sign changes.",
      "explain": "$(x - 1)^2 ≥ 0$ never changes sign.",
      "id": "T30",
      "level": 2
@@ -194,6 +206,7 @@
      ],
      "label": "Concave down on",
      "noneText": "Never concave down",
+     "hint": "Find $f''(x)$ and where it is 0. Test one number in each interval: + is concave up, − is concave down.",
      "explain": "Where $f''(x) < 0$.",
      "id": "D5",
      "level": 2
@@ -206,6 +219,7 @@
      ],
      "label": "Concave up on",
      "noneText": "Never concave up",
+     "hint": "Find $f''(x)$ and where it is 0. Test one number in each interval: + is concave up, − is concave down.",
      "explain": "Where $f''(x) > 0$.",
      "id": "D29",
      "level": 2
@@ -218,6 +232,7 @@
      ],
      "label": "Concave down on",
      "noneText": "Never concave down",
+     "hint": "Find $f''(x)$ and where it is 0. Test one number in each interval: + is concave up, − is concave down.",
      "explain": "Where $f''(x) < 0$.",
      "id": "D33",
      "level": 2
@@ -231,6 +246,7 @@
      ],
      "label": "Concave up on",
      "noneText": "Never concave up",
+     "hint": "Find $f''(x)$ and where it is 0. Test one number in each interval: + is concave up, − is concave down.",
      "explain": "Where $f''(x) > 0$.",
      "id": "D8",
      "level": 3
@@ -244,6 +260,7 @@
      "var": "x",
      "label": "$x$ =",
      "noneText": "No inflection points",
+     "hint": "Find where $f'' = 0$ or does not exist. Keep only the places where its sign changes.",
      "explain": "Where $f''$ changes sign.",
      "id": "D9",
      "level": 3
@@ -256,6 +273,7 @@
      ],
      "label": "Concave up on",
      "noneText": "Never concave up",
+     "hint": "Find $f''(x)$ and where it is 0. Test one number in each interval: + is concave up, − is concave down.",
      "explain": "Where $f''(x) > 0$.",
      "id": "D16",
      "level": 3
@@ -267,6 +285,7 @@
      "var": "x",
      "label": "$x$ =",
      "noneText": "No inflection points",
+     "hint": "Find where $f'' = 0$ or does not exist. Keep only the places where its sign changes.",
      "explain": "Where $f''$ changes sign.",
      "id": "D19",
      "level": 3
@@ -279,6 +298,7 @@
      ],
      "label": "Concave down on",
      "noneText": "Never concave down",
+     "hint": "Find $f''(x)$ and where it is 0. Test one number in each interval: + is concave up, − is concave down.",
      "explain": "Where $f''(x) < 0$.",
      "id": "D20",
      "level": 3

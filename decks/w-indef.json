@@ -16,6 +16,7 @@
      "type": "tf",
      "text": "An indefinite integral is a number.",
      "answer": false,
+     "hint": "Is the answer one number, or a formula with $+ C$?",
      "explain": "It is a family of functions, $F(x) + C$."
     },
     {
@@ -29,6 +30,7 @@
       "$2sec(x)tan(x) + C$"
      ],
      "answer": 0,
+     "hint": "Which function has derivative $sec^2(x)$?",
      "explain": "$(tan(x))' = sec^2(x)$"
     },
     {
@@ -124,6 +126,7 @@
      "upToC": true,
      "show": "$-cos(x)$",
      "level": 1,
+     "hint": "Work one term at a time and ask which function has this derivative. Split or rewrite fractions as powers first.",
      "explain": "$-cos(x) + C$"
     },
     {
@@ -155,6 +158,7 @@
      "upToC": true,
      "show": "$x^6/6 + 2x$",
      "level": 1,
+     "hint": "Work one term at a time and ask which function has this derivative. Split or rewrite fractions as powers first.",
      "explain": "$x^6/6 + 2x + C$"
     },
     {
@@ -186,6 +190,7 @@
      "upToC": true,
      "show": "$2tan(x)$",
      "level": 1,
+     "hint": "Work one term at a time and ask which function has this derivative. Split or rewrite fractions as powers first.",
      "explain": "$2tan(x) + C$"
     },
     {
@@ -217,6 +222,7 @@
      "upToC": true,
      "show": "$ln(x)$",
      "level": 1,
+     "hint": "Work one term at a time and ask which function has this derivative. Split or rewrite fractions as powers first.",
      "explain": "$ln(x) + C$"
     },
     {
@@ -248,6 +254,7 @@
      "upToC": true,
      "show": "$-frac{2}{x^2}$",
      "level": 1,
+     "hint": "Work one term at a time and ask which function has this derivative. Split or rewrite fractions as powers first.",
      "explain": "$-frac{2}{x^2} + C$"
     },
     {
@@ -279,6 +286,7 @@
      "upToC": true,
      "show": "$sin(x) - x^2/2$",
      "level": 2,
+     "hint": "Work one term at a time and ask which function has this derivative. Split or rewrite fractions as powers first.",
      "explain": "$sin(x) - x^2/2 + C$"
     },
     {
@@ -310,6 +318,7 @@
      "upToC": true,
      "show": "$e^x + x$",
      "level": 1,
+     "hint": "Work one term at a time and ask which function has this derivative. Split or rewrite fractions as powers first.",
      "explain": "$e^x + x + C$"
     },
     {
@@ -341,6 +350,7 @@
      "upToC": true,
      "show": "$x^3 - x^2 + 5x$",
      "level": 2,
+     "hint": "Work one term at a time and ask which function has this derivative. Split or rewrite fractions as powers first.",
      "explain": "$x^3 - x^2 + 5x + C$"
     },
     {
@@ -372,6 +382,7 @@
      "upToC": true,
      "show": "$(2/3)x^(3/2) + x$",
      "level": 2,
+     "hint": "Work one term at a time and ask which function has this derivative. Split or rewrite fractions as powers first.",
      "explain": "$(2/3)x^(3/2) + x + C$"
     },
     {
@@ -403,6 +414,7 @@
      "upToC": true,
      "show": "$x^3/3 + x^2 + x$",
      "level": 2,
+     "hint": "Work one term at a time and ask which function has this derivative. Split or rewrite fractions as powers first.",
      "explain": "$x^3/3 + x^2 + x + C$"
     },
     {
@@ -434,6 +446,7 @@
      "upToC": true,
      "show": "$x^3/3 - 3x^2/2$",
      "level": 2,
+     "hint": "Work one term at a time and ask which function has this derivative. Split or rewrite fractions as powers first.",
      "explain": "$x^3/3 - 3x^2/2 + C$"
     },
     {
@@ -465,6 +478,7 @@
      "upToC": true,
      "show": "$x^2/2 + ln(x)$",
      "level": 2,
+     "hint": "Work one term at a time and ask which function has this derivative. Split or rewrite fractions as powers first.",
      "explain": "$x^2/2 + ln(x) + C$"
     },
     {
@@ -496,6 +510,7 @@
      "upToC": true,
      "show": "$5x$",
      "level": 1,
+     "hint": "Work one term at a time and ask which function has this derivative. Split or rewrite fractions as powers first.",
      "explain": "$5x + C$"
     },
     {
@@ -527,6 +542,7 @@
      "upToC": true,
      "show": "$arctan(x)$",
      "level": 1,
+     "hint": "Work one term at a time and ask which function has this derivative. Split or rewrite fractions as powers first.",
      "explain": "$arctan(x) + C$"
     },
     {
@@ -558,6 +574,7 @@
      "upToC": true,
      "show": "$2e^x + 3cos(x)$",
      "level": 2,
+     "hint": "Work one term at a time and ask which function has this derivative. Split or rewrite fractions as powers first.",
      "explain": "$2e^x + 3cos(x) + C$"
     },
     {
@@ -589,6 +606,7 @@
      "upToC": true,
      "show": "$2sqrt(x)$",
      "level": 1,
+     "hint": "Work one term at a time and ask which function has this derivative. Split or rewrite fractions as powers first.",
      "explain": "$2sqrt(x) + C$"
     },
     {
@@ -620,6 +638,7 @@
      "upToC": true,
      "show": "$x^6 - x^4$",
      "level": 1,
+     "hint": "Work one term at a time and ask which function has this derivative. Split or rewrite fractions as powers first.",
      "explain": "$x^6 - x^4 + C$"
     },
     {
@@ -651,11 +670,13 @@
      "upToC": true,
      "show": "$sec(x) + x^2/2$",
      "level": 2,
+     "hint": "Work one term at a time and ask which function has this derivative. Split or rewrite fractions as powers first.",
      "explain": "$sec(x) + x^2/2 + C$"
     },
     {
      "id": "I19",
      "level": 2,
+     "hint": "Work one term at a time and ask which function has this derivative. Split or rewrite fractions as powers first.",
      "explain": "$2sqrt(x) - (2/3)x^(3/2) + C$",
      "type": "mc",
      "text": "Find\n$$int (1 - x)/sqrt(x) dx$$",
@@ -696,6 +717,7 @@
      "upToC": true,
      "show": "$x^8$",
      "level": 1,
+     "hint": "Work one term at a time and ask which function has this derivative. Split or rewrite fractions as powers first.",
      "explain": "$x^8 + C$"
     }
    ]

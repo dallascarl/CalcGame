@@ -15,6 +15,7 @@
      "type": "tf",
      "text": "After finding a critical point, you should check that it really gives a max (or min).",
      "answer": true,
+     "hint": "Could a critical point be the wrong kind, or not an extreme at all?",
      "explain": "Use the first or second derivative test, or compare with the endpoints. Skipping this loses points on the exam.",
      "id": "S62"
     },
@@ -29,6 +30,7 @@
       "Find the critical points",
       "Check it is really a max or min, then answer the question"
      ],
+     "hint": "You need a formula before you can differentiate it. What do you need before the formula?",
      "explain": "The steps from the class slides.",
      "id": "S63"
     },
@@ -101,6 +103,7 @@
         "The length of fence (maximize)"
        ],
        "answer": 1,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Get this right first. It decides which function you differentiate."
       },
       {
@@ -112,6 +115,7 @@
         "$2x + y = 1200$"
        ],
        "answer": 2,
+       "hint": "What number in the problem is fixed and cannot change? Write an equation that uses it.",
        "explain": "The fixed condition."
       },
       {
@@ -123,6 +127,7 @@
        ],
        "label": "$A(x)$ =",
        "show": "$x(1200-2x)$",
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "$y = 1200 - 2x$, so $A = xy = x(1200 - 2x)$."
       },
       {
@@ -133,6 +138,7 @@
         "x"
        ],
        "label": "$A′(x)$ =",
+       "hint": "Take the derivative of the function you just wrote. Simplify or rewrite it first if that helps.",
        "explain": "Set this equal to 0 to find the critical point."
       },
       {
@@ -141,6 +147,7 @@
        "answer": 300,
        "label": "$x$ =",
        "tol": 0.01,
+       "hint": "Set the derivative equal to 0 and solve. Keep only the answer that makes sense in the problem.",
        "explain": "Solve the derivative = 0 inside the allowed range."
       },
       {
@@ -152,6 +159,7 @@
         "No, it is the opposite kind"
        ],
        "answer": 1,
+       "hint": "Check the second derivative there, or compare with the values on each side and at the ends.",
        "explain": "Always justify it. With one critical point, the first derivative test settles it."
       },
       {
@@ -160,6 +168,7 @@
        "answer": 180000,
        "label": "$A$ =",
        "tol": 180.0,
+       "hint": "Put the critical point back into the function, and check what the question asks for.",
        "explain": "$A(300) = 300 · 600$ = 180,000 ft² (300 ft by 600 ft)."
       }
      ],
@@ -180,6 +189,7 @@
         "The area enclosed (maximize)"
        ],
        "answer": 2,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Get this right first. It decides which function you differentiate."
       },
       {
@@ -191,6 +201,7 @@
         "$2x + y = 120$"
        ],
        "answer": 2,
+       "hint": "What number in the problem is fixed and cannot change? Write an equation that uses it.",
        "explain": "The fixed condition."
       },
       {
@@ -202,6 +213,7 @@
        ],
        "label": "$A(x)$ =",
        "show": "$x(120-2x)$",
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "$y = 120 - 2x$, so $A = x(120 - 2x)$."
       },
       {
@@ -212,6 +224,7 @@
         "x"
        ],
        "label": "$A′(x)$ =",
+       "hint": "Take the derivative of the function you just wrote. Simplify or rewrite it first if that helps.",
        "explain": "Set this equal to 0 to find the critical point."
       },
       {
@@ -220,6 +233,7 @@
        "answer": 30,
        "label": "$x$ =",
        "tol": 0.01,
+       "hint": "Set the derivative equal to 0 and solve. Keep only the answer that makes sense in the problem.",
        "explain": "Solve the derivative = 0 inside the allowed range."
       },
       {
@@ -231,6 +245,7 @@
         "No, it is the opposite kind"
        ],
        "answer": 1,
+       "hint": "Check the second derivative there, or compare with the values on each side and at the ends.",
        "explain": "Always justify it. With one critical point, the first derivative test settles it."
       },
       {
@@ -239,6 +254,7 @@
        "answer": 1800,
        "label": "$A$ =",
        "tol": 1.8,
+       "hint": "Put the critical point back into the function, and check what the question asks for.",
        "explain": "30 m by 60 m gives 1800 m². Only three sides need fence."
       }
      ],
@@ -259,6 +275,7 @@
         "The sum $x + 3y$ (minimize)"
        ],
        "answer": 2,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Get this right first. It decides which function you differentiate."
       },
       {
@@ -270,6 +287,7 @@
         "$x + 3y = 192$"
        ],
        "answer": 0,
+       "hint": "What number in the problem is fixed and cannot change? Write an equation that uses it.",
        "explain": "The fixed condition."
       },
       {
@@ -281,6 +299,7 @@
        ],
        "label": "$S(x)$ =",
        "show": "$x + frac{576}{x}$",
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "$y = frac{192}{x}$, so $S = x + 3 · frac{192}{x} = x + frac{576}{x}$."
       },
       {
@@ -291,6 +310,7 @@
         "x"
        ],
        "label": "$S′(x)$ =",
+       "hint": "Take the derivative of the function you just wrote. Simplify or rewrite it first if that helps.",
        "explain": "Set this equal to 0 to find the critical point."
       },
       {
@@ -299,6 +319,7 @@
        "answer": 24,
        "label": "$x$ =",
        "tol": 0.01,
+       "hint": "Set the derivative equal to 0 and solve. Keep only the answer that makes sense in the problem.",
        "explain": "Solve the derivative = 0 inside the allowed range."
       },
       {
@@ -310,6 +331,7 @@
         "No, it is the opposite kind"
        ],
        "answer": 0,
+       "hint": "Check the second derivative there, or compare with the values on each side and at the ends.",
        "explain": "Always justify it. With one critical point, the first derivative test settles it."
       },
       {
@@ -318,6 +340,7 @@
        "answer": 48,
        "label": "Minimum =",
        "tol": 0.048,
+       "hint": "Put the critical point back into the function, and check what the question asks for.",
        "explain": "$x$ = 24 and $y$ = 8, so $24 + 24$ = 48."
       }
      ],
@@ -337,6 +360,7 @@
         "The cost of the metal (minimize)"
        ],
        "answer": 2,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Get this right first. It decides which function you differentiate."
       },
       {
@@ -348,9 +372,11 @@
         "$2pi r h = 24pi$"
        ],
        "answer": 1,
+       "hint": "What number in the problem is fixed and cannot change? Write an equation that uses it.",
        "explain": "The fixed condition."
       },
       {
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "$h = frac{24}{r^2}$. Cost = $0.15pi r^2$ (bottom) + $0.05 · 2pi r h = frac{2.4pi}{r}$ (side). Different prices mean different coefficients.",
        "type": "mc",
        "text": "Write the quantity as a function of $r$ alone.\n$C(r)$ =",
@@ -363,6 +389,7 @@
        "answer": 0
       },
       {
+       "hint": "Take the derivative of the function you just wrote. Simplify or rewrite it first if that helps.",
        "explain": "Set this equal to 0 to find the critical point.",
        "type": "mc",
        "text": "Differentiate it.\n$C′(r)$ =",
@@ -380,6 +407,7 @@
        "answer": 2,
        "label": "$r$ =",
        "tol": 0.01,
+       "hint": "Set the derivative equal to 0 and solve. Keep only the answer that makes sense in the problem.",
        "explain": "Solve the derivative = 0 inside the allowed range."
       },
       {
@@ -391,6 +419,7 @@
         "No, it is the opposite kind"
        ],
        "answer": 0,
+       "hint": "Check the second derivative there, or compare with the values on each side and at the ends.",
        "explain": "Always justify it. With one critical point, the first derivative test settles it."
       },
       {
@@ -399,6 +428,7 @@
        "answer": 5.654867,
        "label": "Cost ≈",
        "tol": 0.01,
+       "hint": "Put the critical point back into the function, and check what the question asks for.",
        "explain": "$r$ = 2, $h$ = 6: $0.15pi(4) + 0.05(2pi)(2)(6) = 1.8pi$ ≈ \\$5.65."
       }
      ],
@@ -419,6 +449,7 @@
         "The area of the photo (maximize)"
        ],
        "answer": 0,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Get this right first. It decides which function you differentiate."
       },
       {
@@ -430,6 +461,7 @@
         "$x + y = 72$"
        ],
        "answer": 1,
+       "hint": "What number in the problem is fixed and cannot change? Write an equation that uses it.",
        "explain": "The fixed condition."
       },
       {
@@ -441,6 +473,7 @@
        ],
        "label": "$A(x)$ =",
        "show": "$(x + 4)(frac{72}{x} + 8)$",
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "Photo $x$ by $y$ with $y = frac{72}{x}$. Poster is $(x + 4)$ by $(y + 8)$."
       },
       {
@@ -451,6 +484,7 @@
         "x"
        ],
        "label": "$A′(x)$ =",
+       "hint": "Take the derivative of the function you just wrote. Simplify or rewrite it first if that helps.",
        "explain": "Set this equal to 0 to find the critical point."
       },
       {
@@ -459,6 +493,7 @@
        "answer": 6,
        "label": "Photo width $x$ =",
        "tol": 0.01,
+       "hint": "Set the derivative equal to 0 and solve. Keep only the answer that makes sense in the problem.",
        "explain": "Solve the derivative = 0 inside the allowed range."
       },
       {
@@ -470,6 +505,7 @@
         "No, it is the opposite kind"
        ],
        "answer": 0,
+       "hint": "Check the second derivative there, or compare with the values on each side and at the ends.",
        "explain": "Always justify it. With one critical point, the first derivative test settles it."
       },
       {
@@ -478,6 +514,7 @@
        "answer": 200,
        "label": "Area =",
        "tol": 0.2,
+       "hint": "Put the critical point back into the function, and check what the question asks for.",
        "explain": "Photo 6 by 12, poster 10 by 20 = 200 in². The 72 is the constraint, not what we minimize."
       }
      ],
@@ -498,6 +535,7 @@
         "The rowing distance (minimize)"
        ],
        "answer": 0,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Get this right first. It decides which function you differentiate."
       },
       {
@@ -509,9 +547,11 @@
         "$x + y = 6$ miles total"
        ],
        "answer": 1,
+       "hint": "What number in the problem is fixed and cannot change? Write an equation that uses it.",
        "explain": "The fixed condition."
       },
       {
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "Row $sqrt(4 + x^2)$ at 3 mi/h, then walk $6 - x$ at 5 mi/h.",
        "type": "mc",
        "text": "Write the quantity as a function of $x$ alone.\n$T(x)$ =",
@@ -529,6 +569,7 @@
        "answer": 1.5,
        "label": "Land at $x$ =",
        "tol": 0.01,
+       "hint": "Set the derivative equal to 0 and solve. Keep only the answer that makes sense in the problem.",
        "explain": "Solve the derivative = 0 inside the allowed range."
       },
       {
@@ -540,6 +581,7 @@
         "No, it is the opposite kind"
        ],
        "answer": 0,
+       "hint": "Check the second derivative there, or compare with the values on each side and at the ends.",
        "explain": "Always justify it. With one critical point, the first derivative test settles it."
       },
       {
@@ -548,6 +590,7 @@
        "answer": 1.733333,
        "label": "$T$ ≈",
        "tol": 0.01,
+       "hint": "Put the critical point back into the function, and check what the question asks for.",
        "explain": "$T(1.5) = frac{2.5}{3} + frac{4.5}{5}$ ≈ 1.733 h (about 1 h 44 min). Shortest distance is not fastest!"
       }
      ],
@@ -568,6 +611,7 @@
         "The surface area (minimize)"
        ],
        "answer": 2,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Get this right first. It decides which function you differentiate."
       },
       {
@@ -579,6 +623,7 @@
         "$4x + h = 1000$"
        ],
        "answer": 1,
+       "hint": "What number in the problem is fixed and cannot change? Write an equation that uses it.",
        "explain": "The fixed condition."
       },
       {
@@ -590,6 +635,7 @@
        ],
        "label": "$S(x)$ =",
        "show": "$x^2 + frac{4000}{x}$",
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "Bottom $x^2$ plus four sides $4xh$, with $h = frac{1000}{x^2}$."
       },
       {
@@ -600,6 +646,7 @@
         "x"
        ],
        "label": "$S′(x)$ =",
+       "hint": "Take the derivative of the function you just wrote. Simplify or rewrite it first if that helps.",
        "explain": "Set this equal to 0 to find the critical point."
       },
       {
@@ -608,6 +655,7 @@
        "answer": 12.59921,
        "label": "Base edge $x$ ≈",
        "tol": 0.01,
+       "hint": "Set the derivative equal to 0 and solve. Keep only the answer that makes sense in the problem.",
        "explain": "Solve the derivative = 0 inside the allowed range."
       },
       {
@@ -619,6 +667,7 @@
         "No, it is the opposite kind"
        ],
        "answer": 0,
+       "hint": "Check the second derivative there, or compare with the values on each side and at the ends.",
        "explain": "Always justify it. With one critical point, the first derivative test settles it."
       },
       {
@@ -627,6 +676,7 @@
        "answer": 476.220316,
        "label": "$S$ ≈",
        "tol": 0.47622031559045985,
+       "hint": "Put the critical point back into the function, and check what the question asks for.",
        "explain": "$x = ∛2000$ ≈ 12.6 cm, $h$ ≈ 6.3 cm, $S$ ≈ 476.2 cm²."
       }
      ],
@@ -647,6 +697,7 @@
         "The running distance (maximize)"
        ],
        "answer": 1,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Get this right first. It decides which function you differentiate."
       },
       {
@@ -658,9 +709,11 @@
         "run time = swim time"
        ],
        "answer": 1,
+       "hint": "What number in the problem is fixed and cannot change? Write an equation that uses it.",
        "explain": "The fixed condition."
       },
       {
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "Run $6 - x$ at 8 mi/h; swim $sqrt(4 + x^2)$ at 3 mi/h.",
        "type": "mc",
        "text": "Write the quantity as a function of $x$ alone.\n$T(x)$ =",
@@ -678,6 +731,7 @@
        "answer": 0.80904,
        "label": "$x$ ≈",
        "tol": 0.01,
+       "hint": "Set the derivative equal to 0 and solve. Keep only the answer that makes sense in the problem.",
        "explain": "Solve the derivative = 0 inside the allowed range."
       },
       {
@@ -689,6 +743,7 @@
         "No, it is the opposite kind"
        ],
        "answer": 0,
+       "hint": "Check the second derivative there, or compare with the values on each side and at the ends.",
        "explain": "Always justify it. With one critical point, the first derivative test settles it."
       },
       {
@@ -697,6 +752,7 @@
        "answer": 5.19096,
        "label": "Run ≈",
        "tol": 0.01,
+       "hint": "Put the critical point back into the function, and check what the question asks for.",
        "explain": "Run $6 - 0.809$ ≈ 5.19 mi, then swim."
       }
      ],
@@ -717,6 +773,7 @@
         "The area of the square alone (minimize)"
        ],
        "answer": 1,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Get this right first. It decides which function you differentiate."
       },
       {
@@ -728,9 +785,11 @@
         "$x^2 + pi r^2 = 4$"
        ],
        "answer": 0,
+       "hint": "What number in the problem is fixed and cannot change? Write an equation that uses it.",
        "explain": "The fixed condition."
       },
       {
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "Square side $frac{x}{4}$. Circle circumference $4 - x$, so $r = frac{4 - x}{2pi}$ and its area is $frac{(4 - x)^2}{4pi}$.",
        "type": "mc",
        "text": "Write the quantity as a function of $x$ alone.\n$A(x)$ =",
@@ -743,6 +802,7 @@
        "answer": 0
       },
       {
+       "hint": "Take the derivative of the function you just wrote. Simplify or rewrite it first if that helps.",
        "explain": "Set this equal to 0 to find the critical point.",
        "type": "mc",
        "text": "Differentiate it.\n$A′(x)$ =",
@@ -760,6 +820,7 @@
        "answer": 2.240397,
        "label": "$x$ ≈",
        "tol": 0.01,
+       "hint": "Set the derivative equal to 0 and solve. Keep only the answer that makes sense in the problem.",
        "explain": "Solve the derivative = 0 inside the allowed range."
       },
       {
@@ -771,6 +832,7 @@
         "No, it is the opposite kind"
        ],
        "answer": 0,
+       "hint": "Check the second derivative there, or compare with the values on each side and at the ends.",
        "explain": "Always justify it. With one critical point, the first derivative test settles it."
       },
       {
@@ -779,6 +841,7 @@
        "answer": 0.560099,
        "label": "$A$ ≈",
        "tol": 0.01,
+       "hint": "Put the critical point back into the function, and check what the question asks for.",
        "explain": "At $x$ ≈ 2.24 ft, the total area is about 0.560 ft²."
       }
      ],
@@ -798,6 +861,7 @@
         "The price (maximize)"
        ],
        "answer": 1,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Get this right first. It decides which function you differentiate."
       },
       {
@@ -809,9 +873,11 @@
         "$p + n = 1000$"
        ],
        "answer": 1,
+       "hint": "What number in the problem is fixed and cannot change? Write an equation that uses it.",
        "explain": "The fixed condition."
       },
       {
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "Each car earns $p - 10$ after cleaning; there are $n$ cars; subtract \\$500.",
        "type": "mc",
        "text": "Write the quantity as a function of $p$ alone.\n$P(p)$ =",
@@ -831,6 +897,7 @@
         "p"
        ],
        "label": "$P′(p)$ =",
+       "hint": "Take the derivative of the function you just wrote. Simplify or rewrite it first if that helps.",
        "explain": "Set this equal to 0 to find the critical point."
       },
       {
@@ -839,6 +906,7 @@
        "answer": 105,
        "label": "$p$ =",
        "tol": 0.01,
+       "hint": "Set the derivative equal to 0 and solve. Keep only the answer that makes sense in the problem.",
        "explain": "Solve the derivative = 0 inside the allowed range."
       },
       {
@@ -850,6 +918,7 @@
         "No, it is the opposite kind"
        ],
        "answer": 1,
+       "hint": "Check the second derivative there, or compare with the values on each side and at the ends.",
        "explain": "Always justify it. With one critical point, the first derivative test settles it."
       },
       {
@@ -858,6 +927,7 @@
        "answer": 44625,
        "label": "Profit =",
        "tol": 44.625,
+       "hint": "Put the critical point back into the function, and check what the question asks for.",
        "explain": "$95 · 475 - 500$ = \\$44,625."
       }
      ],
@@ -877,6 +947,7 @@
         "The area of the window (maximize)"
        ],
        "answer": 2,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Get this right first. It decides which function you differentiate."
       },
       {
@@ -888,9 +959,11 @@
         "$2rh + frac{pi r^2}{2} = 20$"
        ],
        "answer": 1,
+       "hint": "What number in the problem is fixed and cannot change? Write an equation that uses it.",
        "explain": "The fixed condition."
       },
       {
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "$h = frac{20 - 2r - pi r}{2}$. Area = $2rh + frac{1}{2}pi r^2$, which simplifies to $20r - 2r^2 - frac{pi r^2}{2}$.",
        "type": "mc",
        "text": "Write the quantity as a function of $r$ alone.\n$A(r)$ =",
@@ -913,6 +986,7 @@
        "keys": [
         "pi"
        ],
+       "hint": "Take the derivative of the function you just wrote. Simplify or rewrite it first if that helps.",
        "explain": "Set this equal to 0 to find the critical point."
       },
       {
@@ -921,6 +995,7 @@
        "answer": 2.800496,
        "label": "$r$ ≈",
        "tol": 0.01,
+       "hint": "Set the derivative equal to 0 and solve. Keep only the answer that makes sense in the problem.",
        "explain": "Solve the derivative = 0 inside the allowed range."
       },
       {
@@ -932,6 +1007,7 @@
         "No, it is the opposite kind"
        ],
        "answer": 1,
+       "hint": "Check the second derivative there, or compare with the values on each side and at the ends.",
        "explain": "Always justify it. With one critical point, the first derivative test settles it."
       },
       {
@@ -940,6 +1016,7 @@
        "answer": 28.004958,
        "label": "$A$ ≈",
        "tol": 0.028004957675577872,
+       "hint": "Put the critical point back into the function, and check what the question asks for.",
        "explain": "At $r = frac{20}{4 + pi}$ ≈ 2.80 ft, $A$ ≈ 28.0 ft²."
       }
      ],
@@ -960,6 +1037,7 @@
         "The printed area (maximize)"
        ],
        "answer": 2,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Get this right first. It decides which function you differentiate."
       },
       {
@@ -971,9 +1049,11 @@
         "$wh = 400$ (the paper)"
        ],
        "answer": 2,
+       "hint": "What number in the problem is fixed and cannot change? Write an equation that uses it.",
        "explain": "The fixed condition."
       },
       {
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "Printed width $w - 1$, printed height $h - 4$ with $h = frac{400}{w}$.",
        "type": "mc",
        "text": "Write the quantity as a function of $w$ alone.\n$P(w)$ =",
@@ -993,6 +1073,7 @@
         "w"
        ],
        "label": "$P′(w)$ =",
+       "hint": "Take the derivative of the function you just wrote. Simplify or rewrite it first if that helps.",
        "explain": "Set this equal to 0 to find the critical point."
       },
       {
@@ -1001,6 +1082,7 @@
        "answer": 10,
        "label": "$w$ =",
        "tol": 0.01,
+       "hint": "Set the derivative equal to 0 and solve. Keep only the answer that makes sense in the problem.",
        "explain": "Solve the derivative = 0 inside the allowed range."
       },
       {
@@ -1012,6 +1094,7 @@
         "No, it is the opposite kind"
        ],
        "answer": 1,
+       "hint": "Check the second derivative there, or compare with the values on each side and at the ends.",
        "explain": "Always justify it. With one critical point, the first derivative test settles it."
       },
       {
@@ -1020,6 +1103,7 @@
        "answer": 324,
        "label": "Printed =",
        "tol": 0.324,
+       "hint": "Put the critical point back into the function, and check what the question asks for.",
        "explain": "A 10 by 40 page prints a 9 by 36 area: 324 in²."
       }
      ],
@@ -1039,6 +1123,7 @@
         "The radius (maximize)"
        ],
        "answer": 0,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Get this right first. It decides which function you differentiate."
       },
       {
@@ -1050,9 +1135,11 @@
         "base + height = 10"
        ],
        "answer": 1,
+       "hint": "What number in the problem is fixed and cannot change? Write an equation that uses it.",
        "explain": "The fixed condition."
       },
       {
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "Half-base $sqrt(25 - x^2)$, height $5 + x$. Area = half-base × height.",
        "type": "mc",
        "text": "Write the quantity as a function of $x$ alone.\n$A(x)$ =",
@@ -1070,6 +1157,7 @@
        "answer": 2.5,
        "label": "$x$ =",
        "tol": 0.01,
+       "hint": "Set the derivative equal to 0 and solve. Keep only the answer that makes sense in the problem.",
        "explain": "Solve the derivative = 0 inside the allowed range."
       },
       {
@@ -1081,6 +1169,7 @@
         "No, it is the opposite kind"
        ],
        "answer": 1,
+       "hint": "Check the second derivative there, or compare with the values on each side and at the ends.",
        "explain": "Always justify it. With one critical point, the first derivative test settles it."
       },
       {
@@ -1089,6 +1178,7 @@
        "answer": 32.475953,
        "label": "$A$ ≈",
        "tol": 0.03247595264191645,
+       "hint": "Put the critical point back into the function, and check what the question asks for.",
        "explain": "Height 7.5 and base $2sqrt(18.75)$: the triangle is equilateral, area ≈ 32.48."
       }
      ],
@@ -1108,6 +1198,7 @@
         "The distance to (3, 0) (minimize)"
        ],
        "answer": 2,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Get this right first. It decides which function you differentiate."
       },
       {
@@ -1119,6 +1210,7 @@
         "$x + y = 3$"
        ],
        "answer": 1,
+       "hint": "What number in the problem is fixed and cannot change? Write an equation that uses it.",
        "explain": "The fixed condition."
       },
       {
@@ -1130,6 +1222,7 @@
        ],
        "label": "$d^2(x)$ =",
        "show": "$(x - 3)^2 + x$",
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "$d^2 = (x - 3)^2 + y^2 = (x - 3)^2 + x$."
       },
       {
@@ -1140,6 +1233,7 @@
         "x"
        ],
        "label": "$d^2′(x)$ =",
+       "hint": "Take the derivative of the function you just wrote. Simplify or rewrite it first if that helps.",
        "explain": "Set this equal to 0 to find the critical point."
       },
       {
@@ -1148,6 +1242,7 @@
        "answer": 2.5,
        "label": "$x$ =",
        "tol": 0.01,
+       "hint": "Set the derivative equal to 0 and solve. Keep only the answer that makes sense in the problem.",
        "explain": "Solve the derivative = 0 inside the allowed range."
       },
       {
@@ -1159,6 +1254,7 @@
         "No, it is the opposite kind"
        ],
        "answer": 0,
+       "hint": "Check the second derivative there, or compare with the values on each side and at the ends.",
        "explain": "Always justify it. With one critical point, the first derivative test settles it."
       },
       {
@@ -1167,6 +1263,7 @@
        "answer": 1.658312,
        "label": "$d$ ≈",
        "tol": 0.01,
+       "hint": "Put the critical point back into the function, and check what the question asks for.",
        "explain": "At $x$ = 2.5, $d = sqrt(0.25 + 2.5)$ ≈ 1.658. Minimizing $d^2$ is easier and gives the same point."
       }
      ],
@@ -1186,6 +1283,7 @@
         "The crust length (maximize)"
        ],
        "answer": 1,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Get this right first. It decides which function you differentiate."
       },
       {
@@ -1197,6 +1295,7 @@
         "$2r + rθ = 32$"
        ],
        "answer": 2,
+       "hint": "What number in the problem is fixed and cannot change? Write an equation that uses it.",
        "explain": "The fixed condition."
       },
       {
@@ -1208,6 +1307,7 @@
        ],
        "label": "$A(r)$ =",
        "show": "$16r - r^2$",
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "$A = frac{1}{2}r^2 θ$ with $rθ = 32 - 2r$, so $A = frac{1}{2}r(32 - 2r) = 16r - r^2$."
       },
       {
@@ -1218,6 +1318,7 @@
         "r"
        ],
        "label": "$A′(r)$ =",
+       "hint": "Take the derivative of the function you just wrote. Simplify or rewrite it first if that helps.",
        "explain": "Set this equal to 0 to find the critical point."
       },
       {
@@ -1226,6 +1327,7 @@
        "answer": 8,
        "label": "$r$ =",
        "tol": 0.01,
+       "hint": "Set the derivative equal to 0 and solve. Keep only the answer that makes sense in the problem.",
        "explain": "Solve the derivative = 0 inside the allowed range."
       },
       {
@@ -1237,6 +1339,7 @@
         "No, it is the opposite kind"
        ],
        "answer": 1,
+       "hint": "Check the second derivative there, or compare with the values on each side and at the ends.",
        "explain": "Always justify it. With one critical point, the first derivative test settles it."
       },
       {
@@ -1245,6 +1348,7 @@
        "answer": 16,
        "label": "Diameter =",
        "tol": 0.016,
+       "hint": "Put the critical point back into the function, and check what the question asks for.",
        "explain": "$r$ = 8, so the pizza should be 16 inches across (slice area 64 in²)."
       }
      ],
@@ -1264,6 +1368,7 @@
         "The slope $y'$ (maximize)"
        ],
        "answer": 2,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Get this right first. It decides which function you differentiate."
       },
       {
@@ -1275,6 +1380,7 @@
        ],
        "label": "$m(x) = y'$ =",
        "show": "$120x^2 - 15x^4$",
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "The quantity to optimize is the slope itself: $m = y' = 120x^2 - 15x^4$."
       },
       {
@@ -1285,6 +1391,7 @@
         "x"
        ],
        "label": "$m′(x) = y'$ =",
+       "hint": "Take the derivative of the function you just wrote. Simplify or rewrite it first if that helps.",
        "explain": "Set this equal to 0 to find the critical point."
       },
       {
@@ -1293,6 +1400,7 @@
        "answer": 2,
        "label": "$x$ =",
        "tol": 0.01,
+       "hint": "Set the derivative equal to 0 and solve. Keep only the answer that makes sense in the problem.",
        "explain": "Solve the derivative = 0 inside the allowed range."
       },
       {
@@ -1304,6 +1412,7 @@
         "No, it is the opposite kind"
        ],
        "answer": 1,
+       "hint": "Check the second derivative there, or compare with the values on each side and at the ends.",
        "explain": "Always justify it. With one critical point, the first derivative test settles it."
       },
       {
@@ -1312,6 +1421,7 @@
        "answer": 240,
        "label": "Slope =",
        "tol": 0.24,
+       "hint": "Put the critical point back into the function, and check what the question asks for.",
        "explain": "$m(2) = 480 - 240$ = 240. Here we optimize the derivative, so we differentiate it again."
       }
      ],
@@ -1331,6 +1441,7 @@
         "The length of the ladder (minimize)"
        ],
        "answer": 2,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Get this right first. It decides which function you differentiate."
       },
       {
@@ -1342,9 +1453,11 @@
         "the ladder touches the top of the fence (similar triangles)"
        ],
        "answer": 2,
+       "hint": "What number in the problem is fixed and cannot change? Write an equation that uses it.",
        "explain": "The fixed condition."
       },
       {
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "The ladder rises 8 ft over a run of $x$, so over the full run $x + 4$ its length is $(x + 4) · frac{sqrt(x^2 + 64)}{x}$.",
        "type": "mc",
        "text": "Write the quantity as a function of $x$ alone.\n$L(x)$ =",
@@ -1362,6 +1475,7 @@
        "answer": 6.349604,
        "label": "$x$ ≈",
        "tol": 0.01,
+       "hint": "Set the derivative equal to 0 and solve. Keep only the answer that makes sense in the problem.",
        "explain": "Solve the derivative = 0 inside the allowed range."
       },
       {
@@ -1373,6 +1487,7 @@
         "No, it is the opposite kind"
        ],
        "answer": 0,
+       "hint": "Check the second derivative there, or compare with the values on each side and at the ends.",
        "explain": "Always justify it. With one critical point, the first derivative test settles it."
       },
       {
@@ -1381,6 +1496,7 @@
        "answer": 16.647753,
        "label": "$L$ ≈",
        "tol": 0.01664775273976585,
+       "hint": "Put the critical point back into the function, and check what the question asks for.",
        "explain": "At $x = ∛256$ ≈ 6.35 ft, $L$ ≈ 16.65 ft."
       }
      ],
@@ -1401,6 +1517,7 @@
         "$x + y$ (maximize)"
        ],
        "answer": 0,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Get this right first. It decides which function you differentiate."
       },
       {
@@ -1412,6 +1529,7 @@
         "$y - frac{1}{x} = 10$"
        ],
        "answer": 0,
+       "hint": "What number in the problem is fixed and cannot change? Write an equation that uses it.",
        "explain": "The fixed condition."
       },
       {
@@ -1423,6 +1541,7 @@
        ],
        "label": "$f(x)$ =",
        "show": "$10 - x - frac{1}{x}$",
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "$y = 10 - x$."
       },
       {
@@ -1433,6 +1552,7 @@
         "x"
        ],
        "label": "$f′(x)$ =",
+       "hint": "Take the derivative of the function you just wrote. Simplify or rewrite it first if that helps.",
        "explain": "Set this equal to 0 to find the critical point."
       },
       {
@@ -1441,6 +1561,7 @@
        "answer": 1,
        "label": "$x$ =",
        "tol": 0.01,
+       "hint": "Set the derivative equal to 0 and solve. Keep only the answer that makes sense in the problem.",
        "explain": "Solve the derivative = 0 inside the allowed range."
       },
       {
@@ -1452,6 +1573,7 @@
         "No, it is the opposite kind"
        ],
        "answer": 1,
+       "hint": "Check the second derivative there, or compare with the values on each side and at the ends.",
        "explain": "Always justify it. With one critical point, the first derivative test settles it."
       },
       {
@@ -1460,6 +1582,7 @@
        "answer": 8,
        "label": "Max =",
        "tol": 0.01,
+       "hint": "Put the critical point back into the function, and check what the question asks for.",
        "explain": "$f(1) = 10 - 1 - 1$ = 8."
       }
      ],
@@ -1479,6 +1602,7 @@
         "$frac{1}{y} + frac{4}{x}$ (minimize)"
        ],
        "answer": 2,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Get this right first. It decides which function you differentiate."
       },
       {
@@ -1490,6 +1614,7 @@
         "$x + y = 10$"
        ],
        "answer": 2,
+       "hint": "What number in the problem is fixed and cannot change? Write an equation that uses it.",
        "explain": "The fixed condition."
       },
       {
@@ -1501,9 +1626,11 @@
        ],
        "label": "$f(x)$ =",
        "show": "$frac{1}{10 - x} + frac{4}{x}$",
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "$y = 10 - x$."
       },
       {
+       "hint": "Take the derivative of the function you just wrote. Simplify or rewrite it first if that helps.",
        "explain": "Set this equal to 0 to find the critical point.",
        "type": "mc",
        "text": "Differentiate it.\n$f′(x)$ =",
@@ -1521,6 +1648,7 @@
        "answer": 6.666667,
        "label": "$x$ ≈",
        "tol": 0.01,
+       "hint": "Set the derivative equal to 0 and solve. Keep only the answer that makes sense in the problem.",
        "explain": "Solve the derivative = 0 inside the allowed range."
       },
       {
@@ -1532,6 +1660,7 @@
         "No, it is the opposite kind"
        ],
        "answer": 0,
+       "hint": "Check the second derivative there, or compare with the values on each side and at the ends.",
        "explain": "Always justify it. With one critical point, the first derivative test settles it."
       },
       {
@@ -1540,6 +1669,7 @@
        "answer": 0.9,
        "label": "Min =",
        "tol": 0.01,
+       "hint": "Put the critical point back into the function, and check what the question asks for.",
        "explain": "$x = frac{20}{3}$, $y = frac{10}{3}$: $frac{3}{10} + frac{12}{20}$ = 0.9."
       }
      ],
@@ -1559,6 +1689,7 @@
         "The cut size (minimize)"
        ],
        "answer": 1,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Get this right first. It decides which function you differentiate."
       },
       {
@@ -1570,6 +1701,7 @@
         "$x + 12 = 24$"
        ],
        "answer": 0,
+       "hint": "What number in the problem is fixed and cannot change? Write an equation that uses it.",
        "explain": "The fixed condition."
       },
       {
@@ -1581,9 +1713,11 @@
        ],
        "label": "$V(x)$ =",
        "show": "$x(12 - 2x)^2$",
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "The base is $(12 - 2x)$ square and the height is $x$."
       },
       {
+       "hint": "Take the derivative of the function you just wrote. Simplify or rewrite it first if that helps.",
        "explain": "Set this equal to 0 to find the critical point.",
        "type": "mc",
        "text": "Differentiate it.\n$V′(x)$ =",
@@ -1601,6 +1735,7 @@
        "answer": 2,
        "label": "$x$ =",
        "tol": 0.01,
+       "hint": "Set the derivative equal to 0 and solve. Keep only the answer that makes sense in the problem.",
        "explain": "Solve the derivative = 0 inside the allowed range."
       },
       {
@@ -1612,6 +1747,7 @@
         "No, it is the opposite kind"
        ],
        "answer": 1,
+       "hint": "Check the second derivative there, or compare with the values on each side and at the ends.",
        "explain": "Always justify it. With one critical point, the first derivative test settles it."
       },
       {
@@ -1620,6 +1756,7 @@
        "answer": 128,
        "label": "$V$ =",
        "tol": 0.128,
+       "hint": "Put the critical point back into the function, and check what the question asks for.",
        "explain": "$2 · 8^2$ = 128 in³."
       }
      ],

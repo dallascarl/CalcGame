@@ -29,6 +29,7 @@
        "$sec^2(x)$"
       ]
      ],
+     "hint": "Sine and cosine turn into each other. Only one of them picks up a minus sign.",
      "explain": "Learn these three by heart."
     },
     {
@@ -49,6 +50,7 @@
        "$-csc^2(x)$"
       ]
      ],
+     "hint": "The functions that start with \"c\" pick up a minus sign.",
      "explain": "The co-functions get the minus signs."
     },
     {
@@ -56,6 +58,7 @@
      "type": "tf",
      "text": "$$frac{d}{dx} cos(x) = sin(x)$$",
      "answer": false,
+     "hint": "Look at the graph of cosine just after 0. Is it going up or down?",
      "explain": "It is $-sin(x)$: cosine starts falling right after $x = 0$."
     },
     {
@@ -69,6 +72,7 @@
       "$-cos(x)$"
      ],
      "answer": 0,
+     "hint": "The derivatives repeat every 4. What is the remainder when you divide 47 by 4?",
      "explain": "47 = 44 + 3. After 44 derivatives you are back at $cos(x)$; three more: $-sin(x)$, $-cos(x)$, $sin(x)$."
     },
     {
@@ -82,6 +86,7 @@
       "It cannot be done"
      ],
      "answer": 0,
+     "hint": "Tangent can be written as a fraction of two functions you do know.",
      "explain": "$frac{cos(x)cos(x) - sin(x)(-sin(x))}{cos^2(x)} = frac{1}{cos^2(x)} = sec^2(x)$"
     }
    ]
@@ -115,6 +120,7 @@
      },
      "show": "$3cos(x)$",
      "level": 1,
+     "hint": "Go one term at a time. Numbers in front stay. Functions that start with \"c\" pick up a minus sign.",
      "explain": "$3cos(x)$"
     },
     {
@@ -142,6 +148,7 @@
      },
      "show": "$-5sin(x)$",
      "level": 1,
+     "hint": "Go one term at a time. Numbers in front stay. Functions that start with \"c\" pick up a minus sign.",
      "explain": "$-5sin(x)$"
     },
     {
@@ -169,6 +176,7 @@
      },
      "show": "$2sec(x)^2$",
      "level": 1,
+     "hint": "Go one term at a time. Numbers in front stay. Functions that start with \"c\" pick up a minus sign.",
      "explain": "$2sec(x)^2$"
     },
     {
@@ -196,6 +204,7 @@
      },
      "show": "$sec(x)tan(x)$",
      "level": 1,
+     "hint": "Go one term at a time. Numbers in front stay. Functions that start with \"c\" pick up a minus sign.",
      "explain": "$sec(x)tan(x)$"
     },
     {
@@ -223,6 +232,7 @@
      },
      "show": "$4cos(x) + sin(x)$",
      "level": 1,
+     "hint": "Go one term at a time. Numbers in front stay. Functions that start with \"c\" pick up a minus sign.",
      "explain": "$4cos(x) + sin(x)$"
     },
     {
@@ -250,6 +260,7 @@
      },
      "show": "$2x - sin(x)$",
      "level": 1,
+     "hint": "Go one term at a time. Numbers in front stay. Functions that start with \"c\" pick up a minus sign.",
      "explain": "$2x - sin(x)$"
     },
     {
@@ -277,6 +288,7 @@
      },
      "show": "$-csc(x)cot(x)$",
      "level": 1,
+     "hint": "Go one term at a time. Numbers in front stay. Functions that start with \"c\" pick up a minus sign.",
      "explain": "$-csc(x)cot(x)$"
     },
     {
@@ -304,6 +316,7 @@
      },
      "show": "$-csc(x)^2$",
      "level": 1,
+     "hint": "Go one term at a time. Numbers in front stay. Functions that start with \"c\" pick up a minus sign.",
      "explain": "$-csc(x)^2$"
     },
     {
@@ -331,11 +344,13 @@
      },
      "show": "$7 - 2cos(x)$",
      "level": 1,
+     "hint": "Go one term at a time. Numbers in front stay. Functions that start with \"c\" pick up a minus sign.",
      "explain": "$7 - 2cos(x)$"
     },
     {
      "id": "B10",
      "level": 1,
+     "hint": "Go one term at a time. Numbers in front stay. Functions that start with \"c\" pick up a minus sign.",
      "explain": "$sec(x)^2 + sec(x)tan(x)$",
      "type": "mc",
      "text": "Find the derivative of\n$$f(x) = tan(x) + sec(x)$$\n$f'(x)$ =",
@@ -372,6 +387,7 @@
      },
      "show": "$6sin(x) + 3x^2$",
      "level": 1,
+     "hint": "Go one term at a time. Numbers in front stay. Functions that start with \"c\" pick up a minus sign.",
      "explain": "$6sin(x) + 3x^2$"
     },
     {
@@ -399,6 +415,7 @@
      },
      "show": "$2sec(x)tan(x)$",
      "level": 1,
+     "hint": "Go one term at a time. Numbers in front stay. Functions that start with \"c\" pick up a minus sign.",
      "explain": "$2sec(x)tan(x)$"
     },
     {
@@ -426,6 +443,7 @@
      },
      "show": "$cos(x) - sin(x)$",
      "level": 1,
+     "hint": "Go one term at a time. Numbers in front stay. Functions that start with \"c\" pick up a minus sign.",
      "explain": "$cos(x) - sin(x)$"
     },
     {
@@ -453,6 +471,7 @@
      },
      "show": "$6x - sec(x)^2$",
      "level": 1,
+     "hint": "Go one term at a time. Numbers in front stay. Functions that start with \"c\" pick up a minus sign.",
      "explain": "$6x - sec(x)^2$"
     },
     {
@@ -462,6 +481,7 @@
      "answer": 1,
      "label": "$f'(0)$ =",
      "level": 1,
+     "hint": "Take the derivative first. Then put in the number.",
      "explain": "$f'(x) = cos(x)$, so $f'(0) = 1$."
     },
     {
@@ -471,6 +491,7 @@
      "answer": 2,
      "label": "$f'(0)$ =",
      "level": 1,
+     "hint": "Take the derivative first. Then put in the number.",
      "explain": "$f'(x) = 2 - sin(x)$, so $f'(0) = 2$."
     },
     {
@@ -480,6 +501,7 @@
      "answer": 1,
      "label": "$f'(0)$ =",
      "level": 1,
+     "hint": "Take the derivative first. Then put in the number.",
      "explain": "$f'(x) = tan(x)^2 + 1$, so $f'(0) = 1$."
     },
     {
@@ -489,6 +511,7 @@
      "answer": 6,
      "label": "$f'(0)$ =",
      "level": 1,
+     "hint": "Take the derivative first. Then put in the number.",
      "explain": "$f'(x) = 5cos(x) + 1$, so $f'(0) = 6$."
     },
     {
@@ -498,6 +521,7 @@
      "answer": 0,
      "label": "$f'(0)$ =",
      "level": 1,
+     "hint": "Take the derivative first. Then put in the number.",
      "explain": "$f'(x) = tan(x)sec(x)$, so $f'(0) = 0$."
     },
     {
@@ -507,6 +531,7 @@
      "answer": 1,
      "label": "$f'(pi)$ =",
      "level": 1,
+     "hint": "Take the derivative first. Then put in the number.",
      "explain": "$f'(x) = 1 - sin(x)$, so $f'(pi) = 1$."
     },
     {
@@ -533,6 +558,7 @@
      },
      "show": "$-sin(x)$",
      "level": 2,
+     "hint": "Product rule: $gk' + g'k$. Work out which function still needs its derivative.",
      "explain": "The derivative of $cos(x)$ is $-sin(x)$."
     },
     {
@@ -559,6 +585,7 @@
      },
      "show": "$2x$",
      "level": 2,
+     "hint": "Product rule: $gk' + g'k$. Work out which function still needs its derivative.",
      "explain": "The derivative of $x^2$ is $2x$."
     },
     {
@@ -585,6 +612,7 @@
      },
      "show": "$sec(x)^2$",
      "level": 2,
+     "hint": "Product rule: $gk' + g'k$. Work out which function still needs its derivative.",
      "explain": "The derivative of $tan(x)$ is $sec(x)^2$."
     },
     {
@@ -611,6 +639,7 @@
      },
      "show": "$3x^2$",
      "level": 2,
+     "hint": "Product rule: $gk' + g'k$. Work out which function still needs its derivative.",
      "explain": "The derivative of $x^3$ is $3x^2$."
     },
     {
@@ -637,6 +666,7 @@
      },
      "show": "$-sin(x)$",
      "level": 2,
+     "hint": "Product rule: $gk' + g'k$. Work out which function still needs its derivative.",
      "explain": "The derivative of $cos(x)$ is $-sin(x)$."
     },
     {
@@ -663,6 +693,7 @@
      },
      "show": "$1$",
      "level": 2,
+     "hint": "Product rule: $gk' + g'k$. Work out which function still needs its derivative.",
      "explain": "The derivative of $x$ is $1$."
     },
     {
@@ -689,6 +720,7 @@
      },
      "show": "$cos(x)$",
      "level": 2,
+     "hint": "Product rule: $gk' + g'k$. Work out which function still needs its derivative.",
      "explain": "The derivative of $sin(x)$ is $cos(x)$."
     },
     {
@@ -715,6 +747,7 @@
      },
      "show": "$2x$",
      "level": 2,
+     "hint": "Product rule: $gk' + g'k$. Work out which function still needs its derivative.",
      "explain": "The derivative of $x^2$ is $2x$."
     },
     {
@@ -730,6 +763,7 @@
      "answer": 2,
      "fixed": true,
      "level": 2,
+     "hint": "Write out the first four derivatives. The pattern repeats every 4.",
      "explain": "The derivatives repeat every 4. 2 = 0 + 2, so take 2 more steps from $sin(x)$."
     },
     {
@@ -745,6 +779,7 @@
      "answer": 3,
      "fixed": true,
      "level": 2,
+     "hint": "Write out the first four derivatives. The pattern repeats every 4.",
      "explain": "The derivatives repeat every 4. 3 = 0 + 3, so take 3 more steps from $sin(x)$."
     },
     {
@@ -760,6 +795,7 @@
      "answer": 1,
      "fixed": true,
      "level": 2,
+     "hint": "Write out the first four derivatives. The pattern repeats every 4.",
      "explain": "The derivatives repeat every 4. 4 = 4 + 0, so take 0 more steps from $cos(x)$."
     },
     {
@@ -775,6 +811,7 @@
      "answer": 2,
      "fixed": true,
      "level": 2,
+     "hint": "Write out the first four derivatives. The pattern repeats every 4.",
      "explain": "The derivatives repeat every 4. 5 = 4 + 1, so take 1 more step from $cos(x)$."
     },
     {
@@ -790,6 +827,7 @@
      "answer": 2,
      "fixed": true,
      "level": 2,
+     "hint": "Write out the first four derivatives. The pattern repeats every 4.",
      "explain": "The derivatives repeat every 4. 6 = 4 + 2, so take 2 more steps from $sin(x)$."
     },
     {
@@ -805,6 +843,7 @@
      "answer": 0,
      "fixed": true,
      "level": 2,
+     "hint": "Write out the first four derivatives. The pattern repeats every 4.",
      "explain": "The derivatives repeat every 4. 47 = 44 + 3, so take 3 more steps from $cos(x)$."
     },
     {
@@ -820,6 +859,7 @@
      "answer": 2,
      "fixed": true,
      "level": 2,
+     "hint": "Write out the first four derivatives. The pattern repeats every 4.",
      "explain": "The derivatives repeat every 4. 10 = 8 + 2, so take 2 more steps from $sin(x)$."
     },
     {
@@ -835,6 +875,7 @@
      "answer": 1,
      "fixed": true,
      "level": 2,
+     "hint": "Write out the first four derivatives. The pattern repeats every 4.",
      "explain": "The derivatives repeat every 4. 101 = 100 + 1, so take 1 more step from $sin(x)$."
     },
     {
@@ -863,7 +904,8 @@
         ]
        },
        "show": "$-sin(x)$",
-       "work": "$g' = -sin(x)$"
+       "work": "$g' = -sin(x)$",
+       "hint": "Take the derivative of the top function by itself."
       },
       {
        "id": "Q37.2",
@@ -886,7 +928,8 @@
         ]
        },
        "show": "$2$",
-       "work": "$k' = 2$"
+       "work": "$k' = 2$",
+       "hint": "Take the derivative of the bottom function by itself."
       },
       {
        "id": "Q37.3",
@@ -899,7 +942,8 @@
         "$frac{(2x)(-cos(x)) - (cos(x))(2)}{(2x)^2}$",
         "$frac{(1x)(-sin(x)) - (cos(x))(2)}{(2x)^2}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Bottom times the derivative of the top, minus top times the derivative of the bottom, all over the bottom squared."
       }
      ],
      "level": 3,
@@ -931,7 +975,8 @@
         ]
        },
        "show": "$cos(x)$",
-       "work": "$g' = cos(x)$"
+       "work": "$g' = cos(x)$",
+       "hint": "Take the derivative of the top function by itself."
       },
       {
        "id": "Q38.2",
@@ -954,7 +999,8 @@
         ]
        },
        "show": "$1$",
-       "work": "$k' = 1$"
+       "work": "$k' = 1$",
+       "hint": "Take the derivative of the bottom function by itself."
       },
       {
        "id": "Q38.3",
@@ -967,7 +1013,8 @@
         "$frac{(x)(cos(x)) - (cos(x))(1)}{(x)^2}$",
         "$frac{(x)(cos(x)) - (sin(x))(1)}{(x)^1}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Bottom times the derivative of the top, minus top times the derivative of the bottom, all over the bottom squared."
       }
      ],
      "level": 3,
@@ -999,7 +1046,8 @@
         ]
        },
        "show": "$-sin(x)$",
-       "work": "$g' = -sin(x)$"
+       "work": "$g' = -sin(x)$",
+       "hint": "Take the derivative of the top function by itself."
       },
       {
        "id": "Q39.2",
@@ -1022,7 +1070,8 @@
         ]
        },
        "show": "$2x$",
-       "work": "$k' = 2x$"
+       "work": "$k' = 2x$",
+       "hint": "Take the derivative of the bottom function by itself."
       },
       {
        "id": "Q39.3",
@@ -1035,7 +1084,8 @@
         "$frac{(x^2 + 1)(-cos(x)) - (cos(x))(2x)}{(x^2 + 1)^2}$",
         "$frac{(x^2 + 1)(-sin(x)) - (cos(x))(3x)}{(x^2 + 1)^2}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Bottom times the derivative of the top, minus top times the derivative of the bottom, all over the bottom squared."
       }
      ],
      "level": 3,
@@ -1067,7 +1117,8 @@
         ]
        },
        "show": "$1$",
-       "work": "$g' = 1$"
+       "work": "$g' = 1$",
+       "hint": "Take the derivative of the top function by itself."
       },
       {
        "id": "Q40.2",
@@ -1090,7 +1141,8 @@
         ]
        },
        "show": "$-sin(x)$",
-       "work": "$k' = -sin(x)$"
+       "work": "$k' = -sin(x)$",
+       "hint": "Take the derivative of the bottom function by itself."
       },
       {
        "id": "Q40.3",
@@ -1103,7 +1155,8 @@
         "$frac{(cos(x))(1) - (x)(-sin(x))}{(sin(x))^2}$",
         "$frac{(cos(x))(2) - (x)(-sin(x))}{(cos(x))^2}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Bottom times the derivative of the top, minus top times the derivative of the bottom, all over the bottom squared."
       }
      ],
      "level": 3,
@@ -1135,7 +1188,8 @@
         ]
        },
        "show": "$cos(x)$",
-       "work": "$g' = cos(x)$"
+       "work": "$g' = cos(x)$",
+       "hint": "Take the derivative of the top function by itself."
       },
       {
        "id": "Q41.2",
@@ -1158,7 +1212,8 @@
         ]
        },
        "show": "$-sin(x)$",
-       "work": "$k' = -sin(x)$"
+       "work": "$k' = -sin(x)$",
+       "hint": "Take the derivative of the bottom function by itself."
       },
       {
        "id": "Q41.3",
@@ -1171,7 +1226,8 @@
         "$frac{(1 + cos(x))(cos(x)) - (cos(x))(-sin(x))}{(1 + cos(x))^2}$",
         "$frac{(2 + cos(x))(cos(x)) - (sin(x))(-sin(x))}{(1 + cos(x))^2}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Bottom times the derivative of the top, minus top times the derivative of the bottom, all over the bottom squared."
       }
      ],
      "level": 3,
@@ -1203,7 +1259,8 @@
         ]
        },
        "show": "$2x$",
-       "work": "$g' = 2x$"
+       "work": "$g' = 2x$",
+       "hint": "Take the derivative of the top function by itself."
       },
       {
        "id": "Q42.2",
@@ -1226,7 +1283,8 @@
         ]
        },
        "show": "$cos(x)$",
-       "work": "$k' = cos(x)$"
+       "work": "$k' = cos(x)$",
+       "hint": "Take the derivative of the bottom function by itself."
       },
       {
        "id": "Q42.3",
@@ -1239,7 +1297,8 @@
         "$frac{(sin(x))(2x) - (x^2)(cos(x))}{(cos(x))^2}$",
         "$frac{(sin(x))(1x) - (x^2)(cos(x))}{(sin(x))^2}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Bottom times the derivative of the top, minus top times the derivative of the bottom, all over the bottom squared."
       }
      ],
      "level": 3,
@@ -1272,7 +1331,8 @@
         ]
        },
        "show": "$1$",
-       "work": "$g' = 1$"
+       "work": "$g' = 1$",
+       "hint": "Use the basic rules on $g$ alone. Ignore $k$ for now."
       },
       {
        "id": "W43.2",
@@ -1296,7 +1356,8 @@
         ]
        },
        "show": "$-sin(x)$",
-       "work": "$k' = -sin(x)$"
+       "work": "$k' = -sin(x)$",
+       "hint": "Use the basic rules on $k$ alone. Ignore $g$ for now."
       },
       {
        "id": "W43.3",
@@ -1309,7 +1370,8 @@
         "$x(-cos(x)) + (1)cos(x)$",
         "$x(-sin(x)) + (2)cos(x)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "First times the derivative of the second, plus the derivative of the first times the second."
       }
      ],
      "level": 3,
@@ -1342,7 +1404,8 @@
         ]
        },
        "show": "$2x$",
-       "work": "$g' = 2x$"
+       "work": "$g' = 2x$",
+       "hint": "Use the basic rules on $g$ alone. Ignore $k$ for now."
       },
       {
        "id": "W44.2",
@@ -1366,7 +1429,8 @@
         ]
        },
        "show": "$cos(x)$",
-       "work": "$k' = cos(x)$"
+       "work": "$k' = cos(x)$",
+       "hint": "Use the basic rules on $k$ alone. Ignore $g$ for now."
       },
       {
        "id": "W44.3",
@@ -1379,7 +1443,8 @@
         "$x^2(cos(x)) + (2x)cos(x)$",
         "$x^2(cos(x)) + (1x)sin(x)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "First times the derivative of the second, plus the derivative of the first times the second."
       }
      ],
      "level": 3,
@@ -1412,7 +1477,8 @@
         ]
        },
        "show": "$1$",
-       "work": "$g' = 1$"
+       "work": "$g' = 1$",
+       "hint": "Use the basic rules on $g$ alone. Ignore $k$ for now."
       },
       {
        "id": "W45.2",
@@ -1436,7 +1502,8 @@
         ]
        },
        "show": "$sec(x)^2$",
-       "work": "$k' = sec(x)^2$"
+       "work": "$k' = sec(x)^2$",
+       "hint": "Use the basic rules on $k$ alone. Ignore $g$ for now."
       },
       {
        "id": "W45.3",
@@ -1449,7 +1516,8 @@
         "$x(sec(x)^2) + (1)sec(x)$",
         "$x(sec(x)^2) + (2)tan(x)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "First times the derivative of the second, plus the derivative of the first times the second."
       }
      ],
      "level": 3,
@@ -1482,7 +1550,8 @@
         ]
        },
        "show": "$3x^2$",
-       "work": "$g' = 3x^2$"
+       "work": "$g' = 3x^2$",
+       "hint": "Use the basic rules on $g$ alone. Ignore $k$ for now."
       },
       {
        "id": "W46.2",
@@ -1506,7 +1575,8 @@
         ]
        },
        "show": "$-sin(x)$",
-       "work": "$k' = -sin(x)$"
+       "work": "$k' = -sin(x)$",
+       "hint": "Use the basic rules on $k$ alone. Ignore $g$ for now."
       },
       {
        "id": "W46.3",
@@ -1519,7 +1589,8 @@
         "$x^3(-cos(x)) + (3x^2)cos(x)$",
         "$x^3(-sin(x)) + (4x^2)cos(x)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "First times the derivative of the second, plus the derivative of the first times the second."
       }
      ],
      "level": 3,
@@ -1552,7 +1623,8 @@
         ]
        },
        "show": "$cos(x)$",
-       "work": "$g' = cos(x)$"
+       "work": "$g' = cos(x)$",
+       "hint": "Use the basic rules on $g$ alone. Ignore $k$ for now."
       },
       {
        "id": "W47.2",
@@ -1576,7 +1648,8 @@
         ]
        },
        "show": "$-sin(x)$",
-       "work": "$k' = -sin(x)$"
+       "work": "$k' = -sin(x)$",
+       "hint": "Use the basic rules on $k$ alone. Ignore $g$ for now."
       },
       {
        "id": "W47.3",
@@ -1589,7 +1662,8 @@
         "$sin(x)(-sin(x)) - (cos(x))cos(x)$",
         "$sin(x)(-sin(x)) + (sin(x))cos(x)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "First times the derivative of the second, plus the derivative of the first times the second."
       }
      ],
      "level": 3,
@@ -1622,7 +1696,8 @@
         ]
        },
        "show": "$1$",
-       "work": "$g' = 1$"
+       "work": "$g' = 1$",
+       "hint": "Use the basic rules on $g$ alone. Ignore $k$ for now."
       },
       {
        "id": "W48.2",
@@ -1646,7 +1721,8 @@
         ]
        },
        "show": "$sec(x)tan(x)$",
-       "work": "$k' = sec(x)tan(x)$"
+       "work": "$k' = sec(x)tan(x)$",
+       "hint": "Use the basic rules on $k$ alone. Ignore $g$ for now."
       },
       {
        "id": "W48.3",
@@ -1659,7 +1735,8 @@
         "$x(sec(x)tan(x)) + (1)tan(x)$",
         "$x(sec(x)tan(x)) + (2)sec(x)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "First times the derivative of the second, plus the derivative of the first times the second."
       }
      ],
      "level": 3,
@@ -1692,7 +1769,8 @@
         ]
        },
        "show": "$4$",
-       "work": "$g' = 4$"
+       "work": "$g' = 4$",
+       "hint": "Use the basic rules on $g$ alone. Ignore $k$ for now."
       },
       {
        "id": "W49.2",
@@ -1716,7 +1794,8 @@
         ]
        },
        "show": "$cos(x)$",
-       "work": "$k' = cos(x)$"
+       "work": "$k' = cos(x)$",
+       "hint": "Use the basic rules on $k$ alone. Ignore $g$ for now."
       },
       {
        "id": "W49.3",
@@ -1729,7 +1808,8 @@
         "$4x(cos(x)) + (4)cos(x)$",
         "$4x(cos(x)) + (3)sin(x)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "First times the derivative of the second, plus the derivative of the first times the second."
       }
      ],
      "level": 3,
@@ -1762,7 +1842,8 @@
         ]
        },
        "show": "$2x$",
-       "work": "$g' = 2x$"
+       "work": "$g' = 2x$",
+       "hint": "Use the basic rules on $g$ alone. Ignore $k$ for now."
       },
       {
        "id": "W50.2",
@@ -1786,7 +1867,8 @@
         ]
        },
        "show": "$sec(x)^2$",
-       "work": "$k' = sec(x)^2$"
+       "work": "$k' = sec(x)^2$",
+       "hint": "Use the basic rules on $k$ alone. Ignore $g$ for now."
       },
       {
        "id": "W50.3",
@@ -1799,7 +1881,8 @@
         "$x^2(sec(x)^2) + (2x)sec(x)$",
         "$x^2(sec(x)^2) + (3x)tan(x)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "First times the derivative of the second, plus the derivative of the first times the second."
       }
      ],
      "level": 3,
@@ -1821,7 +1904,8 @@
         "$-frac{2x^2}{(x^3 + 1)^2} + (x^2 + 1)^(-1)$",
         "$-frac{2x^2}{(x^2 + 1)^2} + (x + 1)^(-1)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Use the derivative rules. Deal with the whole function first: is it a sum, a product or a quotient?"
       },
       {
        "id": "S51.2",
@@ -1829,7 +1913,8 @@
        "text": "Plug in $x = 0$.",
        "answer": 1,
        "label": "slope =",
-       "work": "slope = $1$"
+       "work": "slope = $1$",
+       "hint": "Put the number in for $x$ in your derivative."
       }
      ],
      "level": 3,
@@ -1861,7 +1946,8 @@
         ]
        },
        "show": "$-xsin(x) + cos(x)$",
-       "work": "$y' = -xsin(x) + cos(x)$"
+       "work": "$y' = -xsin(x) + cos(x)$",
+       "hint": "Use the derivative rules. Deal with the whole function first: is it a sum, a product or a quotient?"
       },
       {
        "id": "S52.2",
@@ -1869,7 +1955,8 @@
        "text": "Plug in $x = 0$.",
        "answer": 1,
        "label": "slope =",
-       "work": "slope = $1$"
+       "work": "slope = $1$",
+       "hint": "Put the number in for $x$ in your derivative."
       }
      ],
      "level": 3,
@@ -1891,7 +1978,8 @@
         "$-cos(x)^2 + cos(x)^2$",
         "$-sin(x)^1 + cos(x)^2$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Use the derivative rules. Deal with the whole function first: is it a sum, a product or a quotient?"
       },
       {
        "id": "S53.2",
@@ -1899,7 +1987,8 @@
        "text": "Plug in $x = 0$.",
        "answer": 1,
        "label": "slope =",
-       "work": "slope = $1$"
+       "work": "slope = $1$",
+       "hint": "Put the number in for $x$ in your derivative."
       }
      ],
      "level": 3,
@@ -1931,7 +2020,8 @@
         ]
        },
        "show": "$2x + 1$",
-       "work": "$y' = 2x + 1$"
+       "work": "$y' = 2x + 1$",
+       "hint": "Use the derivative rules. Deal with the whole function first: is it a sum, a product or a quotient?"
       },
       {
        "id": "S54.2",
@@ -1939,7 +2029,8 @@
        "text": "Plug in $x = 1$.",
        "answer": 3,
        "label": "slope =",
-       "work": "slope = $3$"
+       "work": "slope = $3$",
+       "hint": "Put the number in for $x$ in your derivative."
       }
      ],
      "level": 3,
@@ -1963,7 +2054,8 @@
        ],
        "label": "$v(t) = s'(t)$ =",
        "show": "$2cos(t) - 1$",
-       "work": "$v(t) = 2cos(t) - 1$"
+       "work": "$v(t) = 2cos(t) - 1$",
+       "hint": "Velocity is the derivative of position."
       },
       {
        "id": "A55.2",
@@ -1976,7 +2068,8 @@
         "$t = frac{pi}{2}$ only"
        ],
        "answer": 0,
-       "work": "$t = frac{pi}{3}$ and $t = frac{5pi}{3}$"
+       "work": "$t = frac{pi}{3}$ and $t = frac{5pi}{3}$",
+       "hint": "Where on the unit circle is the $x$-coordinate $frac{1}{2}$? There are two spots."
       }
      ],
      "level": 3,

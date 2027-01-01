@@ -24,6 +24,7 @@
      "label": "$arcsin(frac{1}{2})$ =",
      "show": "$frac{pi}{6}$",
      "level": 1,
+     "hint": "Ask which angle has that value. Arcsine and arctangent answer between $-frac{pi}{2}$ and $frac{pi}{2}$; arccosine between 0 and $pi$.",
      "explain": "$arcsin(frac{1}{2}) = frac{pi}{6}$"
     },
     {
@@ -39,6 +40,7 @@
      "label": "$arcsin(1)$ =",
      "show": "$frac{pi}{2}$",
      "level": 1,
+     "hint": "Ask which angle has that value. Arcsine and arctangent answer between $-frac{pi}{2}$ and $frac{pi}{2}$; arccosine between 0 and $pi$.",
      "explain": "$arcsin(1) = frac{pi}{2}$"
     },
     {
@@ -54,6 +56,7 @@
      "label": "$arcsin(0)$ =",
      "show": "$0$",
      "level": 1,
+     "hint": "Ask which angle has that value. Arcsine and arctangent answer between $-frac{pi}{2}$ and $frac{pi}{2}$; arccosine between 0 and $pi$.",
      "explain": "$arcsin(0) = 0$"
     },
     {
@@ -69,6 +72,7 @@
      "label": "$arcsin(frac{sqrt(2)}{2})$ =",
      "show": "$frac{pi}{4}$",
      "level": 1,
+     "hint": "Ask which angle has that value. Arcsine and arctangent answer between $-frac{pi}{2}$ and $frac{pi}{2}$; arccosine between 0 and $pi$.",
      "explain": "$arcsin(frac{sqrt(2)}{2}) = frac{pi}{4}$"
     },
     {
@@ -84,6 +88,7 @@
      "label": "$arcsin(frac{sqrt(3)}{2})$ =",
      "show": "$frac{pi}{3}$",
      "level": 1,
+     "hint": "Ask which angle has that value. Arcsine and arctangent answer between $-frac{pi}{2}$ and $frac{pi}{2}$; arccosine between 0 and $pi$.",
      "explain": "$arcsin(frac{sqrt(3)}{2}) = frac{pi}{3}$"
     },
     {
@@ -99,6 +104,7 @@
      "label": "$arcsin(-frac{1}{2})$ =",
      "show": "$-frac{pi}{6}$",
      "level": 2,
+     "hint": "Ask which angle has that value. Arcsine and arctangent answer between $-frac{pi}{2}$ and $frac{pi}{2}$; arccosine between 0 and $pi$.",
      "explain": "$arcsin(-frac{1}{2}) = -frac{pi}{6}$"
     },
     {
@@ -114,6 +120,7 @@
      "label": "$arccos(frac{1}{2})$ =",
      "show": "$frac{pi}{3}$",
      "level": 1,
+     "hint": "Ask which angle has that value. Arcsine and arctangent answer between $-frac{pi}{2}$ and $frac{pi}{2}$; arccosine between 0 and $pi$.",
      "explain": "$arccos(frac{1}{2}) = frac{pi}{3}$"
     },
     {
@@ -129,6 +136,7 @@
      "label": "$arccos(0)$ =",
      "show": "$frac{pi}{2}$",
      "level": 1,
+     "hint": "Ask which angle has that value. Arcsine and arctangent answer between $-frac{pi}{2}$ and $frac{pi}{2}$; arccosine between 0 and $pi$.",
      "explain": "$arccos(0) = frac{pi}{2}$"
     },
     {
@@ -144,6 +152,7 @@
      "label": "$arccos(1)$ =",
      "show": "$0$",
      "level": 1,
+     "hint": "Ask which angle has that value. Arcsine and arctangent answer between $-frac{pi}{2}$ and $frac{pi}{2}$; arccosine between 0 and $pi$.",
      "explain": "$arccos(1) = 0$"
     },
     {
@@ -159,6 +168,7 @@
      "label": "$arccos(-1)$ =",
      "show": "$pi$",
      "level": 2,
+     "hint": "Ask which angle has that value. Arcsine and arctangent answer between $-frac{pi}{2}$ and $frac{pi}{2}$; arccosine between 0 and $pi$.",
      "explain": "$arccos(-1) = pi$"
     },
     {
@@ -174,6 +184,7 @@
      "label": "$arccos(frac{sqrt(3)}{2})$ =",
      "show": "$frac{pi}{6}$",
      "level": 1,
+     "hint": "Ask which angle has that value. Arcsine and arctangent answer between $-frac{pi}{2}$ and $frac{pi}{2}$; arccosine between 0 and $pi$.",
      "explain": "$arccos(frac{sqrt(3)}{2}) = frac{pi}{6}$"
     },
     {
@@ -189,6 +200,7 @@
      "label": "$arccos(-frac{1}{2})$ =",
      "show": "$frac{2pi}{3}$",
      "level": 2,
+     "hint": "Ask which angle has that value. Arcsine and arctangent answer between $-frac{pi}{2}$ and $frac{pi}{2}$; arccosine between 0 and $pi$.",
      "explain": "$arccos(-frac{1}{2}) = frac{2pi}{3}$"
     },
     {
@@ -204,6 +216,7 @@
      "label": "$arctan(1)$ =",
      "show": "$frac{pi}{4}$",
      "level": 1,
+     "hint": "Ask which angle has that value. Arcsine and arctangent answer between $-frac{pi}{2}$ and $frac{pi}{2}$; arccosine between 0 and $pi$.",
      "explain": "$arctan(1) = frac{pi}{4}$"
     },
     {
@@ -219,6 +232,7 @@
      "label": "$arctan(0)$ =",
      "show": "$0$",
      "level": 1,
+     "hint": "Ask which angle has that value. Arcsine and arctangent answer between $-frac{pi}{2}$ and $frac{pi}{2}$; arccosine between 0 and $pi$.",
      "explain": "$arctan(0) = 0$"
     },
     {
@@ -234,6 +248,7 @@
      "label": "$arctan(sqrt(3))$ =",
      "show": "$frac{pi}{3}$",
      "level": 1,
+     "hint": "Ask which angle has that value. Arcsine and arctangent answer between $-frac{pi}{2}$ and $frac{pi}{2}$; arccosine between 0 and $pi$.",
      "explain": "$arctan(sqrt(3)) = frac{pi}{3}$"
     },
     {
@@ -249,6 +264,7 @@
      "label": "$arctan(-1)$ =",
      "show": "$-frac{pi}{4}$",
      "level": 2,
+     "hint": "Ask which angle has that value. Arcsine and arctangent answer between $-frac{pi}{2}$ and $frac{pi}{2}$; arccosine between 0 and $pi$.",
      "explain": "$arctan(-1) = -frac{pi}{4}$"
     },
     {
@@ -264,6 +280,7 @@
      "label": "$arctan(frac{sqrt(3)}{3})$ =",
      "show": "$frac{pi}{6}$",
      "level": 1,
+     "hint": "Ask which angle has that value. Arcsine and arctangent answer between $-frac{pi}{2}$ and $frac{pi}{2}$; arccosine between 0 and $pi$.",
      "explain": "$arctan(frac{sqrt(3)}{3}) = frac{pi}{6}$"
     },
     {
@@ -279,6 +296,7 @@
      "label": "$arcsin(-1)$ =",
      "show": "$-frac{pi}{2}$",
      "level": 2,
+     "hint": "Ask which angle has that value. Arcsine and arctangent answer between $-frac{pi}{2}$ and $frac{pi}{2}$; arccosine between 0 and $pi$.",
      "explain": "$arcsin(-1) = -frac{pi}{2}$"
     },
     {
@@ -293,6 +311,7 @@
      ],
      "answer": 0,
      "level": 3,
+     "hint": "Let the inside be an angle. Draw its right triangle and find the missing side with the Pythagorean Theorem.",
      "explain": "$sin(arccos(x)) = sqrt(1 - x^2)$"
     },
     {
@@ -307,6 +326,7 @@
      ],
      "answer": 0,
      "level": 3,
+     "hint": "Let the inside be an angle. Draw its right triangle and find the missing side with the Pythagorean Theorem.",
      "explain": "$cos(arcsin(x)) = sqrt(1 - x^2)$"
     },
     {
@@ -321,6 +341,7 @@
      ],
      "answer": 0,
      "level": 3,
+     "hint": "Let the inside be an angle. Draw its right triangle and find the missing side with the Pythagorean Theorem.",
      "explain": "$sec(arctan(x)) = sqrt(1 + x^2)$"
     },
     {
@@ -335,6 +356,7 @@
      ],
      "answer": 0,
      "level": 3,
+     "hint": "Let the inside be an angle. Draw its right triangle and find the missing side with the Pythagorean Theorem.",
      "explain": "$cos(arctan(x)) = frac{1}{sqrt(1 + x^2)}$"
     },
     {
@@ -349,6 +371,7 @@
      ],
      "answer": 0,
      "level": 3,
+     "hint": "Let the inside be an angle. Draw its right triangle and find the missing side with the Pythagorean Theorem.",
      "explain": "$tan(arcsin(x)) = frac{x}{sqrt(1 - x^2)}$"
     },
     {
@@ -363,6 +386,7 @@
      ],
      "answer": 0,
      "level": 3,
+     "hint": "Let the inside be an angle. Draw its right triangle and find the missing side with the Pythagorean Theorem.",
      "explain": "$sin(arctan(x)) = frac{x}{sqrt(1 + x^2)}$"
     },
     {
@@ -377,6 +401,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "The output is an angle, and each input can have only one. Which part of the circle covers every value once?",
      "explain": "$[-frac{pi}{2}, frac{pi}{2}]$"
     },
     {
@@ -391,6 +416,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "The output is an angle, and each input can have only one. Which part of the circle covers every value once?",
      "explain": "$[0, pi]$"
     },
     {
@@ -405,6 +431,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Which numbers can be a sine or a cosine? Which can be a tangent?",
      "explain": "$[-1, 1]$"
     },
     {
@@ -419,6 +446,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Which numbers can be a sine or a cosine? Which can be a tangent?",
      "explain": "all real numbers"
     },
     {
@@ -433,6 +461,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Here the $-1$ means \"inverse\", as in $f^(-1)$.",
      "explain": "$arcsin(x)$"
     },
     {
@@ -447,6 +476,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Work out the inside first. The answer has to be between $-frac{pi}{2}$ and $frac{pi}{2}$.",
      "explain": "$frac{pi}{6}$"
     }
    ]

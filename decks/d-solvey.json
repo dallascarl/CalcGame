@@ -25,6 +25,7 @@
      "label": "$y$ =",
      "show": "$frac{6 - 3x}{2}$",
      "level": 1,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "$y = frac{6 - 3x}{2}$"
     },
     {
@@ -41,6 +42,7 @@
      "label": "$y$ =",
      "show": "$4x + 1$",
      "level": 1,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "$y = 4x + 1$"
     },
     {
@@ -57,6 +59,7 @@
      "label": "$y$ =",
      "show": "$frac{8 - x}{2}$",
      "level": 1,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "$y = frac{8 - x}{2}$"
     },
     {
@@ -73,6 +76,7 @@
      "label": "$y$ =",
      "show": "$5x - 3$",
      "level": 1,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "$y = 5x - 3$"
     },
     {
@@ -89,6 +93,7 @@
      "label": "$y$ =",
      "show": "$frac{3x - 12}{4}$",
      "level": 1,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "$y = frac{3x - 12}{4}$"
     },
     {
@@ -105,6 +110,7 @@
      "label": "$y$ =",
      "show": "$frac{9 - x}{3}$",
      "level": 1,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "$y = frac{9 - x}{3}$"
     },
     {
@@ -121,6 +127,7 @@
      "label": "$y$ =",
      "show": "$5 - 3x$",
      "level": 1,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "$y = 5 - 3x$"
     },
     {
@@ -137,6 +144,7 @@
      "label": "$y$ =",
      "show": "$8 - 2x$",
      "level": 1,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "$y = 8 - 2x$"
     },
     {
@@ -153,6 +161,7 @@
      "label": "$y$ =",
      "show": "$x/3 + 1$",
      "level": 1,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "$y = x/3 + 1$"
     },
     {
@@ -169,6 +178,7 @@
      "label": "$y$ =",
      "show": "$frac{2x - 10}{5}$",
      "level": 1,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "$y = frac{2x - 10}{5}$"
     },
     {
@@ -191,6 +201,7 @@
      },
      "show": "$frac{5}{x + 2}$",
      "level": 2,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "Factor out $y$: $y = frac{5}{x + 2}$"
     },
     {
@@ -213,6 +224,7 @@
      },
      "show": "$frac{4}{x - 1}$",
      "level": 2,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "Factor out $y$: $y = frac{4}{x - 1}$"
     },
     {
@@ -235,6 +247,7 @@
      },
      "show": "$frac{7}{3 + x^2}$",
      "level": 2,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "Factor out $y$: $y = frac{7}{3 + x^2}$"
     },
     {
@@ -257,6 +270,7 @@
      },
      "show": "$frac{2x}{x - 3}$",
      "level": 2,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "Factor out $y$: $y = frac{2x}{x - 3}$"
     },
     {
@@ -279,6 +293,7 @@
      },
      "show": "$frac{x}{1 + x}$",
      "level": 2,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "Factor out $y$: $y = frac{x}{1 + x}$"
     },
     {
@@ -301,6 +316,7 @@
      },
      "show": "$frac{1}{2 - x}$",
      "level": 2,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "Factor out $y$: $y = frac{1}{2 - x}$"
     },
     {
@@ -323,6 +339,7 @@
      },
      "show": "$frac{1}{x^2 + 1}$",
      "level": 2,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "Factor out $y$: $y = frac{1}{x^2 + 1}$"
     },
     {
@@ -345,6 +362,7 @@
      },
      "show": "$frac{5}{3 - x}$",
      "level": 2,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "Factor out $y$: $y = frac{5}{3 - x}$"
     },
     {
@@ -367,6 +385,7 @@
      },
      "show": "$frac{2x}{x + 4}$",
      "level": 2,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "Factor out $y$: $y = frac{2x}{x + 4}$"
     },
     {
@@ -389,6 +408,7 @@
      },
      "show": "$frac{3x}{1 - x}$",
      "level": 2,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "Factor out $y$: $y = frac{3x}{1 - x}$"
     },
     {
@@ -416,6 +436,7 @@
      },
      "show": "$-frac{x}{y}$",
      "level": 3,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "$y' = -frac{x}{y}$"
     },
     {
@@ -443,6 +464,7 @@
      },
      "show": "$-frac{y}{x}$",
      "level": 3,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "$y' = -frac{y}{x}$"
     },
     {
@@ -470,6 +492,7 @@
      },
      "show": "$frac{2x}{3y^2}$",
      "level": 3,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "$y' = frac{2x}{3y^2}$"
     },
     {
@@ -497,6 +520,7 @@
      },
      "show": "$frac{4}{1 + x}$",
      "level": 3,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "$y' = frac{4}{1 + x}$"
     },
     {
@@ -524,6 +548,7 @@
      },
      "show": "$frac{x + 3}{2y}$",
      "level": 3,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "$y' = frac{x + 3}{2y}$"
     },
     {
@@ -551,6 +576,7 @@
      },
      "show": "$-frac{2y}{x}$",
      "level": 3,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "$y' = -frac{2y}{x}$"
     },
     {
@@ -578,6 +604,7 @@
      },
      "show": "$frac{2x - 1}{cos(y)}$",
      "level": 3,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "$y' = frac{2x - 1}{cos(y)}$"
     },
     {
@@ -605,6 +632,7 @@
      },
      "show": "$frac{y}{4 - x}$",
      "level": 3,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "$y' = frac{y}{4 - x}$"
     },
     {
@@ -632,6 +660,7 @@
      },
      "show": "$frac{x}{x + y}$",
      "level": 3,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "$y' = frac{x}{x + y}$"
     },
     {
@@ -659,6 +688,7 @@
      },
      "show": "$frac{2 - 6x}{4y}$",
      "level": 3,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "$y' = frac{2 - 6x}{4y}$"
     },
     {
@@ -686,6 +716,7 @@
      },
      "show": "$frac{1 - y}{x + 1}$",
      "level": 3,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "$y' = frac{1 - y}{x + 1}$"
     },
     {
@@ -713,6 +744,7 @@
      },
      "show": "$frac{3x^2}{5y^4 + 1}$",
      "level": 3,
+     "hint": "Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.",
      "explain": "$y' = frac{3x^2}{5y^4 + 1}$"
     },
     {
@@ -737,6 +769,7 @@
      },
      "show": "$sqrt(9 - x^2)$",
      "level": 2,
+     "hint": "Get $y^2$ alone, then take the square root. You want the positive one.",
      "explain": "$y = sqrt(9 - x^2)$"
     },
     {
@@ -761,6 +794,7 @@
      },
      "show": "$sqrt(x + 4)$",
      "level": 2,
+     "hint": "Get $y^2$ alone, then take the square root. You want the positive one.",
      "explain": "$y = sqrt(x + 4)$"
     },
     {
@@ -785,6 +819,7 @@
      },
      "show": "$x^(1/3)$",
      "level": 2,
+     "hint": "Get $y^2$ alone, then take the square root. You want the positive one.",
      "explain": "$y = x^(1/3)$"
     },
     {
@@ -809,6 +844,7 @@
      },
      "show": "$ln(x)$",
      "level": 2,
+     "hint": "Get $y^2$ alone, then take the square root. You want the positive one.",
      "explain": "$y = ln(x)$"
     },
     {
@@ -833,6 +869,7 @@
      },
      "show": "$e^(2x)$",
      "level": 2,
+     "hint": "Get $y^2$ alone, then take the square root. You want the positive one.",
      "explain": "$y = e^(2x)$"
     },
     {
@@ -857,6 +894,7 @@
      },
      "show": "$2sqrt(x)$",
      "level": 2,
+     "hint": "Get $y^2$ alone, then take the square root. You want the positive one.",
      "explain": "$y = 2sqrt(x)$"
     }
    ]

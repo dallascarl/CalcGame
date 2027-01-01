@@ -17,6 +17,7 @@ A practice game for Calculus 1. Students walk a map, and each stop has a lesson 
 | `js/backend.js`, `js/account.js`, `js/avatars.js` | Accounts, syncing, feedback, leaderboard, codes, and the 21 characters |
 | `instructor.html`, `js/instructor.js` | The instructor page (desktop) |
 | `supabase/schema.sql`, `supabase/SETUP.md` | The database and how to turn accounts on |
+| `glossary.json`, `js/help.js` | The words and formula sheets behind **Look up**, and the Hint button |
 | `css/app.css` | The look |
 | `index.html` | The page that loads everything |
 
@@ -139,6 +140,27 @@ Math markup also has `int[a,b]` (a ∫ with limits), a plain `int` (∫), `sum[k
 ### Where the World 1, 2 and 4 decks came from
 
 `tools/gen/` holds the scripts that wrote them (`world1.py`, `world2.py`, `world4.py`). Every formula answer was checked against a computer algebra system (sympy) and again with the app's own answer checker (`node tools/gen/verify.js`). **Edit the deck JSON files directly from now on.** Running a script again overwrites its decks and would undo hand edits.
+
+## Help for students
+
+Every lesson step and drill question has the same row of help (practice tests have none):
+
+- **Hint** shows the question's `"hint"`. Hints never cost anything. In a multi-part problem each part has its own. The deck test warns about a drill question with no hint, and the instructor answer key shows every hint.
+- **Words** in `glossary.json` are underlined the first time they appear in a question or explanation; a tap shows the definition, and a picture if the word has one. Words that appear only in the choices are listed next to the Hint button.
+- **Look up** opens this stop's formula sheets, every other sheet, and all the words. It is also on each stop's panel on the map.
+
+`glossary.json` has two lists:
+
+- `terms`: `id`, `term` (the title), `def`, and `match` (the phrases to underline; plurals are automatic). Optional: `graph` (same format as a deck graph), `only` or `skip` (deck names), and `raw` (a pattern looked for in the question's markup, for words that show up only as symbols).
+- `sheets`: `id`, `title`, `decks` (the stops that list it first) and `rows` of `[name, formula, note]`. The formula is math without the `$` signs; leave any part as `""`.
+
+`cards` (lesson only) is a list the student can see whole, where tapping a card opens an example: `"cards": [["Sum", "lim (f + g) = lim f + lim g", "Add the two limits."], …]`. The step is done when every card has been opened.
+
+The first hints were written by pattern: `tools/help/hints1.txt` and `hints2.txt`, applied by `tools/help/apply_hints.py`. Running it again only fills in questions that have no hint, so edits in the decks are safe.
+
+## Continue
+
+The end of a lesson or set has a **Continue** button. It goes to the next unfinished part of the stop, then to the next uncleared stop on the main path (and on to the next world). A practice set that did not pass offers **New set** first.
 
 ## Calculator
 

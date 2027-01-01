@@ -51,6 +51,7 @@
        "$infty$ or $-infty$"
       ]
      ],
+     "hint": "For huge $x$, the higher power wins. What if the top wins? The bottom? A tie?",
      "explain": "Leading order is all that matters at infinity!"
     },
     {
@@ -64,6 +65,7 @@
       "a zero at $L$"
      ],
      "answer": 0,
+     "hint": "Far to the right, the heights settle at $L$. What kind of line is that?",
      "explain": "It levels off at height $L$."
     },
     {
@@ -72,6 +74,7 @@
      "text": "Find\n$$lim[x->infty] sin(x)$$",
      "answer": "DNE",
      "label": "limit =",
+     "hint": "Does $sin(x)$ ever settle down to one height?",
      "explain": "Sine keeps waving between −1 and 1 forever, so it never settles."
     },
     {
@@ -80,6 +83,7 @@
      "text": "Find\n$$lim[x->-infty] e^x$$",
      "answer": 0,
      "label": "limit =",
+     "hint": "Try $x = -10$: $e^(-10) = frac{1}{e^10}$.",
      "explain": "$e^x$ shrinks toward 0 on the left."
     },
     {
@@ -88,6 +92,7 @@
      "text": "Find\n$$lim[x->infty] ln(x)$$",
      "answer": "inf",
      "label": "limit =",
+     "hint": "It grows slowly. Does it ever stop growing?",
      "explain": "Slowly, but it grows without bound."
     },
     {
@@ -101,6 +106,7 @@
       "up on the left, down on the right"
      ],
      "answer": 0,
+     "hint": "An even power is positive on both sides. What does the minus sign do?",
      "explain": "Even power, negative leading coefficient."
     }
    ]
@@ -116,6 +122,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 1,
+     "hint": "Only the term with the highest power matters. Is that term positive or negative when $x$ is huge (or hugely negative)?",
      "explain": "Only the leading term matters."
     },
     {
@@ -125,6 +132,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 1,
+     "hint": "Only the term with the highest power matters. Is that term positive or negative when $x$ is huge (or hugely negative)?",
      "explain": "Only the leading term matters."
     },
     {
@@ -134,6 +142,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 1,
+     "hint": "Only the term with the highest power matters. Is that term positive or negative when $x$ is huge (or hugely negative)?",
      "explain": "Only the leading term matters."
     },
     {
@@ -143,6 +152,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 1,
+     "hint": "Only the term with the highest power matters. Is that term positive or negative when $x$ is huge (or hugely negative)?",
      "explain": "Only the leading term matters."
     },
     {
@@ -152,6 +162,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 1,
+     "hint": "Only the term with the highest power matters. Is that term positive or negative when $x$ is huge (or hugely negative)?",
      "explain": "Only the leading term matters."
     },
     {
@@ -161,6 +172,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 1,
+     "hint": "Only the term with the highest power matters. Is that term positive or negative when $x$ is huge (or hugely negative)?",
      "explain": "Only the leading term matters."
     },
     {
@@ -170,6 +182,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 1,
+     "hint": "Only the term with the highest power matters. Is that term positive or negative when $x$ is huge (or hugely negative)?",
      "explain": "Only the leading term matters."
     },
     {
@@ -179,6 +192,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 1,
+     "hint": "Only the term with the highest power matters. Is that term positive or negative when $x$ is huge (or hugely negative)?",
      "explain": "Only the leading term matters."
     },
     {
@@ -188,6 +202,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 1,
+     "hint": "Only the term with the highest power matters. Is that term positive or negative when $x$ is huge (or hugely negative)?",
      "explain": "Only the leading term matters."
     },
     {
@@ -197,6 +212,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 1,
+     "hint": "Only the term with the highest power matters. Is that term positive or negative when $x$ is huge (or hugely negative)?",
      "explain": "Only the leading term matters."
     },
     {
@@ -206,6 +222,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 1,
+     "hint": "Only the term with the highest power matters. Is that term positive or negative when $x$ is huge (or hugely negative)?",
      "explain": "Only the leading term matters."
     },
     {
@@ -215,6 +232,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 1,
+     "hint": "Only the term with the highest power matters. Is that term positive or negative when $x$ is huge (or hugely negative)?",
      "explain": "Only the leading term matters."
     },
     {
@@ -224,6 +242,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 1,
+     "hint": "Only the term with the highest power matters. Is that term positive or negative when $x$ is huge (or hugely negative)?",
      "explain": "Only the leading term matters."
     },
     {
@@ -233,6 +252,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 1,
+     "hint": "Only the term with the highest power matters. Is that term positive or negative when $x$ is huge (or hugely negative)?",
      "explain": "Only the leading term matters."
     },
     {
@@ -242,6 +262,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 1,
+     "hint": "Only the term with the highest power matters. Is that term positive or negative when $x$ is huge (or hugely negative)?",
      "explain": "Only the leading term matters."
     },
     {
@@ -251,6 +272,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 1,
+     "hint": "Only the term with the highest power matters. Is that term positive or negative when $x$ is huge (or hugely negative)?",
      "explain": "Only the leading term matters."
     },
     {
@@ -260,6 +282,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 1,
+     "hint": "Only the term with the highest power matters. Is that term positive or negative when $x$ is huge (or hugely negative)?",
      "explain": "Only the leading term matters."
     },
     {
@@ -269,6 +292,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 1,
+     "hint": "Only the term with the highest power matters. Is that term positive or negative when $x$ is huge (or hugely negative)?",
      "explain": "Only the leading term matters."
     },
     {
@@ -278,6 +302,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 1,
+     "hint": "Only the term with the highest power matters. Is that term positive or negative when $x$ is huge (or hugely negative)?",
      "explain": "Only the leading term matters."
     },
     {
@@ -287,6 +312,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 1,
+     "hint": "Only the term with the highest power matters. Is that term positive or negative when $x$ is huge (or hugely negative)?",
      "explain": "Only the leading term matters."
     },
     {
@@ -296,6 +322,7 @@
      "answer": 0,
      "label": "limit =",
      "level": 2,
+     "hint": "Keep only the highest-power term on the top and on the bottom. Simplify, then let $x$ get huge.",
      "explain": "Compare the leading terms of the top and bottom."
     },
     {
@@ -305,6 +332,7 @@
      "answer": 0,
      "label": "limit =",
      "level": 2,
+     "hint": "Keep only the highest-power term on the top and on the bottom. Simplify, then let $x$ get huge.",
      "explain": "Compare the leading terms of the top and bottom."
     },
     {
@@ -314,6 +342,7 @@
      "answer": 0,
      "label": "limit =",
      "level": 2,
+     "hint": "Keep only the highest-power term on the top and on the bottom. Simplify, then let $x$ get huge.",
      "explain": "Compare the leading terms of the top and bottom."
     },
     {
@@ -323,6 +352,7 @@
      "answer": 0,
      "label": "limit =",
      "level": 2,
+     "hint": "Keep only the highest-power term on the top and on the bottom. Simplify, then let $x$ get huge.",
      "explain": "Compare the leading terms of the top and bottom."
     },
     {
@@ -332,6 +362,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Keep only the highest-power term on the top and on the bottom. Simplify, then let $x$ get huge.",
      "explain": "Compare the leading terms of the top and bottom."
     },
     {
@@ -341,6 +372,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Keep only the highest-power term on the top and on the bottom. Simplify, then let $x$ get huge.",
      "explain": "Compare the leading terms of the top and bottom."
     },
     {
@@ -350,6 +382,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Keep only the highest-power term on the top and on the bottom. Simplify, then let $x$ get huge.",
      "explain": "Compare the leading terms of the top and bottom."
     },
     {
@@ -359,6 +392,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Keep only the highest-power term on the top and on the bottom. Simplify, then let $x$ get huge.",
      "explain": "Compare the leading terms of the top and bottom."
     },
     {
@@ -368,6 +402,7 @@
      "answer": -1,
      "label": "limit =",
      "level": 2,
+     "hint": "Keep only the highest-power term on the top and on the bottom. Simplify, then let $x$ get huge.",
      "explain": "Compare the leading terms of the top and bottom."
     },
     {
@@ -377,6 +412,7 @@
      "answer": -1,
      "label": "limit =",
      "level": 2,
+     "hint": "Keep only the highest-power term on the top and on the bottom. Simplify, then let $x$ get huge.",
      "explain": "Compare the leading terms of the top and bottom."
     },
     {
@@ -386,6 +422,7 @@
      "answer": 0,
      "label": "limit =",
      "level": 2,
+     "hint": "Keep only the highest-power term on the top and on the bottom. Simplify, then let $x$ get huge.",
      "explain": "Compare the leading terms of the top and bottom."
     },
     {
@@ -395,6 +432,7 @@
      "answer": 0,
      "label": "limit =",
      "level": 2,
+     "hint": "Keep only the highest-power term on the top and on the bottom. Simplify, then let $x$ get huge.",
      "explain": "Compare the leading terms of the top and bottom."
     },
     {
@@ -404,6 +442,7 @@
      "answer": 2,
      "label": "limit =",
      "level": 2,
+     "hint": "Keep only the highest-power term on the top and on the bottom. Simplify, then let $x$ get huge.",
      "explain": "Compare the leading terms of the top and bottom."
     },
     {
@@ -413,6 +452,7 @@
      "answer": 2,
      "label": "limit =",
      "level": 2,
+     "hint": "Keep only the highest-power term on the top and on the bottom. Simplify, then let $x$ get huge.",
      "explain": "Compare the leading terms of the top and bottom."
     },
     {
@@ -422,6 +462,7 @@
      "answer": 5,
      "label": "limit =",
      "level": 2,
+     "hint": "Keep only the highest-power term on the top and on the bottom. Simplify, then let $x$ get huge.",
      "explain": "Compare the leading terms of the top and bottom."
     },
     {
@@ -431,6 +472,7 @@
      "answer": 5,
      "label": "limit =",
      "level": 2,
+     "hint": "Keep only the highest-power term on the top and on the bottom. Simplify, then let $x$ get huge.",
      "explain": "Compare the leading terms of the top and bottom."
     },
     {
@@ -440,6 +482,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Keep only the highest-power term on the top and on the bottom. Simplify, then let $x$ get huge.",
      "explain": "Compare the leading terms of the top and bottom."
     },
     {
@@ -449,6 +492,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Keep only the highest-power term on the top and on the bottom. Simplify, then let $x$ get huge.",
      "explain": "Compare the leading terms of the top and bottom."
     },
     {
@@ -458,6 +502,7 @@
      "answer": 0,
      "label": "limit =",
      "level": 2,
+     "hint": "Keep only the highest-power term on the top and on the bottom. Simplify, then let $x$ get huge.",
      "explain": "Compare the leading terms of the top and bottom."
     },
     {
@@ -467,6 +512,7 @@
      "answer": 0,
      "label": "limit =",
      "level": 2,
+     "hint": "Keep only the highest-power term on the top and on the bottom. Simplify, then let $x$ get huge.",
      "explain": "Compare the leading terms of the top and bottom."
     },
     {
@@ -476,7 +522,8 @@
      "answer": -0.6,
      "label": "limit =",
      "level": 2,
-     "explain": "Compare the leading terms of the top and bottom."
+     "hint": "For huge $x$, $e^x$ is far bigger than everything else. Keep only the $e^x$ terms.",
+     "explain": "For huge $x$, $e^x$ is far bigger than the other terms, so compare $frac{3e^x}{-5e^x} = -frac{3}{5}$."
     },
     {
      "id": "R42",
@@ -485,6 +532,7 @@
      "answer": -1,
      "label": "limit =",
      "level": 2,
+     "hint": "Keep only the highest-power term on the top and on the bottom. Simplify, then let $x$ get huge.",
      "explain": "Compare the leading terms of the top and bottom."
     },
     {
@@ -494,6 +542,7 @@
      "answer": -1,
      "label": "limit =",
      "level": 2,
+     "hint": "Keep only the highest-power term on the top and on the bottom. Simplify, then let $x$ get huge.",
      "explain": "Compare the leading terms of the top and bottom."
     },
     {
@@ -504,6 +553,7 @@
      "label": "limit =",
      "tol": 0.01,
      "level": 3,
+     "hint": "For huge $x$, keep the leading term inside the root. Remember that $sqrt(x^2) = |x|$, which is $-x$ when $x$ is negative.",
      "explain": "$sqrt(x^2) = |x|$, which is $-x$ when $x$ is negative. Compare leading terms."
     },
     {
@@ -514,6 +564,7 @@
      "label": "limit =",
      "tol": 0.01,
      "level": 3,
+     "hint": "For huge $x$, keep the leading term inside the root. Remember that $sqrt(x^2) = |x|$, which is $-x$ when $x$ is negative.",
      "explain": "$sqrt(x^2) = |x|$, which is $-x$ when $x$ is negative. Compare leading terms."
     },
     {
@@ -524,6 +575,7 @@
      "label": "limit =",
      "tol": 0.01,
      "level": 3,
+     "hint": "For huge $x$, keep the leading term inside the root. Remember that $sqrt(x^2) = |x|$, which is $-x$ when $x$ is negative.",
      "explain": "$sqrt(x^2) = |x|$, which is $-x$ when $x$ is negative. Compare leading terms."
     },
     {
@@ -534,6 +586,7 @@
      "label": "limit =",
      "tol": 0.01,
      "level": 3,
+     "hint": "For huge $x$, keep the leading term inside the root. Remember that $sqrt(x^2) = |x|$, which is $-x$ when $x$ is negative.",
      "explain": "$sqrt(x^2) = |x|$, which is $-x$ when $x$ is negative. Compare leading terms."
     },
     {
@@ -544,6 +597,7 @@
      "label": "limit =",
      "tol": 0.01,
      "level": 3,
+     "hint": "For huge $x$, keep the leading term inside the root. Remember that $sqrt(x^2) = |x|$, which is $-x$ when $x$ is negative.",
      "explain": "$sqrt(x^2) = |x|$, which is $-x$ when $x$ is negative. Compare leading terms."
     },
     {
@@ -554,6 +608,7 @@
      "label": "limit =",
      "tol": 0.01,
      "level": 3,
+     "hint": "For huge $x$, keep the leading term inside the root. Remember that $sqrt(x^2) = |x|$, which is $-x$ when $x$ is negative.",
      "explain": "$sqrt(x^2) = |x|$, which is $-x$ when $x$ is negative. Compare leading terms."
     },
     {
@@ -564,6 +619,7 @@
      "label": "limit =",
      "tol": 0.01,
      "level": 3,
+     "hint": "For huge $x$, keep the leading term inside the root. Remember that $sqrt(x^2) = |x|$, which is $-x$ when $x$ is negative.",
      "explain": "$sqrt(x^2) = |x|$, which is $-x$ when $x$ is negative. Compare leading terms."
     },
     {
@@ -574,6 +630,7 @@
      "label": "limit =",
      "tol": 0.01,
      "level": 3,
+     "hint": "For huge $x$, keep the leading term inside the root. Remember that $sqrt(x^2) = |x|$, which is $-x$ when $x$ is negative.",
      "explain": "$sqrt(x^2) = |x|$, which is $-x$ when $x$ is negative. Compare leading terms."
     },
     {
@@ -584,6 +641,7 @@
      "label": "limit =",
      "tol": 0.01,
      "level": 3,
+     "hint": "For huge $x$, keep the leading term inside the root. Remember that $sqrt(x^2) = |x|$, which is $-x$ when $x$ is negative.",
      "explain": "$sqrt(x^2) = |x|$, which is $-x$ when $x$ is negative. Compare leading terms."
     },
     {
@@ -594,7 +652,8 @@
      "label": "limit =",
      "tol": 0.01,
      "level": 2,
-     "explain": "The limit is inf."
+     "hint": "Picture the graph. Far out in that direction, does it climb, level off, or keep bouncing?",
+     "explain": "The graph of $e^x$ climbs faster and faster, so the limit is $infty$."
     },
     {
      "id": "E54",
@@ -604,7 +663,8 @@
      "label": "limit =",
      "tol": 0.01,
      "level": 2,
-     "explain": "The limit is 0."
+     "hint": "Picture the graph. Far out in that direction, does it climb, level off, or keep bouncing?",
+     "explain": "$e^(-10) = frac{1}{e^10}$ is already tiny. Far to the left the graph hugs height 0."
     },
     {
      "id": "E55",
@@ -614,7 +674,8 @@
      "label": "limit =",
      "tol": 0.01,
      "level": 2,
-     "explain": "The limit is 0."
+     "hint": "Picture the graph. Far out in that direction, does it climb, level off, or keep bouncing?",
+     "explain": "$e^(-x) = frac{1}{e^x}$: 1 divided by something huge heads to 0."
     },
     {
      "id": "E56",
@@ -624,7 +685,8 @@
      "label": "limit =",
      "tol": 0.01,
      "level": 2,
-     "explain": "The limit is inf."
+     "hint": "Picture the graph. Far out in that direction, does it climb, level off, or keep bouncing?",
+     "explain": "$ln(x)$ climbs slowly, but it never stops, so the limit is $infty$."
     },
     {
      "id": "E57",
@@ -634,7 +696,8 @@
      "label": "limit =",
      "tol": 0.01,
      "level": 2,
-     "explain": "The limit is 1.570796."
+     "hint": "Picture the graph. Far out in that direction, does it climb, level off, or keep bouncing?",
+     "explain": "The graph of $arctan(x)$ levels off at height $frac{pi}{2} ≈ 1.571$."
     },
     {
      "id": "E58",
@@ -644,7 +707,8 @@
      "label": "limit =",
      "tol": 0.01,
      "level": 2,
-     "explain": "The limit is -1.570796."
+     "hint": "Picture the graph. Far out in that direction, does it climb, level off, or keep bouncing?",
+     "explain": "Far to the left the graph of $arctan(x)$ levels off at height $-frac{pi}{2} ≈ -1.571$."
     },
     {
      "id": "E59",
@@ -654,6 +718,7 @@
      "label": "limit =",
      "tol": 0.01,
      "level": 2,
+     "hint": "Does it ever settle down to one height?",
      "explain": "It keeps oscillating, so there is no limit."
     },
     {
@@ -664,6 +729,7 @@
      "label": "limit =",
      "tol": 0.01,
      "level": 2,
+     "hint": "Picture the graph. Far out in that direction, does it climb, level off, or keep bouncing?",
      "explain": "It keeps oscillating, so there is no limit."
     },
     {
@@ -674,7 +740,8 @@
      "label": "limit =",
      "tol": 0.01,
      "level": 2,
-     "explain": "The limit is 0."
+     "hint": "The top stays between $-1$ and 1. What happens when you divide that by something huge?",
+     "explain": "The top stays between $-1$ and 1 while the bottom gets huge, so the fraction heads to 0."
     },
     {
      "id": "E62",
@@ -684,7 +751,8 @@
      "label": "limit =",
      "tol": 0.01,
      "level": 2,
-     "explain": "The limit is 2."
+     "hint": "What happens to $frac{1}{x}$ when $x$ is a huge negative number?",
+     "explain": "$frac{1}{x}$ heads to 0, which leaves 2."
     }
    ]
   }

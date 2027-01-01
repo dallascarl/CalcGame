@@ -19,6 +19,7 @@
      "label": "reduced =",
      "tol": 0.0001,
      "level": 1,
+     "hint": "Find a number that divides both the top and the bottom.",
      "explain": "$3/4$"
     },
     {
@@ -29,6 +30,7 @@
      "label": "reduced =",
      "tol": 0.0001,
      "level": 1,
+     "hint": "Find a number that divides both the top and the bottom.",
      "explain": "$3/7$"
     },
     {
@@ -39,6 +41,7 @@
      "label": "reduced =",
      "tol": 0.0001,
      "level": 1,
+     "hint": "Find a number that divides both the top and the bottom.",
      "explain": "$3/4$"
     },
     {
@@ -49,6 +52,7 @@
      "label": "reduced =",
      "tol": 0.0001,
      "level": 1,
+     "hint": "Find a number that divides both the top and the bottom.",
      "explain": "$2/5$"
     },
     {
@@ -59,6 +63,7 @@
      "label": "reduced =",
      "tol": 0.0001,
      "level": 1,
+     "hint": "Find a number that divides both the top and the bottom.",
      "explain": "$3/5$"
     },
     {
@@ -69,6 +74,7 @@
      "label": "reduced =",
      "tol": 0.0001,
      "level": 1,
+     "hint": "Find a number that divides both the top and the bottom.",
      "explain": "$1/4$"
     },
     {
@@ -88,6 +94,7 @@
      },
      "show": "$x + 2$",
      "level": 2,
+     "hint": "Factor the top and the bottom first. Cancel only factors that match.",
      "explain": "Factor, cancel: $x + 2$."
     },
     {
@@ -107,6 +114,7 @@
      },
      "show": "$x - 3$",
      "level": 2,
+     "hint": "Factor the top and the bottom first. Cancel only factors that match.",
      "explain": "Factor, cancel: $x - 3$."
     },
     {
@@ -126,6 +134,7 @@
      },
      "show": "$x + 3$",
      "level": 2,
+     "hint": "Factor the top and the bottom first. Cancel only factors that match.",
      "explain": "Factor, cancel: $x + 3$."
     },
     {
@@ -145,6 +154,7 @@
      },
      "show": "$x - 1$",
      "level": 2,
+     "hint": "Factor the top and the bottom first. Cancel only factors that match.",
      "explain": "Factor, cancel: $x - 1$."
     },
     {
@@ -164,6 +174,7 @@
      },
      "show": "$2$",
      "level": 2,
+     "hint": "Factor the top and the bottom first. Cancel only factors that match.",
      "explain": "Factor, cancel: $2$."
     },
     {
@@ -183,6 +194,7 @@
      },
      "show": "$x + 1$",
      "level": 2,
+     "hint": "Factor the top and the bottom first. Cancel only factors that match.",
      "explain": "Factor, cancel: $x + 1$."
     },
     {
@@ -202,6 +214,7 @@
      },
      "show": "$frac{x - 1}{x + 1}$",
      "level": 2,
+     "hint": "Factor the top and the bottom first. Cancel only factors that match.",
      "explain": "Factor, cancel: $frac{x - 1}{x + 1}$."
     },
     {
@@ -221,6 +234,7 @@
      },
      "show": "$3x + 6$",
      "level": 2,
+     "hint": "Factor the top and the bottom first. Cancel only factors that match.",
      "explain": "Factor, cancel: $3x + 6$."
     },
     {
@@ -240,6 +254,7 @@
      },
      "show": "$frac{x - 3}{x + 3}$",
      "level": 2,
+     "hint": "Factor the top and the bottom first. Cancel only factors that match.",
      "explain": "Factor, cancel: $frac{x - 3}{x + 3}$."
     },
     {
@@ -259,6 +274,7 @@
      },
      "show": "$2x - 1$",
      "level": 2,
+     "hint": "Factor the top and the bottom first. Cancel only factors that match.",
      "explain": "Factor, cancel: $2x - 1$."
     },
     {
@@ -278,6 +294,7 @@
      },
      "show": "$frac{x}{x - 3}$",
      "level": 2,
+     "hint": "Factor the top and the bottom first. Cancel only factors that match.",
      "explain": "Factor, cancel: $frac{x}{x - 3}$."
     },
     {
@@ -297,6 +314,7 @@
      },
      "show": "$frac{1}{2}$",
      "level": 2,
+     "hint": "Factor the top and the bottom first. Cancel only factors that match.",
      "explain": "Factor, cancel: $frac{1}{2}$."
     },
     {
@@ -316,6 +334,7 @@
      },
      "show": "$frac{2x + 1}{x(x + 1)}$",
      "level": 3,
+     "hint": "Make a common denominator: multiply the two bottoms. Then fix each top.",
      "explain": "$frac{2x + 1}{x(x + 1)}$"
     },
     {
@@ -335,11 +354,13 @@
      },
      "show": "$-frac{x - 2}{2x}$",
      "level": 3,
+     "hint": "Make a common denominator: multiply the two bottoms. Then fix each top.",
      "explain": "$-frac{x - 2}{2x}$"
     },
     {
      "id": "C21",
      "level": 3,
+     "hint": "Make a common denominator: multiply the two bottoms. Then fix each top.",
      "explain": "$frac{5x + 1}{(x - 1)(x + 1)}$",
      "type": "mc",
      "text": "Write $frac{3}{x - 1} + frac{2}{x + 1}$ as one fraction.",
@@ -368,6 +389,7 @@
      },
      "show": "$-frac{2}{x + 2}$",
      "level": 3,
+     "hint": "Make a common denominator: multiply the two bottoms. Then fix each top.",
      "explain": "$-frac{2}{x + 2}$"
     },
     {
@@ -387,6 +409,7 @@
      },
      "show": "$frac{x + 3}{x + 2}$",
      "level": 3,
+     "hint": "Make a common denominator: multiply the two bottoms. Then fix each top.",
      "explain": "$frac{x + 3}{x + 2}$"
     },
     {
@@ -406,6 +429,7 @@
      },
      "show": "$frac{2x + 5}{x^2}$",
      "level": 3,
+     "hint": "Make a common denominator: multiply the two bottoms. Then fix each top.",
      "explain": "$frac{2x + 5}{x^2}$"
     },
     {
@@ -425,11 +449,13 @@
      },
      "show": "$frac{6}{(x - 3)(x + 3)}$",
      "level": 3,
+     "hint": "Make a common denominator: multiply the two bottoms. Then fix each top.",
      "explain": "$frac{6}{(x - 3)(x + 3)}$"
     },
     {
      "id": "C26",
      "level": 3,
+     "hint": "Make a common denominator: multiply the two bottoms. Then fix each top.",
      "explain": "$frac{x + 6}{(x - 2)(x + 2)}$",
      "type": "mc",
      "text": "Write $frac{4}{x^2 - 4} + frac{1}{x - 2}$ as one fraction.",
@@ -447,6 +473,7 @@
      "text": "Is this correct?\n$$frac{x + 3}{x} = 3$$",
      "answer": false,
      "level": 2,
+     "hint": "Test it with a number, like $x = 1$ or $x = 2$. Remember that you cannot cancel through a plus sign.",
      "explain": "Only factors cancel, not terms."
     },
     {
@@ -455,6 +482,7 @@
      "text": "Is this correct?\n$$frac{x^2 + 1}{x} = x + 1$$",
      "answer": false,
      "level": 2,
+     "hint": "Test it with a number, like $x = 1$ or $x = 2$. Remember that you cannot cancel through a plus sign.",
      "explain": "Only factors cancel, not terms."
     },
     {
@@ -463,6 +491,7 @@
      "text": "Is this correct?\n$$frac{x + 5}{5} = x$$",
      "answer": false,
      "level": 2,
+     "hint": "Test it with a number, like $x = 1$ or $x = 2$. Remember that you cannot cancel through a plus sign.",
      "explain": "Only factors cancel, not terms."
     },
     {
@@ -471,6 +500,7 @@
      "text": "Is this correct?\n$$frac{2x + 4}{2} = x + 4$$",
      "answer": false,
      "level": 2,
+     "hint": "Test it with a number, like $x = 1$ or $x = 2$. Remember that you cannot cancel through a plus sign.",
      "explain": "Only factors cancel, not terms."
     }
    ]

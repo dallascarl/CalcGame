@@ -22,6 +22,7 @@
       "take the derivative"
      ],
      "answer": 0,
+     "hint": "How do you add fractions with different bottoms?",
      "explain": "Get one fraction, then cancel."
     },
     {
@@ -29,6 +30,7 @@
      "type": "tf",
      "text": "$lim[x->0] (frac{1}{x} + frac{5}{x(x - 5)})$ can be done with the sum law, piece by piece.",
      "answer": false,
+     "hint": "The sum law needs each piece to have a limit of its own. Does $frac{1}{x}$ have one at 0?",
      "explain": "Each piece has no limit, so the sum law does not apply. Combine first."
     },
     {
@@ -42,6 +44,7 @@
       "$frac{b}{ac}$"
      ],
      "answer": 0,
+     "hint": "Dividing by $c$ is the same as multiplying by $frac{1}{c}$.",
      "explain": "Dividing by $c$ multiplies the bottom by $c$."
     }
    ]
@@ -67,6 +70,7 @@
      },
      "show": "$frac{x + 3}{x + 2}$",
      "level": 1,
+     "hint": "Make a common denominator. A plain number like 1 can be written as the bottom over itself.",
      "explain": "$= frac{x + 3}{x + 2}$"
     },
     {
@@ -86,6 +90,7 @@
      },
      "show": "$frac{1 - x}{2(x + 1)}$",
      "level": 1,
+     "hint": "Make a common denominator. A plain number like 1 can be written as the bottom over itself.",
      "explain": "$= frac{1 - x}{2(x + 1)}$"
     },
     {
@@ -105,6 +110,7 @@
      },
      "show": "$frac{3 - x}{3x}$",
      "level": 1,
+     "hint": "Make a common denominator. A plain number like 1 can be written as the bottom over itself.",
      "explain": "$= frac{3 - x}{3x}$"
     },
     {
@@ -124,6 +130,7 @@
      },
      "show": "$frac{1 - x}{x}$",
      "level": 1,
+     "hint": "Make a common denominator. A plain number like 1 can be written as the bottom over itself.",
      "explain": "$= frac{1 - x}{x}$"
     },
     {
@@ -143,6 +150,7 @@
      },
      "show": "$frac{2 - x}{x}$",
      "level": 1,
+     "hint": "Make a common denominator. A plain number like 1 can be written as the bottom over itself.",
      "explain": "$= frac{2 - x}{x}$"
     },
     {
@@ -162,6 +170,7 @@
      },
      "show": "$-frac{x}{4(x + 4)}$",
      "level": 1,
+     "hint": "Make a common denominator. A plain number like 1 can be written as the bottom over itself.",
      "explain": "$= -frac{x}{4(x + 4)}$"
     },
     {
@@ -181,6 +190,7 @@
      },
      "show": "$frac{4 - x^2}{4x^2}$",
      "level": 1,
+     "hint": "Make a common denominator. A plain number like 1 can be written as the bottom over itself.",
      "explain": "$= frac{4 - x^2}{4x^2}$"
     },
     {
@@ -200,6 +210,7 @@
      },
      "show": "$frac{2 - x}{x + 1}$",
      "level": 1,
+     "hint": "Make a common denominator. A plain number like 1 can be written as the bottom over itself.",
      "explain": "$= frac{2 - x}{x + 1}$"
     },
     {
@@ -219,6 +230,7 @@
      },
      "show": "$frac{x}{2(x - 2)}$",
      "level": 1,
+     "hint": "Make a common denominator. A plain number like 1 can be written as the bottom over itself.",
      "explain": "$= frac{x}{2(x - 2)}$"
     },
     {
@@ -238,6 +250,7 @@
      },
      "show": "$frac{x - 5}{x}$",
      "level": 1,
+     "hint": "Make a common denominator. A plain number like 1 can be written as the bottom over itself.",
      "explain": "$= frac{x - 5}{x}$"
     },
     {
@@ -257,6 +270,7 @@
      },
      "show": "$frac{1}{x + 2}$",
      "level": 2,
+     "hint": "Dividing by something is the same as multiplying by 1 over it. Then cancel what matches.",
      "explain": "Cancel $x + 3$: $frac{1}{x + 2}$."
     },
     {
@@ -276,6 +290,7 @@
      },
      "show": "$-frac{1}{2(x + 1)}$",
      "level": 2,
+     "hint": "Dividing by something is the same as multiplying by 1 over it. Then cancel what matches.",
      "explain": "Cancel $x - 1$: $-frac{1}{2(x + 1)}$."
     },
     {
@@ -295,6 +310,7 @@
      },
      "show": "$-frac{1}{3x}$",
      "level": 2,
+     "hint": "Dividing by something is the same as multiplying by 1 over it. Then cancel what matches.",
      "explain": "Cancel $x - 3$: $-frac{1}{3x}$."
     },
     {
@@ -314,6 +330,7 @@
      },
      "show": "$-frac{1}{x}$",
      "level": 2,
+     "hint": "Dividing by something is the same as multiplying by 1 over it. Then cancel what matches.",
      "explain": "Cancel $x - 1$: $-frac{1}{x}$."
     },
     {
@@ -333,6 +350,7 @@
      },
      "show": "$-frac{1}{x}$",
      "level": 2,
+     "hint": "Dividing by something is the same as multiplying by 1 over it. Then cancel what matches.",
      "explain": "Cancel $x - 2$: $-frac{1}{x}$."
     },
     {
@@ -352,6 +370,7 @@
      },
      "show": "$-frac{1}{4(x + 4)}$",
      "level": 2,
+     "hint": "Dividing by something is the same as multiplying by 1 over it. Then cancel what matches.",
      "explain": "Cancel $x$: $-frac{1}{4(x + 4)}$."
     },
     {
@@ -371,6 +390,7 @@
      },
      "show": "$-frac{2 + x}{4x^2}$",
      "level": 2,
+     "hint": "Dividing by something is the same as multiplying by 1 over it. Then cancel what matches.",
      "explain": "Cancel $x - 2$: $-frac{2 + x}{4x^2}$."
     },
     {
@@ -390,6 +410,7 @@
      },
      "show": "$-frac{1}{x + 1}$",
      "level": 2,
+     "hint": "Dividing by something is the same as multiplying by 1 over it. Then cancel what matches.",
      "explain": "Cancel $x - 2$: $-frac{1}{x + 1}$."
     },
     {
@@ -409,6 +430,7 @@
      },
      "show": "$frac{1}{2(x - 2)}$",
      "level": 2,
+     "hint": "Dividing by something is the same as multiplying by 1 over it. Then cancel what matches.",
      "explain": "Cancel $x$: $frac{1}{2(x - 2)}$."
     },
     {
@@ -428,6 +450,7 @@
      },
      "show": "$frac{1}{x}$",
      "level": 2,
+     "hint": "Dividing by something is the same as multiplying by 1 over it. Then cancel what matches.",
      "explain": "Cancel $x - 5$: $frac{1}{x}$."
     },
     {
@@ -451,7 +474,8 @@
         ]
        },
        "show": "$frac{x + 3}{x + 2}$",
-       "work": "top $= frac{x + 3}{x + 2}$"
+       "work": "top $= frac{x + 3}{x + 2}$",
+       "hint": "Find a common denominator: multiply the two small bottoms together. Rewrite each fraction over it, then combine."
       },
       {
        "id": "W21.2",
@@ -469,7 +493,8 @@
         ]
        },
        "show": "$frac{1}{x + 2}$",
-       "work": "$= frac{1}{x + 2}$"
+       "work": "$= frac{1}{x + 2}$",
+       "hint": "Dividing by something is the same as multiplying by 1 over it. Then look for a matching factor to cancel."
       },
       {
        "id": "W21.3",
@@ -477,7 +502,8 @@
        "text": "Plug in.",
        "answer": -1,
        "label": "$lim[x->-3] frac{frac{1}{x + 2} + 1}{x + 3}$ =",
-       "work": "limit $= -1$"
+       "work": "limit $= -1$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -504,7 +530,8 @@
         ]
        },
        "show": "$frac{1 - x}{2(x + 1)}$",
-       "work": "top $= frac{1 - x}{2(x + 1)}$"
+       "work": "top $= frac{1 - x}{2(x + 1)}$",
+       "hint": "Find a common denominator: multiply the two small bottoms together. Rewrite each fraction over it, then combine."
       },
       {
        "id": "W22.2",
@@ -522,7 +549,8 @@
         ]
        },
        "show": "$-frac{1}{2(x + 1)}$",
-       "work": "$= -frac{1}{2(x + 1)}$"
+       "work": "$= -frac{1}{2(x + 1)}$",
+       "hint": "Dividing by something is the same as multiplying by 1 over it. Then look for a matching factor to cancel."
       },
       {
        "id": "W22.3",
@@ -530,7 +558,8 @@
        "text": "Plug in.",
        "answer": -0.25,
        "label": "limit =",
-       "work": "limit $= -1/4$"
+       "work": "limit $= -1/4$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -557,7 +586,8 @@
         ]
        },
        "show": "$frac{3 - x}{3x}$",
-       "work": "top $= frac{3 - x}{3x}$"
+       "work": "top $= frac{3 - x}{3x}$",
+       "hint": "Find a common denominator: multiply the two small bottoms together. Rewrite each fraction over it, then combine."
       },
       {
        "id": "W23.2",
@@ -575,7 +605,8 @@
         ]
        },
        "show": "$-frac{1}{3x}$",
-       "work": "$= -frac{1}{3x}$"
+       "work": "$= -frac{1}{3x}$",
+       "hint": "Dividing by something is the same as multiplying by 1 over it. Then look for a matching factor to cancel."
       },
       {
        "id": "W23.3",
@@ -583,7 +614,8 @@
        "text": "Plug in.",
        "answer": -0.111111,
        "label": "$lim[x->3] frac{frac{1}{x} - frac{1}{3}}{x - 3}$ =",
-       "work": "limit $= -1/9$"
+       "work": "limit $= -1/9$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -610,7 +642,8 @@
         ]
        },
        "show": "$frac{1 - x}{x}$",
-       "work": "top $= frac{1 - x}{x}$"
+       "work": "top $= frac{1 - x}{x}$",
+       "hint": "Find a common denominator: multiply the two small bottoms together. Rewrite each fraction over it, then combine."
       },
       {
        "id": "W24.2",
@@ -628,7 +661,8 @@
         ]
        },
        "show": "$-frac{1}{x}$",
-       "work": "$= -frac{1}{x}$"
+       "work": "$= -frac{1}{x}$",
+       "hint": "Dividing by something is the same as multiplying by 1 over it. Then look for a matching factor to cancel."
       },
       {
        "id": "W24.3",
@@ -636,7 +670,8 @@
        "text": "Plug in.",
        "answer": -1,
        "label": "$lim[x->1] frac{frac{1}{x} - 1}{x - 1}$ =",
-       "work": "limit $= -1$"
+       "work": "limit $= -1$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -663,7 +698,8 @@
         ]
        },
        "show": "$frac{2 - x}{x}$",
-       "work": "top $= frac{2 - x}{x}$"
+       "work": "top $= frac{2 - x}{x}$",
+       "hint": "Find a common denominator: multiply the two small bottoms together. Rewrite each fraction over it, then combine."
       },
       {
        "id": "W25.2",
@@ -681,7 +717,8 @@
         ]
        },
        "show": "$-frac{1}{x}$",
-       "work": "$= -frac{1}{x}$"
+       "work": "$= -frac{1}{x}$",
+       "hint": "Dividing by something is the same as multiplying by 1 over it. Then look for a matching factor to cancel."
       },
       {
        "id": "W25.3",
@@ -689,7 +726,8 @@
        "text": "Plug in.",
        "answer": -0.5,
        "label": "$lim[x->2] frac{frac{2}{x} - 1}{x - 2}$ =",
-       "work": "limit $= -1/2$"
+       "work": "limit $= -1/2$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -716,7 +754,8 @@
         ]
        },
        "show": "$-frac{x}{4(x + 4)}$",
-       "work": "top $= -frac{x}{4(x + 4)}$"
+       "work": "top $= -frac{x}{4(x + 4)}$",
+       "hint": "Find a common denominator: multiply the two small bottoms together. Rewrite each fraction over it, then combine."
       },
       {
        "id": "W26.2",
@@ -734,7 +773,8 @@
         ]
        },
        "show": "$-frac{1}{4(x + 4)}$",
-       "work": "$= -frac{1}{4(x + 4)}$"
+       "work": "$= -frac{1}{4(x + 4)}$",
+       "hint": "Dividing by something is the same as multiplying by 1 over it. Then look for a matching factor to cancel."
       },
       {
        "id": "W26.3",
@@ -742,7 +782,8 @@
        "text": "Plug in.",
        "answer": -0.0625,
        "label": "$lim[x->0] frac{frac{1}{x + 4} - frac{1}{4}}{x}$ =",
-       "work": "limit $= -1/16$"
+       "work": "limit $= -1/16$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -769,7 +810,8 @@
         ]
        },
        "show": "$frac{4 - x^2}{4x^2}$",
-       "work": "top $= frac{4 - x^2}{4x^2}$"
+       "work": "top $= frac{4 - x^2}{4x^2}$",
+       "hint": "Find a common denominator: multiply the two small bottoms together. Rewrite each fraction over it, then combine."
       },
       {
        "id": "W27.2",
@@ -787,7 +829,8 @@
         ]
        },
        "show": "$-frac{2 + x}{4x^2}$",
-       "work": "$= -frac{2 + x}{4x^2}$"
+       "work": "$= -frac{2 + x}{4x^2}$",
+       "hint": "Dividing by something is the same as multiplying by 1 over it. Then look for a matching factor to cancel."
       },
       {
        "id": "W27.3",
@@ -795,7 +838,8 @@
        "text": "Plug in.",
        "answer": -0.25,
        "label": "$lim[x->2] frac{frac{1}{x^2} - frac{1}{4}}{x - 2}$ =",
-       "work": "limit $= -1/4$"
+       "work": "limit $= -1/4$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -822,7 +866,8 @@
         ]
        },
        "show": "$frac{2 - x}{x + 1}$",
-       "work": "top $= frac{2 - x}{x + 1}$"
+       "work": "top $= frac{2 - x}{x + 1}$",
+       "hint": "Find a common denominator: multiply the two small bottoms together. Rewrite each fraction over it, then combine."
       },
       {
        "id": "W28.2",
@@ -840,7 +885,8 @@
         ]
        },
        "show": "$-frac{1}{x + 1}$",
-       "work": "$= -frac{1}{x + 1}$"
+       "work": "$= -frac{1}{x + 1}$",
+       "hint": "Dividing by something is the same as multiplying by 1 over it. Then look for a matching factor to cancel."
       },
       {
        "id": "W28.3",
@@ -848,7 +894,8 @@
        "text": "Plug in.",
        "answer": -0.333333,
        "label": "$lim[x->2] frac{frac{3}{x + 1} - 1}{x - 2}$ =",
-       "work": "limit $= -1/3$"
+       "work": "limit $= -1/3$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -875,7 +922,8 @@
         ]
        },
        "show": "$frac{x}{2(x - 2)}$",
-       "work": "top $= frac{x}{2(x - 2)}$"
+       "work": "top $= frac{x}{2(x - 2)}$",
+       "hint": "Find a common denominator: multiply the two small bottoms together. Rewrite each fraction over it, then combine."
       },
       {
        "id": "W29.2",
@@ -893,7 +941,8 @@
         ]
        },
        "show": "$frac{1}{2(x - 2)}$",
-       "work": "$= frac{1}{2(x - 2)}$"
+       "work": "$= frac{1}{2(x - 2)}$",
+       "hint": "Dividing by something is the same as multiplying by 1 over it. Then look for a matching factor to cancel."
       },
       {
        "id": "W29.3",
@@ -901,7 +950,8 @@
        "text": "Plug in.",
        "answer": -0.25,
        "label": "$lim[x->0] frac{frac{1}{x - 2} + frac{1}{2}}{x}$ =",
-       "work": "limit $= -1/4$"
+       "work": "limit $= -1/4$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -928,7 +978,8 @@
         ]
        },
        "show": "$frac{x - 5}{x}$",
-       "work": "top $= frac{x - 5}{x}$"
+       "work": "top $= frac{x - 5}{x}$",
+       "hint": "Find a common denominator: multiply the two small bottoms together. Rewrite each fraction over it, then combine."
       },
       {
        "id": "W30.2",
@@ -946,7 +997,8 @@
         ]
        },
        "show": "$frac{1}{x}$",
-       "work": "$= frac{1}{x}$"
+       "work": "$= frac{1}{x}$",
+       "hint": "Dividing by something is the same as multiplying by 1 over it. Then look for a matching factor to cancel."
       },
       {
        "id": "W30.3",
@@ -954,7 +1006,8 @@
        "text": "Plug in.",
        "answer": 0.2,
        "label": "$lim[x->5] frac{1 - frac{5}{x}}{x - 5}$ =",
-       "work": "limit $= 1/5$"
+       "work": "limit $= 1/5$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -981,7 +1034,8 @@
         ]
        },
        "show": "$frac{1}{x - 5}$",
-       "work": "$= frac{1}{x - 5}$"
+       "work": "$= frac{1}{x - 5}$",
+       "hint": "Multiply the small bottoms together to get a common denominator."
       },
       {
        "id": "V31.2",
@@ -989,7 +1043,8 @@
        "text": "Plug in.",
        "answer": -0.2,
        "label": "$lim[x->0] (frac{1}{x} + frac{5}{x(x - 5)})$ =",
-       "work": "limit $= -1/5$"
+       "work": "limit $= -1/5$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -1016,7 +1071,8 @@
         ]
        },
        "show": "$frac{1}{x + 1}$",
-       "work": "$= frac{1}{x + 1}$"
+       "work": "$= frac{1}{x + 1}$",
+       "hint": "Multiply the small bottoms together to get a common denominator."
       },
       {
        "id": "V32.2",
@@ -1024,7 +1080,8 @@
        "text": "Plug in.",
        "answer": 0.25,
        "label": "limit =",
-       "work": "limit $= 1/4$"
+       "work": "limit $= 1/4$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -1051,7 +1108,8 @@
         ]
        },
        "show": "$frac{1}{x + 1}$",
-       "work": "$= frac{1}{x + 1}$"
+       "work": "$= frac{1}{x + 1}$",
+       "hint": "Multiply the small bottoms together to get a common denominator."
       },
       {
        "id": "V33.2",
@@ -1059,7 +1117,8 @@
        "text": "Plug in.",
        "answer": 0.5,
        "label": "$lim[x->1] (frac{1}{x - 1} - frac{2}{x^2 - 1})$ =",
-       "work": "limit $= 1/2$"
+       "work": "limit $= 1/2$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -1086,7 +1145,8 @@
         ]
        },
        "show": "$frac{1}{x + 1}$",
-       "work": "$= frac{1}{x + 1}$"
+       "work": "$= frac{1}{x + 1}$",
+       "hint": "Multiply the small bottoms together to get a common denominator."
       },
       {
        "id": "V34.2",
@@ -1094,7 +1154,8 @@
        "text": "Plug in.",
        "answer": 1,
        "label": "$lim[x->0] (frac{1}{x} - frac{1}{x^2 + x})$ =",
-       "work": "limit $= 1$"
+       "work": "limit $= 1$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -1121,7 +1182,8 @@
         ]
        },
        "show": "$frac{2}{x + 2}$",
-       "work": "$= frac{2}{x + 2}$"
+       "work": "$= frac{2}{x + 2}$",
+       "hint": "Multiply the small bottoms together to get a common denominator."
       },
       {
        "id": "V35.2",
@@ -1129,7 +1191,8 @@
        "text": "Plug in.",
        "answer": 0.5,
        "label": "$lim[x->2] (frac{2}{x - 2} - frac{8}{x^2 - 4})$ =",
-       "work": "limit $= 1/2$"
+       "work": "limit $= 1/2$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -1156,7 +1219,8 @@
         ]
        },
        "show": "$frac{1}{x - 2}$",
-       "work": "$= frac{1}{x - 2}$"
+       "work": "$= frac{1}{x - 2}$",
+       "hint": "Multiply the small bottoms together to get a common denominator."
       },
       {
        "id": "V36.2",
@@ -1164,7 +1228,8 @@
        "text": "Plug in.",
        "answer": -0.25,
        "label": "$lim[x->-2] (frac{1}{x + 2} + frac{4}{x^2 - 4})$ =",
-       "work": "limit $= -1/4$"
+       "work": "limit $= -1/4$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,

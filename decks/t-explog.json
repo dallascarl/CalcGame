@@ -16,6 +16,7 @@
      "type": "tf",
      "text": "$$ln(a + b) = ln(a) + ln(b)$$",
      "answer": false,
+     "hint": "Test it with $a = 1$ and $b = 1$. Logs turn **products** into sums.",
      "explain": "The rule is for a product: $ln(ab) = ln(a) + ln(b)$. The log of a sum does not simplify."
     },
     {
@@ -29,6 +30,7 @@
       "undefined"
      ],
      "answer": 0,
+     "hint": "$ln(1)$ asks: $e$ to what power is 1?",
      "explain": "$e^0 = 1$, so the exponent that gives 1 is 0."
     },
     {
@@ -42,6 +44,7 @@
       "$ln(a) + ln(b)$"
      ],
      "answer": 0,
+     "hint": "Dividing inside a log becomes which operation outside?",
      "explain": "Quotients become differences."
     },
     {
@@ -55,6 +58,7 @@
       "zero when $x = 0$"
      ],
      "answer": 0,
+     "hint": "Think about $e^(-2) = frac{1}{e^2}$. Is it ever 0 or negative?",
      "explain": "$e^x$ is never zero and never negative. $e^(-5)$ is small, but still positive."
     },
     {
@@ -68,6 +72,7 @@
       "$(1, ∞)$"
      ],
      "answer": 0,
+     "hint": "$ln(x)$ asks \"$e$ to what power is $x$?\" Can $e$ to a power be 0 or negative?",
      "explain": "No power of $e$ gives 0 or a negative, so $ln$ only accepts positive inputs. This is the third \"refused input\" rule."
     },
     {
@@ -75,6 +80,7 @@
      "type": "tf",
      "text": "$(ln(x))^2 = 2ln(x)$",
      "answer": false,
+     "hint": "The rule brings down a power that is **inside** the log. Where is the 2 here?",
      "explain": "The exponent rule is for a power **inside** the log: $ln(x^2) = 2ln(x)$. $(ln(x))^2$ does not simplify."
     },
     {
@@ -88,6 +94,7 @@
       "$frac{1}{cos(x)}$"
      ],
      "answer": 0,
+     "hint": "One of $sinh$ and $cosh$ is a sum and the other is a difference. Put in $x = 0$: $cosh(0) = 1$.",
      "explain": "Plus for $cosh$, minus for $sinh$. They are built from $e^x$, not from the unit circle."
     }
    ]
@@ -104,6 +111,7 @@
      "answer": 4,
      "label": "value =",
      "level": 1,
+     "hint": "$e$ and $ln$ undo each other. Rewrite the inside as a power of $e$.",
      "explain": "$ln(e^4) = 4$"
     },
     {
@@ -113,6 +121,7 @@
      "answer": 0,
      "label": "value =",
      "level": 1,
+     "hint": "$e$ and $ln$ undo each other. Rewrite the inside as a power of $e$.",
      "explain": "$ln(1) = 0$"
     },
     {
@@ -122,6 +131,7 @@
      "answer": 1,
      "label": "value =",
      "level": 1,
+     "hint": "$e$ and $ln$ undo each other. Rewrite the inside as a power of $e$.",
      "explain": "$ln(e) = 1$"
     },
     {
@@ -131,6 +141,7 @@
      "answer": 5,
      "label": "value =",
      "level": 1,
+     "hint": "$e$ and $ln$ undo each other. Rewrite the inside as a power of $e$.",
      "explain": "$e^(ln(5)) = 5$"
     },
     {
@@ -140,6 +151,7 @@
      "answer": -1,
      "label": "value =",
      "level": 1,
+     "hint": "$e$ and $ln$ undo each other. Rewrite the inside as a power of $e$.",
      "explain": "$ln(frac{1}{e}) = -1$"
     },
     {
@@ -149,6 +161,7 @@
      "answer": 0.5,
      "label": "value =",
      "level": 1,
+     "hint": "$e$ and $ln$ undo each other. Rewrite the inside as a power of $e$.",
      "explain": "$ln(sqrt(e)) = frac{1}{2}$"
     },
     {
@@ -158,6 +171,7 @@
      "answer": 1,
      "label": "value =",
      "level": 1,
+     "hint": "$e$ and $ln$ undo each other. Rewrite the inside as a power of $e$.",
      "explain": "$e^0 = 1$"
     },
     {
@@ -167,6 +181,7 @@
      "answer": -2,
      "label": "value =",
      "level": 1,
+     "hint": "$e$ and $ln$ undo each other. Rewrite the inside as a power of $e$.",
      "explain": "$ln(e^(-2)) = -2$"
     },
     {
@@ -176,6 +191,7 @@
      "answer": 9,
      "label": "value =",
      "level": 1,
+     "hint": "$e$ and $ln$ undo each other. Rewrite the inside as a power of $e$.",
      "explain": "$e^(2ln(3)) = 9$"
     },
     {
@@ -185,6 +201,7 @@
      "answer": 5,
      "label": "value =",
      "level": 1,
+     "hint": "$e$ and $ln$ undo each other. Rewrite the inside as a power of $e$.",
      "explain": "$ln(e^2) + ln(e^3) = 5$"
     },
     {
@@ -194,6 +211,7 @@
      "answer": 0,
      "label": "value =",
      "level": 1,
+     "hint": "$e$ and $ln$ undo each other. Rewrite the inside as a power of $e$.",
      "explain": "$sinh(0) = 0$"
     },
     {
@@ -203,6 +221,7 @@
      "answer": 1,
      "label": "value =",
      "level": 1,
+     "hint": "$e$ and $ln$ undo each other. Rewrite the inside as a power of $e$.",
      "explain": "$cosh(0) = 1$"
     },
     {
@@ -212,6 +231,7 @@
      "answer": 6,
      "label": "value =",
      "level": 1,
+     "hint": "$e$ and $ln$ undo each other. Rewrite the inside as a power of $e$.",
      "explain": "$e^(ln(2) + ln(3)) = 6$"
     },
     {
@@ -221,6 +241,7 @@
      "answer": 7,
      "label": "value =",
      "level": 1,
+     "hint": "$e$ and $ln$ undo each other. Rewrite the inside as a power of $e$.",
      "explain": "$ln(e^3 · e^4) = 7$"
     },
     {
@@ -235,6 +256,7 @@
      ],
      "answer": 0,
      "level": 1,
+     "hint": "Logs and powers are the same fact written two ways: $e^b = a$ means $b = ln(a)$.",
      "explain": "$ln$ and $e^x$ undo each other: $e^x = b$ means $x = ln(b)$, and $ln(x) = b$ means $x = e^b$."
     },
     {
@@ -249,6 +271,7 @@
      ],
      "answer": 0,
      "level": 1,
+     "hint": "Logs and powers are the same fact written two ways: $e^b = a$ means $b = ln(a)$.",
      "explain": "$ln$ and $e^x$ undo each other: $e^x = b$ means $x = ln(b)$, and $ln(x) = b$ means $x = e^b$."
     },
     {
@@ -263,6 +286,7 @@
      ],
      "answer": 0,
      "level": 1,
+     "hint": "Logs and powers are the same fact written two ways: $e^b = a$ means $b = ln(a)$.",
      "explain": "$ln$ and $e^x$ undo each other: $e^x = b$ means $x = ln(b)$, and $ln(x) = b$ means $x = e^b$."
     },
     {
@@ -277,6 +301,7 @@
      ],
      "answer": 0,
      "level": 1,
+     "hint": "Logs and powers are the same fact written two ways: $e^b = a$ means $b = ln(a)$.",
      "explain": "$ln$ and $e^x$ undo each other: $e^x = b$ means $x = ln(b)$, and $ln(x) = b$ means $x = e^b$."
     },
     {
@@ -291,6 +316,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Products become sums, quotients become differences, and powers come down in front.",
      "explain": "Products become sums, quotients become differences, exponents come down: $ln(3) + ln(x)$."
     },
     {
@@ -305,6 +331,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Products become sums, quotients become differences, and powers come down in front.",
      "explain": "Products become sums, quotients become differences, exponents come down: $4ln(x)$."
     },
     {
@@ -319,6 +346,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Products become sums, quotients become differences, and powers come down in front.",
      "explain": "Products become sums, quotients become differences, exponents come down: $ln(x) - ln(5)$."
     },
     {
@@ -333,6 +361,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Products become sums, quotients become differences, and powers come down in front.",
      "explain": "Products become sums, quotients become differences, exponents come down: $2ln(x) + ln(y)$."
     },
     {
@@ -347,6 +376,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Products become sums, quotients become differences, and powers come down in front.",
      "explain": "Products become sums, quotients become differences, exponents come down: $frac{1}{2}ln(x)$."
     },
     {
@@ -361,6 +391,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Products become sums, quotients become differences, and powers come down in front.",
      "explain": "Products become sums, quotients become differences, exponents come down: $-ln(x)$."
     },
     {
@@ -375,6 +406,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Products become sums, quotients become differences, and powers come down in front.",
      "explain": "Products become sums, quotients become differences, exponents come down: $3ln(x) - ln(y)$."
     },
     {
@@ -389,6 +421,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Products become sums, quotients become differences, and powers come down in front.",
      "explain": "Products become sums, quotients become differences, exponents come down: $ln(5) + 2ln(x)$."
     },
     {
@@ -403,6 +436,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Products become sums, quotients become differences, and powers come down in front.",
      "explain": "Products become sums, quotients become differences, exponents come down: $1 + ln(x)$."
     },
     {
@@ -417,6 +451,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Products become sums, quotients become differences, and powers come down in front.",
      "explain": "Products become sums, quotients become differences, exponents come down: $3ln(x + 1)$."
     },
     {
@@ -432,6 +467,7 @@
      "label": "$x$ =",
      "show": "$ln(5)$",
      "level": 2,
+     "hint": "Get the exponential alone, then take $ln$ of both sides.",
      "explain": "Use $ln$ to undo $e$, or $e$ to undo $ln$: $x = ln(5)$."
     },
     {
@@ -447,6 +483,7 @@
      "label": "$x$ =",
      "show": "$frac{ln(7)}{2}$",
      "level": 2,
+     "hint": "Get the exponential alone, then take $ln$ of both sides.",
      "explain": "Use $ln$ to undo $e$, or $e$ to undo $ln$: $x = frac{ln(7)}{2}$."
     },
     {
@@ -462,6 +499,7 @@
      "label": "$x$ =",
      "show": "$e^3$",
      "level": 2,
+     "hint": "Get the log alone, then make both sides a power of $e$ to undo it.",
      "explain": "Use $ln$ to undo $e$, or $e$ to undo $ln$: $x = e^3$."
     },
     {
@@ -481,6 +519,7 @@
      "label": "$x$ =",
      "show": "$e^(-1)$",
      "level": 2,
+     "hint": "Get the log alone, then make both sides a power of $e$ to undo it.",
      "explain": "Use $ln$ to undo $e$, or $e$ to undo $ln$: $x = e^(-1)$."
     },
     {
@@ -496,6 +535,7 @@
      "label": "$x$ =",
      "show": "$ln(4) - 1$",
      "level": 2,
+     "hint": "Get the exponential alone, then take $ln$ of both sides.",
      "explain": "Use $ln$ to undo $e$, or $e$ to undo $ln$: $x = ln(4) - 1$."
     },
     {
@@ -511,6 +551,7 @@
      "label": "$x$ =",
      "show": "$ln(5)$",
      "level": 2,
+     "hint": "Get the exponential alone, then take $ln$ of both sides.",
      "explain": "Use $ln$ to undo $e$, or $e$ to undo $ln$: $x = ln(5)$."
     },
     {
@@ -526,6 +567,7 @@
      "label": "$x$ =",
      "show": "$frac{1}{2}$",
      "level": 2,
+     "hint": "Get the log alone, then make both sides a power of $e$ to undo it.",
      "explain": "Use $ln$ to undo $e$, or $e$ to undo $ln$: $x = frac{1}{2}$."
     },
     {
@@ -541,6 +583,7 @@
      "label": "$x$ =",
      "show": "$0$",
      "level": 2,
+     "hint": "Get the exponential alone, then take $ln$ of both sides.",
      "explain": "Use $ln$ to undo $e$, or $e$ to undo $ln$: $x = 0$."
     },
     {
@@ -556,6 +599,7 @@
      "label": "$x$ =",
      "show": "$e^2 + 1$",
      "level": 2,
+     "hint": "Get the log alone, then make both sides a power of $e$ to undo it.",
      "explain": "Use $ln$ to undo $e$, or $e$ to undo $ln$: $x = e^2 + 1$."
     },
     {
@@ -571,6 +615,7 @@
      "label": "$x$ =",
      "show": "$frac{ln(4)}{2}$",
      "level": 2,
+     "hint": "Get the exponential alone, then take $ln$ of both sides.",
      "explain": "Use $ln$ to undo $e$, or $e$ to undo $ln$: $x = frac{ln(4)}{2}$."
     },
     {
@@ -586,6 +631,7 @@
      "label": "$x$ =",
      "show": "$5$",
      "level": 2,
+     "hint": "Get the log alone, then make both sides a power of $e$ to undo it.",
      "explain": "Use $ln$ to undo $e$, or $e$ to undo $ln$: $x = 5$."
     },
     {
@@ -601,6 +647,7 @@
      "label": "$x$ =",
      "show": "$-ln(3)$",
      "level": 2,
+     "hint": "Get the exponential alone, then take $ln$ of both sides.",
      "explain": "Use $ln$ to undo $e$, or $e$ to undo $ln$: $x = -ln(3)$."
     },
     {
@@ -624,6 +671,7 @@
      },
      "show": "$ln(3x)$",
      "level": 3,
+     "hint": "Work the log rules backward: a number in front becomes a power, adding becomes multiplying, subtracting becomes dividing.",
      "explain": "Read the rules right to left: a sum of logs is the log of a product. $ln(3x)$",
      "maxLen": 4,
      "longText": "That is equal, but write it as **one** logarithm."
@@ -649,6 +697,7 @@
      },
      "show": "$ln(x/2)$",
      "level": 3,
+     "hint": "Work the log rules backward: a number in front becomes a power, adding becomes multiplying, subtracting becomes dividing.",
      "explain": "Read the rules right to left: a sum of logs is the log of a product. $ln(x/2)$",
      "maxLen": 4,
      "longText": "That is equal, but write it as **one** logarithm."
@@ -677,6 +726,7 @@
      },
      "show": "$ln(x^2 - 1)$",
      "level": 3,
+     "hint": "Work the log rules backward: a number in front becomes a power, adding becomes multiplying, subtracting becomes dividing.",
      "explain": "Read the rules right to left: a sum of logs is the log of a product. $ln(x^2 - 1)$",
      "maxLen": 8,
      "longText": "That is equal, but write it as **one** logarithm."
@@ -702,6 +752,7 @@
      },
      "show": "$ln(3)$",
      "level": 3,
+     "hint": "Work the log rules backward: a number in front becomes a power, adding becomes multiplying, subtracting becomes dividing.",
      "explain": "Read the rules right to left: a sum of logs is the log of a product. $ln(3)$",
      "maxLen": 3,
      "longText": "That is equal, but write it as **one** logarithm."
@@ -730,6 +781,7 @@
      },
      "show": "$ln(x^2 + 2x)$",
      "level": 3,
+     "hint": "Work the log rules backward: a number in front becomes a power, adding becomes multiplying, subtracting becomes dividing.",
      "explain": "Read the rules right to left: a sum of logs is the log of a product. $ln(x^2 + 2x)$",
      "maxLen": 6,
      "longText": "That is equal, but write it as **one** logarithm."
@@ -755,6 +807,7 @@
      },
      "show": "$ln(x/2)$",
      "level": 3,
+     "hint": "Work the log rules backward: a number in front becomes a power, adding becomes multiplying, subtracting becomes dividing.",
      "explain": "Read the rules right to left: a sum of logs is the log of a product. $ln(x/2)$",
      "maxLen": 5,
      "longText": "That is equal, but write it as **one** logarithm."
@@ -780,6 +833,7 @@
      },
      "show": "$2x$",
      "level": 3,
+     "hint": "Combine or split until you see $e^(ln(…))$ or $ln(e^(…))$. Those undo each other.",
      "explain": "$ln$ and $e$ undo each other once the inside is in the right form: $2x$.",
      "maxLen": 3
     },
@@ -804,6 +858,7 @@
      },
      "show": "$x^2$",
      "level": 3,
+     "hint": "Combine or split until you see $e^(ln(…))$ or $ln(e^(…))$. Those undo each other.",
      "explain": "$ln$ and $e$ undo each other once the inside is in the right form: $x^2$.",
      "maxLen": 4
     },
@@ -828,6 +883,7 @@
      },
      "show": "$x^2$",
      "level": 3,
+     "hint": "Combine or split until you see $e^(ln(…))$ or $ln(e^(…))$. Those undo each other.",
      "explain": "$ln$ and $e$ undo each other once the inside is in the right form: $x^2$.",
      "maxLen": 4
     },
@@ -852,6 +908,7 @@
      },
      "show": "$x + 3$",
      "level": 3,
+     "hint": "Combine or split until you see $e^(ln(…))$ or $ln(e^(…))$. Those undo each other.",
      "explain": "$ln$ and $e$ undo each other once the inside is in the right form: $x + 3$.",
      "maxLen": 4
     },
@@ -876,6 +933,7 @@
      },
      "show": "$frac{1}{x}$",
      "level": 3,
+     "hint": "Combine or split until you see $e^(ln(…))$ or $ln(e^(…))$. Those undo each other.",
      "explain": "$ln$ and $e$ undo each other once the inside is in the right form: $frac{1}{x}$.",
      "maxLen": 4
     },
@@ -900,6 +958,7 @@
      },
      "show": "$frac{x}{2}$",
      "level": 3,
+     "hint": "Combine or split until you see $e^(ln(…))$ or $ln(e^(…))$. Those undo each other.",
      "explain": "$ln$ and $e$ undo each other once the inside is in the right form: $frac{x}{2}$.",
      "maxLen": 4
     }

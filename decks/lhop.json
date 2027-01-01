@@ -21,6 +21,7 @@
       "Not indeterminate"
      ],
      "answer": 1,
+     "hint": "Look at each part by itself. Where is it heading? Then put the two together.",
      "explain": "Find where each part goes on its own: that gives $0/0$.",
      "id": "TF1"
     },
@@ -34,6 +35,7 @@
       "$∞ - ∞$"
      ],
      "answer": 0,
+     "hint": "Look at each part by itself. Where is it heading? Then put the two together.",
      "explain": "Find where each part goes on its own: that gives $1^(∞)$.",
      "id": "TF5"
     },
@@ -47,6 +49,7 @@
       "$0^0$"
      ],
      "answer": 0,
+     "hint": "Look at each part by itself. Where is it heading? Then put the two together.",
      "explain": "Top → 0, bottom → 1: the form is $0/1$, so the limit is just 0.",
      "id": "TF17"
     },
@@ -54,6 +57,7 @@
      "type": "tf",
      "text": "$1^(∞)$ = 1, because 1 to any power is 1.",
      "answer": false,
+     "hint": "The base is only **heading** to 1, while the power grows. Think of $(1 + frac{1}{n})^n$.",
      "explain": "The base is only **heading** to 1. $(1 + frac{1}{x})^x$ → e.",
      "id": "TF24"
     },
@@ -61,6 +65,7 @@
      "type": "tf",
      "text": "An indeterminate form means the limit does not exist.",
      "answer": false,
+     "hint": "\"Indeterminate\" means you cannot tell yet.",
      "explain": "It means the form does not determine the limit. Many indeterminate limits exist.",
      "id": "TF27"
     },
@@ -81,6 +86,7 @@
       4,
       5
      ],
+     "hint": "For each one, ask if the two parts pull in different directions.",
      "explain": "$0/∞$ → 0 and $1/∞$ → 0 are determined.",
      "id": "TF32"
     },
@@ -127,6 +133,7 @@
       "$∞^0$"
      ],
      "answer": 1,
+     "hint": "Look at each part by itself. Where is it heading? Then put the two together.",
      "explain": "Find where each part goes on its own: that gives $∞/∞$.",
      "id": "TF2",
      "level": 1
@@ -141,6 +148,7 @@
       "$∞ - ∞$"
      ],
      "answer": 1,
+     "hint": "Look at each part by itself. Where is it heading? Then put the two together.",
      "explain": "Find where each part goes on its own: that gives $0·∞$.",
      "id": "TF3",
      "level": 1
@@ -155,6 +163,7 @@
       "$∞^0$"
      ],
      "answer": 2,
+     "hint": "Look at each part by itself. Where is it heading? Then put the two together.",
      "explain": "Find where each part goes on its own: that gives $∞ - ∞$.",
      "id": "TF4",
      "level": 1
@@ -169,6 +178,7 @@
       "$∞ - ∞$"
      ],
      "answer": 1,
+     "hint": "Look at each part by itself. Where is it heading? Then put the two together.",
      "explain": "Find where each part goes on its own: that gives $0^0$.",
      "id": "TF6",
      "level": 1
@@ -183,6 +193,7 @@
       "$0^0$"
      ],
      "answer": 1,
+     "hint": "Look at each part by itself. Where is it heading? Then put the two together.",
      "explain": "Find where each part goes on its own: that gives $∞^0$.",
      "id": "TF7",
      "level": 1
@@ -197,6 +208,7 @@
       "$∞ - ∞$"
      ],
      "answer": 3,
+     "hint": "Look at each part by itself. Where is it heading? Then put the two together.",
      "explain": "Find where each part goes on its own: that gives $∞ - ∞$.",
      "id": "TF8",
      "level": 1
@@ -211,6 +223,7 @@
       "$0^0$"
      ],
      "answer": 0,
+     "hint": "Look at each part by itself. Where is it heading? Then put the two together.",
      "explain": "Find where each part goes on its own: that gives $0/0$.",
      "id": "TF9",
      "level": 1
@@ -225,6 +238,7 @@
       "$0·∞$"
      ],
      "answer": 2,
+     "hint": "Look at each part by itself. Where is it heading? Then put the two together.",
      "explain": "Find where each part goes on its own: that gives $∞/∞$.",
      "id": "TF10",
      "level": 1
@@ -239,6 +253,7 @@
       "$∞ - ∞$"
      ],
      "answer": 0,
+     "hint": "Look at each part by itself. Where is it heading? Then put the two together.",
      "explain": "Find where each part goes on its own: that gives $0·∞$.",
      "id": "TF11",
      "level": 1
@@ -253,6 +268,7 @@
       "$0^0$"
      ],
      "answer": 2,
+     "hint": "Look at each part by itself. Where is it heading? Then put the two together.",
      "explain": "Find where each part goes on its own: that gives $1^(∞)$.",
      "id": "TF12",
      "level": 1
@@ -267,6 +283,7 @@
       "$0/0$"
      ],
      "answer": 1,
+     "hint": "Look at each part by itself. Where is it heading? Then put the two together.",
      "explain": "Find where each part goes on its own: that gives $∞^0$.",
      "id": "TF13",
      "level": 1
@@ -281,6 +298,7 @@
       "$∞/∞$"
      ],
      "answer": 2,
+     "hint": "Look at each part by itself. Where is it heading? Then put the two together.",
      "explain": "Find where each part goes on its own: that gives $0·∞$.",
      "id": "TF14",
      "level": 1
@@ -295,6 +313,7 @@
       "Not indeterminate"
      ],
      "answer": 1,
+     "hint": "Look at each part by itself. Where is it heading? Then put the two together.",
      "explain": "Find where each part goes on its own: that gives $0/0$.",
      "id": "TF15",
      "level": 1
@@ -309,6 +328,7 @@
       "Not indeterminate"
      ],
      "answer": 1,
+     "hint": "Look at each part by itself. Where is it heading? Then put the two together.",
      "explain": "Find where each part goes on its own: that gives $0^0$.",
      "id": "TF16",
      "level": 1
@@ -323,6 +343,7 @@
       "$∞/∞$"
      ],
      "answer": 1,
+     "hint": "Look at each part by itself. Where is it heading? Then put the two together.",
      "explain": "Top → −∞, bottom → $0^+$: dividing a huge negative by a tiny positive gives −∞. No battle.",
      "id": "TF18",
      "level": 1
@@ -337,6 +358,7 @@
       "$1^(∞)$"
      ],
      "answer": 2,
+     "hint": "Look at each part by itself. Where is it heading? Then put the two together.",
      "explain": "$∞·∞$: both make it bigger. The limit is ∞.",
      "id": "TF19",
      "level": 1
@@ -351,6 +373,7 @@
       "Not indeterminate"
      ],
      "answer": 3,
+     "hint": "Look at each part by itself. Where is it heading? Then put the two together.",
      "explain": "$0^(∞)$: a tiny base to a huge power is even tinier. The limit is 0.",
      "id": "TF20",
      "level": 1
@@ -365,6 +388,7 @@
       "$0·∞$"
      ],
      "answer": 2,
+     "hint": "Look at each part by itself. Where is it heading? Then put the two together.",
      "explain": "$∞ + ∞$ = ∞. Both push the same way.",
      "id": "TF21",
      "level": 1
@@ -373,6 +397,7 @@
      "type": "tf",
      "text": "$∞ - ∞$ = 0.",
      "answer": false,
+     "hint": "How big is each ∞? Compare $x^2 - x$ with $x - x^2$.",
      "explain": "$∞ - ∞$ is indeterminate. For example $sqrt(x^2 + x) - x$ → $frac{1}{2}$, while $x^2 - x$ → ∞.",
      "id": "TF22",
      "level": 1
@@ -381,6 +406,7 @@
      "type": "tf",
      "text": "Every limit of the form $0/0$ equals 1.",
      "answer": false,
+     "hint": "Try $frac{5x}{x}$ as $x -> 0$.",
      "explain": "$frac{x^2}{x}$ → 0 and $frac{x}{x^2}$ → ∞, both $0/0$.",
      "id": "TF23",
      "level": 1
@@ -389,6 +415,7 @@
      "type": "tf",
      "text": "$0^(∞)$ is an indeterminate form.",
      "answer": false,
+     "hint": "Do the two parts fight each other, or push the same way?",
      "explain": "A tiny positive base raised to a huge power gets even tinier: $0^(∞)$ → 0.",
      "id": "TF25",
      "level": 1
@@ -397,6 +424,7 @@
      "type": "tf",
      "text": "$∞ + ∞$ is an indeterminate form.",
      "answer": false,
+     "hint": "Do the two parts fight each other, or push the same way?",
      "explain": "Both parts push toward ∞, so the sum goes to ∞. No battle.",
      "id": "TF26",
      "level": 1
@@ -405,6 +433,7 @@
      "type": "tf",
      "text": "If $f$ → 0 and $g$ → 0, the limit of $frac{f}{g}$ could be 7.",
      "answer": true,
+     "hint": "Can you think of two things that both go to 0 and have a ratio of 7?",
      "explain": "Yes: $frac{7x}{x}$ → 7. A $0/0$ limit can be any number.",
      "id": "TF28",
      "level": 1
@@ -413,6 +442,7 @@
      "type": "tf",
      "text": "A $0·∞$ limit could turn out to be 0, a finite nonzero number, or infinite.",
      "answer": true,
+     "hint": "It is a battle. Can either side win?",
      "explain": "$x · frac{1}{x}$ → 1, $x^2 · frac{1}{x}$ → 0, $x · frac{1}{x^2}$ → ∞.",
      "id": "TF29",
      "level": 1
@@ -421,6 +451,7 @@
      "type": "tf",
      "text": "$frac{1}{0}$ is one of the seven indeterminate forms.",
      "answer": false,
+     "hint": "Is there a battle here, or does it always blow up?",
      "explain": "A number divided by something tiny blows up (or does not exist from both sides), but there is no battle.",
      "id": "TF30",
      "level": 1
@@ -429,6 +460,7 @@
      "type": "tf",
      "text": "There are exactly seven indeterminate forms.",
      "answer": true,
+     "hint": "Count them: two quotients, one product, one difference, and the powers.",
      "explain": "$0/0$, $∞/∞$, $0·∞$, $∞ - ∞$, $1^(∞)$, $0^0$, $∞^0$.",
      "id": "TF31",
      "level": 1
@@ -449,6 +481,7 @@
       3,
       4
      ],
+     "hint": "For each one, ask if the two parts pull in different directions.",
      "explain": "$∞·∞$ → ∞, $∞ + ∞$ → ∞, $0 - ∞$ → −∞.",
      "id": "TF33",
      "level": 1
@@ -478,6 +511,7 @@
        "$0/0$"
       ]
      ],
+     "hint": "Look at each part by itself. Where is it heading? Then put the two together.",
      "explain": "Look at each part on its own.",
      "id": "TF34",
      "level": 1
@@ -492,6 +526,7 @@
       "1; 1"
      ],
      "answer": 0,
+     "hint": "What does multiplying by something tiny do? By something huge?",
      "explain": "That is the battle. Who wins depends on how fast each part moves.",
      "id": "TF35",
      "level": 1
@@ -505,6 +540,7 @@
       "A top versus a bottom"
      ],
      "answer": 1,
+     "hint": "One part wants to stay at 1. What does a huge power do to a number a little bigger than 1?",
      "explain": "1 to any power stays 1, but anything above 1 to a huge power explodes.",
      "id": "TF36",
      "level": 1
@@ -515,6 +551,7 @@
      "answer": 3,
      "label": "Limit =",
      "tol": 0.001,
+     "hint": "Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.",
      "explain": "Form $0/0$. Derivatives: $frac{3cos(3x)}{1}$ → 3.",
      "id": "TB1",
      "level": 2
@@ -525,6 +562,7 @@
      "answer": 2,
      "label": "Limit =",
      "tol": 0.001,
+     "hint": "Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.",
      "explain": "$frac{2e^(2x)}{1}$ → 2.",
      "id": "TB2",
      "level": 2
@@ -535,6 +573,7 @@
      "answer": 6,
      "label": "Limit =",
      "tol": 0.001,
+     "hint": "Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.",
      "explain": "$frac{2x}{1}$ → 6. (Factoring works too.)",
      "id": "TB3",
      "level": 2
@@ -545,6 +584,7 @@
      "answer": 1,
      "label": "Limit =",
      "tol": 0.001,
+     "hint": "Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.",
      "explain": "$frac{sec^2 x}{1}$ → 1.",
      "id": "TB4",
      "level": 2
@@ -555,6 +595,7 @@
      "answer": 12,
      "label": "Limit =",
      "tol": 0.001,
+     "hint": "Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.",
      "explain": "$frac{3x^2}{1}$ → 12.",
      "id": "TB5",
      "level": 2
@@ -565,6 +606,7 @@
      "answer": 2.5,
      "label": "Limit =",
      "tol": 0.001,
+     "hint": "Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.",
      "explain": "$frac{5cos(5x)}{2cos(2x)}$ → $frac{5}{2}$.",
      "id": "TB6",
      "level": 2
@@ -575,6 +617,7 @@
      "answer": 0.5,
      "label": "Limit =",
      "tol": 0.001,
+     "hint": "Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.",
      "explain": "$frac{e^x - 1}{2x}$ is still $0/0$; again: $frac{e^x}{2}$ → $frac{1}{2}$.",
      "id": "TB7",
      "level": 2
@@ -585,6 +628,7 @@
      "answer": 0,
      "label": "Limit =",
      "tol": 0.001,
+     "hint": "Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.",
      "explain": "$frac{2x}{e^x}$ → $frac{2}{e^x}$ → 0.",
      "id": "TB8",
      "level": 2
@@ -595,6 +639,7 @@
      "answer": 0.5,
      "label": "Limit =",
      "tol": 0.001,
+     "hint": "Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.",
      "explain": "$frac{2}{4}$ = $frac{1}{2}$.",
      "id": "TB9",
      "level": 2
@@ -605,6 +650,7 @@
      "answer": 0,
      "label": "Limit =",
      "tol": 0.001,
+     "hint": "Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.",
      "explain": "$frac{1/x}{1/(2sqrt x)} = frac{2}{sqrt x}$ → 0.",
      "id": "TB10",
      "level": 2
@@ -615,6 +661,7 @@
      "answer": 0.25,
      "label": "Limit =",
      "tol": 0.001,
+     "hint": "Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.",
      "explain": "$frac{1/(2sqrt(x + 4))}{1}$ → $frac{1}{4}$.",
      "id": "TB11",
      "level": 2
@@ -625,6 +672,7 @@
      "answer": 0.166667,
      "label": "Limit =",
      "tol": 0.001,
+     "hint": "Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.",
      "explain": "Three rounds: $frac{1 - cos x}{3x^2}$ → $frac{sin x}{6x}$ → $frac{cos x}{6}$ → $frac{1}{6}$.",
      "id": "TB12",
      "level": 2
@@ -635,6 +683,7 @@
      "answer": 1,
      "label": "Limit =",
      "tol": 0.001,
+     "hint": "Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.",
      "explain": "$frac{1/(1 + x^2)}{1}$ → 1.",
      "id": "TB13",
      "level": 2
@@ -645,6 +694,7 @@
      "answer": 0.693147,
      "label": "Limit =",
      "tol": 0.001,
+     "hint": "Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.",
      "explain": "$frac{2^x ln 2}{1}$ → $ln 2$ ≈ 0.6931.",
      "id": "TB14",
      "level": 2
@@ -655,6 +705,7 @@
      "answer": 1,
      "label": "Limit =",
      "tol": 0.001,
+     "hint": "Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.",
      "explain": "$frac{1/(1 + x)}{1}$ → 1.",
      "id": "TB15",
      "level": 2
@@ -665,6 +716,7 @@
      "answer": -1,
      "label": "Limit =",
      "tol": 0.001,
+     "hint": "Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.",
      "explain": "$frac{cos x}{1}$ → $cos π$ = −1.",
      "id": "TB16",
      "level": 2
@@ -675,6 +727,7 @@
      "answer": 0,
      "label": "Limit =",
      "tol": 0.001,
+     "hint": "Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.",
      "explain": "$frac{-sin x}{1}$ → 0.",
      "id": "TB17",
      "level": 2
@@ -685,6 +738,7 @@
      "answer": 0.333333,
      "label": "Limit =",
      "tol": 0.001,
+     "hint": "Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.",
      "explain": "$frac{1}{3x^2}$ → $frac{1}{3}$.",
      "id": "TB18",
      "level": 2
@@ -695,6 +749,7 @@
      "answer": 2,
      "label": "Limit =",
      "tol": 0.001,
+     "hint": "Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.",
      "explain": "$frac{e^x + e^(-x)}{cos x}$ → 2.",
      "id": "TB19",
      "level": 2
@@ -705,6 +760,7 @@
      "answer": 0,
      "label": "Limit =",
      "tol": 0.001,
+     "hint": "Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.",
      "explain": "Three rounds: $frac{6}{e^x}$ → 0.",
      "id": "TB20",
      "level": 2
@@ -715,6 +771,7 @@
      "answer": 2.5,
      "label": "Limit =",
      "tol": 0.001,
+     "hint": "Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.",
      "explain": "Two rounds: $frac{10}{4}$ = $frac{5}{2}$.",
      "id": "TB21",
      "level": 2
@@ -725,6 +782,7 @@
      "answer": 2,
      "label": "Limit =",
      "tol": 0.001,
+     "hint": "Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.",
      "explain": "$frac{2sin(2x)}{2x}$ → $frac{4cos(2x)}{2}$ → 2.",
      "id": "TB22",
      "level": 2
@@ -735,6 +793,7 @@
      "answer": 0.5,
      "label": "Limit =",
      "tol": 0.001,
+     "hint": "Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.",
      "explain": "$frac{1/x}{2x}$ → $frac{1}{2}$.",
      "id": "TB23",
      "level": 2
@@ -745,6 +804,7 @@
      "answer": 0,
      "label": "Limit =",
      "tol": 0.001,
+     "hint": "Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.",
      "explain": "$frac{2/x}{1}$ → 0.",
      "id": "TB24",
      "level": 2
@@ -759,6 +819,7 @@
       "1"
      ],
      "answer": 0,
+     "hint": "Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.",
      "explain": "$frac{e^x}{2x}$ → $frac{e^x}{2}$ → ∞. The exponential wins.",
      "id": "TB25",
      "level": 1
@@ -773,6 +834,7 @@
       "−∞"
      ],
      "answer": 3,
+     "hint": "Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.",
      "explain": "Not indeterminate: −∞ divided by a tiny positive number is −∞. L’Hôpital would give the wrong answer here.",
      "id": "TB26",
      "level": 1
@@ -786,6 +848,7 @@
       "Yes, and the answer is 1"
      ],
      "answer": 1,
+     "hint": "Plug in first. Is it $0/0$ or $∞/∞$?",
      "explain": "Always check the form first.",
      "id": "TB27",
      "level": 1
@@ -800,6 +863,7 @@
       "0"
      ],
      "answer": 1,
+     "hint": "Split the fraction: $1 + frac{sin x}{x}$.",
      "explain": "Divide by $x$: $1 + frac{sin x}{x}$ → 1. When the new limit does not exist, L’Hôpital tells you nothing; try something else.",
      "id": "TB28",
      "level": 1
@@ -814,6 +878,7 @@
       "$ln x$"
      ],
      "answer": 2,
+     "hint": "Think about doubling over and over, compared with a power or a log.",
      "explain": "Exponentials beat powers, which beat logarithms. L’Hôpital proves each one.",
      "id": "TB29",
      "level": 1
@@ -831,6 +896,7 @@
         "Not indeterminate"
        ],
        "answer": 0,
+       "hint": "Plug in and look at where each part is heading.",
        "explain": "$e^0 - 1$ = 0 and $sin 0$ = 0."
       },
       {
@@ -844,6 +910,7 @@
        "keys": [
         "e^("
        ],
+       "hint": "Differentiate this part by itself. This is not the quotient rule.",
        "explain": "Chain rule: $3e^(3x)$."
       },
       {
@@ -857,6 +924,7 @@
        "keys": [
         "cos("
        ],
+       "hint": "Differentiate this part by itself. This is not the quotient rule.",
        "explain": "$cos x$."
       },
       {
@@ -864,6 +932,7 @@
        "text": "Plug in 0:",
        "answer": 3,
        "label": "$lim[x->0] frac{e^(3x) - 1}{sin x}$ =",
+       "hint": "Put 0 into the new top and the new bottom.",
        "explain": "$frac{3}{1}$ = 3."
       }
      ],
@@ -884,6 +953,7 @@
         "Not indeterminate"
        ],
        "answer": 0,
+       "hint": "Plug in and look at where each part is heading.",
        "explain": "Both grow without bound."
       },
       {
@@ -897,6 +967,7 @@
        "keys": [
         "ln("
        ],
+       "hint": "Put the top you just found over the bottom's derivative, and simplify.",
        "explain": "Chain rule: $2 ln x · frac{1}{x}$."
       },
       {
@@ -908,6 +979,7 @@
         "Not indeterminate"
        ],
        "answer": 0,
+       "hint": "Plug in and look at where each part is heading.",
        "explain": "Still $∞/∞$."
       },
       {
@@ -915,6 +987,7 @@
        "text": "One more round: $frac{2/x}{1}$ →",
        "answer": 0,
        "label": "$lim[x->∞] frac{(ln x)^2}{x}$ =",
+       "hint": "Plug in now. Is the new top or bottom still heading to 0 or ∞?",
        "explain": "0. Powers of $x$ beat powers of $ln x$."
       }
      ],
@@ -935,6 +1008,7 @@
         "Not indeterminate"
        ],
        "answer": 0,
+       "hint": "Plug in and look at where each part is heading.",
        "explain": "$0/(1 - 1)$ = $0/0$."
       },
       {
@@ -948,6 +1022,7 @@
        "keys": [
         "sin("
        ],
+       "hint": "Differentiate the top and the bottom separately, then simplify.",
        "explain": "$frac{2x}{sin x}$."
       },
       {
@@ -959,6 +1034,7 @@
         "$0/0$"
        ],
        "answer": 2,
+       "hint": "Plug in and look at where each part is heading.",
        "explain": "Still $0/0$."
       },
       {
@@ -966,6 +1042,7 @@
        "text": "Second round: $frac{2}{cos x}$ →",
        "answer": 2,
        "label": "$lim[x->0] frac{x^2}{1 - cos x}$ =",
+       "hint": "Plug in now. Is the new top or bottom still heading to 0 or ∞?",
        "explain": "$frac{2}{1}$ = 2."
       }
      ],
@@ -979,6 +1056,7 @@
      "answer": 0,
      "label": "Limit =",
      "tol": 0.002,
+     "hint": "Name the form first. Turn a product into a fraction. For a power, take $ln$ first, and undo it with $e$ at the end.",
      "explain": "$frac{ln x}{1/x}$ → $frac{1/x}{-1/x^2} = -x$ → 0.",
      "id": "TO1",
      "level": 3
@@ -989,6 +1067,7 @@
      "answer": 0,
      "label": "Limit =",
      "tol": 0.002,
+     "hint": "Name the form first. Turn a product into a fraction. For a power, take $ln$ first, and undo it with $e$ at the end.",
      "explain": "$frac{x}{e^x}$ → $frac{1}{e^x}$ → 0.",
      "id": "TO2",
      "level": 3
@@ -999,6 +1078,7 @@
      "answer": 0,
      "label": "Limit =",
      "tol": 0.002,
+     "hint": "Name the form first. Turn a product into a fraction. For a power, take $ln$ first, and undo it with $e$ at the end.",
      "explain": "$frac{ln x}{1/x^2}$ → $-frac{x^2}{2}$ → 0.",
      "id": "TO3",
      "level": 3
@@ -1009,6 +1089,7 @@
      "answer": 1,
      "label": "Limit =",
      "tol": 0.002,
+     "hint": "Name the form first. Turn a product into a fraction. For a power, take $ln$ first, and undo it with $e$ at the end.",
      "explain": "$frac{sin(1/x)}{1/x}$, form $0/0$, → $cos(0)$ = 1.",
      "id": "TO4",
      "level": 3
@@ -1019,6 +1100,7 @@
      "answer": 0,
      "label": "Limit =",
      "tol": 0.002,
+     "hint": "Name the form first. Turn a product into a fraction. For a power, take $ln$ first, and undo it with $e$ at the end.",
      "explain": "$frac{ln x}{csc x}$ → $frac{1/x}{-csc x cot x} = -frac{sin^2 x}{x cos x}$ → 0.",
      "id": "TO5",
      "level": 3
@@ -1029,6 +1111,7 @@
      "answer": 0,
      "label": "Limit =",
      "tol": 0.002,
+     "hint": "Name the form first. Turn a product into a fraction. For a power, take $ln$ first, and undo it with $e$ at the end.",
      "explain": "$frac{sin x - x}{x sin x}$, two rounds → 0.",
      "id": "TO6",
      "level": 3
@@ -1039,6 +1122,7 @@
      "answer": 0.5,
      "label": "Limit =",
      "tol": 0.002,
+     "hint": "Name the form first. Turn a product into a fraction. For a power, take $ln$ first, and undo it with $e$ at the end.",
      "explain": "$frac{x - 1 - ln x}{(x - 1)ln x}$, two rounds → $frac{1}{2}$.",
      "id": "TO7",
      "level": 3
@@ -1049,6 +1133,7 @@
      "answer": -0.5,
      "label": "Limit =",
      "tol": 0.002,
+     "hint": "Name the form first. Turn a product into a fraction. For a power, take $ln$ first, and undo it with $e$ at the end.",
      "explain": "Multiply by the conjugate: $frac{-x}{x + sqrt(x^2 + x)}$ → $-frac{1}{2}$.",
      "id": "TO8",
      "level": 3
@@ -1059,6 +1144,7 @@
      "answer": 0.5,
      "label": "Limit =",
      "tol": 0.002,
+     "hint": "Name the form first. Turn a product into a fraction. For a power, take $ln$ first, and undo it with $e$ at the end.",
      "explain": "$frac{e^x - 1 - x}{x(e^x - 1)}$, two rounds → $frac{1}{2}$.",
      "id": "TO9",
      "level": 3
@@ -1069,6 +1155,7 @@
      "answer": 20.085537,
      "label": "Limit =",
      "tol": 0.002,
+     "hint": "Name the form first. Turn a product into a fraction. For a power, take $ln$ first, and undo it with $e$ at the end.",
      "explain": "$ln y = frac{ln(1 + 3/x)}{1/x}$ → 3, so $y$ → $e^3$ ≈ 20.09.",
      "id": "TO10",
      "level": 3
@@ -1079,6 +1166,7 @@
      "answer": 2.718282,
      "label": "Limit =",
      "tol": 0.002,
+     "hint": "Name the form first. Turn a product into a fraction. For a power, take $ln$ first, and undo it with $e$ at the end.",
      "explain": "$ln y = frac{ln(1 + x)}{x}$ → 1, so $y$ → e ≈ 2.718.",
      "id": "TO11",
      "level": 3
@@ -1089,6 +1177,7 @@
      "answer": 1,
      "label": "Limit =",
      "tol": 0.002,
+     "hint": "Name the form first. Turn a product into a fraction. For a power, take $ln$ first, and undo it with $e$ at the end.",
      "explain": "$ln y = sin x ln x$ → 0, so $y$ → 1.",
      "id": "TO12",
      "level": 3
@@ -1099,6 +1188,7 @@
      "answer": 0.606531,
      "label": "Limit =",
      "tol": 0.002,
+     "hint": "Name the form first. Turn a product into a fraction. For a power, take $ln$ first, and undo it with $e$ at the end.",
      "explain": "$ln y = frac{ln cos x}{x^2}$ → $-frac{1}{2}$, so $y$ → $e^(-1/2)$ ≈ 0.6065.",
      "id": "TO13",
      "level": 3
@@ -1109,6 +1199,7 @@
      "answer": 0.135335,
      "label": "Limit =",
      "tol": 0.002,
+     "hint": "Name the form first. Turn a product into a fraction. For a power, take $ln$ first, and undo it with $e$ at the end.",
      "explain": "$ln y$ → −2, so $y$ → $e^(-2)$ ≈ 0.1353.",
      "id": "TO14",
      "level": 3
@@ -1119,6 +1210,7 @@
      "answer": 1,
      "label": "Limit =",
      "tol": 0.002,
+     "hint": "Name the form first. Turn a product into a fraction. For a power, take $ln$ first, and undo it with $e$ at the end.",
      "explain": "$ln y = frac{ln x}{x}$ → 0, so $y$ → 1.",
      "id": "TO15",
      "level": 3
@@ -1129,6 +1221,7 @@
      "answer": 2.718282,
      "label": "Limit =",
      "tol": 0.002,
+     "hint": "Name the form first. Turn a product into a fraction. For a power, take $ln$ first, and undo it with $e$ at the end.",
      "explain": "$ln y = frac{ln(1 + sin x)}{x}$ → 1, so $y$ → e.",
      "id": "TO16",
      "level": 3
@@ -1139,6 +1232,7 @@
      "answer": 1,
      "label": "Limit =",
      "tol": 0.002,
+     "hint": "Name the form first. Turn a product into a fraction. For a power, take $ln$ first, and undo it with $e$ at the end.",
      "explain": "$frac{π/2 - x}{cot x}$ → $frac{-1}{-csc^2 x}$ → 1.",
      "id": "TO17",
      "level": 3
@@ -1160,6 +1254,7 @@
        "Take $ln$ of the expression"
       ]
      ],
+     "hint": "Each one has to become a fraction first. Powers need a log.",
      "explain": "Then use L’Hôpital on the $0/0$ or $∞/∞$ that results.",
      "id": "TO18",
      "level": 1
@@ -1168,6 +1263,7 @@
      "type": "tf",
      "text": "After taking logs you find $lim ln y = -2$. The limit of $y$ is $e^(-2)$.",
      "answer": true,
+     "hint": "You found the limit of $ln y$. How do you undo $ln$?",
      "explain": "Undo the log: $y$ → $e^(-2)$.",
      "id": "TO19",
      "level": 1
@@ -1176,6 +1272,7 @@
      "type": "tf",
      "text": "After taking logs you find $lim ln y = 0$. So the limit of $y$ is 0.",
      "answer": false,
+     "hint": "You found the limit of $ln y$. How do you undo $ln$?",
      "explain": "$y$ → $e^0$ = 1.",
      "id": "TO20",
      "level": 1
@@ -1189,6 +1286,7 @@
       "$frac{ln x}{1/x}$"
      ],
      "answer": 2,
+     "hint": "You want a fraction whose derivatives are simpler. Which part should go to the bottom?",
      "explain": "Differentiating $frac{1}{ln x}$ is messy; $frac{1}{x}$ is easy.",
      "id": "TO21",
      "level": 1
@@ -1202,6 +1300,7 @@
       "$∞/∞$; L’Hôpital right away"
      ],
      "answer": 1,
+     "hint": "Two big things are being subtracted, and one has a root. What clears roots?",
      "explain": "Conjugate: $frac{1}{sqrt(x^2 + 1) + x}$ → 0.",
      "id": "TO22",
      "level": 1
@@ -1219,6 +1318,7 @@
         "$1^(∞)$"
        ],
        "answer": 0,
+       "hint": "Plug in and look at where each part is heading.",
        "explain": "$0^0$."
       },
       {
@@ -1230,6 +1330,7 @@
         "$ln(x)^x$"
        ],
        "answer": 1,
+       "hint": "A power inside $ln$ comes down in front. Then rewrite the product as a fraction if you need to.",
        "explain": "The exponent comes down."
       },
       {
@@ -1237,6 +1338,7 @@
        "text": "$lim[x->0^+] x ln x$ = ?",
        "answer": 0,
        "label": "lim ln y =",
+       "hint": "Rewrite the product as a fraction, then use L'Hôpital's Rule.",
        "explain": "Shown earlier: 0."
       },
       {
@@ -1244,6 +1346,7 @@
        "text": "So $lim x^x$ = ?",
        "answer": 1,
        "label": "$lim[x->0^+] x^x$ =",
+       "hint": "You found the limit of $ln y$. Undo the log by raising $e$ to it.",
        "explain": "$e^0$ = 1."
       }
      ],
@@ -1264,6 +1367,7 @@
         "$0^0$"
        ],
        "answer": 0,
+       "hint": "Plug in and look at where each part is heading.",
        "explain": "Base → 1, exponent → ∞."
       },
       {
@@ -1275,6 +1379,7 @@
         "$(1 + frac{5}{x}) ln(2x)$"
        ],
        "answer": 1,
+       "hint": "A power inside $ln$ comes down in front. Then rewrite the product as a fraction if you need to.",
        "explain": "The exponent $2x$ comes down."
       },
       {
@@ -1282,6 +1387,7 @@
        "text": "Rewrite as $frac{2 ln(1 + 5/x)}{1/x}$ and use L’Hôpital. $lim ln y$ = ?",
        "answer": 10,
        "label": "lim ln y =",
+       "hint": "A power inside $ln$ comes down in front. Then rewrite the product as a fraction if you need to.",
        "explain": "The limit is $frac{2 · 5}{1}$ = 10."
       },
       {
@@ -1290,6 +1396,7 @@
        "answer": 22026.465795,
        "label": "Limit ≈",
        "tol": 1,
+       "hint": "You found the limit of $ln y$. Undo the log by raising $e$ to it.",
        "explain": "$e^(10)$ ≈ 22026.47."
       }
      ],

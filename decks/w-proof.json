@@ -21,6 +21,7 @@
       "Divide by $h$",
       "Let $h -> 0$ to get $g'(x) = f(x)$"
      ],
+     "hint": "It starts from the definition of the derivative. What is the last thing you let happen?",
      "explain": "Thin strip, divide, take the limit."
     },
     {
@@ -28,6 +29,7 @@
      "type": "tf",
      "text": "Two antiderivatives of the same function always differ by a constant.",
      "answer": true,
+     "hint": "If two functions have the same slope everywhere, how can they differ?",
      "explain": "Their difference has derivative 0, so it is constant (by the Mean Value Theorem)."
     },
     {
@@ -41,6 +43,7 @@
       "It is not always 0"
      ],
      "answer": 0,
+     "hint": "$g(a)$ is an area from $a$ to where?",
      "explain": "$int[a,a] f = 0$."
     }
    ]

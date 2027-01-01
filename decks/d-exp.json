@@ -22,6 +22,7 @@
       "$ln(x)$"
      ],
      "answer": 0,
+     "hint": "This is the one function that is its own slope.",
      "explain": "$e^x$ is its own derivative."
     },
     {
@@ -35,6 +36,7 @@
       "$e^(g(x))$"
      ],
      "answer": 0,
+     "hint": "Chain rule: the exponential stays the same, then multiply by something.",
      "explain": "Chain rule: the exponent stays, times its derivative."
     },
     {
@@ -48,6 +50,7 @@
       "$frac{b^x}{ln(b)}$"
      ],
      "answer": 0,
+     "hint": "It is almost the same as $e^x$, with an extra constant that depends on $b$.",
      "explain": "Every base other than $e$ picks up $ln(b)$."
     },
     {
@@ -55,6 +58,7 @@
      "type": "tf",
      "text": "$$frac{d}{dx} e^(2x) = e^(2x)$$",
      "answer": false,
+     "hint": "There is a function in the exponent. Which rule do you need?",
      "explain": "$2e^(2x)$: multiply by the derivative of the exponent."
     },
     {
@@ -79,6 +83,7 @@
        "$frac{1}{a^x}$"
       ]
      ],
+     "hint": "Write out $a^2·a^3$ and count, then do the same for the others.",
      "explain": "These let you simplify before you differentiate."
     },
     {
@@ -92,6 +97,7 @@
       "$x^e ln(x)$"
      ],
      "answer": 0,
+     "hint": "The $x$ is in the **base** and the exponent is a constant. Which rule is that?",
      "explain": "$e$ is just a number (about 2.718), so the power rule applies."
     },
     {
@@ -105,6 +111,7 @@
       "$lim[h->0] e^h = 0$"
      ],
      "answer": 0,
+     "hint": "This number is the slope of $e^x$ at 0, and it has to match $e^0$.",
      "explain": "That limit is the slope of $e^x$ at $x = 0$. Making it 1 makes $frac{d}{dx} e^x = e^x$."
     }
    ]
@@ -136,6 +143,7 @@
      },
      "show": "$3e^(3x)$",
      "level": 1,
+     "hint": "The exponential stays the same. Multiply by the derivative of the exponent (and by $ln(b)$ if the base is not $e$).",
      "explain": "$3e^(3x)$"
     },
     {
@@ -161,6 +169,7 @@
      },
      "show": "$5e^x$",
      "level": 1,
+     "hint": "The exponential stays the same. Multiply by the derivative of the exponent (and by $ln(b)$ if the base is not $e$).",
      "explain": "$5e^x$"
     },
     {
@@ -186,6 +195,7 @@
      },
      "show": "$-e^(-x)$",
      "level": 1,
+     "hint": "The exponential stays the same. Multiply by the derivative of the exponent (and by $ln(b)$ if the base is not $e$).",
      "explain": "$-e^(-x)$"
     },
     {
@@ -211,6 +221,7 @@
      },
      "show": "$2^xln(2)$",
      "level": 1,
+     "hint": "The exponential stays the same. Multiply by the derivative of the exponent (and by $ln(b)$ if the base is not $e$).",
      "explain": "$2^xln(2)$"
     },
     {
@@ -236,6 +247,7 @@
      },
      "show": "$e^x + 3x^2$",
      "level": 1,
+     "hint": "The exponential stays the same. Multiply by the derivative of the exponent (and by $ln(b)$ if the base is not $e$).",
      "explain": "$e^x + 3x^2$"
     },
     {
@@ -261,6 +273,7 @@
      },
      "show": "$5e^(5x)$",
      "level": 1,
+     "hint": "The exponential stays the same. Multiply by the derivative of the exponent (and by $ln(b)$ if the base is not $e$).",
      "explain": "$5e^(5x)$"
     },
     {
@@ -286,6 +299,7 @@
      },
      "show": "$3^xln(3)$",
      "level": 1,
+     "hint": "The exponential stays the same. Multiply by the derivative of the exponent (and by $ln(b)$ if the base is not $e$).",
      "explain": "$3^xln(3)$"
     },
     {
@@ -311,6 +325,7 @@
      },
      "show": "$10^xln(10)$",
      "level": 1,
+     "hint": "The exponential stays the same. Multiply by the derivative of the exponent (and by $ln(b)$ if the base is not $e$).",
      "explain": "$10^xln(10)$"
     },
     {
@@ -336,6 +351,7 @@
      },
      "show": "$8e^(2x)$",
      "level": 1,
+     "hint": "The exponential stays the same. Multiply by the derivative of the exponent (and by $ln(b)$ if the base is not $e$).",
      "explain": "$8e^(2x)$"
     },
     {
@@ -361,6 +377,7 @@
      },
      "show": "$frac{e^(x/2)}{2}$",
      "level": 1,
+     "hint": "The exponential stays the same. Multiply by the derivative of the exponent (and by $ln(b)$ if the base is not $e$).",
      "explain": "$frac{e^(x/2)}{2}$"
     },
     {
@@ -386,6 +403,7 @@
      },
      "show": "$e^x - 7$",
      "level": 1,
+     "hint": "The exponential stays the same. Multiply by the derivative of the exponent (and by $ln(b)$ if the base is not $e$).",
      "explain": "$e^x - 7$"
     },
     {
@@ -412,6 +430,7 @@
      },
      "show": "$ex^(e - 1)$",
      "level": 1,
+     "hint": "The exponential stays the same. Multiply by the derivative of the exponent (and by $ln(b)$ if the base is not $e$).",
      "explain": "$ex^(e - 1)$"
     },
     {
@@ -437,6 +456,7 @@
      },
      "show": "$-4e^(-4x)$",
      "level": 1,
+     "hint": "The exponential stays the same. Multiply by the derivative of the exponent (and by $ln(b)$ if the base is not $e$).",
      "explain": "$-4e^(-4x)$"
     },
     {
@@ -462,6 +482,7 @@
      },
      "show": "$e^x$",
      "level": 1,
+     "hint": "The exponential stays the same. Multiply by the derivative of the exponent (and by $ln(b)$ if the base is not $e$).",
      "explain": "$e^x$"
     },
     {
@@ -487,6 +508,7 @@
      },
      "show": "$5^xln(5)$",
      "level": 1,
+     "hint": "The exponential stays the same. Multiply by the derivative of the exponent (and by $ln(b)$ if the base is not $e$).",
      "explain": "$5^xln(5)$"
     },
     {
@@ -512,6 +534,7 @@
      },
      "show": "$6e^x + 2^xln(2)$",
      "level": 1,
+     "hint": "The exponential stays the same. Multiply by the derivative of the exponent (and by $ln(b)$ if the base is not $e$).",
      "explain": "$6e^x + 2^xln(2)$"
     },
     {
@@ -532,6 +555,7 @@
      "post": "$)$",
      "show": "$x + 3$",
      "level": 1,
+     "hint": "Multiplying adds exponents, dividing subtracts them, and a power of a power multiplies them.",
      "explain": "$e^3·e^x = e^(x + 3)$"
     },
     {
@@ -552,6 +576,7 @@
      "post": "$)$",
      "show": "$4x$",
      "level": 1,
+     "hint": "Multiplying adds exponents, dividing subtracts them, and a power of a power multiplies them.",
      "explain": "$frac{e^(5x)}{e^x} = e^(4x)$"
     },
     {
@@ -572,6 +597,7 @@
      "post": "$)$",
      "show": "$3x$",
      "level": 1,
+     "hint": "Multiplying adds exponents, dividing subtracts them, and a power of a power multiplies them.",
      "explain": "$(e^x)^3 = e^(3x)$"
     },
     {
@@ -592,6 +618,7 @@
      "post": "$)$",
      "show": "$-2x$",
      "level": 1,
+     "hint": "Multiplying adds exponents, dividing subtracts them, and a power of a power multiplies them.",
      "explain": "$frac{1}{e^(2x)} = e^(-2x)$"
     },
     {
@@ -612,6 +639,7 @@
      "post": "$)$",
      "show": "$2x$",
      "level": 1,
+     "hint": "Multiplying adds exponents, dividing subtracts them, and a power of a power multiplies them.",
      "explain": "$e^x·e^x = e^(2x)$"
     },
     {
@@ -632,6 +660,7 @@
      "post": "$)$",
      "show": "$frac{x}{2}$",
      "level": 1,
+     "hint": "Multiplying adds exponents, dividing subtracts them, and a power of a power multiplies them.",
      "explain": "$sqrt(e^x) = e^(frac{x}{2})$"
     },
     {
@@ -661,6 +690,7 @@
      },
      "show": "$2x$",
      "level": 2,
+     "hint": "The exponential part is there already. What is the derivative of the exponent?",
      "explain": "Multiply by the derivative of the exponent: $2x$."
     },
     {
@@ -690,6 +720,7 @@
      },
      "show": "$cos(x)$",
      "level": 2,
+     "hint": "The exponential part is there already. What is the derivative of the exponent?",
      "explain": "Multiply by the derivative of the exponent: $cos(x)$."
     },
     {
@@ -719,6 +750,7 @@
      },
      "show": "$6x$",
      "level": 2,
+     "hint": "The exponential part is there already. What is the derivative of the exponent?",
      "explain": "Multiply by the derivative of the exponent: $6x$."
     },
     {
@@ -748,6 +780,7 @@
      },
      "show": "$-sin(x)$",
      "level": 2,
+     "hint": "The exponential part is there already. What is the derivative of the exponent?",
      "explain": "Multiply by the derivative of the exponent: $-sin(x)$."
     },
     {
@@ -777,6 +810,7 @@
      },
      "show": "$3x^2 - 1$",
      "level": 2,
+     "hint": "The exponential part is there already. What is the derivative of the exponent?",
      "explain": "Multiply by the derivative of the exponent: $3x^2 - 1$."
     },
     {
@@ -806,6 +840,7 @@
      },
      "show": "$frac{1}{2sqrt(x)}$",
      "level": 2,
+     "hint": "The exponential part is there already. What is the derivative of the exponent?",
      "explain": "Multiply by the derivative of the exponent: $frac{1}{2sqrt(x)}$."
     },
     {
@@ -835,6 +870,7 @@
      },
      "show": "$-2x$",
      "level": 2,
+     "hint": "The exponential part is there already. What is the derivative of the exponent?",
      "explain": "Multiply by the derivative of the exponent: $-2x$."
     },
     {
@@ -864,6 +900,7 @@
      },
      "show": "$4$",
      "level": 2,
+     "hint": "The exponential part is there already. What is the derivative of the exponent?",
      "explain": "Multiply by the derivative of the exponent: $4$."
     },
     {
@@ -893,6 +930,7 @@
      },
      "show": "$2x + 5$",
      "level": 2,
+     "hint": "The exponential part is there already. What is the derivative of the exponent?",
      "explain": "Multiply by the derivative of the exponent: $2x + 5$."
     },
     {
@@ -922,6 +960,7 @@
      },
      "show": "$sec(x)^2$",
      "level": 2,
+     "hint": "The exponential part is there already. What is the derivative of the exponent?",
      "explain": "Multiply by the derivative of the exponent: $sec(x)^2$."
     },
     {
@@ -948,6 +987,7 @@
      },
      "show": "$e^x$",
      "level": 2,
+     "hint": "Product rule: $gk' + g'k$. Work out which piece is missing.",
      "explain": "The missing piece is $e^x$."
     },
     {
@@ -974,6 +1014,7 @@
      },
      "show": "$2x$",
      "level": 2,
+     "hint": "Product rule: $gk' + g'k$. Work out which piece is missing.",
      "explain": "The missing piece is $2x$."
     },
     {
@@ -1000,6 +1041,7 @@
      },
      "show": "$cos(x)$",
      "level": 2,
+     "hint": "Product rule: $gk' + g'k$. Work out which piece is missing.",
      "explain": "The missing piece is $cos(x)$."
     },
     {
@@ -1026,6 +1068,7 @@
      },
      "show": "$e^x$",
      "level": 2,
+     "hint": "Product rule: $gk' + g'k$. Work out which piece is missing.",
      "explain": "The missing piece is $e^x$."
     },
     {
@@ -1052,6 +1095,7 @@
      },
      "show": "$2e^(2x)$",
      "level": 2,
+     "hint": "Product rule: $gk' + g'k$. Work out which piece is missing.",
      "explain": "The missing piece is $2e^(2x)$."
     },
     {
@@ -1078,6 +1122,7 @@
      },
      "show": "$1$",
      "level": 2,
+     "hint": "Product rule: $gk' + g'k$. Work out which piece is missing.",
      "explain": "The missing piece is $1$."
     },
     {
@@ -1107,7 +1152,8 @@
         ]
        },
        "show": "$2x$",
-       "work": "$g' = 2x$"
+       "work": "$g' = 2x$",
+       "hint": "Use the basic rules on $g$ alone. Ignore $k$ for now."
       },
       {
        "id": "W39.2",
@@ -1131,7 +1177,8 @@
         ]
        },
        "show": "$e^x$",
-       "work": "$k' = e^x$"
+       "work": "$k' = e^x$",
+       "hint": "Use the basic rules on $k$ alone. Ignore $g$ for now."
       },
       {
        "id": "W39.3",
@@ -1144,7 +1191,8 @@
         "$(x^2)(e^x) - (2x)(e^x)$",
         "$(x^1)(e^x) + (2x)(e^x)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "First times the derivative of the second, plus the derivative of the first times the second."
       }
      ],
      "level": 3,
@@ -1177,7 +1225,8 @@
         ]
        },
        "show": "$1$",
-       "work": "$g' = 1$"
+       "work": "$g' = 1$",
+       "hint": "Use the basic rules on $g$ alone. Ignore $k$ for now."
       },
       {
        "id": "W40.2",
@@ -1201,7 +1250,8 @@
         ]
        },
        "show": "$3e^(3x)$",
-       "work": "$k' = 3e^(3x)$"
+       "work": "$k' = 3e^(3x)$",
+       "hint": "Use the basic rules on $k$ alone. Ignore $g$ for now."
       },
       {
        "id": "W40.3",
@@ -1214,7 +1264,8 @@
         "$(x)(3e^(3x)) - (1)(e^(3x))$",
         "$(x)(3e^(3x)) + (1)(e^(4x))$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "First times the derivative of the second, plus the derivative of the first times the second."
       }
      ],
      "level": 3,
@@ -1247,7 +1298,8 @@
         ]
        },
        "show": "$e^x$",
-       "work": "$g' = e^x$"
+       "work": "$g' = e^x$",
+       "hint": "Use the basic rules on $g$ alone. Ignore $k$ for now."
       },
       {
        "id": "W41.2",
@@ -1271,7 +1323,8 @@
         ]
        },
        "show": "$cos(x)$",
-       "work": "$k' = cos(x)$"
+       "work": "$k' = cos(x)$",
+       "hint": "Use the basic rules on $k$ alone. Ignore $g$ for now."
       },
       {
        "id": "W41.3",
@@ -1284,7 +1337,8 @@
         "$(e^x)(cos(x)) - (e^x)(sin(x))$",
         "$(e^x)(cos(x)) + (e^x)(cos(x))$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "First times the derivative of the second, plus the derivative of the first times the second."
       }
      ],
      "level": 3,
@@ -1317,7 +1371,8 @@
         ]
        },
        "show": "$e^x$",
-       "work": "$g' = e^x$"
+       "work": "$g' = e^x$",
+       "hint": "Use the basic rules on $g$ alone. Ignore $k$ for now."
       },
       {
        "id": "W42.2",
@@ -1341,7 +1396,8 @@
         ]
        },
        "show": "$-sin(x)$",
-       "work": "$k' = -sin(x)$"
+       "work": "$k' = -sin(x)$",
+       "hint": "Use the basic rules on $k$ alone. Ignore $g$ for now."
       },
       {
        "id": "W42.3",
@@ -1354,7 +1410,8 @@
         "$(e^x)(-sin(x)) - (e^x)(cos(x))$",
         "$(e^x)(-cos(x)) + (e^x)(cos(x))$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "First times the derivative of the second, plus the derivative of the first times the second."
       }
      ],
      "level": 3,
@@ -1387,7 +1444,8 @@
         ]
        },
        "show": "$1$",
-       "work": "$g' = 1$"
+       "work": "$g' = 1$",
+       "hint": "Use the basic rules on $g$ alone. Ignore $k$ for now."
       },
       {
        "id": "W43.2",
@@ -1411,7 +1469,8 @@
         ]
        },
        "show": "$2^xln(2)$",
-       "work": "$k' = 2^xln(2)$"
+       "work": "$k' = 2^xln(2)$",
+       "hint": "Use the basic rules on $k$ alone. Ignore $g$ for now."
       },
       {
        "id": "W43.3",
@@ -1424,7 +1483,8 @@
         "$(x)(2^xln(2)) - (1)(2^x)$",
         "$(x)(1^xln(2)) + (1)(2^x)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "First times the derivative of the second, plus the derivative of the first times the second."
       }
      ],
      "level": 3,
@@ -1456,7 +1516,8 @@
         ]
        },
        "show": "$e^x$",
-       "work": "$g' = e^x$"
+       "work": "$g' = e^x$",
+       "hint": "Take the derivative of the top function by itself."
       },
       {
        "id": "Q44.2",
@@ -1479,7 +1540,8 @@
         ]
        },
        "show": "$1$",
-       "work": "$k' = 1$"
+       "work": "$k' = 1$",
+       "hint": "Take the derivative of the bottom function by itself."
       },
       {
        "id": "Q44.3",
@@ -1492,7 +1554,8 @@
         "$frac{(x)(e^x) - (e^x)(1)}{(x)^3}$",
         "$frac{(x)^2}{((x)(e^x) - (e^x)(1))}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Bottom times the derivative of the top, minus top times the derivative of the bottom, all over the bottom squared."
       }
      ],
      "level": 3,
@@ -1524,7 +1587,8 @@
         ]
        },
        "show": "$3^xln(3)$",
-       "work": "$g' = 3^xln(3)$"
+       "work": "$g' = 3^xln(3)$",
+       "hint": "Take the derivative of the top function by itself."
       },
       {
        "id": "Q45.2",
@@ -1547,7 +1611,8 @@
         ]
        },
        "show": "$3^xln(3)$",
-       "work": "$k' = 3^xln(3)$"
+       "work": "$k' = 3^xln(3)$",
+       "hint": "Take the derivative of the bottom function by itself."
       },
       {
        "id": "Q45.3",
@@ -1560,7 +1625,8 @@
         "$frac{(3^x + 1)(3^xln(4)) - (3^x)(3^xln(3))}{(3^x + 1)^2}$",
         "$frac{(3^x + 1)(3^xln(3)) - (3^x)(3^xln(3))}{3^x + 1}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Bottom times the derivative of the top, minus top times the derivative of the bottom, all over the bottom squared."
       }
      ],
      "level": 3,
@@ -1592,7 +1658,8 @@
         ]
        },
        "show": "$1$",
-       "work": "$g' = 1$"
+       "work": "$g' = 1$",
+       "hint": "Take the derivative of the top function by itself."
       },
       {
        "id": "Q46.2",
@@ -1615,7 +1682,8 @@
         ]
        },
        "show": "$e^x$",
-       "work": "$k' = e^x$"
+       "work": "$k' = e^x$",
+       "hint": "Take the derivative of the bottom function by itself."
       },
       {
        "id": "Q46.3",
@@ -1628,7 +1696,8 @@
         "$frac{(e^x)(2) - (x)(e^x)}{(e^x)^2}$",
         "$frac{(e^x)^2}{((e^x)(1) - (x)(e^x))}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Bottom times the derivative of the top, minus top times the derivative of the bottom, all over the bottom squared."
       }
      ],
      "level": 3,
@@ -1660,7 +1729,8 @@
         ]
        },
        "show": "$e^x$",
-       "work": "$g' = e^x$"
+       "work": "$g' = e^x$",
+       "hint": "Take the derivative of the top function by itself."
       },
       {
        "id": "Q47.2",
@@ -1683,7 +1753,8 @@
         ]
        },
        "show": "$e^x$",
-       "work": "$k' = e^x$"
+       "work": "$k' = e^x$",
+       "hint": "Take the derivative of the bottom function by itself."
       },
       {
        "id": "Q47.3",
@@ -1696,7 +1767,8 @@
         "$frac{(e^x + 2)(e^x) - (e^x)(e^x)}{(e^x + 1)^2}$",
         "$frac{(e^x + 1)^2}{((e^x + 1)(e^x) - (e^x)(e^x))}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Bottom times the derivative of the top, minus top times the derivative of the bottom, all over the bottom squared."
       }
      ],
      "level": 3,
@@ -1728,7 +1800,8 @@
         ]
        },
        "show": "$2e^(2x)$",
-       "work": "$g' = 2e^(2x)$"
+       "work": "$g' = 2e^(2x)$",
+       "hint": "Take the derivative of the top function by itself."
       },
       {
        "id": "Q48.2",
@@ -1751,7 +1824,8 @@
         ]
        },
        "show": "$2x$",
-       "work": "$k' = 2x$"
+       "work": "$k' = 2x$",
+       "hint": "Take the derivative of the bottom function by itself."
       },
       {
        "id": "Q48.3",
@@ -1764,7 +1838,8 @@
         "$frac{(x^2)(2e^(2x)) - (e^(1x))(2x)}{(x^2)^2}$",
         "$frac{(x^2)^2}{((x^2)(2e^(2x)) - (e^(2x))(2x))}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Bottom times the derivative of the top, minus top times the derivative of the bottom, all over the bottom squared."
       }
      ],
      "level": 3,
@@ -1773,6 +1848,7 @@
     {
      "id": "C49",
      "level": 3,
+     "hint": "The exponential stays the same. Multiply by the derivative of the exponent (and by $ln(b)$ if the base is not $e$).",
      "explain": "$e^(sin(x))cos(x)$",
      "type": "mc",
      "text": "Find the derivative of $f(x) = e^(sin(x))$.\n$f'(x)$ =",
@@ -1807,6 +1883,7 @@
      },
      "show": "$2xe^(x^2 + 1)$",
      "level": 3,
+     "hint": "The exponential stays the same. Multiply by the derivative of the exponent (and by $ln(b)$ if the base is not $e$).",
      "explain": "$2xe^(x^2 + 1)$"
     },
     {
@@ -1832,6 +1909,7 @@
      },
      "show": "$3(2^(3x))ln(2)$",
      "level": 3,
+     "hint": "The exponential stays the same. Multiply by the derivative of the exponent (and by $ln(b)$ if the base is not $e$).",
      "explain": "$3(2^(3x))ln(2)$"
     },
     {
@@ -1857,6 +1935,7 @@
      },
      "show": "$6xe^(3x^2 + 1) + 2x$",
      "level": 3,
+     "hint": "The exponential stays the same. Multiply by the derivative of the exponent (and by $ln(b)$ if the base is not $e$).",
      "explain": "$6xe^(3x^2 + 1) + 2x$"
     },
     {
@@ -1882,6 +1961,7 @@
      },
      "show": "$e^(-x) - xe^(-x)$",
      "level": 3,
+     "hint": "The exponential stays the same. Multiply by the derivative of the exponent (and by $ln(b)$ if the base is not $e$).",
      "explain": "$e^(-x) - xe^(-x)$"
     },
     {
@@ -1907,6 +1987,7 @@
      },
      "show": "$e^(e^x)e^x$",
      "level": 3,
+     "hint": "The exponential stays the same. Multiply by the derivative of the exponent (and by $ln(b)$ if the base is not $e$).",
      "explain": "$e^(e^x)e^x$"
     },
     {
@@ -1920,7 +2001,8 @@
        "text": "",
        "answer": 1,
        "label": "$f(0)$ =",
-       "work": "$f(0) = 1$"
+       "work": "$f(0) = 1$",
+       "hint": "Put the $x$-value into the original function."
       },
       {
        "id": "T55.2",
@@ -1928,7 +2010,8 @@
        "text": "",
        "answer": 2,
        "label": "$f'(0)$ =",
-       "work": "$f'(0) = 2$"
+       "work": "$f'(0) = 2$",
+       "hint": "Put the $x$-value into the derivative."
       },
       {
        "id": "T55.3",
@@ -1946,7 +2029,8 @@
        ],
        "label": "$y$ =",
        "show": "$2x + 1$",
-       "work": "$y = 2x + 1$"
+       "work": "$y = 2x + 1$",
+       "hint": "Put in the point's $x$-value for $a$, the height $f(a)$, and the slope you found."
       }
      ],
      "level": 3,
@@ -1963,7 +2047,8 @@
        "text": "",
        "answer": 0,
        "label": "$f(0)$ =",
-       "work": "$f(0) = 0$"
+       "work": "$f(0) = 0$",
+       "hint": "Put the $x$-value into the original function."
       },
       {
        "id": "T56.2",
@@ -1971,7 +2056,8 @@
        "text": "",
        "answer": 1,
        "label": "$f'(0)$ =",
-       "work": "$f'(0) = 1$"
+       "work": "$f'(0) = 1$",
+       "hint": "Put the $x$-value into the derivative."
       },
       {
        "id": "T56.3",
@@ -1989,7 +2075,8 @@
        ],
        "label": "$y$ =",
        "show": "$x + 0$",
-       "work": "$y = x + 0$"
+       "work": "$y = x + 0$",
+       "hint": "Put in the point's $x$-value for $a$, the height $f(a)$, and the slope you found."
       }
      ],
      "level": 3,
@@ -2006,7 +2093,8 @@
        "text": "",
        "answer": 1,
        "label": "$f(0)$ =",
-       "work": "$f(0) = 1$"
+       "work": "$f(0) = 1$",
+       "hint": "Put the $x$-value into the original function."
       },
       {
        "id": "T57.2",
@@ -2014,7 +2102,8 @@
        "text": "",
        "answer": 2,
        "label": "$f'(0)$ =",
-       "work": "$f'(0) = 2$"
+       "work": "$f'(0) = 2$",
+       "hint": "Put the $x$-value into the derivative."
       },
       {
        "id": "T57.3",
@@ -2032,7 +2121,8 @@
        ],
        "label": "$y$ =",
        "show": "$2x + 1$",
-       "work": "$y = 2x + 1$"
+       "work": "$y = 2x + 1$",
+       "hint": "Put in the point's $x$-value for $a$, the height $f(a)$, and the slope you found."
       }
      ],
      "level": 3,
@@ -2049,7 +2139,8 @@
        "text": "",
        "answer": 3,
        "label": "$f(0)$ =",
-       "work": "$f(0) = 3$"
+       "work": "$f(0) = 3$",
+       "hint": "Put the $x$-value into the original function."
       },
       {
        "id": "T58.2",
@@ -2057,7 +2148,8 @@
        "text": "",
        "answer": 3,
        "label": "$f'(0)$ =",
-       "work": "$f'(0) = 3$"
+       "work": "$f'(0) = 3$",
+       "hint": "Put the $x$-value into the derivative."
       },
       {
        "id": "T58.3",
@@ -2075,7 +2167,8 @@
        ],
        "label": "$y$ =",
        "show": "$3x + 3$",
-       "work": "$y = 3x + 3$"
+       "work": "$y = 3x + 3$",
+       "hint": "Put in the point's $x$-value for $a$, the height $f(a)$, and the slope you found."
       }
      ],
      "level": 3,

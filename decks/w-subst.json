@@ -22,6 +22,7 @@
       "the power rule"
      ],
      "answer": 0,
+     "hint": "You are undoing a derivative that had an inside function.",
      "explain": "$int f(g(x))g'(x) dx = F(g(x)) + C$"
     },
     {
@@ -35,6 +36,7 @@
       "the outside function"
      ],
      "answer": 0,
+     "hint": "Its derivative should also show up in the integral.",
      "explain": "Then $du$ soaks up the derivative."
     },
     {
@@ -42,6 +44,7 @@
      "type": "tf",
      "text": "Your final answer to an indefinite integral should be written in terms of $u$.",
      "answer": false,
+     "hint": "The question was asked in $x$.",
      "explain": "Put $x$ back in at the end."
     },
     {
@@ -49,6 +52,7 @@
      "type": "tf",
      "text": "In a definite integral, after substituting you can either change the limits to $u$-values or go back to $x$ first.",
      "answer": true,
+     "hint": "Either way works, as long as the limits match the variable.",
      "explain": "Just do not mix them: $u$-limits go with a $u$-integral."
     },
     {
@@ -61,6 +65,7 @@
       "Rewrite the integral in $u$ and integrate",
       "Put $x$ back in (and $+ C$)"
      ],
+     "hint": "You cannot integrate in $u$ until everything is in $u$.",
      "explain": "Choose, differentiate, rewrite and integrate, substitute back."
     }
    ]
@@ -95,6 +100,7 @@
      },
      "show": "$3x^2 + 4$",
      "level": 1,
+     "hint": "Look for an inside function (in parentheses, under a root, in an exponent) whose derivative is also there, up to a constant.",
      "explain": "$u = 3x^2 + 4$, because its derivative $6x$ is right there."
     },
     {
@@ -123,6 +129,7 @@
      },
      "show": "$x^3 - 3$",
      "level": 1,
+     "hint": "Look for an inside function (in parentheses, under a root, in an exponent) whose derivative is also there, up to a constant.",
      "explain": "$u = x^3 - 3$, because its derivative $3x^2$ is right there."
     },
     {
@@ -151,6 +158,7 @@
      },
      "show": "$x^2$",
      "level": 1,
+     "hint": "Look for an inside function (in parentheses, under a root, in an exponent) whose derivative is also there, up to a constant.",
      "explain": "$u = x^2$, because its derivative $2x$ is right there."
     },
     {
@@ -179,6 +187,7 @@
      },
      "show": "$sin(x)$",
      "level": 1,
+     "hint": "Look for an inside function (in parentheses, under a root, in an exponent) whose derivative is also there, up to a constant.",
      "explain": "$u = sin(x)$, because its derivative $cos(x)$ is right there."
     },
     {
@@ -207,6 +216,7 @@
      },
      "show": "$x^2$",
      "level": 1,
+     "hint": "Look for an inside function (in parentheses, under a root, in an exponent) whose derivative is also there, up to a constant.",
      "explain": "$u = x^2$, because its derivative $2x$ is right there."
     },
     {
@@ -235,6 +245,7 @@
      },
      "show": "$x^2 + 1$",
      "level": 1,
+     "hint": "Look for an inside function (in parentheses, under a root, in an exponent) whose derivative is also there, up to a constant.",
      "explain": "$u = x^2 + 1$, because its derivative $2x$ is right there."
     },
     {
@@ -263,6 +274,7 @@
      },
      "show": "$3x + 1$",
      "level": 1,
+     "hint": "Look for an inside function (in parentheses, under a root, in an exponent) whose derivative is also there, up to a constant.",
      "explain": "$u = 3x + 1$, because its derivative $3$ is right there."
     },
     {
@@ -291,6 +303,7 @@
      },
      "show": "$x^2 + 5$",
      "level": 1,
+     "hint": "Look for an inside function (in parentheses, under a root, in an exponent) whose derivative is also there, up to a constant.",
      "explain": "$u = x^2 + 5$, because its derivative $2x$ is right there."
     },
     {
@@ -319,6 +332,7 @@
      },
      "show": "$cos(x)$",
      "level": 1,
+     "hint": "Look for an inside function (in parentheses, under a root, in an exponent) whose derivative is also there, up to a constant.",
      "explain": "$u = cos(x)$, because its derivative $-sin(x)$ is right there."
     },
     {
@@ -347,6 +361,7 @@
      },
      "show": "$5x$",
      "level": 1,
+     "hint": "Look for an inside function (in parentheses, under a root, in an exponent) whose derivative is also there, up to a constant.",
      "explain": "$u = 5x$, because its derivative $5$ is right there."
     },
     {
@@ -375,6 +390,7 @@
      },
      "show": "$x^3 + 2$",
      "level": 1,
+     "hint": "Look for an inside function (in parentheses, under a root, in an exponent) whose derivative is also there, up to a constant.",
      "explain": "$u = x^3 + 2$, because its derivative $3x^2$ is right there."
     },
     {
@@ -403,6 +419,7 @@
      },
      "show": "$x^4 + 1$",
      "level": 1,
+     "hint": "Look for an inside function (in parentheses, under a root, in an exponent) whose derivative is also there, up to a constant.",
      "explain": "$u = x^4 + 1$, because its derivative $4x^3$ is right there."
     },
     {
@@ -431,6 +448,7 @@
      },
      "show": "$e^x + 1$",
      "level": 1,
+     "hint": "Look for an inside function (in parentheses, under a root, in an exponent) whose derivative is also there, up to a constant.",
      "explain": "$u = e^x + 1$, because its derivative $e^x$ is right there."
     },
     {
@@ -459,6 +477,7 @@
      },
      "show": "$arctan(x)$",
      "level": 1,
+     "hint": "Look for an inside function (in parentheses, under a root, in an exponent) whose derivative is also there, up to a constant.",
      "explain": "$u = arctan(x)$, because its derivative $frac{1}{1 + x^2}$ is right there."
     },
     {
@@ -486,6 +505,7 @@
      },
      "show": "$2x$",
      "level": 1,
+     "hint": "Take the derivative of the formula for $u$.",
      "explain": "$du = 2x dx$"
     },
     {
@@ -513,6 +533,7 @@
      },
      "show": "$8x$",
      "level": 1,
+     "hint": "Take the derivative of the formula for $u$.",
      "explain": "$du = 8x dx$"
     },
     {
@@ -540,6 +561,7 @@
      },
      "show": "$-sin(x)$",
      "level": 1,
+     "hint": "Take the derivative of the formula for $u$.",
      "explain": "$du = -sin(x) dx$"
     },
     {
@@ -567,6 +589,7 @@
      },
      "show": "$-sin(x)$",
      "level": 1,
+     "hint": "Take the derivative of the formula for $u$.",
      "explain": "$du = -sin(x) dx$"
     },
     {
@@ -594,6 +617,7 @@
      },
      "show": "$3x^2$",
      "level": 1,
+     "hint": "Take the derivative of the formula for $u$.",
      "explain": "$du = 3x^2 dx$"
     },
     {
@@ -621,6 +645,7 @@
      },
      "show": "$4$",
      "level": 1,
+     "hint": "Take the derivative of the formula for $u$.",
      "explain": "$du = 4 dx$"
     },
     {
@@ -650,6 +675,7 @@
      "upToC": true,
      "show": "$frac{u^5}{5}$",
      "level": 2,
+     "hint": "The $x$'s are gone. Integrate as if $u$ were the only variable.",
      "explain": "$frac{u^5}{5} + C$"
     },
     {
@@ -679,6 +705,7 @@
      "upToC": true,
      "show": "$frac{u^3}{3}$",
      "level": 2,
+     "hint": "The $x$'s are gone. Integrate as if $u$ were the only variable.",
      "explain": "$frac{u^3}{3} + C$"
     },
     {
@@ -708,6 +735,7 @@
      "upToC": true,
      "show": "$sin(u)$",
      "level": 2,
+     "hint": "The $x$'s are gone. Integrate as if $u$ were the only variable.",
      "explain": "$sin(u) + C$"
     },
     {
@@ -737,6 +765,7 @@
      "upToC": true,
      "show": "$frac{u^4}{4}$",
      "level": 2,
+     "hint": "The $x$'s are gone. Integrate as if $u$ were the only variable.",
      "explain": "$frac{u^4}{4} + C$"
     },
     {
@@ -766,6 +795,7 @@
      "upToC": true,
      "show": "$e^u$",
      "level": 2,
+     "hint": "The $x$'s are gone. Integrate as if $u$ were the only variable.",
      "explain": "$e^u + C$"
     },
     {
@@ -795,6 +825,7 @@
      "upToC": true,
      "show": "$ln(u)$",
      "level": 2,
+     "hint": "The $x$'s are gone. Integrate as if $u$ were the only variable.",
      "explain": "$ln(u) + C$"
     },
     {
@@ -824,6 +855,7 @@
      "upToC": true,
      "show": "$frac{u^6}{6}$",
      "level": 2,
+     "hint": "The $x$'s are gone. Integrate as if $u$ were the only variable.",
      "explain": "$frac{u^6}{6} + C$"
     },
     {
@@ -853,6 +885,7 @@
      "upToC": true,
      "show": "$(2/3)u^(3/2)$",
      "level": 2,
+     "hint": "The $x$'s are gone. Integrate as if $u$ were the only variable.",
      "explain": "$(2/3)u^(3/2) + C$"
     },
     {
@@ -882,6 +915,7 @@
      "upToC": true,
      "show": "$frac{u^3}{3}$",
      "level": 2,
+     "hint": "The $x$'s are gone. Integrate as if $u$ were the only variable.",
      "explain": "$frac{u^3}{3} + C$"
     },
     {
@@ -911,6 +945,7 @@
      "upToC": true,
      "show": "$e^u$",
      "level": 2,
+     "hint": "The $x$'s are gone. Integrate as if $u$ were the only variable.",
      "explain": "$e^u + C$"
     },
     {
@@ -940,6 +975,7 @@
      "upToC": true,
      "show": "$ln(u)$",
      "level": 2,
+     "hint": "The $x$'s are gone. Integrate as if $u$ were the only variable.",
      "explain": "$ln(u) + C$"
     },
     {
@@ -969,6 +1005,7 @@
      "upToC": true,
      "show": "$frac{u^3}{3}$",
      "level": 2,
+     "hint": "The $x$'s are gone. Integrate as if $u$ were the only variable.",
      "explain": "$frac{u^3}{3} + C$"
     },
     {
@@ -978,6 +1015,7 @@
      "answer": 0.5,
      "label": "$k$ =",
      "level": 2,
+     "hint": "Compare $du$ with the piece you actually have. What number would you multiply $du$ by to get it?",
      "explain": "Divide $du$ by what is missing: $k = 1/2$."
     },
     {
@@ -987,6 +1025,7 @@
      "answer": 0.125,
      "label": "$k$ =",
      "level": 2,
+     "hint": "Compare $du$ with the piece you actually have. What number would you multiply $du$ by to get it?",
      "explain": "Divide $du$ by what is missing: $k = 1/8$."
     },
     {
@@ -996,6 +1035,7 @@
      "answer": 0.5,
      "label": "$k$ =",
      "level": 2,
+     "hint": "Compare $du$ with the piece you actually have. What number would you multiply $du$ by to get it?",
      "explain": "Divide $du$ by what is missing: $k = 1/2$."
     },
     {
@@ -1005,6 +1045,7 @@
      "answer": -1,
      "label": "$k$ =",
      "level": 2,
+     "hint": "Compare $du$ with the piece you actually have. What number would you multiply $du$ by to get it?",
      "explain": "Divide $du$ by what is missing: $k = -1$."
     },
     {
@@ -1014,6 +1055,7 @@
      "answer": -1,
      "label": "$k$ =",
      "level": 2,
+     "hint": "Compare $du$ with the piece you actually have. What number would you multiply $du$ by to get it?",
      "explain": "Divide $du$ by what is missing: $k = -1$."
     },
     {
@@ -1023,6 +1065,7 @@
      "answer": -1,
      "label": "$k$ =",
      "level": 2,
+     "hint": "Compare $du$ with the piece you actually have. What number would you multiply $du$ by to get it?",
      "explain": "Divide $du$ by what is missing: $k = -1$."
     },
     {
@@ -1032,6 +1075,7 @@
      "answer": 0.333333,
      "label": "$k$ =",
      "level": 2,
+     "hint": "Compare $du$ with the piece you actually have. What number would you multiply $du$ by to get it?",
      "explain": "Divide $du$ by what is missing: $k = 1/3$."
     },
     {
@@ -1041,6 +1085,7 @@
      "answer": 0.25,
      "label": "$k$ =",
      "level": 2,
+     "hint": "Compare $du$ with the piece you actually have. What number would you multiply $du$ by to get it?",
      "explain": "Divide $du$ by what is missing: $k = 1/4$."
     },
     {
@@ -1072,7 +1117,8 @@
         ]
        },
        "show": "$3x^2 + 4$",
-       "work": "$u = 3x^2 + 4$"
+       "work": "$u = 3x^2 + 4$",
+       "hint": "Look for an inside function whose derivative also appears (up to a constant)."
       },
       {
        "id": "S41.2",
@@ -1098,7 +1144,8 @@
         ]
        },
        "show": "$6x$",
-       "work": "$du = 6x dx$, so it is $int u^4 du$"
+       "work": "$du = 6x dx$, so it is $int u^4 du$",
+       "hint": "Differentiate the formula for $u$."
       },
       {
        "id": "S41.3",
@@ -1127,7 +1174,8 @@
        },
        "upToC": true,
        "show": "$frac{(3x^2 + 4)^5}{5}$",
-       "work": "$frac{(3x^2 + 4)^5}{5} + C$"
+       "work": "$frac{(3x^2 + 4)^5}{5} + C$",
+       "hint": "Integrate in $u$ as if it were the only variable. Then replace $u$ with what it stands for, and add $C$."
       }
      ],
      "level": 3,
@@ -1162,7 +1210,8 @@
         ]
        },
        "show": "$x^3 - 3$",
-       "work": "$u = x^3 - 3$"
+       "work": "$u = x^3 - 3$",
+       "hint": "Look for an inside function whose derivative also appears (up to a constant)."
       },
       {
        "id": "S42.2",
@@ -1188,7 +1237,8 @@
         ]
        },
        "show": "$3x^2$",
-       "work": "$du = 3x^2 dx$, so it is $int u^2 du$"
+       "work": "$du = 3x^2 dx$, so it is $int u^2 du$",
+       "hint": "Differentiate the formula for $u$."
       },
       {
        "id": "S42.3",
@@ -1217,7 +1267,8 @@
        },
        "upToC": true,
        "show": "$frac{(x^3 - 3)^3}{3}$",
-       "work": "$frac{(x^3 - 3)^3}{3} + C$"
+       "work": "$frac{(x^3 - 3)^3}{3} + C$",
+       "hint": "Integrate in $u$ as if it were the only variable. Then replace $u$ with what it stands for, and add $C$."
       }
      ],
      "level": 3,
@@ -1252,7 +1303,8 @@
         ]
        },
        "show": "$x^2$",
-       "work": "$u = x^2$"
+       "work": "$u = x^2$",
+       "hint": "Look for an inside function whose derivative also appears (up to a constant)."
       },
       {
        "id": "S43.2",
@@ -1278,7 +1330,8 @@
         ]
        },
        "show": "$2x$",
-       "work": "$du = 2x dx$, so it is $int cos(u) du$"
+       "work": "$du = 2x dx$, so it is $int cos(u) du$",
+       "hint": "Differentiate the formula for $u$."
       },
       {
        "id": "S43.3",
@@ -1307,7 +1360,8 @@
        },
        "upToC": true,
        "show": "$sin(x^2)$",
-       "work": "$sin(x^2) + C$"
+       "work": "$sin(x^2) + C$",
+       "hint": "Integrate in $u$ as if it were the only variable. Then replace $u$ with what it stands for, and add $C$."
       }
      ],
      "level": 3,
@@ -1342,7 +1396,8 @@
         ]
        },
        "show": "$sin(x)$",
-       "work": "$u = sin(x)$"
+       "work": "$u = sin(x)$",
+       "hint": "Look for an inside function whose derivative also appears (up to a constant)."
       },
       {
        "id": "S44.2",
@@ -1368,7 +1423,8 @@
         ]
        },
        "show": "$cos(x)$",
-       "work": "$du = cos(x) dx$, so it is $int u^3 du$"
+       "work": "$du = cos(x) dx$, so it is $int u^3 du$",
+       "hint": "Differentiate the formula for $u$."
       },
       {
        "id": "S44.3",
@@ -1397,7 +1453,8 @@
        },
        "upToC": true,
        "show": "$frac{sin(x)^4}{4}$",
-       "work": "$frac{sin(x)^4}{4} + C$"
+       "work": "$frac{sin(x)^4}{4} + C$",
+       "hint": "Integrate in $u$ as if it were the only variable. Then replace $u$ with what it stands for, and add $C$."
       }
      ],
      "level": 3,
@@ -1432,7 +1489,8 @@
         ]
        },
        "show": "$x^2$",
-       "work": "$u = x^2$"
+       "work": "$u = x^2$",
+       "hint": "Look for an inside function whose derivative also appears (up to a constant)."
       },
       {
        "id": "S45.2",
@@ -1458,7 +1516,8 @@
         ]
        },
        "show": "$2x$",
-       "work": "$du = 2x dx$, so it is $int e^u du$"
+       "work": "$du = 2x dx$, so it is $int e^u du$",
+       "hint": "Differentiate the formula for $u$."
       },
       {
        "id": "S45.3",
@@ -1487,7 +1546,8 @@
        },
        "upToC": true,
        "show": "$e^(x^2)$",
-       "work": "$e^(x^2) + C$"
+       "work": "$e^(x^2) + C$",
+       "hint": "Integrate in $u$ as if it were the only variable. Then replace $u$ with what it stands for, and add $C$."
       }
      ],
      "level": 3,
@@ -1522,7 +1582,8 @@
         ]
        },
        "show": "$x^2 + 1$",
-       "work": "$u = x^2 + 1$"
+       "work": "$u = x^2 + 1$",
+       "hint": "Look for an inside function whose derivative also appears (up to a constant)."
       },
       {
        "id": "S46.2",
@@ -1548,7 +1609,8 @@
         ]
        },
        "show": "$2x$",
-       "work": "$du = 2x dx$, so it is $int 1/u du$"
+       "work": "$du = 2x dx$, so it is $int 1/u du$",
+       "hint": "Differentiate the formula for $u$."
       },
       {
        "id": "S46.3",
@@ -1577,7 +1639,8 @@
        },
        "upToC": true,
        "show": "$ln(x^2 + 1)$",
-       "work": "$ln(x^2 + 1) + C$"
+       "work": "$ln(x^2 + 1) + C$",
+       "hint": "Integrate in $u$ as if it were the only variable. Then replace $u$ with what it stands for, and add $C$."
       }
      ],
      "level": 3,
@@ -1612,7 +1675,8 @@
         ]
        },
        "show": "$3x + 1$",
-       "work": "$u = 3x + 1$"
+       "work": "$u = 3x + 1$",
+       "hint": "Look for an inside function whose derivative also appears (up to a constant)."
       },
       {
        "id": "S47.2",
@@ -1638,7 +1702,8 @@
         ]
        },
        "show": "$3$",
-       "work": "$du = 3 dx$, so it is $int u^5 du$"
+       "work": "$du = 3 dx$, so it is $int u^5 du$",
+       "hint": "Differentiate the formula for $u$."
       },
       {
        "id": "S47.3",
@@ -1667,7 +1732,8 @@
        },
        "upToC": true,
        "show": "$frac{(3x + 1)^6}{6}$",
-       "work": "$frac{(3x + 1)^6}{6} + C$"
+       "work": "$frac{(3x + 1)^6}{6} + C$",
+       "hint": "Integrate in $u$ as if it were the only variable. Then replace $u$ with what it stands for, and add $C$."
       }
      ],
      "level": 3,
@@ -1702,7 +1768,8 @@
         ]
        },
        "show": "$x^2 + 5$",
-       "work": "$u = x^2 + 5$"
+       "work": "$u = x^2 + 5$",
+       "hint": "Look for an inside function whose derivative also appears (up to a constant)."
       },
       {
        "id": "S48.2",
@@ -1728,7 +1795,8 @@
         ]
        },
        "show": "$2x$",
-       "work": "$du = 2x dx$, so it is $int sqrt(u) du$"
+       "work": "$du = 2x dx$, so it is $int sqrt(u) du$",
+       "hint": "Differentiate the formula for $u$."
       },
       {
        "id": "S48.3",
@@ -1741,7 +1809,8 @@
         "$(frac{2}{3})(x^2 + 5)^(frac{2}{2}) + C$",
         "$-(frac{2}{3})(x^2 + 5)^(frac{3}{2}) + C$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Integrate in $u$ as if it were the only variable. Then replace $u$ with what it stands for, and add $C$."
       }
      ],
      "level": 3,
@@ -1776,7 +1845,8 @@
         ]
        },
        "show": "$cos(x)$",
-       "work": "$u = cos(x)$"
+       "work": "$u = cos(x)$",
+       "hint": "Look for an inside function whose derivative also appears (up to a constant)."
       },
       {
        "id": "S49.2",
@@ -1802,7 +1872,8 @@
         ]
        },
        "show": "$-sin(x)$",
-       "work": "$du = -sin(x) dx$, so it is $int u^2 du$"
+       "work": "$du = -sin(x) dx$, so it is $int u^2 du$",
+       "hint": "Differentiate the formula for $u$."
       },
       {
        "id": "S49.3",
@@ -1831,7 +1902,8 @@
        },
        "upToC": true,
        "show": "$frac{cos(x)^3}{3}$",
-       "work": "$frac{cos(x)^3}{3} + C$"
+       "work": "$frac{cos(x)^3}{3} + C$",
+       "hint": "Integrate in $u$ as if it were the only variable. Then replace $u$ with what it stands for, and add $C$."
       }
      ],
      "level": 3,
@@ -1866,7 +1938,8 @@
         ]
        },
        "show": "$5x$",
-       "work": "$u = 5x$"
+       "work": "$u = 5x$",
+       "hint": "Look for an inside function whose derivative also appears (up to a constant)."
       },
       {
        "id": "S50.2",
@@ -1892,7 +1965,8 @@
         ]
        },
        "show": "$5$",
-       "work": "$du = 5 dx$, so it is $int e^u du$"
+       "work": "$du = 5 dx$, so it is $int e^u du$",
+       "hint": "Differentiate the formula for $u$."
       },
       {
        "id": "S50.3",
@@ -1921,7 +1995,8 @@
        },
        "upToC": true,
        "show": "$e^(5x)$",
-       "work": "$e^(5x) + C$"
+       "work": "$e^(5x) + C$",
+       "hint": "Integrate in $u$ as if it were the only variable. Then replace $u$ with what it stands for, and add $C$."
       }
      ],
      "level": 3,
@@ -1956,7 +2031,8 @@
         ]
        },
        "show": "$x^3 + 2$",
-       "work": "$u = x^3 + 2$"
+       "work": "$u = x^3 + 2$",
+       "hint": "Look for an inside function whose derivative also appears (up to a constant)."
       },
       {
        "id": "S51.2",
@@ -1982,7 +2058,8 @@
         ]
        },
        "show": "$3x^2$",
-       "work": "$du = 3x^2 dx$, so it is $int 1/u du$"
+       "work": "$du = 3x^2 dx$, so it is $int 1/u du$",
+       "hint": "Differentiate the formula for $u$."
       },
       {
        "id": "S51.3",
@@ -2011,7 +2088,8 @@
        },
        "upToC": true,
        "show": "$ln(x^3 + 2)$",
-       "work": "$ln(x^3 + 2) + C$"
+       "work": "$ln(x^3 + 2) + C$",
+       "hint": "Integrate in $u$ as if it were the only variable. Then replace $u$ with what it stands for, and add $C$."
       }
      ],
      "level": 3,
@@ -2046,7 +2124,8 @@
         ]
        },
        "show": "$x^4 + 1$",
-       "work": "$u = x^4 + 1$"
+       "work": "$u = x^4 + 1$",
+       "hint": "Look for an inside function whose derivative also appears (up to a constant)."
       },
       {
        "id": "S52.2",
@@ -2072,7 +2151,8 @@
         ]
        },
        "show": "$4x^3$",
-       "work": "$du = 4x^3 dx$, so it is $int u^2 du$"
+       "work": "$du = 4x^3 dx$, so it is $int u^2 du$",
+       "hint": "Differentiate the formula for $u$."
       },
       {
        "id": "S52.3",
@@ -2101,7 +2181,8 @@
        },
        "upToC": true,
        "show": "$frac{(x^4 + 1)^3}{3}$",
-       "work": "$frac{(x^4 + 1)^3}{3} + C$"
+       "work": "$frac{(x^4 + 1)^3}{3} + C$",
+       "hint": "Integrate in $u$ as if it were the only variable. Then replace $u$ with what it stands for, and add $C$."
       }
      ],
      "level": 3,
@@ -2136,7 +2217,8 @@
         ]
        },
        "show": "$e^x + 1$",
-       "work": "$u = e^x + 1$"
+       "work": "$u = e^x + 1$",
+       "hint": "Look for an inside function whose derivative also appears (up to a constant)."
       },
       {
        "id": "S53.2",
@@ -2162,7 +2244,8 @@
         ]
        },
        "show": "$e^x$",
-       "work": "$du = e^x dx$, so it is $int 1/u du$"
+       "work": "$du = e^x dx$, so it is $int 1/u du$",
+       "hint": "Differentiate the formula for $u$."
       },
       {
        "id": "S53.3",
@@ -2191,7 +2274,8 @@
        },
        "upToC": true,
        "show": "$ln(e^x + 1)$",
-       "work": "$ln(e^x + 1) + C$"
+       "work": "$ln(e^x + 1) + C$",
+       "hint": "Integrate in $u$ as if it were the only variable. Then replace $u$ with what it stands for, and add $C$."
       }
      ],
      "level": 3,
@@ -2226,7 +2310,8 @@
         ]
        },
        "show": "$arctan(x)$",
-       "work": "$u = arctan(x)$"
+       "work": "$u = arctan(x)$",
+       "hint": "Look for an inside function whose derivative also appears (up to a constant)."
       },
       {
        "id": "S54.2",
@@ -2252,7 +2337,8 @@
         ]
        },
        "show": "$frac{1}{1 + x^2}$",
-       "work": "$du = 1/(1 + x^2) dx$, so it is $int u du$"
+       "work": "$du = 1/(1 + x^2) dx$, so it is $int u du$",
+       "hint": "Differentiate the formula for $u$."
       },
       {
        "id": "S54.3",
@@ -2281,7 +2367,8 @@
        },
        "upToC": true,
        "show": "$frac{arctan(x)^2}{2}$",
-       "work": "$frac{arctan(x)^2}{2} + C$"
+       "work": "$frac{arctan(x)^2}{2} + C$",
+       "hint": "Integrate in $u$ as if it were the only variable. Then replace $u$ with what it stands for, and add $C$."
       }
      ],
      "level": 3,
@@ -2299,7 +2386,8 @@
        "answer": 1,
        "label": "lower $u$ =",
        "tol": 0.005,
-       "work": "lower: $u = 1$"
+       "work": "lower: $u = 1$",
+       "hint": "Put that $x$-value into the formula for $u$."
       },
       {
        "id": "D55.2",
@@ -2308,7 +2396,8 @@
        "answer": 2,
        "label": "upper $u$ =",
        "tol": 0.005,
-       "work": "upper: $u = 2$"
+       "work": "upper: $u = 2$",
+       "hint": "Put that $x$-value into the formula for $u$."
       },
       {
        "id": "D55.3",
@@ -2317,7 +2406,8 @@
        "answer": 3.75,
        "label": "integral =",
        "tol": 0.01,
-       "work": "integral $≈ 3.75$"
+       "work": "integral $≈ 3.75$",
+       "hint": "Integrate in $u$, then use the new $u$ limits. No need to go back to $x$."
       }
      ],
      "level": 3,
@@ -2335,7 +2425,8 @@
        "answer": 3,
        "label": "lower $u$ =",
        "tol": 0.005,
-       "work": "lower: $u = 3$"
+       "work": "lower: $u = 3$",
+       "hint": "Put that $x$-value into the formula for $u$."
       },
       {
        "id": "D56.2",
@@ -2344,7 +2435,8 @@
        "answer": 7,
        "label": "upper $u$ =",
        "tol": 0.005,
-       "work": "upper: $u = 7$"
+       "work": "upper: $u = 7$",
+       "hint": "Put that $x$-value into the formula for $u$."
       },
       {
        "id": "D56.3",
@@ -2353,7 +2445,8 @@
        "answer": 134.568453,
        "label": "integral =",
        "tol": 0.01,
-       "work": "integral $≈ 134.568453$"
+       "work": "integral $≈ 134.568453$",
+       "hint": "Integrate in $u$, then use the new $u$ limits. No need to go back to $x$."
       }
      ],
      "level": 3,
@@ -2371,7 +2464,8 @@
        "answer": 0,
        "label": "lower $u$ =",
        "tol": 0.005,
-       "work": "lower: $u = 0$"
+       "work": "lower: $u = 0$",
+       "hint": "Put that $x$-value into the formula for $u$."
       },
       {
        "id": "D57.2",
@@ -2380,7 +2474,8 @@
        "answer": 0.785398,
        "label": "upper $u$ =",
        "tol": 0.005,
-       "work": "upper: $u = frac{pi}{4}$"
+       "work": "upper: $u = frac{pi}{4}$",
+       "hint": "Put that $x$-value into the formula for $u$."
       },
       {
        "id": "D57.3",
@@ -2389,7 +2484,8 @@
        "answer": 0.308425,
        "label": "integral =",
        "tol": 0.01,
-       "work": "integral $≈ 0.308425$"
+       "work": "integral $≈ 0.308425$",
+       "hint": "Integrate in $u$, then use the new $u$ limits. No need to go back to $x$."
       }
      ],
      "level": 3,
@@ -2407,7 +2503,8 @@
        "answer": 1,
        "label": "lower $u$ =",
        "tol": 0.005,
-       "work": "lower: $u = 1$"
+       "work": "lower: $u = 1$",
+       "hint": "Put that $x$-value into the formula for $u$."
       },
       {
        "id": "D58.2",
@@ -2416,7 +2513,8 @@
        "answer": 3,
        "label": "upper $u$ =",
        "tol": 0.005,
-       "work": "upper: $u = 3$"
+       "work": "upper: $u = 3$",
+       "hint": "Put that $x$-value into the formula for $u$."
       },
       {
        "id": "D58.3",
@@ -2425,7 +2523,8 @@
        "answer": 20.222222,
        "label": "integral =",
        "tol": 0.01,
-       "work": "integral $≈ 20.222222$"
+       "work": "integral $≈ 20.222222$",
+       "hint": "Integrate in $u$, then use the new $u$ limits. No need to go back to $x$."
       }
      ],
      "level": 3,
@@ -2443,7 +2542,8 @@
        "answer": 0,
        "label": "lower $u$ =",
        "tol": 0.005,
-       "work": "lower: $u = 0$"
+       "work": "lower: $u = 0$",
+       "hint": "Put that $x$-value into the formula for $u$."
       },
       {
        "id": "D59.2",
@@ -2452,7 +2552,8 @@
        "answer": 3.141593,
        "label": "upper $u$ =",
        "tol": 0.005,
-       "work": "upper: $u = pi$"
+       "work": "upper: $u = pi$",
+       "hint": "Put that $x$-value into the formula for $u$."
       },
       {
        "id": "D59.3",
@@ -2461,7 +2562,8 @@
        "answer": 0,
        "label": "integral =",
        "tol": 0.01,
-       "work": "integral $≈ 0$"
+       "work": "integral $≈ 0$",
+       "hint": "Integrate in $u$, then use the new $u$ limits. No need to go back to $x$."
       }
      ],
      "level": 3,
@@ -2479,7 +2581,8 @@
        "answer": 1,
        "label": "lower $u$ =",
        "tol": 0.005,
-       "work": "lower: $u = 1$"
+       "work": "lower: $u = 1$",
+       "hint": "Put that $x$-value into the formula for $u$."
       },
       {
        "id": "D60.2",
@@ -2488,7 +2591,8 @@
        "answer": 5,
        "label": "upper $u$ =",
        "tol": 0.005,
-       "work": "upper: $u = 5$"
+       "work": "upper: $u = 5$",
+       "hint": "Put that $x$-value into the formula for $u$."
       },
       {
        "id": "D60.3",
@@ -2497,7 +2601,8 @@
        "answer": 1.609438,
        "label": "integral =",
        "tol": 0.01,
-       "work": "integral $≈ 1.609438$"
+       "work": "integral $≈ 1.609438$",
+       "hint": "Integrate in $u$, then use the new $u$ limits. No need to go back to $x$."
       }
      ],
      "level": 3,

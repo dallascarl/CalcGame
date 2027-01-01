@@ -16,6 +16,7 @@
      "type": "tf",
      "text": "$$sqrt(x^2 + 16) = x + 4$$",
      "answer": false,
+     "hint": "Test it with $x = 3$: what is $sqrt(9 + 16)$?",
      "explain": "A root does not split over a sum. Try $x = 3$: $sqrt(25) = 5$, not 7."
     },
     {
@@ -23,6 +24,7 @@
      "type": "tf",
      "text": "For $x >= 0$, $sqrt(4x) = 2sqrt(x)$",
      "answer": true,
+     "hint": "Roots split over multiplication: $sqrt(4x) = sqrt(4)·sqrt(x)$.",
      "explain": "A root does split over a product: $sqrt(4) · sqrt(x)$."
     },
     {
@@ -36,6 +38,7 @@
       "$2x$"
      ],
      "answer": 0,
+     "hint": "Squaring undoes the square root.",
      "explain": "Squaring undoes the square root."
     },
     {
@@ -49,6 +52,7 @@
       "$x^2$"
      ],
      "answer": 0,
+     "hint": "Try $x = -5$. What comes out?",
      "explain": "Try $x = -3$: $sqrt(9) = 3$, which is $|-3|$. A square root is never negative."
     },
     {
@@ -62,6 +66,7 @@
       "$frac{1}{3 + sqrt(x)}$"
      ],
      "answer": 0,
+     "hint": "Keep both terms and flip the sign between them.",
      "explain": "Keep the two terms in place and flip the sign between them."
     },
     {
@@ -75,6 +80,7 @@
       "$sqrt(a - b)$"
      ],
      "answer": 0,
+     "hint": "Use $(A - B)(A + B) = A^2 - B^2$ with $A = sqrt(a)$ and $B = sqrt(b)$.",
      "explain": "$(sqrt(a))^2 - (sqrt(b))^2 = a - b$. The cross terms cancel, and that is the whole point."
     }
    ]
@@ -91,6 +97,7 @@
      "answer": 5,
      "label": "$a$ =",
      "level": 1,
+     "hint": "Find the biggest perfect square (4, 9, 16, 25, …) that divides the number. Its root comes outside.",
      "explain": "$50 = 25 · 2$, and $sqrt(25) = 5$."
     },
     {
@@ -100,6 +107,7 @@
      "answer": 2,
      "label": "$a$ =",
      "level": 1,
+     "hint": "Find the biggest perfect square (4, 9, 16, 25, …) that divides the number. Its root comes outside.",
      "explain": "$12 = 4 · 3$, and $sqrt(4) = 2$."
     },
     {
@@ -109,6 +117,7 @@
      "answer": 3,
      "label": "$a$ =",
      "level": 1,
+     "hint": "Find the biggest perfect square (4, 9, 16, 25, …) that divides the number. Its root comes outside.",
      "explain": "$18 = 9 · 2$, and $sqrt(9) = 3$."
     },
     {
@@ -118,6 +127,7 @@
      "answer": 5,
      "label": "$a$ =",
      "level": 1,
+     "hint": "Find the biggest perfect square (4, 9, 16, 25, …) that divides the number. Its root comes outside.",
      "explain": "$75 = 25 · 3$, and $sqrt(25) = 5$."
     },
     {
@@ -127,6 +137,7 @@
      "answer": 2,
      "label": "$a$ =",
      "level": 1,
+     "hint": "Find the biggest perfect square (4, 9, 16, 25, …) that divides the number. Its root comes outside.",
      "explain": "$8 = 4 · 2$, and $sqrt(4) = 2$."
     },
     {
@@ -136,6 +147,7 @@
      "answer": 3,
      "label": "$a$ =",
      "level": 1,
+     "hint": "Find the biggest perfect square (4, 9, 16, 25, …) that divides the number. Its root comes outside.",
      "explain": "$45 = 9 · 5$, and $sqrt(9) = 3$."
     },
     {
@@ -145,6 +157,7 @@
      "answer": 6,
      "label": "$a$ =",
      "level": 1,
+     "hint": "Find the biggest perfect square (4, 9, 16, 25, …) that divides the number. Its root comes outside.",
      "explain": "$72 = 36 · 2$, and $sqrt(36) = 6$."
     },
     {
@@ -154,6 +167,7 @@
      "answer": 4,
      "label": "$a$ =",
      "level": 1,
+     "hint": "Find the biggest perfect square (4, 9, 16, 25, …) that divides the number. Its root comes outside.",
      "explain": "$48 = 16 · 3$, and $sqrt(16) = 4$."
     },
     {
@@ -163,6 +177,7 @@
      "answer": 10,
      "label": "$a$ =",
      "level": 1,
+     "hint": "Find the biggest perfect square (4, 9, 16, 25, …) that divides the number. Its root comes outside.",
      "explain": "$200 = 100 · 2$, and $sqrt(100) = 10$."
     },
     {
@@ -172,6 +187,7 @@
      "answer": 3,
      "label": "$a$ =",
      "level": 1,
+     "hint": "Find the biggest perfect square (4, 9, 16, 25, …) that divides the number. Its root comes outside.",
      "explain": "$27 = 9 · 3$, and $sqrt(9) = 3$."
     },
     {
@@ -181,6 +197,7 @@
      "answer": 7,
      "label": "value =",
      "level": 1,
+     "hint": "Ask which number, multiplied by itself, gives this. Square your answer to check.",
      "explain": "$sqrt(49) = 7$"
     },
     {
@@ -190,6 +207,7 @@
      "answer": 0.5,
      "label": "value =",
      "level": 1,
+     "hint": "Ask which number, multiplied by itself, gives this. Square your answer to check.",
      "explain": "$sqrt(frac{1}{4}) = frac{1}{2}$"
     },
     {
@@ -199,6 +217,7 @@
      "answer": 12,
      "label": "value =",
      "level": 1,
+     "hint": "Ask which number, multiplied by itself, gives this. Square your answer to check.",
      "explain": "$sqrt(16) · sqrt(9) = 12$"
     },
     {
@@ -208,6 +227,7 @@
      "answer": 6,
      "label": "value =",
      "level": 1,
+     "hint": "Ask which number, multiplied by itself, gives this. Square your answer to check.",
      "explain": "$sqrt(3) · sqrt(12) = 6$"
     },
     {
@@ -217,6 +237,7 @@
      "answer": 5,
      "label": "value =",
      "level": 1,
+     "hint": "Ask which number, multiplied by itself, gives this. Square your answer to check.",
      "explain": "$frac{sqrt(50)}{sqrt(2)} = 5$"
     },
     {
@@ -226,6 +247,7 @@
      "answer": 7,
      "label": "value =",
      "level": 1,
+     "hint": "Ask which number, multiplied by itself, gives this. Square your answer to check.",
      "explain": "$(sqrt(7))^2 = 7$"
     },
     {
@@ -235,6 +257,7 @@
      "answer": 13,
      "label": "value =",
      "level": 1,
+     "hint": "Ask which number, multiplied by itself, gives this. Square your answer to check.",
      "explain": "$sqrt(5^2 + 12^2) = 13$"
     },
     {
@@ -244,6 +267,7 @@
      "answer": 5,
      "label": "value =",
      "level": 1,
+     "hint": "Ask which number, multiplied by itself, gives this. Square your answer to check.",
      "explain": "$sqrt(9 + 16) = 5$"
     },
     {
@@ -253,6 +277,7 @@
      "answer": 8,
      "label": "value =",
      "level": 1,
+     "hint": "Ask which number, multiplied by itself, gives this. Square your answer to check.",
      "explain": "$sqrt(100 - 36) = 8$"
     },
     {
@@ -262,6 +287,7 @@
      "answer": 4,
      "label": "value =",
      "level": 1,
+     "hint": "Ask which number, multiplied by itself, gives this. Square your answer to check.",
      "explain": "$sqrt(2) · sqrt(8) = 4$"
     },
     {
@@ -278,6 +304,7 @@
      "label": "product =",
      "show": "$x - 9$",
      "level": 2,
+     "hint": "Use $(A - B)(A + B) = A^2 - B^2$. The middle terms cancel.",
      "explain": "$a^2 - b^2$ with the root as $a$: $x - 9$.",
      "maxLen": 5
     },
@@ -295,6 +322,7 @@
      "label": "product =",
      "show": "$x - 25$",
      "level": 2,
+     "hint": "Use $(A - B)(A + B) = A^2 - B^2$. The middle terms cancel.",
      "explain": "$a^2 - b^2$ with the root as $a$: $x - 25$.",
      "maxLen": 5
     },
@@ -312,6 +340,7 @@
      "label": "product =",
      "show": "$x - 3$",
      "level": 2,
+     "hint": "Use $(A - B)(A + B) = A^2 - B^2$. The middle terms cancel.",
      "explain": "$a^2 - b^2$ with the root as $a$: $x - 3$.",
      "maxLen": 5
     },
@@ -329,6 +358,7 @@
      "label": "product =",
      "show": "$9 - x$",
      "level": 2,
+     "hint": "Use $(A - B)(A + B) = A^2 - B^2$. The middle terms cancel.",
      "explain": "$a^2 - b^2$ with the root as $a$: $9 - x$.",
      "maxLen": 5
     },
@@ -347,6 +377,7 @@
      "label": "product =",
      "show": "$h$",
      "level": 2,
+     "hint": "Use $(A - B)(A + B) = A^2 - B^2$. The middle terms cancel.",
      "explain": "$a^2 - b^2$ with the root as $a$: $h$.",
      "maxLen": 3
     },
@@ -364,6 +395,7 @@
      "label": "product =",
      "show": "$x$",
      "level": 2,
+     "hint": "Use $(A - B)(A + B) = A^2 - B^2$. The middle terms cancel.",
      "explain": "$a^2 - b^2$ with the root as $a$: $x$.",
      "maxLen": 3
     },
@@ -381,6 +413,7 @@
      "label": "product =",
      "show": "$2x - 1$",
      "level": 2,
+     "hint": "Use $(A - B)(A + B) = A^2 - B^2$. The middle terms cancel.",
      "explain": "$a^2 - b^2$ with the root as $a$: $2x - 1$.",
      "maxLen": 6
     },
@@ -398,6 +431,7 @@
      "label": "product =",
      "show": "$x^2$",
      "level": 2,
+     "hint": "Use $(A - B)(A + B) = A^2 - B^2$. The middle terms cancel.",
      "explain": "$a^2 - b^2$ with the root as $a$: $x^2$.",
      "maxLen": 5
     },
@@ -415,6 +449,7 @@
      "label": "product =",
      "show": "$1 - x$",
      "level": 2,
+     "hint": "Use $(A - B)(A + B) = A^2 - B^2$. The middle terms cancel.",
      "explain": "$a^2 - b^2$ with the root as $a$: $1 - x$.",
      "maxLen": 5
     },
@@ -432,6 +467,7 @@
      "label": "product =",
      "show": "$x - 2$",
      "level": 2,
+     "hint": "Use $(A - B)(A + B) = A^2 - B^2$. The middle terms cancel.",
      "explain": "$a^2 - b^2$ with the root as $a$: $x - 2$.",
      "maxLen": 5
     },
@@ -447,6 +483,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Keep both terms and flip the sign between them.",
      "explain": "Same two terms, with the sign between them flipped."
     },
     {
@@ -461,6 +498,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Keep both terms and flip the sign between them.",
      "explain": "Same two terms, with the sign between them flipped."
     },
     {
@@ -475,6 +513,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Keep both terms and flip the sign between them.",
      "explain": "Same two terms, with the sign between them flipped."
     },
     {
@@ -489,6 +528,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Keep both terms and flip the sign between them.",
      "explain": "Same two terms, with the sign between them flipped."
     },
     {
@@ -503,6 +543,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Keep both terms and flip the sign between them.",
      "explain": "Same two terms, with the sign between them flipped."
     },
     {
@@ -517,6 +558,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Multiply top and bottom by the root (or the conjugate) that is on the bottom.",
      "explain": "Multiply the top and the bottom by the root: $frac{1}{sqrt(2)} = frac{sqrt(2)}{2}$."
     },
     {
@@ -531,6 +573,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Multiply top and bottom by the root (or the conjugate) that is on the bottom.",
      "explain": "Multiply the top and the bottom by the root: $frac{3}{sqrt(3)} = sqrt(3)$."
     },
     {
@@ -545,6 +588,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Multiply top and bottom by the root (or the conjugate) that is on the bottom.",
      "explain": "Multiply the top and the bottom by the root: $frac{6}{sqrt(2)} = 3sqrt(2)$."
     },
     {
@@ -559,6 +603,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Multiply top and bottom by the root (or the conjugate) that is on the bottom.",
      "explain": "Multiply the top and the bottom by the root: $frac{1}{sqrt(5)} = frac{sqrt(5)}{5}$."
     },
     {
@@ -573,6 +618,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Multiply top and bottom by the root (or the conjugate) that is on the bottom.",
      "explain": "Multiply the top and the bottom by the root: $frac{10}{sqrt(5)} = 2sqrt(5)$."
     },
     {
@@ -594,7 +640,8 @@
        "label": "new top =",
        "show": "$x - 9$",
        "work": "top $= x - 9$",
-       "maxLen": 5
+       "maxLen": 5,
+       "hint": "Use $(A - B)(A + B) = A^2 - B^2$. Squaring a square root removes it."
       },
       {
        "id": "X41.2",
@@ -616,7 +663,8 @@
        },
        "show": "$frac{1}{sqrt(x) + 3}$",
        "work": "$= frac{1}{sqrt(x) + 3}$",
-       "maxLen": 6
+       "maxLen": 6,
+       "hint": "Look for the factor that is now on both the top and the bottom. Cross it out and keep everything else."
       },
       {
        "id": "X41.3",
@@ -624,7 +672,8 @@
        "text": "Now plug in $x = 9$.",
        "answer": 0.166667,
        "label": "value =",
-       "work": "at $x = 9$: $frac{1}{6}$"
+       "work": "at $x = 9$: $frac{1}{6}$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -649,7 +698,8 @@
        "label": "new top =",
        "show": "$x - 4$",
        "work": "top $= x - 4$",
-       "maxLen": 5
+       "maxLen": 5,
+       "hint": "Use $(A - B)(A + B) = A^2 - B^2$. Squaring a square root removes it."
       },
       {
        "id": "X42.2",
@@ -671,7 +721,8 @@
        },
        "show": "$frac{1}{sqrt(x) + 2}$",
        "work": "$= frac{1}{sqrt(x) + 2}$",
-       "maxLen": 6
+       "maxLen": 6,
+       "hint": "Look for the factor that is now on both the top and the bottom. Cross it out and keep everything else."
       },
       {
        "id": "X42.3",
@@ -679,7 +730,8 @@
        "text": "Now plug in $x = 4$.",
        "answer": 0.25,
        "label": "value =",
-       "work": "at $x = 4$: $frac{1}{4}$"
+       "work": "at $x = 4$: $frac{1}{4}$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -704,7 +756,8 @@
        "label": "new top =",
        "show": "$x - 3$",
        "work": "top $= x - 3$",
-       "maxLen": 5
+       "maxLen": 5,
+       "hint": "Use $(A - B)(A + B) = A^2 - B^2$. Squaring a square root removes it."
       },
       {
        "id": "X43.2",
@@ -726,7 +779,8 @@
        },
        "show": "$frac{1}{sqrt(x + 1) + 2}$",
        "work": "$= frac{1}{sqrt(x + 1) + 2}$",
-       "maxLen": 8
+       "maxLen": 8,
+       "hint": "Look for the factor that is now on both the top and the bottom. Cross it out and keep everything else."
       },
       {
        "id": "X43.3",
@@ -734,7 +788,8 @@
        "text": "Now plug in $x = 3$.",
        "answer": 0.25,
        "label": "value =",
-       "work": "at $x = 3$: $frac{1}{4}$"
+       "work": "at $x = 3$: $frac{1}{4}$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -759,7 +814,8 @@
        "label": "new top =",
        "show": "$x$",
        "work": "top $= x$",
-       "maxLen": 3
+       "maxLen": 3,
+       "hint": "Use $(A - B)(A + B) = A^2 - B^2$. Squaring a square root removes it."
       },
       {
        "id": "X44.2",
@@ -780,7 +836,8 @@
         ]
        },
        "show": "$frac{1}{sqrt(x + 4) + 2}$",
-       "work": "$= frac{1}{sqrt(x + 4) + 2}$"
+       "work": "$= frac{1}{sqrt(x + 4) + 2}$",
+       "hint": "Look for the factor that is now on both the top and the bottom. Cross it out and keep everything else."
       },
       {
        "id": "X44.3",
@@ -788,7 +845,8 @@
        "text": "Now plug in $x = 0$.",
        "answer": 0.25,
        "label": "value =",
-       "work": "at $x = 0$: $frac{1}{4}$"
+       "work": "at $x = 0$: $frac{1}{4}$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -813,7 +871,8 @@
        "label": "new top =",
        "show": "$x - 25$",
        "work": "top $= x - 25$",
-       "maxLen": 5
+       "maxLen": 5,
+       "hint": "Use $(A - B)(A + B) = A^2 - B^2$. Squaring a square root removes it."
       },
       {
        "id": "X45.2",
@@ -835,7 +894,8 @@
        },
        "show": "$frac{1}{sqrt(x) + 5}$",
        "work": "$= frac{1}{sqrt(x) + 5}$",
-       "maxLen": 6
+       "maxLen": 6,
+       "hint": "Look for the factor that is now on both the top and the bottom. Cross it out and keep everything else."
       },
       {
        "id": "X45.3",
@@ -843,7 +903,8 @@
        "text": "Now plug in $x = 25$.",
        "answer": 0.1,
        "label": "value =",
-       "work": "at $x = 25$: $frac{1}{10}$"
+       "work": "at $x = 25$: $frac{1}{10}$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -868,7 +929,8 @@
        "label": "new top =",
        "show": "$x - 4$",
        "work": "top $= x - 4$",
-       "maxLen": 5
+       "maxLen": 5,
+       "hint": "Use $(A - B)(A + B) = A^2 - B^2$. Squaring a square root removes it."
       },
       {
        "id": "X46.2",
@@ -890,7 +952,8 @@
        },
        "show": "$frac{1}{sqrt(x + 5) + 3}$",
        "work": "$= frac{1}{sqrt(x + 5) + 3}$",
-       "maxLen": 8
+       "maxLen": 8,
+       "hint": "Look for the factor that is now on both the top and the bottom. Cross it out and keep everything else."
       },
       {
        "id": "X46.3",
@@ -898,7 +961,8 @@
        "text": "Now plug in $x = 4$.",
        "answer": 0.166667,
        "label": "value =",
-       "work": "at $x = 4$: $frac{1}{6}$"
+       "work": "at $x = 4$: $frac{1}{6}$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -923,7 +987,8 @@
        "label": "new top =",
        "show": "$2x - 8$",
        "work": "top $= 2x - 8$",
-       "maxLen": 6
+       "maxLen": 6,
+       "hint": "Use $(A - B)(A + B) = A^2 - B^2$. Squaring a square root removes it."
       },
       {
        "id": "X47.2",
@@ -936,7 +1001,8 @@
         "$frac{2}{(2x + 1) + 3}$",
         "$frac{2}{sqrt(2x + 2) + 3}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Look for the factor that is now on both the top and the bottom. Cross it out and keep everything else."
       },
       {
        "id": "X47.3",
@@ -944,7 +1010,8 @@
        "text": "Now plug in $x = 4$.",
        "answer": 0.333333,
        "label": "value =",
-       "work": "at $x = 4$: $frac{1}{3}$"
+       "work": "at $x = 4$: $frac{1}{3}$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -970,7 +1037,8 @@
        "label": "new top =",
        "show": "$h$",
        "work": "top $= h$",
-       "maxLen": 3
+       "maxLen": 3,
+       "hint": "Use $(A - B)(A + B) = A^2 - B^2$. Squaring a square root removes it."
       },
       {
        "id": "X48.2",
@@ -983,7 +1051,8 @@
         "$frac{1}{(x + h) + sqrt(x)}$",
         "$frac{2}{sqrt(x + h) + sqrt(x)}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "After canceling $h$, a 1 is left on top. The bottom keeps the conjugate."
       },
       {
        "id": "X48.3",
@@ -998,7 +1067,8 @@
        ],
        "label": "at $h = 0$:",
        "show": "$frac{1}{2sqrt(x)}$",
-       "work": "$= frac{1}{2sqrt(x)}$"
+       "work": "$= frac{1}{2sqrt(x)}$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,

@@ -33,6 +33,7 @@
        "$(f + g)' = f' + g'$"
       ]
      ],
+     "hint": "Start with the ones you know best, then use what is left.",
      "explain": "These four handle every polynomial."
     },
     {
@@ -46,6 +47,7 @@
       "$frac{g'}{k'}$"
      ],
      "answer": 0,
+     "hint": "Each part has one function left alone and one differentiated.",
      "explain": "Each factor takes a turn being differentiated: $gk' + g'k$."
     },
     {
@@ -53,6 +55,7 @@
      "type": "tf",
      "text": "The derivative of a product is the product of the derivatives.",
      "answer": false,
+     "hint": "Test it with $x·x$. Is the derivative of $x^2$ equal to $1·1$?",
      "explain": "No! $(x·x)' = (x^2)' = 2x$, but $(x)'(x)' = 1$."
     },
     {
@@ -66,6 +69,7 @@
       "$frac{k g' + gk'}{k^2}$"
      ],
      "answer": 0,
+     "hint": "Low d-high minus high d-low, over low squared.",
      "explain": "Low d-high minus high d-low, over low squared. The order matters because of the minus sign."
     },
     {
@@ -79,6 +83,7 @@
       "$frac{1}{5}x^4$"
      ],
      "answer": 0,
+     "hint": "Moving a power from the bottom to the top changes the sign of its exponent.",
      "explain": "$frac{1}{x^4} = x^(-4)$."
     },
     {
@@ -92,6 +97,7 @@
       "$frac{x}{2}$"
      ],
      "answer": 0,
+     "hint": "A square root is a fraction power.",
      "explain": "A square root is the $frac{1}{2}$ power."
     },
     {
@@ -105,6 +111,7 @@
       "$2x$"
      ],
      "answer": 0,
+     "hint": "Is there an $x$ anywhere in $pi^2$?",
      "explain": "$pi^2$ is just a number (about 9.87), so its derivative is 0."
     },
     {
@@ -112,6 +119,7 @@
      "type": "tf",
      "text": "$(f - g)' = f' - g'$",
      "answer": true,
+     "hint": "Derivatives go through plus and minus one term at a time.",
      "explain": "Derivatives go term by term, sums and differences alike."
     }
    ]
@@ -131,6 +139,7 @@
      "label": "$f'(x)$ =",
      "show": "$6x$",
      "level": 1,
+     "hint": "Rewrite roots and fractions as powers of $x$. Then bring each power down and subtract 1 from it. A plain number becomes 0.",
      "explain": "Bring down the $2$ and lower the power by 1: $6x$."
     },
     {
@@ -144,6 +153,7 @@
      "label": "$f'(x)$ =",
      "show": "$15x^2$",
      "level": 1,
+     "hint": "Rewrite roots and fractions as powers of $x$. Then bring each power down and subtract 1 from it. A plain number becomes 0.",
      "explain": "Bring down the $3$ and lower the power by 1: $15x^2$."
     },
     {
@@ -157,6 +167,7 @@
      "label": "$f'(x)$ =",
      "show": "$8x^3$",
      "level": 1,
+     "hint": "Rewrite roots and fractions as powers of $x$. Then bring each power down and subtract 1 from it. A plain number becomes 0.",
      "explain": "Bring down the $4$ and lower the power by 1: $8x^3$."
     },
     {
@@ -170,6 +181,7 @@
      "label": "$f'(x)$ =",
      "show": "$-12x^2$",
      "level": 1,
+     "hint": "Rewrite roots and fractions as powers of $x$. Then bring each power down and subtract 1 from it. A plain number becomes 0.",
      "explain": "Bring down the $3$ and lower the power by 1: $-12x^2$."
     },
     {
@@ -183,6 +195,7 @@
      "label": "$f'(x)$ =",
      "show": "$7$",
      "level": 1,
+     "hint": "Rewrite roots and fractions as powers of $x$. Then bring each power down and subtract 1 from it. A plain number becomes 0.",
      "explain": "Bring down the $1$ and lower the power by 1: $7$."
     },
     {
@@ -196,6 +209,7 @@
      "label": "$f'(x)$ =",
      "show": "$6x^5$",
      "level": 1,
+     "hint": "Rewrite roots and fractions as powers of $x$. Then bring each power down and subtract 1 from it. A plain number becomes 0.",
      "explain": "Bring down the $6$ and lower the power by 1: $6x^5$."
     },
     {
@@ -209,6 +223,7 @@
      "label": "$f'(x)$ =",
      "show": "$-2x^(-2)$",
      "level": 1,
+     "hint": "Rewrite roots and fractions as powers of $x$. Then bring each power down and subtract 1 from it. A plain number becomes 0.",
      "explain": "Bring down the $-1$ and lower the power by 1: $-2x^(-2)$."
     },
     {
@@ -222,6 +237,7 @@
      "label": "$f'(x)$ =",
      "show": "$-6x^(-3)$",
      "level": 1,
+     "hint": "Rewrite roots and fractions as powers of $x$. Then bring each power down and subtract 1 from it. A plain number becomes 0.",
      "explain": "Bring down the $-2$ and lower the power by 1: $-6x^(-3)$."
     },
     {
@@ -235,6 +251,7 @@
      "label": "$f'(x)$ =",
      "show": "$3x^(-4)$",
      "level": 1,
+     "hint": "Rewrite roots and fractions as powers of $x$. Then bring each power down and subtract 1 from it. A plain number becomes 0.",
      "explain": "Bring down the $-3$ and lower the power by 1: $3x^(-4)$."
     },
     {
@@ -248,6 +265,7 @@
      "label": "$f'(x)$ =",
      "show": "$2x^(-1/2)$",
      "level": 1,
+     "hint": "Rewrite roots and fractions as powers of $x$. Then bring each power down and subtract 1 from it. A plain number becomes 0.",
      "explain": "Bring down the $1/2$ and lower the power by 1: $2x^(-1/2)$."
     },
     {
@@ -261,6 +279,7 @@
      "label": "$f'(x)$ =",
      "show": "$9x^(1/2)$",
      "level": 1,
+     "hint": "Rewrite roots and fractions as powers of $x$. Then bring each power down and subtract 1 from it. A plain number becomes 0.",
      "explain": "Bring down the $3/2$ and lower the power by 1: $9x^(1/2)$."
     },
     {
@@ -274,6 +293,7 @@
      "label": "$f'(x)$ =",
      "show": "$-x^(-3/2)$",
      "level": 1,
+     "hint": "Rewrite roots and fractions as powers of $x$. Then bring each power down and subtract 1 from it. A plain number becomes 0.",
      "explain": "Bring down the $-1/2$ and lower the power by 1: $-x^(-3/2)$."
     },
     {
@@ -287,6 +307,7 @@
      "label": "$f'(x)$ =",
      "show": "$3x^(-2/3)$",
      "level": 1,
+     "hint": "Rewrite roots and fractions as powers of $x$. Then bring each power down and subtract 1 from it. A plain number becomes 0.",
      "explain": "Bring down the $1/3$ and lower the power by 1: $3x^(-2/3)$."
     },
     {
@@ -300,6 +321,7 @@
      "label": "$f'(x)$ =",
      "show": "$-10x^4$",
      "level": 1,
+     "hint": "Rewrite roots and fractions as powers of $x$. Then bring each power down and subtract 1 from it. A plain number becomes 0.",
      "explain": "Bring down the $5$ and lower the power by 1: $-10x^4$."
     },
     {
@@ -309,6 +331,7 @@
      "answer": -3,
      "label": "$n$ =",
      "level": 1,
+     "hint": "A root is a fraction power, and a power on the bottom is a negative power.",
      "explain": "$frac{1}{x^3} = x^(-3)$"
     },
     {
@@ -318,6 +341,7 @@
      "answer": 0.5,
      "label": "$n$ =",
      "level": 1,
+     "hint": "A root is a fraction power, and a power on the bottom is a negative power.",
      "explain": "$sqrt(x) = x^(1/2)$"
     },
     {
@@ -327,6 +351,7 @@
      "answer": -1,
      "label": "$n$ =",
      "level": 1,
+     "hint": "A root is a fraction power, and a power on the bottom is a negative power.",
      "explain": "$frac{1}{x} = x^(-1)$"
     },
     {
@@ -336,6 +361,7 @@
      "answer": -0.5,
      "label": "$n$ =",
      "level": 1,
+     "hint": "A root is a fraction power, and a power on the bottom is a negative power.",
      "explain": "$frac{1}{sqrt(x)} = x^(-1/2)$"
     },
     {
@@ -345,6 +371,7 @@
      "answer": 2.5,
      "label": "$n$ =",
      "level": 1,
+     "hint": "A root is a fraction power, and a power on the bottom is a negative power.",
      "explain": "$x^2 sqrt(x) = x^(5/2)$"
     },
     {
@@ -354,6 +381,7 @@
      "answer": -5,
      "label": "$n$ =",
      "level": 1,
+     "hint": "A root is a fraction power, and a power on the bottom is a negative power.",
      "explain": "$frac{1}{x^5} = x^(-5)$"
     },
     {
@@ -363,6 +391,7 @@
      "answer": 1.5,
      "label": "$n$ =",
      "level": 1,
+     "hint": "A root is a fraction power, and a power on the bottom is a negative power.",
      "explain": "$x sqrt(x) = x^(3/2)$"
     },
     {
@@ -376,6 +405,7 @@
      "label": "$f'(x)$ =",
      "show": "$12x^2 - 1$",
      "level": 2,
+     "hint": "Rewrite roots and fractions as powers of $x$. Then bring each power down and subtract 1 from it. A plain number becomes 0.",
      "explain": "Term by term: $12x^2 - 1$."
     },
     {
@@ -389,6 +419,7 @@
      "label": "$f'(x)$ =",
      "show": "$6$",
      "level": 1,
+     "hint": "Rewrite roots and fractions as powers of $x$. Then bring each power down and subtract 1 from it. A plain number becomes 0.",
      "explain": "Term by term: $6$."
     },
     {
@@ -402,6 +433,7 @@
      "label": "$f'(x)$ =",
      "show": "$6x^2 + 6$",
      "level": 2,
+     "hint": "Rewrite roots and fractions as powers of $x$. Then bring each power down and subtract 1 from it. A plain number becomes 0.",
      "explain": "Term by term: $6x^2 + 6$."
     },
     {
@@ -415,6 +447,7 @@
      "label": "$f'(x)$ =",
      "show": "$2x - 1$",
      "level": 1,
+     "hint": "Rewrite roots and fractions as powers of $x$. Then bring each power down and subtract 1 from it. A plain number becomes 0.",
      "explain": "Term by term: $2x - 1$."
     },
     {
@@ -428,6 +461,7 @@
      "label": "$f'(x)$ =",
      "show": "$6x^2 + 2x - 1$",
      "level": 2,
+     "hint": "Rewrite roots and fractions as powers of $x$. Then bring each power down and subtract 1 from it. A plain number becomes 0.",
      "explain": "Term by term: $6x^2 + 2x - 1$."
     },
     {
@@ -441,6 +475,7 @@
      "label": "$f'(x)$ =",
      "show": "$6x + 2$",
      "level": 1,
+     "hint": "Rewrite roots and fractions as powers of $x$. Then bring each power down and subtract 1 from it. A plain number becomes 0.",
      "explain": "Term by term: $6x + 2$."
     },
     {
@@ -454,6 +489,7 @@
      "label": "$f'(x)$ =",
      "show": "$6x^2 - 4x + 6$",
      "level": 2,
+     "hint": "Rewrite roots and fractions as powers of $x$. Then bring each power down and subtract 1 from it. A plain number becomes 0.",
      "explain": "Term by term: $6x^2 - 4x + 6$."
     },
     {
@@ -467,6 +503,7 @@
      "label": "$f'(x)$ =",
      "show": "$2x - 1$",
      "level": 1,
+     "hint": "Rewrite roots and fractions as powers of $x$. Then bring each power down and subtract 1 from it. A plain number becomes 0.",
      "explain": "Term by term: $2x - 1$."
     },
     {
@@ -481,6 +518,7 @@
      "post": "$) + (2x)(3x + 1)$",
      "show": "$3$",
      "level": 2,
+     "hint": "Product rule: $gk' + g'k$. Work out which piece is missing, and differentiate the right function.",
      "explain": "The missing piece is $k' = 3$, the derivative of $3x + 1$."
     },
     {
@@ -495,6 +533,7 @@
      "post": "$)·(x + 4)$",
      "show": "$2$",
      "level": 2,
+     "hint": "Product rule: $gk' + g'k$. Work out which piece is missing, and differentiate the right function.",
      "explain": "The missing piece is $g' = 2$, the derivative of $2x - 1$."
     },
     {
@@ -509,6 +548,7 @@
      "post": "$) + (2x)(2x + 5)$",
      "show": "$2$",
      "level": 2,
+     "hint": "Product rule: $gk' + g'k$. Work out which piece is missing, and differentiate the right function.",
      "explain": "The missing piece is $k' = 2$, the derivative of $2x + 5$."
     },
     {
@@ -523,6 +563,7 @@
      "post": "$)·(x^2 - 2x + 1)$",
      "show": "$3$",
      "level": 2,
+     "hint": "Product rule: $gk' + g'k$. Work out which piece is missing, and differentiate the right function.",
      "explain": "The missing piece is $g' = 3$, the derivative of $3x$."
     },
     {
@@ -537,6 +578,7 @@
      "post": "$) + (1)(x - 1)$",
      "show": "$1$",
      "level": 2,
+     "hint": "Product rule: $gk' + g'k$. Work out which piece is missing, and differentiate the right function.",
      "explain": "The missing piece is $k' = 1$, the derivative of $x - 1$."
     },
     {
@@ -551,6 +593,7 @@
      "post": "$)·(x^2 + 1)$",
      "show": "$4$",
      "level": 2,
+     "hint": "Product rule: $gk' + g'k$. Work out which piece is missing, and differentiate the right function.",
      "explain": "The missing piece is $g' = 4$, the derivative of $4x - 1$."
     },
     {
@@ -565,6 +608,7 @@
      "post": "$) + (3x^2)(2x + 3)$",
      "show": "$2$",
      "level": 2,
+     "hint": "Product rule: $gk' + g'k$. Work out which piece is missing, and differentiate the right function.",
      "explain": "The missing piece is $k' = 2$, the derivative of $2x + 3$."
     },
     {
@@ -579,6 +623,7 @@
      "post": "$)·(x^2 - 1)$",
      "show": "$5$",
      "level": 2,
+     "hint": "Product rule: $gk' + g'k$. Work out which piece is missing, and differentiate the right function.",
      "explain": "The missing piece is $g' = 5$, the derivative of $5x + 2$."
     },
     {
@@ -593,6 +638,7 @@
      "post": "$) - (x^2)(1)] / (x + 1)^2$",
      "show": "$2x$",
      "level": 2,
+     "hint": "Quotient rule: $frac{kg' - gk'}{k^2}$. Work out which piece is missing.",
      "explain": "The missing piece is the derivative of the top: $2x$."
     },
     {
@@ -607,6 +653,7 @@
      "post": "$) - (3x)(2)] / (2x - 1)^2$",
      "show": "$3$",
      "level": 2,
+     "hint": "Quotient rule: $frac{kg' - gk'}{k^2}$. Work out which piece is missing.",
      "explain": "The missing piece is the derivative of the top: $3$."
     },
     {
@@ -621,6 +668,7 @@
      "post": "$) - (x^2 + 1)(1)] / (x)^2$",
      "show": "$2x$",
      "level": 2,
+     "hint": "Quotient rule: $frac{kg' - gk'}{k^2}$. Work out which piece is missing.",
      "explain": "The missing piece is the derivative of the top: $2x$."
     },
     {
@@ -635,6 +683,7 @@
      "post": "$) - (2x + 5)(2x)] / (x^2 + 1)^2$",
      "show": "$2$",
      "level": 2,
+     "hint": "Quotient rule: $frac{kg' - gk'}{k^2}$. Work out which piece is missing.",
      "explain": "The missing piece is the derivative of the top: $2$."
     },
     {
@@ -649,6 +698,7 @@
      "post": "$) - (x - 2)(1)] / (x + 3)^2$",
      "show": "$1$",
      "level": 2,
+     "hint": "Quotient rule: $frac{kg' - gk'}{k^2}$. Work out which piece is missing.",
      "explain": "The missing piece is the derivative of the top: $1$."
     },
     {
@@ -663,6 +713,7 @@
      "post": "$) - (4x^2)(2)] / (2x + 1)^2$",
      "show": "$8x$",
      "level": 2,
+     "hint": "Quotient rule: $frac{kg' - gk'}{k^2}$. Work out which piece is missing.",
      "explain": "The missing piece is the derivative of the top: $8x$."
     },
     {
@@ -677,6 +728,7 @@
      "post": "$) - (x)(2x)] / (x^2 + 4)^2$",
      "show": "$1$",
      "level": 2,
+     "hint": "Quotient rule: $frac{kg' - gk'}{k^2}$. Work out which piece is missing.",
      "explain": "The missing piece is the derivative of the top: $1$."
     },
     {
@@ -691,6 +743,7 @@
      "post": "$) - (5x)(1)] / (x - 1)^2$",
      "show": "$5$",
      "level": 2,
+     "hint": "Quotient rule: $frac{kg' - gk'}{k^2}$. Work out which piece is missing.",
      "explain": "The missing piece is the derivative of the top: $5$."
     },
     {
@@ -708,7 +761,8 @@
        ],
        "label": "$g'$ =",
        "show": "$2x$",
-       "work": "$g' = 2x$"
+       "work": "$g' = 2x$",
+       "hint": "Use the basic rules on $g$ alone. Ignore $k$ for now."
       },
       {
        "id": "W46.2",
@@ -720,7 +774,8 @@
        ],
        "label": "$k'$ =",
        "show": "$3$",
-       "work": "$k' = 3$"
+       "work": "$k' = 3$",
+       "hint": "Use the basic rules on $k$ alone. Ignore $g$ for now."
       },
       {
        "id": "W46.3",
@@ -733,7 +788,8 @@
         "$(x^2 + 2)(3) + (2x)(3x - 1)$",
         "$(x^2 + 2)(3) + (3x)(3x + 1)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "First times the derivative of the second, plus the derivative of the first times the second."
       }
      ],
      "level": 3,
@@ -754,7 +810,8 @@
        ],
        "label": "$g'$ =",
        "show": "$2$",
-       "work": "$g' = 2$"
+       "work": "$g' = 2$",
+       "hint": "Use the basic rules on $g$ alone. Ignore $k$ for now."
       },
       {
        "id": "W47.2",
@@ -766,7 +823,8 @@
        ],
        "label": "$k'$ =",
        "show": "$1$",
-       "work": "$k' = 1$"
+       "work": "$k' = 1$",
+       "hint": "Use the basic rules on $k$ alone. Ignore $g$ for now."
       },
       {
        "id": "W47.3",
@@ -779,7 +837,8 @@
         "$(2x + 1)(1) + (2)(x + 4)$",
         "$(2x - 1)(1) + (3)(x + 4)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "First times the derivative of the second, plus the derivative of the first times the second."
       }
      ],
      "level": 3,
@@ -800,7 +859,8 @@
        ],
        "label": "$g'$ =",
        "show": "$2x$",
-       "work": "$g' = 2x$"
+       "work": "$g' = 2x$",
+       "hint": "Use the basic rules on $g$ alone. Ignore $k$ for now."
       },
       {
        "id": "W48.2",
@@ -812,7 +872,8 @@
        ],
        "label": "$k'$ =",
        "show": "$2$",
-       "work": "$k' = 2$"
+       "work": "$k' = 2$",
+       "hint": "Use the basic rules on $k$ alone. Ignore $g$ for now."
       },
       {
        "id": "W48.3",
@@ -825,7 +886,8 @@
         "$(x^2 - 3)(2) + (2x)(2x - 5)$",
         "$(x^2 - 2)(2) + (2x)(2x + 5)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "First times the derivative of the second, plus the derivative of the first times the second."
       }
      ],
      "level": 3,
@@ -846,7 +908,8 @@
        ],
        "label": "$g'$ =",
        "show": "$3$",
-       "work": "$g' = 3$"
+       "work": "$g' = 3$",
+       "hint": "Use the basic rules on $g$ alone. Ignore $k$ for now."
       },
       {
        "id": "W49.2",
@@ -858,7 +921,8 @@
        ],
        "label": "$k'$ =",
        "show": "$2x - 2$",
-       "work": "$k' = 2x - 2$"
+       "work": "$k' = 2x - 2$",
+       "hint": "Use the basic rules on $k$ alone. Ignore $g$ for now."
       },
       {
        "id": "W49.3",
@@ -871,7 +935,8 @@
         "$(3x)(2x - 2) - (3)(x^2 - 2x + 1)$",
         "$(3x)(1x - 2) + (3)(x^2 - 2x + 1)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "First times the derivative of the second, plus the derivative of the first times the second."
       }
      ],
      "level": 3,
@@ -892,7 +957,8 @@
        ],
        "label": "$g'$ =",
        "show": "$1$",
-       "work": "$g' = 1$"
+       "work": "$g' = 1$",
+       "hint": "Use the basic rules on $g$ alone. Ignore $k$ for now."
       },
       {
        "id": "W50.2",
@@ -904,7 +970,8 @@
        ],
        "label": "$k'$ =",
        "show": "$1$",
-       "work": "$k' = 1$"
+       "work": "$k' = 1$",
+       "hint": "Use the basic rules on $k$ alone. Ignore $g$ for now."
       },
       {
        "id": "W50.3",
@@ -917,7 +984,8 @@
         "$(x + 1)(1) + (1)(x + 1)$",
         "$(x + 1)(2) + (1)(x - 1)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "First times the derivative of the second, plus the derivative of the first times the second."
       }
      ],
      "level": 3,
@@ -938,7 +1006,8 @@
        ],
        "label": "$g'$ =",
        "show": "$4$",
-       "work": "$g' = 4$"
+       "work": "$g' = 4$",
+       "hint": "Use the basic rules on $g$ alone. Ignore $k$ for now."
       },
       {
        "id": "W51.2",
@@ -950,7 +1019,8 @@
        ],
        "label": "$k'$ =",
        "show": "$2x$",
-       "work": "$k' = 2x$"
+       "work": "$k' = 2x$",
+       "hint": "Use the basic rules on $k$ alone. Ignore $g$ for now."
       },
       {
        "id": "W51.3",
@@ -963,7 +1033,8 @@
         "$(4x - 1)(2x) + (4)(x^2 - 1)$",
         "$(4x - 1)(2x) + (5)(x^2 + 1)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "First times the derivative of the second, plus the derivative of the first times the second."
       }
      ],
      "level": 3,
@@ -984,7 +1055,8 @@
        ],
        "label": "$g'$ =",
        "show": "$3x^2$",
-       "work": "$g' = 3x^2$"
+       "work": "$g' = 3x^2$",
+       "hint": "Use the basic rules on $g$ alone. Ignore $k$ for now."
       },
       {
        "id": "W52.2",
@@ -996,7 +1068,8 @@
        ],
        "label": "$k'$ =",
        "show": "$2$",
-       "work": "$k' = 2$"
+       "work": "$k' = 2$",
+       "hint": "Use the basic rules on $k$ alone. Ignore $g$ for now."
       },
       {
        "id": "W52.3",
@@ -1009,7 +1082,8 @@
         "$(x^3 - 1)(2) + (3x^2)(2x + 3)$",
         "$(x^3 + 1)(2) + (3x^1)(2x + 3)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "First times the derivative of the second, plus the derivative of the first times the second."
       }
      ],
      "level": 3,
@@ -1030,7 +1104,8 @@
        ],
        "label": "$g'$ =",
        "show": "$5$",
-       "work": "$g' = 5$"
+       "work": "$g' = 5$",
+       "hint": "Use the basic rules on $g$ alone. Ignore $k$ for now."
       },
       {
        "id": "W53.2",
@@ -1042,7 +1117,8 @@
        ],
        "label": "$k'$ =",
        "show": "$2x$",
-       "work": "$k' = 2x$"
+       "work": "$k' = 2x$",
+       "hint": "Use the basic rules on $k$ alone. Ignore $g$ for now."
       },
       {
        "id": "W53.3",
@@ -1055,7 +1131,8 @@
         "$(5x + 2)(2x) - (5)(x^2 - 1)$",
         "$(5x + 3)(2x) + (5)(x^2 - 1)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "First times the derivative of the second, plus the derivative of the first times the second."
       }
      ],
      "level": 3,
@@ -1076,7 +1153,8 @@
        ],
        "label": "$g'$ =",
        "show": "$1$",
-       "work": "$g' = 1$"
+       "work": "$g' = 1$",
+       "hint": "Use the basic rules on $g$ alone. Ignore $k$ for now."
       },
       {
        "id": "W54.2",
@@ -1088,7 +1166,8 @@
        ],
        "label": "$k'$ =",
        "show": "$4x$",
-       "work": "$k' = 4x$"
+       "work": "$k' = 4x$",
+       "hint": "Use the basic rules on $k$ alone. Ignore $g$ for now."
       },
       {
        "id": "W54.3",
@@ -1101,7 +1180,8 @@
         "$(x + 3)(4x) + (1)(2x^2 + 1)$",
         "$(x - 3)(4x) + (1)(1x^2 + 1)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "First times the derivative of the second, plus the derivative of the first times the second."
       }
      ],
      "level": 3,
@@ -1122,7 +1202,8 @@
        ],
        "label": "$g'$ =",
        "show": "$4x$",
-       "work": "$g' = 4x$"
+       "work": "$g' = 4x$",
+       "hint": "Use the basic rules on $g$ alone. Ignore $k$ for now."
       },
       {
        "id": "W55.2",
@@ -1134,7 +1215,8 @@
        ],
        "label": "$k'$ =",
        "show": "$3$",
-       "work": "$k' = 3$"
+       "work": "$k' = 3$",
+       "hint": "Use the basic rules on $k$ alone. Ignore $g$ for now."
       },
       {
        "id": "W55.3",
@@ -1147,7 +1229,8 @@
         "$(2x^2 - 1)(3) + (4x)(3x - 2)$",
         "$(1x^2 + 1)(3) + (4x)(3x - 2)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "First times the derivative of the second, plus the derivative of the first times the second."
       }
      ],
      "level": 3,
@@ -1167,7 +1250,8 @@
        ],
        "label": "top: $g'$ =",
        "show": "$2x$",
-       "work": "$g' = 2x$"
+       "work": "$g' = 2x$",
+       "hint": "Take the derivative of the top function by itself."
       },
       {
        "id": "V56.2",
@@ -1178,7 +1262,8 @@
        ],
        "label": "bottom: $k'$ =",
        "show": "$1$",
-       "work": "$k' = 1$"
+       "work": "$k' = 1$",
+       "hint": "Take the derivative of the bottom function by itself."
       },
       {
        "id": "V56.3",
@@ -1191,7 +1276,8 @@
         "$frac{(x + 1)(2x) - (x^1)(1)}{(x + 1)^2}$",
         "$frac{(x + 1)(2x) - (x^2)(1)}{x + 1}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Bottom times the derivative of the top, minus top times the derivative of the bottom, all over the bottom squared."
       }
      ],
      "level": 3,
@@ -1211,7 +1297,8 @@
        ],
        "label": "top: $g'$ =",
        "show": "$3$",
-       "work": "$g' = 3$"
+       "work": "$g' = 3$",
+       "hint": "Take the derivative of the top function by itself."
       },
       {
        "id": "V57.2",
@@ -1222,7 +1309,8 @@
        ],
        "label": "bottom: $k'$ =",
        "show": "$2$",
-       "work": "$k' = 2$"
+       "work": "$k' = 2$",
+       "hint": "Take the derivative of the bottom function by itself."
       },
       {
        "id": "V57.3",
@@ -1235,7 +1323,8 @@
         "$frac{(2x - 1)(3) - (2x)(2)}{(2x - 1)^2}$",
         "$frac{(2x - 1)(3) - (3x)(2)}{2x - 1}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Bottom times the derivative of the top, minus top times the derivative of the bottom, all over the bottom squared."
       }
      ],
      "level": 3,
@@ -1255,7 +1344,8 @@
        ],
        "label": "top: $g'$ =",
        "show": "$2x$",
-       "work": "$g' = 2x$"
+       "work": "$g' = 2x$",
+       "hint": "Take the derivative of the top function by itself."
       },
       {
        "id": "V58.2",
@@ -1266,7 +1356,8 @@
        ],
        "label": "bottom: $k'$ =",
        "show": "$1$",
-       "work": "$k' = 1$"
+       "work": "$k' = 1$",
+       "hint": "Take the derivative of the bottom function by itself."
       },
       {
        "id": "V58.3",
@@ -1279,7 +1370,8 @@
         "$frac{(x)(2x) - (x^2 + 1)(1)}{(x)^3}$",
         "$frac{(x)^2}{((x)(2x) - (x^2 + 1)(1))}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Bottom times the derivative of the top, minus top times the derivative of the bottom, all over the bottom squared."
       }
      ],
      "level": 3,
@@ -1299,7 +1391,8 @@
        ],
        "label": "top: $g'$ =",
        "show": "$2$",
-       "work": "$g' = 2$"
+       "work": "$g' = 2$",
+       "hint": "Take the derivative of the top function by itself."
       },
       {
        "id": "V59.2",
@@ -1310,7 +1403,8 @@
        ],
        "label": "bottom: $k'$ =",
        "show": "$2x$",
-       "work": "$k' = 2x$"
+       "work": "$k' = 2x$",
+       "hint": "Take the derivative of the bottom function by itself."
       },
       {
        "id": "V59.3",
@@ -1323,7 +1417,8 @@
         "$frac{(x^2 + 1)(1) - (2x + 5)(2x)}{(x^2 + 1)^2}$",
         "$frac{(x^2 + 1)(2) - (2x + 5)(2x)}{(x + 1)^2}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Bottom times the derivative of the top, minus top times the derivative of the bottom, all over the bottom squared."
       }
      ],
      "level": 3,
@@ -1343,7 +1438,8 @@
        ],
        "label": "top: $g'$ =",
        "show": "$1$",
-       "work": "$g' = 1$"
+       "work": "$g' = 1$",
+       "hint": "Take the derivative of the top function by itself."
       },
       {
        "id": "V60.2",
@@ -1354,7 +1450,8 @@
        ],
        "label": "bottom: $k'$ =",
        "show": "$1$",
-       "work": "$k' = 1$"
+       "work": "$k' = 1$",
+       "hint": "Take the derivative of the bottom function by itself."
       },
       {
        "id": "V60.3",
@@ -1367,7 +1464,8 @@
         "$frac{(x + 2)(1) - (x - 2)(1)}{(x + 3)^2}$",
         "$frac{(x + 3)(1) - (x - 2)(1)}{x + 3}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Bottom times the derivative of the top, minus top times the derivative of the bottom, all over the bottom squared."
       }
      ],
      "level": 3,
@@ -1387,7 +1485,8 @@
        ],
        "label": "top: $g'$ =",
        "show": "$8x$",
-       "work": "$g' = 8x$"
+       "work": "$g' = 8x$",
+       "hint": "Take the derivative of the top function by itself."
       },
       {
        "id": "V61.2",
@@ -1398,7 +1497,8 @@
        ],
        "label": "bottom: $k'$ =",
        "show": "$2$",
-       "work": "$k' = 2$"
+       "work": "$k' = 2$",
+       "hint": "Take the derivative of the bottom function by itself."
       },
       {
        "id": "V61.3",
@@ -1411,7 +1511,8 @@
         "$frac{(3x + 1)(8x) - (4x^2)(2)}{(2x + 1)^2}$",
         "$frac{(2x + 1)(8x) - (4x^2)(2)}{2x + 1}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Bottom times the derivative of the top, minus top times the derivative of the bottom, all over the bottom squared."
       }
      ],
      "level": 3,
@@ -1431,7 +1532,8 @@
        ],
        "label": "top: $g'$ =",
        "show": "$1$",
-       "work": "$g' = 1$"
+       "work": "$g' = 1$",
+       "hint": "Take the derivative of the top function by itself."
       },
       {
        "id": "V62.2",
@@ -1442,7 +1544,8 @@
        ],
        "label": "bottom: $k'$ =",
        "show": "$2x$",
-       "work": "$k' = 2x$"
+       "work": "$k' = 2x$",
+       "hint": "Take the derivative of the bottom function by itself."
       },
       {
        "id": "V62.3",
@@ -1455,7 +1558,8 @@
         "$frac{(x^1 + 4)(1) - (x)(2x)}{(x^2 + 4)^2}$",
         "$frac{(x^2 + 4)(1) - (x)(2x)}{x^2 + 4}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Bottom times the derivative of the top, minus top times the derivative of the bottom, all over the bottom squared."
       }
      ],
      "level": 3,
@@ -1475,7 +1579,8 @@
        ],
        "label": "top: $g'$ =",
        "show": "$5$",
-       "work": "$g' = 5$"
+       "work": "$g' = 5$",
+       "hint": "Take the derivative of the top function by itself."
       },
       {
        "id": "V63.2",
@@ -1486,7 +1591,8 @@
        ],
        "label": "bottom: $k'$ =",
        "show": "$1$",
-       "work": "$k' = 1$"
+       "work": "$k' = 1$",
+       "hint": "Take the derivative of the bottom function by itself."
       },
       {
        "id": "V63.3",
@@ -1499,7 +1605,8 @@
         "$frac{(x - 1)(5) - (5x)(2)}{(x - 1)^2}$",
         "$frac{(x - 1)(5) - (5x)(1)}{x - 1}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Bottom times the derivative of the top, minus top times the derivative of the bottom, all over the bottom squared."
       }
      ],
      "level": 3,
@@ -1516,7 +1623,8 @@
        "text": "",
        "answer": 7,
        "label": "$f(2)$ =",
-       "work": "$f(2) = 7$"
+       "work": "$f(2) = 7$",
+       "hint": "Put the $x$-value into the original function."
       },
       {
        "id": "T64.2",
@@ -1527,7 +1635,8 @@
        ],
        "label": "$f'(x)$ =",
        "show": "$2x + 2$",
-       "work": "$f'(x) = 2x + 2$"
+       "work": "$f'(x) = 2x + 2$",
+       "hint": "Use the derivative rules. Deal with the whole function first: is it a sum, a product or a quotient?"
       },
       {
        "id": "T64.3",
@@ -1535,7 +1644,8 @@
        "text": "",
        "answer": 6,
        "label": "$f'(2)$ =",
-       "work": "$f'(2) = 6$"
+       "work": "$f'(2) = 6$",
+       "hint": "Put the $x$-value into the derivative."
       },
       {
        "id": "T64.4",
@@ -1547,7 +1657,8 @@
        ],
        "label": "$y$ =",
        "show": "$6(x - 2) + 7$",
-       "work": "$y = 6(x - 2) + 7$"
+       "work": "$y = 6(x - 2) + 7$",
+       "hint": "Put in the point's $x$-value for $a$, the height $f(a)$, and the slope you found."
       }
      ],
      "level": 3,
@@ -1564,7 +1675,8 @@
        "text": "",
        "answer": -1,
        "label": "$f(1)$ =",
-       "work": "$f(1) = -1$"
+       "work": "$f(1) = -1$",
+       "hint": "Put the $x$-value into the original function."
       },
       {
        "id": "T65.2",
@@ -1575,7 +1687,8 @@
        ],
        "label": "$f'(x)$ =",
        "show": "$4x$",
-       "work": "$f'(x) = 4x$"
+       "work": "$f'(x) = 4x$",
+       "hint": "Use the derivative rules. Deal with the whole function first: is it a sum, a product or a quotient?"
       },
       {
        "id": "T65.3",
@@ -1583,7 +1696,8 @@
        "text": "",
        "answer": 4,
        "label": "$f'(1)$ =",
-       "work": "$f'(1) = 4$"
+       "work": "$f'(1) = 4$",
+       "hint": "Put the $x$-value into the derivative."
       },
       {
        "id": "T65.4",
@@ -1595,7 +1709,8 @@
        ],
        "label": "$y$ =",
        "show": "$4(x - 1) - 1$",
-       "work": "$y = 4(x - 1) - 1$"
+       "work": "$y = 4(x - 1) - 1$",
+       "hint": "Put in the point's $x$-value for $a$, the height $f(a)$, and the slope you found."
       }
      ],
      "level": 3,
@@ -1612,7 +1727,8 @@
        "text": "",
        "answer": 5,
        "label": "$f(-1)$ =",
-       "work": "$f(-1) = 5$"
+       "work": "$f(-1) = 5$",
+       "hint": "Put the $x$-value into the original function."
       },
       {
        "id": "T66.2",
@@ -1623,7 +1739,8 @@
        ],
        "label": "$f'(x)$ =",
        "show": "$2x - 4$",
-       "work": "$f'(x) = 2x - 4$"
+       "work": "$f'(x) = 2x - 4$",
+       "hint": "Use the derivative rules. Deal with the whole function first: is it a sum, a product or a quotient?"
       },
       {
        "id": "T66.3",
@@ -1631,7 +1748,8 @@
        "text": "",
        "answer": -6,
        "label": "$f'(-1)$ =",
-       "work": "$f'(-1) = -6$"
+       "work": "$f'(-1) = -6$",
+       "hint": "Put the $x$-value into the derivative."
       },
       {
        "id": "T66.4",
@@ -1643,7 +1761,8 @@
        ],
        "label": "$y$ =",
        "show": "$-6(x + 1) + 5$",
-       "work": "$y = -6(x + 1) + 5$"
+       "work": "$y = -6(x + 1) + 5$",
+       "hint": "Put in the point's $x$-value for $a$, the height $f(a)$, and the slope you found."
       }
      ],
      "level": 3,
@@ -1660,7 +1779,8 @@
        "text": "",
        "answer": -1,
        "label": "$f(1)$ =",
-       "work": "$f(1) = -1$"
+       "work": "$f(1) = -1$",
+       "hint": "Put the $x$-value into the original function."
       },
       {
        "id": "T67.2",
@@ -1671,7 +1791,8 @@
        ],
        "label": "$f'(x)$ =",
        "show": "$3x^2$",
-       "work": "$f'(x) = 3x^2$"
+       "work": "$f'(x) = 3x^2$",
+       "hint": "Use the derivative rules. Deal with the whole function first: is it a sum, a product or a quotient?"
       },
       {
        "id": "T67.3",
@@ -1679,7 +1800,8 @@
        "text": "",
        "answer": 3,
        "label": "$f'(1)$ =",
-       "work": "$f'(1) = 3$"
+       "work": "$f'(1) = 3$",
+       "hint": "Put the $x$-value into the derivative."
       },
       {
        "id": "T67.4",
@@ -1691,7 +1813,8 @@
        ],
        "label": "$y$ =",
        "show": "$3(x - 1) - 1$",
-       "work": "$y = 3(x - 1) - 1$"
+       "work": "$y = 3(x - 1) - 1$",
+       "hint": "Put in the point's $x$-value for $a$, the height $f(a)$, and the slope you found."
       }
      ],
      "level": 3,
@@ -1708,7 +1831,8 @@
        "text": "",
        "answer": 2,
        "label": "$f(0)$ =",
-       "work": "$f(0) = 2$"
+       "work": "$f(0) = 2$",
+       "hint": "Put the $x$-value into the original function."
       },
       {
        "id": "T68.2",
@@ -1719,7 +1843,8 @@
        ],
        "label": "$f'(x)$ =",
        "show": "$6x - 1$",
-       "work": "$f'(x) = 6x - 1$"
+       "work": "$f'(x) = 6x - 1$",
+       "hint": "Use the derivative rules. Deal with the whole function first: is it a sum, a product or a quotient?"
       },
       {
        "id": "T68.3",
@@ -1727,7 +1852,8 @@
        "text": "",
        "answer": -1,
        "label": "$f'(0)$ =",
-       "work": "$f'(0) = -1$"
+       "work": "$f'(0) = -1$",
+       "hint": "Put the $x$-value into the derivative."
       },
       {
        "id": "T68.4",
@@ -1739,7 +1865,8 @@
        ],
        "label": "$y$ =",
        "show": "$-(x - 0) + 2$",
-       "work": "$y = -(x - 0) + 2$"
+       "work": "$y = -(x - 0) + 2$",
+       "hint": "Put in the point's $x$-value for $a$, the height $f(a)$, and the slope you found."
       }
      ],
      "level": 3,

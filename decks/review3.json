@@ -186,6 +186,7 @@
       "Mean Value Theorem"
      ],
      "answer": 1,
+     "hint": "Look for the key words: \"how fast\" means related rates, \"largest\" or \"cheapest\" means optimization, \"on $[a, b]$\" means check the endpoints, and \"estimate\" means a tangent line.",
      "explain": "Absolute extremes on a closed interval: test the critical points and the endpoints.",
      "topic": "Which tool?",
      "id": "W1",
@@ -201,6 +202,7 @@
       "Mean Value Theorem"
      ],
      "answer": 3,
+     "hint": "Look for the key words: \"how fast\" means related rates, \"largest\" or \"cheapest\" means optimization, \"on $[a, b]$\" means check the endpoints, and \"estimate\" means a tangent line.",
      "explain": "Average speed is 60, so the MVT guarantees an instant at 60.",
      "topic": "Which tool?",
      "id": "W2",
@@ -216,6 +218,7 @@
       "Linearization (tangent line)"
      ],
      "answer": 0,
+     "hint": "Look for the key words: \"how fast\" means related rates, \"largest\" or \"cheapest\" means optimization, \"on $[a, b]$\" means check the endpoints, and \"estimate\" means a tangent line.",
      "explain": "Find a root of $cos x - x$ with tangent lines.",
      "topic": "Which tool?",
      "id": "W3",
@@ -231,6 +234,7 @@
       "L'Hôpital's Rule"
      ],
      "answer": 0,
+     "hint": "Look for the key words: \"how fast\" means related rates, \"largest\" or \"cheapest\" means optimization, \"on $[a, b]$\" means check the endpoints, and \"estimate\" means a tangent line.",
      "explain": "Use the tangent line to $sqrt x$ at 4.",
      "topic": "Which tool?",
      "id": "W4",
@@ -246,6 +250,7 @@
       "L'Hôpital's Rule"
      ],
      "answer": 3,
+     "hint": "Look for the key words: \"how fast\" means related rates, \"largest\" or \"cheapest\" means optimization, \"on $[a, b]$\" means check the endpoints, and \"estimate\" means a tangent line.",
      "explain": "Form $0/0$.",
      "topic": "Which tool?",
      "id": "W5",
@@ -261,6 +266,7 @@
       "Mean Value Theorem"
      ],
      "answer": 0,
+     "hint": "Look for the key words: \"how fast\" means related rates, \"largest\" or \"cheapest\" means optimization, \"on $[a, b]$\" means check the endpoints, and \"estimate\" means a tangent line.",
      "explain": "Rates of connected quantities at an instant.",
      "topic": "Which tool?",
      "id": "W6",
@@ -276,6 +282,7 @@
       "Mean Value Theorem"
      ],
      "answer": 0,
+     "hint": "Look for the key words: \"how fast\" means related rates, \"largest\" or \"cheapest\" means optimization, \"on $[a, b]$\" means check the endpoints, and \"estimate\" means a tangent line.",
      "explain": "Make something as large as possible under a constraint.",
      "topic": "Which tool?",
      "id": "W7",
@@ -291,6 +298,7 @@
       "Closed interval method (critical points + endpoints)"
      ],
      "answer": 0,
+     "hint": "Look for the key words: \"how fast\" means related rates, \"largest\" or \"cheapest\" means optimization, \"on $[a, b]$\" means check the endpoints, and \"estimate\" means a tangent line.",
      "explain": "Sign chart of $f'$.",
      "topic": "Which tool?",
      "id": "W8",
@@ -306,6 +314,7 @@
       "First derivative sign chart"
      ],
      "answer": 2,
+     "hint": "Look for the key words: \"how fast\" means related rates, \"largest\" or \"cheapest\" means optimization, \"on $[a, b]$\" means check the endpoints, and \"estimate\" means a tangent line.",
      "explain": "Sign of $f''$.",
      "topic": "Which tool?",
      "id": "W9",
@@ -321,6 +330,7 @@
       "Closed interval method (critical points + endpoints)"
      ],
      "answer": 1,
+     "hint": "Look for the key words: \"how fast\" means related rates, \"largest\" or \"cheapest\" means optimization, \"on $[a, b]$\" means check the endpoints, and \"estimate\" means a tangent line.",
      "explain": "Second derivative test (or the first derivative test).",
      "topic": "Which tool?",
      "id": "W10",
@@ -336,6 +346,7 @@
       "Related rates"
      ],
      "answer": 3,
+     "hint": "Look for the key words: \"how fast\" means related rates, \"largest\" or \"cheapest\" means optimization, \"on $[a, b]$\" means check the endpoints, and \"estimate\" means a tangent line.",
      "explain": "Two rates linked by $x^2 + y^2 = L^2$.",
      "topic": "Which tool?",
      "id": "W11",
@@ -351,6 +362,7 @@
       "Newton's Method"
      ],
      "answer": 1,
+     "hint": "Look for the key words: \"how fast\" means related rates, \"largest\" or \"cheapest\" means optimization, \"on $[a, b]$\" means check the endpoints, and \"estimate\" means a tangent line.",
      "explain": "Form $∞/∞$.",
      "topic": "Which tool?",
      "id": "W12",
@@ -366,6 +378,7 @@
       "Closed interval method (critical points + endpoints)"
      ],
      "answer": 0,
+     "hint": "Look for the key words: \"how fast\" means related rates, \"largest\" or \"cheapest\" means optimization, \"on $[a, b]$\" means check the endpoints, and \"estimate\" means a tangent line.",
      "explain": "Minimize cost subject to a volume constraint.",
      "topic": "Which tool?",
      "id": "W13",
@@ -381,6 +394,7 @@
       "Linearization (tangent line)"
      ],
      "answer": 3,
+     "hint": "Look for the key words: \"how fast\" means related rates, \"largest\" or \"cheapest\" means optimization, \"on $[a, b]$\" means check the endpoints, and \"estimate\" means a tangent line.",
      "explain": "Differentials are linearization.",
      "topic": "Which tool?",
      "id": "W14",
@@ -396,6 +410,7 @@
       "Mean Value Theorem"
      ],
      "answer": 3,
+     "hint": "Look for the key words: \"how fast\" means related rates, \"largest\" or \"cheapest\" means optimization, \"on $[a, b]$\" means check the endpoints, and \"estimate\" means a tangent line.",
      "explain": "If it had two, Rolle's Theorem would give $f'(c) = 0$, but $f' = 3x^2 + 1 > 0$.",
      "topic": "Which tool?",
      "id": "W15",
@@ -411,6 +426,7 @@
       "Mean Value Theorem"
      ],
      "answer": 2,
+     "hint": "Look for the key words: \"how fast\" means related rates, \"largest\" or \"cheapest\" means optimization, \"on $[a, b]$\" means check the endpoints, and \"estimate\" means a tangent line.",
      "explain": "A quintic has no formula; iterate.",
      "topic": "Which tool?",
      "id": "W16",
@@ -426,6 +442,7 @@
       "Newton's Method"
      ],
      "answer": 2,
+     "hint": "Look for the key words: \"how fast\" means related rates, \"largest\" or \"cheapest\" means optimization, \"on $[a, b]$\" means check the endpoints, and \"estimate\" means a tangent line.",
      "explain": "Rates linked by $V = frac{4}{3}pi r^3$.",
      "topic": "Which tool?",
      "id": "W17",
@@ -441,6 +458,7 @@
       "Mean Value Theorem"
      ],
      "answer": 2,
+     "hint": "Look for the key words: \"how fast\" means related rates, \"largest\" or \"cheapest\" means optimization, \"on $[a, b]$\" means check the endpoints, and \"estimate\" means a tangent line.",
      "explain": "Maximize area under a geometric constraint.",
      "topic": "Which tool?",
      "id": "W18",
@@ -456,6 +474,7 @@
       "Mean Value Theorem"
      ],
      "answer": 1,
+     "hint": "Look for the key words: \"how fast\" means related rates, \"largest\" or \"cheapest\" means optimization, \"on $[a, b]$\" means check the endpoints, and \"estimate\" means a tangent line.",
      "explain": "Closed interval: critical point 2 and both endpoints.",
      "topic": "Which tool?",
      "id": "W19",
@@ -471,6 +490,7 @@
       "Linearization (tangent line)"
      ],
      "answer": 0,
+     "hint": "Look for the key words: \"how fast\" means related rates, \"largest\" or \"cheapest\" means optimization, \"on $[a, b]$\" means check the endpoints, and \"estimate\" means a tangent line.",
      "explain": "$0·∞$: rewrite as $frac{ln x}{1/x}$, then L’Hôpital.",
      "topic": "Which tool?",
      "id": "W20",
@@ -486,6 +506,7 @@
       "First derivative sign chart"
      ],
      "answer": 1,
+     "hint": "Look for the key words: \"how fast\" means related rates, \"largest\" or \"cheapest\" means optimization, \"on $[a, b]$\" means check the endpoints, and \"estimate\" means a tangent line.",
      "explain": "Where $f''$ changes sign.",
      "topic": "Which tool?",
      "id": "W21",
@@ -501,6 +522,7 @@
       "Mean Value Theorem"
      ],
      "answer": 1,
+     "hint": "Look for the key words: \"how fast\" means related rates, \"largest\" or \"cheapest\" means optimization, \"on $[a, b]$\" means check the endpoints, and \"estimate\" means a tangent line.",
      "explain": "Tangent line to $x^5$ at 2.",
      "topic": "Which tool?",
      "id": "W22",
@@ -517,6 +539,7 @@
      "type": "tf",
      "text": "A critical point can occur where $f'(x)$ does not exist.",
      "answer": true,
+     "hint": "Think of $|x|$ at 0.",
      "explain": "Sharp corners, cusps, and vertical tangents are critical points as long as $f$ is defined there.",
      "topic": "Max and Mins",
      "level": 1
@@ -532,6 +555,7 @@
       "$x = 0$ is not a critical point"
      ],
      "answer": 0,
+     "hint": "Look at $x^3$ just left and just right of 0.",
      "explain": "A flat tangent makes it a critical point, but that is only a suspect. For $x^3$ the graph keeps climbing, so it is neither.",
      "topic": "Max and Mins",
      "level": 1
@@ -550,6 +574,7 @@
       "local",
       "zeros"
      ],
+     "hint": "Which $x$-values are on the list of candidates? What do you compare at the end?",
      "explain": "Test every critical point and both endpoints. The largest value is the max and the smallest value is the min.",
      "topic": "Max and Mins",
      "level": 1
@@ -566,6 +591,7 @@
       "Neither one"
      ],
      "answer": 1,
+     "hint": "Picture the graph. Is there a highest height it actually reaches? A lowest?",
      "explain": "The highest point is $(0, 1)$. The graph only gets closer to 0 on the sides, so there is no lowest point.",
      "topic": "Max and Mins",
      "level": 1
@@ -575,6 +601,7 @@
      "type": "tf",
      "text": "$f(x) = |x|$ has a local minimum at $x = 0$, so Fermat's Theorem says $f'(0) = 0$.",
      "answer": false,
+     "hint": "Fermat's Theorem needs $f'(c)$ to exist. Does $|x|$ have a slope at 0?",
      "explain": "$|x|$ is not differentiable at 0, so Fermat's Theorem does not apply. The point $x = 0$ is critical because $f'(0)$ does not exist.",
      "topic": "Max and Mins",
      "level": 1
@@ -584,6 +611,7 @@
      "type": "tf",
      "text": "A function that is continuous on $[a, b]$ must have both an absolute maximum and an absolute minimum on $[a, b]$.",
      "answer": true,
+     "hint": "This is what the Extreme Value Theorem promises.",
      "explain": "That is exactly the Extreme Value Theorem.",
      "topic": "Max and Mins",
      "level": 1
@@ -593,6 +621,7 @@
      "type": "tf",
      "text": "If $f'(x) = g'(x)$ for every $x$, then $f(x) = g(x)$.",
      "answer": false,
+     "hint": "Try $x^2$ and $x^2 + 5$.",
      "explain": "Only $f = g + C$. For example $x^2$ and $x^2 + 5$.",
      "topic": "Mean Value Theorem",
      "level": 1
@@ -602,6 +631,7 @@
      "type": "tf",
      "text": "If $f'(x) = 0$ for every $x$ in an interval, then $f$ is constant there.",
      "answer": true,
+     "hint": "If the slope is always 0, can the height ever change?",
      "explain": "A corollary of the MVT.",
      "topic": "Mean Value Theorem",
      "level": 1
@@ -617,6 +647,7 @@
       "None"
      ],
      "answer": 0,
+     "hint": "It is the special case where the ends are level.",
      "explain": "Tilt the picture: subtract the secant line from $f$ and apply Rolle's Theorem.",
      "topic": "Mean Value Theorem",
      "level": 1
@@ -626,6 +657,7 @@
      "type": "tf",
      "text": "The Mean Value Theorem tells you exactly where $c$ is.",
      "answer": false,
+     "hint": "Does the theorem give a location, or only a promise?",
      "explain": "It only promises that some $c$ exists. You find it yourself by solving $f'(c)$ = the secant slope.",
      "topic": "Mean Value Theorem",
      "level": 1
@@ -644,6 +676,7 @@
       0,
       1
      ],
+     "hint": "One condition is about the function and one is about the interval.",
      "explain": "Only continuity on a closed interval. No derivatives needed.",
      "topic": "Mean Value Theorem",
      "level": 1
@@ -658,6 +691,7 @@
       "No: $f$ is not differentiable"
      ],
      "answer": 0,
+     "hint": "Check the two conditions: continuous on the closed interval, and a slope at every point inside.",
      "explain": "Polynomials are continuous and differentiable everywhere. Equal ends are not required.",
      "topic": "Mean Value Theorem",
      "level": 1
@@ -673,6 +707,7 @@
       "$x_1$ = 0"
      ],
      "answer": 0,
+     "hint": "The tangent line is almost flat. How far do you travel before it reaches the axis?",
      "explain": "A nearly flat tangent crosses the axis far away. Dividing by a tiny $f'(x_0)$ makes a huge jump.",
      "topic": "Newton's Method",
      "level": 1
@@ -690,6 +725,7 @@
       "y-axis",
       "normal"
      ],
+     "hint": "Which line touches the curve at $x_0$? Which axis has height 0?",
      "explain": "Follow the tangent line at $x_0$ down to the $x$-axis.",
      "topic": "Newton's Method",
      "level": 1
@@ -699,6 +735,7 @@
      "type": "tf",
      "text": "Newton's method usually gives the exact root after one step.",
      "answer": false,
+     "hint": "Is the curve the same as its tangent line?",
      "explain": "One step gives an approximation. Repeating the step makes it better and better.",
      "topic": "Newton's Method",
      "level": 1
@@ -708,6 +745,7 @@
      "type": "tf",
      "text": "For a smooth function, if $x_0$ is close enough to a root, the guesses usually close in on that root very quickly.",
      "answer": true,
+     "hint": "Close up, a smooth curve looks a lot like its tangent line.",
      "explain": "Near the root the curve looks like its tangent line, so each step lands very close. (It needs $f'$ not to be 0 at the root.)",
      "topic": "Newton's Method",
      "level": 1
@@ -723,6 +761,7 @@
       "You can't tell"
      ],
      "answer": 0,
+     "hint": "Look at the sign of $frac{f}{f'}$, then subtract it.",
      "explain": "The fraction is negative, and subtracting a negative moves right. Below the axis and rising: the root is ahead.",
      "topic": "Newton's Method",
      "level": 1
@@ -732,6 +771,7 @@
      "type": "tf",
      "text": "$dx$ and $Δx$ mean the same thing.",
      "answer": true,
+     "hint": "Both are the change you choose in the input.",
      "explain": "Both are the change in $x$ that you choose.",
      "topic": "Linearization",
      "level": 1
@@ -758,6 +798,7 @@
        "the approximate value of $f(x)$"
       ]
      ],
+     "hint": "Put $x = a$ into $L(x)$. What is left?",
      "explain": "Point, slope, line.",
      "topic": "Linearization",
      "level": 1
@@ -773,6 +814,7 @@
       "$f(x) = ln x$ at $a = e$"
      ],
      "answer": 0,
+     "hint": "Look for a nearby input where the function is easy to work out exactly.",
      "explain": "$ln 1 = 0$ and 1 is close to 1.04. ($ln 0$ doesn't exist.)",
      "topic": "Linearization",
      "level": 1
@@ -788,6 +830,7 @@
       "impossible to tell"
      ],
      "answer": 0,
+     "hint": "Draw a curve that bends up, like a cup, and its tangent line. Which one is on top?",
      "explain": "A concave-up curve bends up away from its tangent line, so the line sits below it.",
      "topic": "Linearization",
      "level": 1
@@ -803,6 +846,7 @@
       "1"
      ],
      "answer": 0,
+     "hint": "$L(x)$ is a line. Which number multiplies $x$?",
      "explain": "$L$ is a line with slope $f'(a)$.",
      "topic": "Linearization",
      "level": 1
@@ -817,6 +861,7 @@
       "$∞ - ∞$"
      ],
      "answer": 1,
+     "hint": "Look at each part by itself. Where is it heading? Then put the two together.",
      "explain": "Find where each part goes on its own: that gives $0^0$.",
      "id": "lh_TF6",
      "topic": "L'Hôpital's Rule",
@@ -838,6 +883,7 @@
       3,
       4
      ],
+     "hint": "For each one, ask if the two parts pull in different directions.",
      "explain": "$∞·∞$ → ∞, $∞ + ∞$ → ∞, $0 - ∞$ → −∞.",
      "id": "lh_TF33",
      "topic": "L'Hôpital's Rule",
@@ -853,6 +899,7 @@
       "Not indeterminate"
      ],
      "answer": 1,
+     "hint": "Look at each part by itself. Where is it heading? Then put the two together.",
      "explain": "Find where each part goes on its own: that gives $0/0$.",
      "id": "lh_TF15",
      "topic": "L'Hôpital's Rule",
@@ -868,6 +915,7 @@
       "$∞^0$"
      ],
      "answer": 2,
+     "hint": "Look at each part by itself. Where is it heading? Then put the two together.",
      "explain": "Find where each part goes on its own: that gives $∞ - ∞$.",
      "id": "lh_TF4",
      "topic": "L'Hôpital's Rule",
@@ -883,6 +931,7 @@
       "$0^0$"
      ],
      "answer": 0,
+     "hint": "Look at each part by itself. Where is it heading? Then put the two together.",
      "explain": "Top → 0, bottom → 1: the form is $0/1$, so the limit is just 0.",
      "id": "lh_TF17",
      "topic": "L'Hôpital's Rule",
@@ -913,6 +962,7 @@
        "$0/0$"
       ]
      ],
+     "hint": "Look at each part by itself. Where is it heading? Then put the two together.",
      "explain": "Look at each part on its own.",
      "id": "lh_TF34",
      "topic": "L'Hôpital's Rule",
@@ -922,6 +972,7 @@
      "type": "tf",
      "text": "If $f''(x) > 0$ on an interval, the graph is concave up there.",
      "answer": true,
+     "hint": "$f''$ tells you if the slopes are growing or shrinking.",
      "explain": "Cup shape.",
      "id": "cs_T17",
      "topic": "Curve Sketching",
@@ -937,6 +988,7 @@
       "Local max"
      ],
      "answer": 2,
+     "hint": "The test needs $f''$ to be positive or negative. Is it?",
      "explain": "Examples: $x^3$ (neither), $x^4$ (min), $-x^4$ (max) all have this.",
      "id": "cs_T14",
      "topic": "Curve Sketching",
@@ -951,6 +1003,7 @@
       "a local max"
      ],
      "answer": 2,
+     "hint": "The slope is 0. Does the graph bend like a cup or like a frown there?",
      "explain": "Concave down at a flat spot: max.",
      "id": "cs_T12",
      "topic": "Curve Sketching",
@@ -966,6 +1019,7 @@
       "$(0, ∞)$"
      ],
      "answer": 2,
+     "hint": "This is the graph of $f'$, not $f$. $f$ goes up where this graph is above the axis.",
      "explain": "$f'$ is above the axis between −2 and 2.",
      "graph": "curve_p2",
      "id": "cs_T1",
@@ -981,6 +1035,7 @@
       "a local min"
      ],
      "answer": 2,
+     "hint": "The slope is 0. Does the graph bend like a cup or like a frown there?",
      "explain": "Concave up at a flat spot: min.",
      "id": "cs_T13",
      "topic": "Curve Sketching",
@@ -995,6 +1050,7 @@
       "a local max"
      ],
      "answer": 1,
+     "hint": "Downhill, flat for a moment, then downhill again. Is that a peak or a valley?",
      "explain": "No sign change: just a flat spot on the way down.",
      "id": "cs_T11",
      "topic": "Curve Sketching",
@@ -1010,6 +1066,7 @@
       "$x$ = 2"
      ],
      "answer": 3,
+     "hint": "This is the graph of $f'$. Look for where it **crosses** the axis, and which way.",
      "explain": "$f'$ goes from + to − at 2.",
      "graph": "curve_p2",
      "id": "cs_T2",
@@ -1025,6 +1082,7 @@
       "$xy = 192$"
      ],
      "answer": 2,
+     "hint": "What number or condition in the problem is fixed? Write an equation that uses it.",
      "explain": "The constraint is the fixed condition you must obey. You use it to eliminate a variable.",
      "id": "op_S9",
      "topic": "Optimization",
@@ -1040,6 +1098,7 @@
       "The height (minimize)"
      ],
      "answer": 0,
+     "hint": "What does the problem want to be the largest, smallest, shortest or cheapest?",
      "explain": "Read the question at the end: that names the quantity to make biggest or smallest. Everything else is a constraint.",
      "figure": "<svg viewBox=\"0 0 320 170\" role=\"img\"><ellipse class=\"f-line\" cx=\"160\" cy=\"30\" rx=\"60\" ry=\"13\" style=\"stroke-dasharray:5 4\"/><path class=\"f-fill\" d=\"M100 30 V140 A60 13 0 0 0 220 140 V30\"/><line class=\"f-acc\" x1=\"160\" y1=\"140\" x2=\"220\" y2=\"140\"/><text x=\"190\" y=\"134\" text-anchor=\"middle\">r</text><text x=\"232\" y=\"90\" text-anchor=\"start\">h</text><text x=\"160\" y=\"20\" text-anchor=\"middle\" class=\"f-s\">open top</text></svg>",
      "id": "op_S10",
@@ -1056,6 +1115,7 @@
       "The crust length (maximize)"
      ],
      "answer": 2,
+     "hint": "What does the problem want to be the largest, smallest, shortest or cheapest?",
      "explain": "Read the question at the end: that names the quantity to make biggest or smallest. Everything else is a constraint.",
      "id": "op_S43",
      "topic": "Optimization",
@@ -1071,6 +1131,7 @@
       "The page width (maximize)"
      ],
      "answer": 1,
+     "hint": "What does the problem want to be the largest, smallest, shortest or cheapest?",
      "explain": "Read the question at the end: that names the quantity to make biggest or smallest. Everything else is a constraint.",
      "id": "op_S34",
      "topic": "Optimization",
@@ -1086,6 +1147,7 @@
       "The perimeter (maximize)"
      ],
      "answer": 2,
+     "hint": "What does the problem want to be the largest, smallest, shortest or cheapest?",
      "explain": "Read the question at the end: that names the quantity to make biggest or smallest. Everything else is a constraint.",
      "figure": "<svg viewBox=\"0 0 320 170\" role=\"img\"><line class=\"f-line\" style=\"stroke-width:6\" x1=\"60\" y1=\"30\" x2=\"260\" y2=\"30\"/><text x=\"160\" y=\"22\" text-anchor=\"middle\" class=\"f-s\">wall</text><path class=\"f-line\" d=\"M80 33 V140 H240 V33\"/><text x=\"66\" y=\"92\" text-anchor=\"end\">x</text><text x=\"160\" y=\"158\" text-anchor=\"middle\">y</text><text x=\"254\" y=\"92\" text-anchor=\"start\">x</text></svg>",
      "id": "op_S4",
@@ -1104,6 +1166,7 @@
      "keys": [
       "sqrt("
      ],
+     "hint": "Everything depends on $t$. Differentiate as usual, and multiply by that variable's rate each time.",
      "explain": "$y' = frac{x'}{2sqrt x}$.",
      "id": "rr_D8",
      "topic": "Related Rates",
@@ -1121,6 +1184,7 @@
      "keys": [
       "pi"
      ],
+     "hint": "Everything depends on $t$. Differentiate as usual, and multiply by that variable's rate each time.",
      "explain": "$y' = -frac{x'}{x^2}$.",
      "id": "rr_D9",
      "topic": "Related Rates",
@@ -1138,6 +1202,7 @@
      "keys": [
       "pi"
      ],
+     "hint": "Everything depends on $t$. Differentiate as usual, and multiply by that variable's rate each time.",
      "explain": "$S' = 8pi r r'$.",
      "id": "rr_D6",
      "topic": "Related Rates",
@@ -1155,6 +1220,7 @@
      "keys": [
       "pi"
      ],
+     "hint": "Everything depends on $t$. Differentiate as usual, and multiply by that variable's rate each time.",
      "explain": "$V' = frac{pi}{4}h^2 h'$.",
      "id": "rr_D12",
      "topic": "Related Rates",
@@ -1166,6 +1232,7 @@
      "graph": "maxmin_Ed",
      "ask": "absmin",
      "answer": "NONE",
+     "hint": "Find the highest or lowest point the graph actually reaches. An open circle is not reached. Check if the question wants the height or the $x$-value.",
      "explain": "The left piece heads down toward the open circle at height $-2$ but never reaches it, and the filled point is higher. There is no absolute minimum.",
      "topic": "Max and Mins",
      "level": 2
@@ -1176,6 +1243,7 @@
      "graph": "maxmin_H1",
      "ask": "absmax",
      "answer": "NONE",
+     "hint": "Find the highest or lowest point the graph actually reaches. An open circle is not reached. Check if the question wants the height or the $x$-value.",
      "explain": "The graph keeps climbing to the right. The hilltop is only a local maximum, so there is no absolute maximum.",
      "topic": "Max and Mins",
      "level": 2
@@ -1186,6 +1254,7 @@
      "graph": "maxmin_Ed",
      "ask": "argmax",
      "answer": 0,
+     "hint": "Find the highest or lowest point the graph actually reaches. An open circle is not reached. Check if the question wants the height or the $x$-value.",
      "explain": "The highest point is $(0, 2)$. It occurs at $x = 0$.",
      "topic": "Max and Mins",
      "level": 2
@@ -1204,6 +1273,7 @@
      "text": "Find the absolute **minimum** of $f(x) = 3x^2 - 9x$ on $[-1, 2]$.",
      "label": "Absolute min =",
      "answer": -6.75,
+     "hint": "Find the critical points inside the interval and add the two endpoints. Plug them all into $f$ and compare.",
      "explain": "$f'(x) = 6x - 9 = 0$ at $x = 1.5$. The critical point: $x = 1.5$. Test the endpoints too: $f(-1) = 12$; $f(1.5) = -6.75$; $f(2) = -6$. The smallest is -6.75.",
      "topic": "Max and Mins",
      "level": 2
@@ -1214,6 +1284,7 @@
      "graph": "maxmin_Ee",
      "ask": "argmax",
      "answer": 5,
+     "hint": "Find the highest or lowest point the graph actually reaches. An open circle is not reached. Check if the question wants the height or the $x$-value.",
      "explain": "The highest point is $(5, 9)$. It occurs at $x = 5$.",
      "topic": "Max and Mins",
      "level": 2
@@ -1224,6 +1295,7 @@
      "graph": "maxmin_P2",
      "ask": "absmax",
      "answer": "NONE",
+     "hint": "Find the highest or lowest point the graph actually reaches. An open circle is not reached. Check if the question wants the height or the $x$-value.",
      "explain": "The graph heads toward the open circle at height 9 but never reaches it. There is no absolute maximum.",
      "topic": "Max and Mins",
      "level": 2
@@ -1245,6 +1317,7 @@
        5.999
       ]
      },
+     "hint": "The ends are level, so set $f'(c) = 0$. Keep only answers inside the interval.",
      "explain": "$f(0) = f(6) = 0$. $2c - 6 = 0$ gives $c = 3$.",
      "topic": "Mean Value Theorem",
      "level": 2
@@ -1266,6 +1339,7 @@
        2.999
       ]
      },
+     "hint": "Find the slope between the endpoints first. Set $f'(c)$ equal to it, solve, and keep only answers inside the interval.",
      "explain": "Secant slope = 27/3 = 9. $3c^2 = 9$ gives $c = √3 ≈ 1.7321$ (−√3 is outside).",
      "topic": "Mean Value Theorem",
      "level": 2
@@ -1284,6 +1358,7 @@
        "answer": 2
       }
      ],
+     "hint": "Average velocity is the change in position over the change in time. Then set $s'(t)$ equal to it.",
      "explain": "Average = (28 − 0)/4 = 7. $2c + 3 = 7$ gives $c = 2$.",
      "topic": "Mean Value Theorem",
      "level": 3
@@ -1305,6 +1380,7 @@
        2.999
       ]
      },
+     "hint": "Find the slope between the endpoints first. Set $f'(c)$ equal to it, solve, and keep only answers inside the interval.",
      "explain": "Secant slope = (9 − 1)/2 = 4. $2c = 4$ gives $c = 2$.",
      "topic": "Mean Value Theorem",
      "level": 2
@@ -1315,6 +1391,7 @@
      "text": "You drive 150 miles in 2.5 hours. By the MVT, at some moment your speedometer read exactly…",
      "label": "mph =",
      "answer": 60,
+     "hint": "Find the average speed: distance over time.",
      "explain": "150/2.5 = 60 mph.",
      "topic": "Mean Value Theorem",
      "level": 2
@@ -1345,6 +1422,7 @@
        "calc": "x1"
       }
      ],
+     "hint": "Next guess = old guess − $frac{f}{f'}$, both at the old guess. If $f'$ is 0 there, the method breaks down.",
      "explain": "$f'(x)$ = $2x$.  $x_1$ = $2 - frac{-1}{4}$ ≈ 2.25",
      "topic": "Newton's Method",
      "level": 3
@@ -1370,6 +1448,7 @@
       "expr": "x^5-x-1",
       "x0": 1
      },
+     "hint": "Next guess = old guess − $frac{f}{f'}$, both at the old guess.",
      "explain": "$x_1$ ≈ 1.25 and $x_2$ ≈ 1.178459",
      "topic": "Newton's Method",
      "level": 3
@@ -1385,6 +1464,7 @@
        "answer": 4.5
       }
      ],
+     "hint": "Next guess = old guess − $frac{f}{f'}$, both at the old guess. If $f'$ is 0 there, the method breaks down.",
      "explain": "$x_1$ = $2 - frac{5}{-2}$ = 4.5",
      "topic": "Newton's Method",
      "level": 3
@@ -1415,6 +1495,7 @@
        "calc": "x1"
       }
      ],
+     "hint": "Next guess = old guess − $frac{f}{f'}$, both at the old guess. If $f'$ is 0 there, the method breaks down.",
      "explain": "$f'(x)$ = $4x^3$.  $x_1$ = $1 - frac{-1}{4}$ ≈ 1.25",
      "topic": "Newton's Method",
      "level": 3
@@ -1445,6 +1526,7 @@
        "calc": "x1"
       }
      ],
+     "hint": "Next guess = old guess − $frac{f}{f'}$, both at the old guess. If $f'$ is 0 there, the method breaks down.",
      "explain": "$f'(x)$ = $-frac{2}{x^2} - 2x$.  $x_1$ = $2 - frac{-2}{-4.5}$ ≈ 1.555556",
      "topic": "Newton's Method",
      "level": 3
@@ -1468,6 +1550,7 @@
        "tol": 0.0005
       }
      ],
+     "hint": "You need two things at $a$: the height $f(a)$ and the slope $f'(a)$. Then $L(x) = f(a) + f'(a)(x - a)$.",
      "explain": "$f'(16) = 1/8$. $L = 4 + (0.125)(-0.2) ≈ 3.975$. (The real value is 3.974921.)",
      "topic": "Linearization",
      "level": 3
@@ -1479,6 +1562,7 @@
      "label": "$dV$ ≈",
      "answer": 75,
      "tol": 0.01,
+     "hint": "Error in the output ≈ derivative times error in the input.",
      "explain": "$dV = 3s^2 ds = 3(25)(1) = 75$ cm³. (With an error this big, the real change is 91: $dy$ is best for small $dx$.)",
      "topic": "Linearization",
      "level": 2
@@ -1502,6 +1586,7 @@
        "tol": 0.0005
       }
      ],
+     "hint": "You need two things at $a$: the height $f(a)$ and the slope $f'(a)$. Then $L(x) = f(a) + f'(a)(x - a)$.",
      "explain": "$f'(x) = 2x$. $L = 9 + (6)(-0.02) ≈ 8.88$. (The real value is 8.8804.)",
      "topic": "Linearization",
      "level": 3
@@ -1522,6 +1607,7 @@
        "tol": 0.0002
       }
      ],
+     "hint": "$dy$ uses the derivative: $f'(x) dx$. $Δy$ is the real change: $f(x + dx) - f(x)$.",
      "explain": "$dy = 2(5)(−0.1)$ = -1, and $Δy = f(4.9) - f(5)$ = -0.99.",
      "topic": "Linearization",
      "level": 3
@@ -1542,6 +1628,7 @@
        "tol": 0.0002
       }
      ],
+     "hint": "$dy$ uses the derivative: $f'(x) dx$. $Δy$ is the real change: $f(x + dx) - f(x)$.",
      "explain": "$dy = frac{1}{2sqrt(4)}(0.2)$ = 0.05, and $Δy = f(4.2) - f(4)$ = 0.04939.",
      "topic": "Linearization",
      "level": 3
@@ -1552,6 +1639,7 @@
      "answer": 1,
      "label": "Limit =",
      "tol": 0.001,
+     "hint": "Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.",
      "explain": "$frac{sec^2 x}{1}$ → 1.",
      "id": "lh_TB4",
      "topic": "L'Hôpital's Rule",
@@ -1563,6 +1651,7 @@
      "answer": 20.085537,
      "label": "Limit =",
      "tol": 0.002,
+     "hint": "Name the form first. Turn a product into a fraction. For a power, take $ln$ first, and undo it with $e$ at the end.",
      "explain": "$ln y = frac{ln(1 + 3/x)}{1/x}$ → 3, so $y$ → $e^3$ ≈ 20.09.",
      "id": "lh_TO10",
      "topic": "L'Hôpital's Rule",
@@ -1574,6 +1663,7 @@
      "answer": 0.5,
      "label": "Limit =",
      "tol": 0.001,
+     "hint": "Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.",
      "explain": "$frac{e^x - 1}{2x}$ is still $0/0$; again: $frac{e^x}{2}$ → $frac{1}{2}$.",
      "id": "lh_TB7",
      "topic": "L'Hôpital's Rule",
@@ -1585,6 +1675,7 @@
      "answer": 1,
      "label": "Limit =",
      "tol": 0.002,
+     "hint": "Name the form first. Turn a product into a fraction. For a power, take $ln$ first, and undo it with $e$ at the end.",
      "explain": "$frac{π/2 - x}{cot x}$ → $frac{-1}{-csc^2 x}$ → 1.",
      "id": "lh_TO17",
      "topic": "L'Hôpital's Rule",
@@ -1596,6 +1687,7 @@
      "answer": 2,
      "label": "Limit =",
      "tol": 0.001,
+     "hint": "Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.",
      "explain": "$frac{e^x + e^(-x)}{cos x}$ → 2.",
      "id": "lh_TB19",
      "topic": "L'Hôpital's Rule",
@@ -1607,6 +1699,7 @@
      "answer": 0,
      "label": "Limit =",
      "tol": 0.001,
+     "hint": "Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.",
      "explain": "$frac{2x}{e^x}$ → $frac{2}{e^x}$ → 0.",
      "id": "lh_TB8",
      "topic": "L'Hôpital's Rule",
@@ -1618,6 +1711,7 @@
      "answer": 2.718282,
      "label": "Limit =",
      "tol": 0.002,
+     "hint": "Name the form first. Turn a product into a fraction. For a power, take $ln$ first, and undo it with $e$ at the end.",
      "explain": "$ln y = frac{ln(1 + x)}{x}$ → 1, so $y$ → e ≈ 2.718.",
      "id": "lh_TO11",
      "topic": "L'Hôpital's Rule",
@@ -1639,6 +1733,7 @@
        "keys": [
         "pi"
        ],
+       "hint": "Everything changes with time, so each variable you differentiate brings its own rate, like $r'$.",
        "explain": "$V' = 4pi r^2 r'$."
       },
       {
@@ -1647,6 +1742,7 @@
        "answer": 0.31831,
        "label": "$r'$ ≈",
        "tol": 0.001,
+       "hint": "Put in the numbers you know, then divide to get the rate alone.",
        "explain": "$100 = 100pi r'$, so $r' = frac{1}{pi}$ ≈ 0.318 cm/s."
       },
       {
@@ -1661,6 +1757,7 @@
        "keys": [
         "pi"
        ],
+       "hint": "Everything changes with time, so each variable you differentiate brings its own rate, like $r'$.",
        "explain": "$S' = 8pi r r'$."
       },
       {
@@ -1668,6 +1765,7 @@
        "text": "Plug in $r$ = 5 and the $r'$ you just found.",
        "answer": 40,
        "label": "$S'$ =",
+       "hint": "Put the numbers in now, after differentiating. Watch the signs of the rates.",
        "explain": "$8pi(5)(frac{1}{pi})$ = 40 cm²/s. Part 2 needed the answer to part 1."
       }
      ],
@@ -1690,9 +1788,11 @@
         "One: $V$"
        ],
        "answer": 0,
+       "hint": "Reread the problem and count the quantities that are growing or shrinking.",
        "explain": "Both $r$ and $h$ change, so expect the product rule."
       },
       {
+       "hint": "Everything changes with time, so each variable you differentiate brings its own rate, like $r'$.",
        "explain": "$V' = frac{pi}{3}(2r r' h + r^2 h')$.",
        "type": "mc",
        "text": "$$V = frac{1}{3}pi r^2 h$$\nDifferentiate with respect to $t$.\n$V'$ =",
@@ -1710,6 +1810,7 @@
        "answer": 138.230077,
        "label": "$V'$ ≈",
        "tol": 0.05,
+       "hint": "Put the numbers in now, after differentiating. Watch the signs of the rates.",
        "explain": "$frac{pi}{3}(96 + 36) = 44pi$ ≈ 138.2 ft³/min."
       }
      ],
@@ -1732,6 +1833,7 @@
         "$15s = 6x$"
        ],
        "answer": 1,
+       "hint": "Draw the big triangle and the small one inside it. Matching sides have the same ratio.",
        "explain": "The big triangle (post) and small triangle (person) share the tip of the shadow."
       },
       {
@@ -1742,6 +1844,7 @@
         "x"
        ],
        "label": "$s$ =",
+       "hint": "Cross-multiply, then get $s$ alone on one side.",
        "explain": "$15s = 6x + 6s$, so $9s = 6x$ and $s = frac{2}{3}x$."
       },
       {
@@ -1750,6 +1853,7 @@
        "answer": 3.333333,
        "label": "$s'$ ≈",
        "tol": 0.002,
+       "hint": "Put the person's walking speed in for $x'$.",
        "explain": "$frac{2}{3}(5)$ ≈ 3.33 ft/s, no matter where the person is."
       }
      ],
@@ -1772,6 +1876,7 @@
         "$r = frac{h}{2}$"
        ],
        "answer": 2,
+       "hint": "Draw the big triangle and the small one inside it. Matching sides have the same ratio.",
        "explain": "$frac{r}{h} = frac{10}{20}$."
       },
       {
@@ -1785,6 +1890,7 @@
        "keys": [
         "pi"
        ],
+       "hint": "Replace $r$ using the ratio from the last step, then simplify so only $h$ is left.",
        "explain": "$frac{1}{3}pi(frac{h}{2})^2 h = frac{pi h^3}{12}$."
       },
       {
@@ -1799,6 +1905,7 @@
        "keys": [
         "pi"
        ],
+       "hint": "Everything changes with time, so each variable you differentiate brings its own rate, like $r'$.",
        "explain": "$V' = frac{pi}{4}h^2 h'$."
       },
       {
@@ -1807,6 +1914,7 @@
        "answer": -0.002653,
        "label": "$h'$ ≈",
        "tol": 0.0001,
+       "hint": "Put in the numbers you know, then divide to get the rate alone.",
        "explain": "$h' = frac{4(-0.3)}{pi(144)}$ ≈ −0.00265 ft/s."
       }
      ],
@@ -1826,6 +1934,7 @@
        "answer": 173.205081,
        "label": "$x$ ≈",
        "tol": 0.01,
+       "hint": "Use the right triangle: $a^2 + b^2 = c^2$.",
        "explain": "$sqrt(200^2 - 100^2)$ ≈ 173.2 ft."
       },
       {
@@ -1837,9 +1946,11 @@
         "$tan θ = frac{x}{100}$"
        ],
        "answer": 1,
+       "hint": "Draw the picture and label it. Look for a right triangle, or a formula for an area or volume.",
        "explain": "Opposite over adjacent."
       },
       {
+       "hint": "Differentiate both sides with respect to $t$: the left side is $sec^2(θ)·θ'$. Then divide to get $θ'$ alone.",
        "explain": "$sec^2 θ · θ' = -frac{100x'}{x^2}$, so $θ' = -frac{100x'}{x^2 sec^2 θ}$.",
        "type": "mc",
        "text": "Differentiate\n$$tan θ = frac{100}{x}$$\nSolve for $θ'$.",
@@ -1857,6 +1968,7 @@
        "answer": -0.02,
        "label": "$θ'$ =",
        "tol": 0.0005,
+       "hint": "Put the numbers in now, after differentiating. Watch the signs of the rates.",
        "explain": "$θ' = -frac{100(8)}{40000}$ = −0.02 rad/s. The angle is shrinking."
       }
      ],
@@ -1879,6 +1991,7 @@
         "The area of the photo (maximize)"
        ],
        "answer": 0,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Get this right first. It decides which function you differentiate."
       },
       {
@@ -1890,6 +2003,7 @@
         "$x + y = 72$"
        ],
        "answer": 1,
+       "hint": "What number in the problem is fixed and cannot change? Write an equation that uses it.",
        "explain": "The fixed condition."
       },
       {
@@ -1901,6 +2015,7 @@
        ],
        "label": "$A(x)$ =",
        "show": "$(x + 4)(frac{72}{x} + 8)$",
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "Photo $x$ by $y$ with $y = frac{72}{x}$. Poster is $(x + 4)$ by $(y + 8)$."
       },
       {
@@ -1911,6 +2026,7 @@
         "x"
        ],
        "label": "$A′(x)$ =",
+       "hint": "Take the derivative of the function you just wrote. Simplify or rewrite it first if that helps.",
        "explain": "Set this equal to 0 to find the critical point."
       },
       {
@@ -1919,6 +2035,7 @@
        "answer": 6,
        "label": "Photo width $x$ =",
        "tol": 0.01,
+       "hint": "Set the derivative equal to 0 and solve. Keep only the answer that makes sense in the problem.",
        "explain": "Solve the derivative = 0 inside the allowed range."
       },
       {
@@ -1930,6 +2047,7 @@
         "No, it is the opposite kind"
        ],
        "answer": 0,
+       "hint": "Check the second derivative there, or compare with the values on each side and at the ends.",
        "explain": "Always justify it. With one critical point, the first derivative test settles it."
       },
       {
@@ -1938,6 +2056,7 @@
        "answer": 200,
        "label": "Area =",
        "tol": 0.2,
+       "hint": "Put the critical point back into the function, and check what the question asks for.",
        "explain": "Photo 6 by 12, poster 10 by 20 = 200 in². The 72 is the constraint, not what we minimize."
       }
      ],
@@ -1959,6 +2078,7 @@
         "The cut size (minimize)"
        ],
        "answer": 1,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Get this right first. It decides which function you differentiate."
       },
       {
@@ -1970,6 +2090,7 @@
         "$x + 12 = 24$"
        ],
        "answer": 0,
+       "hint": "What number in the problem is fixed and cannot change? Write an equation that uses it.",
        "explain": "The fixed condition."
       },
       {
@@ -1981,9 +2102,11 @@
        ],
        "label": "$V(x)$ =",
        "show": "$x(12 - 2x)^2$",
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "The base is $(12 - 2x)$ square and the height is $x$."
       },
       {
+       "hint": "Take the derivative of the function you just wrote. Simplify or rewrite it first if that helps.",
        "explain": "Set this equal to 0 to find the critical point.",
        "type": "mc",
        "text": "Differentiate it.\n$V′(x)$ =",
@@ -2001,6 +2124,7 @@
        "answer": 2,
        "label": "$x$ =",
        "tol": 0.01,
+       "hint": "Set the derivative equal to 0 and solve. Keep only the answer that makes sense in the problem.",
        "explain": "Solve the derivative = 0 inside the allowed range."
       },
       {
@@ -2012,6 +2136,7 @@
         "No, it is the opposite kind"
        ],
        "answer": 1,
+       "hint": "Check the second derivative there, or compare with the values on each side and at the ends.",
        "explain": "Always justify it. With one critical point, the first derivative test settles it."
       },
       {
@@ -2020,6 +2145,7 @@
        "answer": 128,
        "label": "$V$ =",
        "tol": 0.128,
+       "hint": "Put the critical point back into the function, and check what the question asks for.",
        "explain": "$2 · 8^2$ = 128 in³."
       }
      ],
@@ -2041,6 +2167,7 @@
         "The area enclosed (maximize)"
        ],
        "answer": 2,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Get this right first. It decides which function you differentiate."
       },
       {
@@ -2052,6 +2179,7 @@
         "$2x + y = 120$"
        ],
        "answer": 2,
+       "hint": "What number in the problem is fixed and cannot change? Write an equation that uses it.",
        "explain": "The fixed condition."
       },
       {
@@ -2063,6 +2191,7 @@
        ],
        "label": "$A(x)$ =",
        "show": "$x(120-2x)$",
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "$y = 120 - 2x$, so $A = x(120 - 2x)$."
       },
       {
@@ -2073,6 +2202,7 @@
         "x"
        ],
        "label": "$A′(x)$ =",
+       "hint": "Take the derivative of the function you just wrote. Simplify or rewrite it first if that helps.",
        "explain": "Set this equal to 0 to find the critical point."
       },
       {
@@ -2081,6 +2211,7 @@
        "answer": 30,
        "label": "$x$ =",
        "tol": 0.01,
+       "hint": "Set the derivative equal to 0 and solve. Keep only the answer that makes sense in the problem.",
        "explain": "Solve the derivative = 0 inside the allowed range."
       },
       {
@@ -2092,6 +2223,7 @@
         "No, it is the opposite kind"
        ],
        "answer": 1,
+       "hint": "Check the second derivative there, or compare with the values on each side and at the ends.",
        "explain": "Always justify it. With one critical point, the first derivative test settles it."
       },
       {
@@ -2100,6 +2232,7 @@
        "answer": 1800,
        "label": "$A$ =",
        "tol": 1.8,
+       "hint": "Put the critical point back into the function, and check what the question asks for.",
        "explain": "30 m by 60 m gives 1800 m². Only three sides need fence."
       }
      ],
@@ -2121,6 +2254,7 @@
         "The radius (maximize)"
        ],
        "answer": 0,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Get this right first. It decides which function you differentiate."
       },
       {
@@ -2132,9 +2266,11 @@
         "base + height = 10"
        ],
        "answer": 1,
+       "hint": "What number in the problem is fixed and cannot change? Write an equation that uses it.",
        "explain": "The fixed condition."
       },
       {
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "Half-base $sqrt(25 - x^2)$, height $5 + x$. Area = half-base × height.",
        "type": "mc",
        "text": "Write the quantity as a function of $x$ alone.\n$A(x)$ =",
@@ -2152,6 +2288,7 @@
        "answer": 2.5,
        "label": "$x$ =",
        "tol": 0.01,
+       "hint": "Set the derivative equal to 0 and solve. Keep only the answer that makes sense in the problem.",
        "explain": "Solve the derivative = 0 inside the allowed range."
       },
       {
@@ -2163,6 +2300,7 @@
         "No, it is the opposite kind"
        ],
        "answer": 1,
+       "hint": "Check the second derivative there, or compare with the values on each side and at the ends.",
        "explain": "Always justify it. With one critical point, the first derivative test settles it."
       },
       {
@@ -2171,6 +2309,7 @@
        "answer": 32.475953,
        "label": "$A$ ≈",
        "tol": 0.03247595264191645,
+       "hint": "Put the critical point back into the function, and check what the question asks for.",
        "explain": "Height 7.5 and base $2sqrt(18.75)$: the triangle is equilateral, area ≈ 32.48."
       }
      ],
@@ -2191,6 +2330,7 @@
         "The running distance (maximize)"
        ],
        "answer": 1,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Get this right first. It decides which function you differentiate."
       },
       {
@@ -2202,9 +2342,11 @@
         "run time = swim time"
        ],
        "answer": 1,
+       "hint": "What number in the problem is fixed and cannot change? Write an equation that uses it.",
        "explain": "The fixed condition."
       },
       {
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "Run $6 - x$ at 8 mi/h; swim $sqrt(4 + x^2)$ at 3 mi/h.",
        "type": "mc",
        "text": "Write the quantity as a function of $x$ alone.\n$T(x)$ =",
@@ -2222,6 +2364,7 @@
        "answer": 0.80904,
        "label": "$x$ ≈",
        "tol": 0.01,
+       "hint": "Set the derivative equal to 0 and solve. Keep only the answer that makes sense in the problem.",
        "explain": "Solve the derivative = 0 inside the allowed range."
       },
       {
@@ -2233,6 +2376,7 @@
         "No, it is the opposite kind"
        ],
        "answer": 0,
+       "hint": "Check the second derivative there, or compare with the values on each side and at the ends.",
        "explain": "Always justify it. With one critical point, the first derivative test settles it."
       },
       {
@@ -2241,6 +2385,7 @@
        "answer": 5.19096,
        "label": "Run ≈",
        "tol": 0.01,
+       "hint": "Put the critical point back into the function, and check what the question asks for.",
        "explain": "Run $6 - 0.809$ ≈ 5.19 mi, then swim."
       }
      ],
@@ -2258,6 +2403,7 @@
      "var": "x",
      "label": "$x$ =",
      "noneText": "No inflection points",
+     "hint": "Find where $f'' = 0$ or does not exist. Keep only the places where its sign changes.",
      "explain": "Where $f''$ changes sign.",
      "id": "cs_D9",
      "topic": "Curve Sketching",
@@ -2272,6 +2418,7 @@
      "var": "y",
      "label": "$y$ =",
      "noneText": "No horizontal asymptotes",
+     "hint": "What height does $f$ settle at when $x$ is huge, in each direction?",
      "explain": "Take the limits as $x$ → ±∞.",
      "id": "cs_D28",
      "topic": "Curve Sketching",
@@ -2286,6 +2433,7 @@
      "var": "x",
      "label": "$x$ =",
      "noneText": "No vertical asymptotes",
+     "hint": "Where is the bottom 0 after canceling?",
      "explain": "Where the function blows up: $x$ = 0.",
      "id": "cs_D23",
      "topic": "Curve Sketching",
@@ -2300,6 +2448,7 @@
      "var": "y",
      "label": "$y$ =",
      "noneText": "No horizontal asymptotes",
+     "hint": "What height does $f$ settle at when $x$ is huge, in each direction?",
      "explain": "Take the limits as $x$ → ±∞.",
      "id": "cs_D11",
      "topic": "Curve Sketching",
@@ -2310,6 +2459,7 @@
      "text": "Find the domain of $f(x) = x ln x$.",
      "answer": "(0,inf)",
      "label": "Domain:",
+     "hint": "Look for a bottom that could be 0, or a log of something not positive.",
      "explain": "Exclude where it is undefined.",
      "id": "cs_D30",
      "topic": "Curve Sketching",
@@ -2324,6 +2474,7 @@
      ],
      "label": "Concave up on",
      "noneText": "Never concave up",
+     "hint": "Find $f''(x)$ and where it is 0. Test one number in each interval: + is concave up, − is concave down.",
      "explain": "Where $f''(x) > 0$.",
      "id": "cs_D8",
      "topic": "Curve Sketching",

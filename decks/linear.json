@@ -16,6 +16,7 @@
      "type": "tf",
      "text": "The linearization of $f$ at $a$ is the tangent line to $f$ at $a$.",
      "answer": true,
+     "hint": "Linearization uses a height and a slope at $a$. Which line is that?",
      "explain": "Same line, fancier name."
     },
     {
@@ -29,6 +30,7 @@
       "$a$"
      ],
      "answer": 0,
+     "hint": "Put $x = a$ into $L(x) = f(a) + f'(a)(x - a)$.",
      "explain": "At $x = a$ the $(x - a)$ term is 0, so $L(a) = f(a)$. The line touches the curve there."
     },
     {
@@ -42,6 +44,7 @@
       "$a = 36$"
      ],
      "answer": 0,
+     "hint": "Look for a nearby number whose root you know exactly.",
      "explain": "25 is close to 26 and $sqrt(25)$ = 5 is easy."
     },
     {
@@ -49,6 +52,7 @@
      "type": "tf",
      "text": "A linear approximation usually gets less accurate the farther $x$ is from $a$.",
      "answer": true,
+     "hint": "Picture a curve and its tangent line. What happens as you move away from the point?",
      "explain": "Near $a$ the curve hugs its tangent; far away they drift apart. Then make a new linearization."
     },
     {
@@ -62,6 +66,7 @@
       "$(x + dx)^3 - x^3$"
      ],
      "answer": 0,
+     "hint": "$dy = f'(x) dx$.",
      "explain": "$dy = f'(x) dx = 3x^2 dx$. (The last option is $Δy$.)"
     },
     {
@@ -69,6 +74,7 @@
      "type": "tf",
      "text": "$dy$ and $Δy$ are always exactly equal.",
      "answer": false,
+     "hint": "One follows the curve and one follows the tangent line.",
      "explain": "$dy$ is an approximation of $Δy$. They agree well only for small $dx$ (and exactly only if $f$ is a line)."
     },
     {
@@ -82,6 +88,7 @@
       "$f(x) dx$"
      ],
      "answer": 0,
+     "hint": "How much does the output change for a small change $dx$ in the input?",
      "explain": "Error propagates like the differential: $dy = f'(x) dx$."
     }
    ]
@@ -112,6 +119,7 @@
        "the approximate value of $f(x)$"
       ]
      ],
+     "hint": "Put $x = a$ into $L(x)$. What is left?",
      "explain": "Point, slope, line.",
      "level": 1
     },
@@ -126,6 +134,7 @@
       "1"
      ],
      "answer": 0,
+     "hint": "$L(x)$ is a line. Which number multiplies $x$?",
      "explain": "$L$ is a line with slope $f'(a)$.",
      "level": 1
     },
@@ -140,6 +149,7 @@
       "$a = 27$"
      ],
      "answer": 0,
+     "hint": "Look for a nearby number whose root you know exactly.",
      "explain": "The cube root of 8 is 2, and 8 is close.",
      "level": 1
     },
@@ -154,6 +164,7 @@
       "$f(x) = ln x$ at $a = e$"
      ],
      "answer": 0,
+     "hint": "Look for a nearby input where the function is easy to work out exactly.",
      "explain": "$ln 1 = 0$ and 1 is close to 1.04. ($ln 0$ doesn't exist.)",
      "level": 1
     },
@@ -168,6 +179,7 @@
       "$f(x) = e^x$ at $a = -0.03$"
      ],
      "answer": 0,
+     "hint": "Look for a nearby input where the function is easy to work out exactly.",
      "explain": "$e^0 = 1$, and 0 is close to −0.03.",
      "level": 1
     },
@@ -182,6 +194,7 @@
       "impossible to tell"
      ],
      "answer": 0,
+     "hint": "Draw a curve that bends up, like a cup, and its tangent line. Which one is on top?",
      "explain": "A concave-up curve bends up away from its tangent line, so the line sits below it.",
      "level": 1
     },
@@ -203,6 +216,7 @@
        "actual change in $f$"
       ]
      ],
+     "hint": "One is the change along the curve, and one is the change along the tangent line.",
      "explain": "$dy = f'(x) dx$ follows the tangent; $Δy$ follows the curve.",
      "level": 1
     },
@@ -217,6 +231,7 @@
       "$sin x dx$"
      ],
      "answer": 0,
+     "hint": "$dy = f'(x) dx$.",
      "explain": "$dy = (sin x)' dx = cos x dx$.",
      "level": 1
     },
@@ -225,6 +240,7 @@
      "type": "tf",
      "text": "$dx$ and $Δx$ mean the same thing.",
      "answer": true,
+     "hint": "Both are the change you choose in the input.",
      "explain": "Both are the change in $x$ that you choose.",
      "level": 1
     },
@@ -241,6 +257,7 @@
       "x",
       "f′(x)"
      ],
+     "hint": "The line goes through $(a, f(a))$. What is its slope?",
      "explain": "$L(x) = f(a) + f'(a)(x - a)$",
      "level": 1
     },
@@ -255,6 +272,7 @@
       "$dy$ is always larger"
      ],
      "answer": 0,
+     "hint": "Which one needs less arithmetic?",
      "explain": "Same reason as linearization: lines are easy.",
      "level": 1
     },
@@ -274,6 +292,7 @@
       1,
       2
      ],
+     "hint": "Linearization uses a height and a slope at $a$. Which line is that?",
      "explain": "It is the tangent line, and it is only trustworthy near $a$.",
      "level": 1
     },
@@ -296,6 +315,7 @@
        "tol": 0.0005
       }
      ],
+     "hint": "You need two things at $a$: the height $f(a)$ and the slope $f'(a)$. Then $L(x) = f(a) + f'(a)(x - a)$.",
      "explain": "$f'(x) = frac{1}{2sqrt(x)}$. $L = 2 + (0.25)(0.1) ≈ 2.025$. (The real value is 2.024846.)",
      "level": 3
     },
@@ -318,6 +338,7 @@
        "tol": 0.0005
       }
      ],
+     "hint": "You need two things at $a$: the height $f(a)$ and the slope $f'(a)$. Then $L(x) = f(a) + f'(a)(x - a)$.",
      "explain": "$f'(25) = 1/10$. $L = 5 + (0.1)(1) ≈ 5.1$. (The real value is 5.09902.)",
      "level": 3
     },
@@ -340,6 +361,7 @@
        "tol": 0.0005
       }
      ],
+     "hint": "You need two things at $a$: the height $f(a)$ and the slope $f'(a)$. Then $L(x) = f(a) + f'(a)(x - a)$.",
      "explain": "$f'(x) = frac{1}{3}x^(-2/3)$, so $f'(8) = 1/12$. $L = 2 + (0.0833)(0.1) ≈ 2.008333$. (The real value is 2.008299.)",
      "level": 3
     },
@@ -362,6 +384,7 @@
        "tol": 0.0005
       }
      ],
+     "hint": "You need two things at $a$: the height $f(a)$ and the slope $f'(a)$. Then $L(x) = f(a) + f'(a)(x - a)$.",
      "explain": "$f'(8) = 1/12$, and $x - a = -0.1$. $L = 2 + (0.0833)(-0.1) ≈ 1.991667$. (The real value is 1.991632.)",
      "level": 3
     },
@@ -384,6 +407,7 @@
        "tol": 0.0005
       }
      ],
+     "hint": "You need two things at $a$: the height $f(a)$ and the slope $f'(a)$. Then $L(x) = f(a) + f'(a)(x - a)$.",
      "explain": "$f'(x) = -1/x^2$. $L = 0.5 + (-0.25)(-0.02) ≈ 0.505$. (The real value is 0.505051.)",
      "level": 3
     },
@@ -406,6 +430,7 @@
        "tol": 0.0005
       }
      ],
+     "hint": "You need two things at $a$: the height $f(a)$ and the slope $f'(a)$. Then $L(x) = f(a) + f'(a)(x - a)$.",
      "explain": "$f'(x) = 1/x$. $L = 0 + (1)(0.05) ≈ 0.05$. (The real value is 0.04879.)",
      "level": 3
     },
@@ -428,6 +453,7 @@
        "tol": 0.0005
       }
      ],
+     "hint": "You need two things at $a$: the height $f(a)$ and the slope $f'(a)$. Then $L(x) = f(a) + f'(a)(x - a)$.",
      "explain": "$f'(x) = e^x$. $L = 1 + (1)(0.1) ≈ 1.1$. (The real value is 1.105171.)",
      "level": 3
     },
@@ -450,6 +476,7 @@
        "tol": 0.0001
       }
      ],
+     "hint": "You need two things at $a$: the height $f(a)$ and the slope $f'(a)$. Then $L(x) = f(a) + f'(a)(x - a)$.",
      "explain": "$f'(0) = -sin 0 = 0$, a flat tangent. $L = 1 + (0)(0.1) ≈ 1$. (The real value is 0.995004.)",
      "level": 3
     },
@@ -472,6 +499,7 @@
        "tol": 0.0005
       }
      ],
+     "hint": "You need two things at $a$: the height $f(a)$ and the slope $f'(a)$. Then $L(x) = f(a) + f'(a)(x - a)$.",
      "explain": "$f'(x) = 2x$. $L = 9 + (6)(-0.02) ≈ 8.88$. (The real value is 8.8804.)",
      "level": 3
     },
@@ -494,6 +522,7 @@
        "tol": 0.0005
       }
      ],
+     "hint": "You need two things at $a$: the height $f(a)$ and the slope $f'(a)$. Then $L(x) = f(a) + f'(a)(x - a)$.",
      "explain": "$f'(x) = 3x^2$. $L = 64 + (48)(0.1) ≈ 68.8$. (The real value is 68.921.)",
      "level": 3
     },
@@ -516,6 +545,7 @@
        "tol": 0.0005
       }
      ],
+     "hint": "You need two things at $a$: the height $f(a)$ and the slope $f'(a)$. Then $L(x) = f(a) + f'(a)(x - a)$.",
      "explain": "$f'(x) = 10x^9$. $L = 1 + (10)(0.01) ≈ 1.1$. (The real value is 1.104622.)",
      "level": 3
     },
@@ -538,6 +568,7 @@
        "tol": 0.0001
       }
      ],
+     "hint": "You need two things at $a$: the height $f(a)$ and the slope $f'(a)$. Then $L(x) = f(a) + f'(a)(x - a)$.",
      "explain": "$f'(x) = sec^2 x$, which is 1 at 0. $L = 0 + (1)(0.05) ≈ 0.05$. (The real value is 0.050042.)",
      "level": 3
     },
@@ -560,6 +591,7 @@
        "tol": 0.0005
       }
      ],
+     "hint": "You need two things at $a$: the height $f(a)$ and the slope $f'(a)$. Then $L(x) = f(a) + f'(a)(x - a)$.",
      "explain": "$f'(16) = 1/8$. $L = 4 + (0.125)(-0.2) ≈ 3.975$. (The real value is 3.974921.)",
      "level": 3
     },
@@ -577,6 +609,7 @@
        "answer": -16
       }
      ],
+     "hint": "You need two things at $a$: the height $f(a)$ and the slope $f'(a)$. Then $L(x) = f(a) + f'(a)(x - a)$.",
      "explain": "$L(x) = 8 + 12(x - 2) = 12x - 16$.",
      "level": 2
     },
@@ -594,6 +627,7 @@
        "answer": 1.5
       }
      ],
+     "hint": "You need two things at $a$: the height $f(a)$ and the slope $f'(a)$. Then $L(x) = f(a) + f'(a)(x - a)$.",
      "explain": "$L(x) = 3 + frac{1}{6}(x - 9) = frac{x}{6} + 1.5$.",
      "level": 2
     },
@@ -611,6 +645,7 @@
        "answer": 0
       }
      ],
+     "hint": "You need two things at $a$: the height $f(a)$ and the slope $f'(a)$. Then $L(x) = f(a) + f'(a)(x - a)$.",
      "explain": "$L(x) = 0 + 1(x - 0) = x$. Near 0, $sin x ≈ x$.",
      "level": 2
     },
@@ -628,6 +663,7 @@
        "answer": 1
       }
      ],
+     "hint": "You need two things at $a$: the height $f(a)$ and the slope $f'(a)$. Then $L(x) = f(a) + f'(a)(x - a)$.",
      "explain": "$L(x) = frac{1}{2} - frac{1}{4}(x - 2) = -frac{x}{4} + 1$.",
      "level": 2
     },
@@ -647,6 +683,7 @@
        "tol": 0.0002
       }
      ],
+     "hint": "$dy$ uses the derivative: $f'(x) dx$. $Δy$ is the real change: $f(x + dx) - f(x)$.",
      "explain": "$dy = 3(2)^2(0.05)$ = 0.6, and $Δy = f(2.05) - f(2)$ = 0.615125.",
      "level": 2
     },
@@ -666,6 +703,7 @@
        "tol": 0.0002
       }
      ],
+     "hint": "$dy$ uses the derivative: $f'(x) dx$. $Δy$ is the real change: $f(x + dx) - f(x)$.",
      "explain": "$dy = frac{1}{2sqrt(4)}(0.2)$ = 0.05, and $Δy = f(4.2) - f(4)$ = 0.04939.",
      "level": 2
     },
@@ -685,6 +723,7 @@
        "tol": 0.0002
       }
      ],
+     "hint": "$dy$ uses the derivative: $f'(x) dx$. $Δy$ is the real change: $f(x + dx) - f(x)$.",
      "explain": "$dy = 2(5)(−0.1)$ = -1, and $Δy = f(4.9) - f(5)$ = -0.99.",
      "level": 2
     },
@@ -695,6 +734,7 @@
      "label": "$dy$ =",
      "answer": -0.025,
      "tol": 0.0002,
+     "hint": "Find the derivative, put in $x$, and multiply by $dx$.",
      "explain": "$dy = -frac{1}{x^2} dx = -frac{1}{4}(0.1) = -0.025$.",
      "level": 2
     },
@@ -705,6 +745,7 @@
      "label": "$dV$ ≈",
      "answer": 62.8319,
      "tol": 0.01,
+     "hint": "Error in the output ≈ derivative times error in the input.",
      "explain": "$dV = 4pi r^2 dr = 4pi(100)(0.05) ≈ 62.83$ cm³.",
      "level": 2
     },
@@ -715,6 +756,7 @@
      "label": "$dA$ ≈",
      "answer": 1.885,
      "tol": 0.01,
+     "hint": "Error in the output ≈ derivative times error in the input.",
      "explain": "$dA = 2pi r dr = 2pi(3)(0.1) ≈ 1.885$ cm².",
      "level": 2
     },
@@ -725,6 +767,7 @@
      "label": "$dA$ ≈",
      "answer": 4,
      "tol": 0.01,
+     "hint": "Error in the output ≈ derivative times error in the input.",
      "explain": "$dA = 2s ds = 2(10)(0.2) = 4$ m².",
      "level": 2
     },
@@ -735,6 +778,7 @@
      "label": "$dV$ ≈",
      "answer": 75,
      "tol": 0.01,
+     "hint": "Error in the output ≈ derivative times error in the input.",
      "explain": "$dV = 3s^2 ds = 3(25)(1) = 75$ cm³. (With an error this big, the real change is 91: $dy$ is best for small $dx$.)",
      "level": 2
     },

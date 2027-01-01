@@ -1,0 +1,455 @@
+## *steps
+s[related*,review3]~[Dd]ifferentiate.*olve for .θ' :: Differentiate both sides with respect to $t$: the left side is $sec^2(θ)·θ'$. Then divide to get $θ'$ alone.
+s[lhop]~top's derivative is :: Put the top you just found over the bottom's derivative, and simplify.
+s[lhop]~One more round|Second round :: Plug in now. Is the new top or bottom still heading to 0 or ∞?
+s[lhop]~After one round :: Differentiate the top and the bottom separately, then simplify.
+s[lhop]~ln y.? = \? *$|ln y.? = :: A power inside $ln$ comes down in front. Then rewrite the product as a fraction if you need to.
+s[lhop]~So .lim|So the limit is|Limit ≈ :: You found the limit of $ln y$. Undo the log by raising $e$ to it.
+s[lhop]~lim ln y|x ln x :: Rewrite the product as a fraction, then use L'Hôpital's Rule.
+s[lhop]~Plug in 0 :: Put 0 into the new top and the new bottom.
+s[l-*,t-radicals]~[Pp]lug in :: Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now.
+s[d-trig]~Plug in :: Put the number in for $x$ in your derivative.
+s~Vertical asymptotes\? :: Where is the bottom 0 after canceling?
+s~Horizontal asymptotes\? :: What height does $f$ settle at when $x$ is huge, in each direction?
+s[w-ftc2]~Divide by the width :: The width is right end minus left end.
+s[d-defn]~^\$f\([^+]*\)\$ = :: Put the $x$-value into the original function.
+s[d-defn]~^\$f'\( :: Let $h$ shrink to 0 in the simplified difference quotient.
+s[d-func]~Cancel the .h. :: Each term has an $h$. Cancel one from each, and leave everything else.
+s[d-*]~^\$(f|y)\([^+x]*\)\$ = :: Put the $x$-value into the original function.
+s[d-*]~^\$f'\((-?\d|pi) :: Put the $x$-value into the derivative.
+s[d-rules,d-trig]~^\s*\$(f'\(x\)|y')\$ =\s*$ :: Use the derivative rules. Deal with the whole function first: is it a sum, a product or a quotient?
+s[d-trig]~s'\(t\) :: Velocity is the derivative of position.
+s[d-defn]~^\$y\$ = :: Use $y = f'(a)(x - a) + f(a)$ with the height and slope you found.
+s~[Pp]lug in.*You get :: Put the number in for $x$ on the top, then on the bottom, separately. What do you get for each?
+s~Factor, cancel :: Factor the top and the bottom. Look for the factor that is 0 at the number $x$ is heading to; that is the one that cancels.
+s~top by its conjugate :: Use $(A - B)(A + B) = A^2 - B^2$. Squaring a square root removes it.
+s~top becomes :: Use $(A - B)(A + B) = A^2 - B^2$. Squaring a square root removes it.
+s~Cancel, and write what is le :: Look for the factor that is now on both the top and the bottom. Cross it out and keep everything else.
+s~^.{0,40}Cancel\. What is left :: Look for the factor that is now on both the top and the bottom. Cross it out and keep everything else.
+s~cancels the .h. on the bottom :: After canceling $h$, a 1 is left on top. The bottom keeps the conjugate.
+s~Combine the top into one fraction :: Find a common denominator: multiply the two small bottoms together. Rewrite each fraction over it, then combine.
+s~[Dd]ivide by.*cancel :: Dividing by something is the same as multiplying by 1 over it. Then look for a matching factor to cancel.
+s~combin.*divide by the bottom :: Dividing by something is the same as multiplying by 1 over it.
+s~k·frac :: What number must go in front to balance the number you put on the bottom?
+s~-> 1 :: The sine piece heads to 1, so the limit is whatever is multiplying it.
+s~First .f\(x \+ h\) :: Replace every $x$ with $(x + h)$, in parentheses, then multiply out.
+s~Replace .x. with .x \+ h :: Replace every $x$ with $(x + h)$, in parentheses, then multiply out.
+s~Subtract .f\( :: Put $f$ of the point in parentheses so the minus sign reaches every term. Everything without an $h$ should cancel.
+s~Divide by \$h :: Every term left has an $h$ in it. Factor out one $h$ and cancel it.
+s~[Ll]et \$h :: Nothing is divided by $h$ any more, so put in $h = 0$.
+s~Simplify the difference quotient :: Find $f(a + h) - f(a)$ first. Everything left has an $h$, so the $h$ on the bottom cancels.
+s~f\(.*\+ h\) :: Put $(a + h)$ in everywhere you see $x$, with parentheses, then multiply out.
+s~Inside first :: Start with the innermost parentheses: find the inside function's value first.
+s~Now put that into :: Use your last answer as the input of the outside function.
+s~[Tt]he inside: what gets :: If you had a number for $x$, what would you work out first?
+s~[Ww]hat is inside :: If you had a number for $x$, what would you work out first? That is the inside.
+s~The outside: what is done :: Call the inside $u$. What is the last thing done to $u$?
+s~The outside is .h\(u :: Treat $u$ like a plain variable and take the derivative of the outside. Then put the inside back where $u$ was.
+s~Derivative of the outside :: Take the derivative of the outside rule only. Leave the inside exactly as it is.
+s~with everything inside it left alone :: Take the derivative of just this one layer. Copy whatever is inside it without changing it.
+s~Derivative of the inside :: Look only at the inside function and take its derivative by itself.
+s~h'\(g\(x\)\)·g'\(x\) :: Chain rule: the derivative of the outside (inside left alone), times the derivative of the inside.
+s~Multiply (all the factors|the two|\.) :: You already have every piece. Just multiply them.
+s~Multiply\. :: You already have every piece. Just multiply them.
+s~^\S*g'\S* = .*\$g = :: Use the basic rules on $g$ alone. Ignore $k$ for now.
+s~\$g = :: Use the basic rules on $g$ alone. Ignore $k$ for now.
+s~\$k = :: Use the basic rules on $k$ alone. Ignore $g$ for now.
+s~gk' \+ g'k :: First times the derivative of the second, plus the derivative of the first times the second.
+s~Low d-high :: Bottom times the derivative of the top, minus top times the derivative of the bottom, all over the bottom squared.
+s~\$g'|^g' :: Take the derivative of the top function by itself.
+s~\$k'|^k' :: Take the derivative of the bottom function by itself.
+s~y = f'\(a\)\(x - a\) :: Put in the point's $x$-value for $a$, the height $f(a)$, and the slope you found.
+s~At rest means :: Where on the unit circle is the $x$-coordinate $frac{1}{2}$? There are two spots.
+s~General antiderivative :: Work backward: which function has this derivative? Do not forget $+ C$.
+s~^.{0,12}Use .y\( :: Put the given $x$ and $y$ into your general answer and solve for $C$.
+s~Write the solution :: Put the $C$ you found into the general antiderivative.
+s~[Ff]ind an antiderivative :: Work backward: which function has this derivative? Check by differentiating.
+s~F\(.*- F\( :: Put the top limit into your antiderivative, put the bottom limit in, and subtract.
+s~First the integral :: Find an antiderivative, then put in the top limit minus the bottom limit.
+s~Divide by the width :: The width is right end minus left end.
+s~Displacement :: Integrate the velocity as it is. Motion backward counts as negative.
+s~Total distance :: Split the trip where the velocity changes sign. Make each piece positive, then add.
+s~Integrate, then put .x. back :: Integrate in $u$ as if it were the only variable. Then replace $u$ with what it stands for, and add $C$.
+s~New (lower|upper) limit :: Put that $x$-value into the formula for $u$.
+s~The integral is :: Integrate in $u$, then use the new $u$ limits. No need to go back to $x$.
+s~Add the heights :: Put each listed $x$ into $f$ and add the results.
+s~Multiply by the width :: Area of a rectangle is height times width. You added the heights already.
+s~Delta x :: Width of each piece: the length of the interval divided by the number of pieces.
+s[w-subst]~frac\{du\} :: Differentiate the formula for $u$.
+s[d-implicit]~frac\{d\}\{dx\} :: Differentiate one term at a time with respect to $x$. Every time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule.
+s[d-log]~ln\(2\)|log_2 :: Put the derivative of the inside on top. The bottom is the inside times $ln(2)$.
+s~\$u = |^u = |\$u\$ = :: Look for an inside function whose derivative also appears (up to a constant).
+s~in \$?u|u-integral :: Replace the inside with $u$ and the matching piece with $du$.
+s~Take .ln. of both sides :: Take $ln$ of the whole right side. An exponent inside $ln$ comes down in front.
+s~Differentiate the right side :: It is a product of two functions, so use the product rule. Remember the chain rule inside the $ln$.
+s~Multiply by .y :: Multiply by the original function, since $y$ is the original function.
+s~Expand with log rules :: Products become sums, quotients become differences, and powers come down in front.
+s~Differentiate each piece :: Each piece looks like $ln(g)$, and its derivative is $frac{g'}{g}$.
+s~of the (left|right) side :: Differentiate each term with respect to $x$. Every time you differentiate a $y$, multiply by $y'$.
+s~Solve for .y' :: Move every term with $y'$ to one side, factor out the $y'$, then divide.
+s~Slope at :: Put the point's $x$ and $y$ into your formula for $y'$.
+s~Which .x. gives :: Try small whole numbers until the output matches.
+s~Flip it :: The slope of the inverse is 1 over the slope of the original.
+s~Inside: .g :: Take the derivative of the inside only.
+s~g'\(x\)\}\{g\(x\) :: Derivative of the inside on top, the inside itself on the bottom.
+s~First the derivative :: Use the power rule on each term.
+s~Start at \$x_0|Now start from|start from .x_1 :: Work in order: $f$ at the guess, $f'$ at the guess, then guess minus $frac{f}{f'}$.
+s~What rate are you asked :: Look for the words "how fast". Which quantity is that about?
+s~Which rates are given|Rates: :: A rate has "per" in its units. Something growing has a positive rate, something shrinking a negative one.
+s~V'.* negative|What is .V' :: Is the water going in or out? That decides the sign.
+s~Does the radius change :: Picture the tank. As water leaves, which measurement stays the same?
+s~diameter\. What is .r :: The radius is half of the diameter.
+s~How many variables are changing :: Reread the problem and count the quantities that are growing or shrinking.
+s~similar tri :: Draw the big triangle and the small one inside it. Matching sides have the same ratio.
+s~Surface area in terms of the diameter :: Start with $S = 4pi r^2$ and replace $r$ with $frac{D}{2}$.
+s~Which equation|distance from home\. :: Draw the picture and label it. Look for a right triangle, or a formula for an area or volume.
+s~Substitute into :: Replace $r$ using the ratio from the last step, then simplify so only $h$ is left.
+s~In terms of .x|in terms of .x :: Cross-multiply, then get $s$ alone on one side.
+s~[Dd]ifferentiate.*solve for :: Differentiate both sides with respect to $t$, then get the rate you want alone.
+s~From .z\^2 :: Differentiate both sides with respect to $t$. Every variable brings its own rate. Then divide by the number in front of $z'$.
+s~Differentiate.*respect to|Differentiate the left side, :: Everything changes with time, so each variable you differentiate brings its own rate, like $r'$.
+s~how far (east|north)|How far north|After 2 hours :: Distance is speed times time.
+s~How far apart|Distance between|When .* what is .y|When .x. = 2, .s|Find \$s\$|How far away \(horizontally :: Use the right triangle: $a^2 + b^2 = c^2$.
+s~sec\^2.*1 \+ tan :: $tan θ$ is opposite over adjacent. Find it, square it, and add 1.
+s~So .s' :: Put the person's walking speed in for $x'$.
+s[related*,review3]~Plug everything in|Plug in|Find\s*§z'|Here .sec|θ' = |s' = :: Put the numbers in now, after differentiating. Watch the signs of the rates.
+s~Solve for .[rhDs]' :: Put in the numbers you know, then divide to get the rate alone.
+s~quantity is being optimized|being optimized :: What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.
+s~constraint :: What number in the problem is fixed and cannot change? Write an equation that uses it.
+s~quantity as a function of|function of one variable :: Write a formula for the quantity first. Then use the constraint to replace one of the variables.
+s~Differentiate it :: Take the derivative of the function you just wrote. Simplify or rewrite it first if that helps.
+s~Find the critical point :: Set the derivative equal to 0 and solve. Keep only the answer that makes sense in the problem.
+s~Is it really :: Check the second derivative there, or compare with the values on each side and at the ends.
+s~[Ll]argest|[Ss]mallest|[Mm]inimum|[Mm]aximum|least time|[Ss]hortest|How far should|diameter is best :: Put the critical point back into the function, and check what the question asks for.
+s~Quotient: :: Divide the leading terms to get the first term. Multiply back, subtract, and repeat.
+s~Remainder: :: What is left after the last subtraction? You can check by putting in the number that makes the divisor 0.
+s~^Form|Form\? :: Plug in and look at where each part is heading.
+s~Derivative of the (top|bottom) :: Differentiate this part by itself. This is not the quotient rule.
+s~Plug in 0 :: Put 0 into the new top and the new bottom.
+s~Domain\? :: Is anything divided by 0, or is there a root or a log of something it cannot take?
+s~intercepts\? :: The graph crosses the $x$-axis where $f(x) = 0$. Factor and solve.
+s~y.-intercept\? :: Put in $x = 0$.
+s~Find .f'\(x\) :: Use the derivative rules one term at a time.
+s~Find .f''\(x\) :: Take the derivative of $f'$.
+s~Critical numbers|every critical :: Set $f'(x) = 0$ and solve.
+s~increasing\? :: $f$ is increasing where $f'$ is positive. Test one number in each interval between critical numbers.
+s~Local max :: Look for where $f'$ changes from + to −.
+s~Local min :: Look for where $f'$ changes from − to +.
+s~concave up :: Concave up is where $f''$ is positive. Test one number in each interval.
+s~Inflection :: Look for where $f''$ changes sign.
+s~Now sketch it :: Draw through the points you found. Match rising and falling first, then the bend.
+s~Combine|common denominator :: Multiply the small bottoms together to get a common denominator.
+## t-notation
+T1 :: The number in the parentheses is the input. What does the equals sign tell you?
+T2 :: Put $-3$ in parentheses before squaring: $(-3)^2$.
+T3 :: Replace every $x$ with the whole expression $(x + h)$, parentheses included.
+T4 :: Test it with $f(x) = x^2$, $x = 1$ and $h = 1$. Do the two sides match?
+T5 :: Replace $x$ with $(2x)$ in parentheses, so the 2 gets squared too.
+T6 :: A constant function gives the same output for every input.
+C* :: Replace every $x$ with the new input, and keep the parentheses around it.
+H* :: Replace every $x$ with $(x + h)$ first. Then multiply out; squaring gives three terms.
+*~table :: Find the input in the $x$ row, then read the output next to it.
+* :: Replace every $x$ with the number in the parentheses. Put parentheses around a negative number.
+## t-domain
+T1 :: Which of these would make a calculator say "error"?
+T2 :: Can $x^2 + 1$ ever be 0? Try a few numbers, negative ones too.
+T3 :: Put 0 in. Is $sqrt(0)$ a real number?
+T4 :: Look at the conditions. Which one is true when $x = 0$?
+T5 :: A square bracket includes the endpoint; a round one leaves it out. Infinity always gets a round one.
+T6 :: There are two rules to follow: the inside of the root cannot be negative, and the bottom cannot be 0.
+Z* :: Set the bottom equal to 0 and solve. Factor it first if you can.
+I* :: A square bracket includes the endpoint; a round one leaves it out. Infinity always gets a round one.
+D*~sqrt :: The inside of a square root has to be 0 or more. Write that as an inequality and solve. If there is also a bottom, it cannot be 0.
+X*~sqrt :: The inside of a square root has to be 0 or more. Write that as an inequality and solve. If there is also a bottom, it cannot be 0.
+*~ln\( :: The inside of a log has to be greater than 0, not equal to it.
+W* :: First decide which condition your $x$ meets. Then use only that row.
+G* :: Go to that $x$-value, then move up or down to the **filled** dot or the curve. An open circle does not count.
+* :: Look for anything that could go wrong: a bottom equal to 0 or a root of a negative number. Remove only those inputs.
+## t-factor
+T1 :: Multiply one of the factored forms out and see which expression it matches.
+T2 :: Write it as $(x + 3)(x + 3)$ and multiply every term by every term.
+T3 :: What is the biggest thing that divides both terms, including the powers of $x$?
+T4 :: They multiply to $+6$ and add to $-5$. What signs give a positive product and a negative sum?
+T5 :: In a complete factoring, no piece can be factored again. Check each piece.
+G* :: Divide each term by the piece that was pulled out.
+N* :: List the pairs that multiply to the last number, then check which pair adds to the middle one. Watch the signs.
+S* :: Use $a^2 - b^2 = (a - b)(a + b)$. What is being squared in each term?
+C* :: Pull out the common factor first. Then look at what is left and factor again.
+B* :: Group the first two terms and the last two. Pull a common factor from each pair; the parentheses should match.
+Z* :: Factor first. A product is 0 only when one of its factors is 0, so set each factor equal to 0.
+*~2x\^2|3x\^2|4x\^2|5x\^2|6x\^2 :: Multiply the first and last numbers. Find two numbers with that product that add to the middle number, then split the middle term.
+* :: Find two numbers that multiply to the last number and add to the middle number.
+## t-rational
+T1 :: You can only cancel things that are multiplied. Try $x = 1$ and see if you get 6.
+T2 :: Factor the top first. It is a difference of squares.
+T3 :: The common denominator is $ab$. Test your choice with $a = 1$ and $b = 2$.
+T4 :: You can cancel **factors** (multiplied) but not **terms** (added).
+T5 :: Try numbers: $a = 1$, $b = 2$, $c = 3$.
+T6 :: Try numbers: $a = 1$, $b = 2$, $c = 6$.
+T7 :: Flip $frac{b}{c}$, then multiply by $a$.
+K* :: You can cancel something only if it multiplies the whole top **and** the whole bottom. Plus signs block canceling.
+F* :: Factor the top and the bottom completely before you cancel anything.
+A* :: Make a common denominator. Multiply the top and bottom of each fraction by what its bottom is missing.
+## t-exponents
+T1 :: Write it out: $x^2$ is two $x$'s and $x^3$ is three $x$'s. How many are multiplied altogether?
+T2 :: Write it out: $x^2·x^2·x^2$. Count the $x$'s.
+T3 :: Think of $frac{x^2}{x^2}$: subtract the exponents, and also just divide.
+T4 :: A negative exponent moves the power across the fraction bar. It does not make the number negative.
+T5 :: The 3 applies to everything in the parentheses, the 2 as well.
+T6 :: Only the $x^3$ moves up. What happens to the 2?
+T7 :: Test it with $x = 4$: is $sqrt(16 + 9)$ the same as $4 + 3$?
+N* :: A root is a fraction power: $sqrt(x) = x^(1/2)$. A power on the bottom is a negative power.
+V* :: The bottom of the fraction exponent is the root, and the top is the power. Do the root first. A negative sign means flip.
+M* :: Only the power of $x$ moves to the top, and its exponent changes sign. Numbers stay where they are.
+S* :: Turn roots into fraction powers. Multiplying adds exponents; dividing subtracts them.
+D* :: Give each term on top its own copy of the bottom, then subtract exponents in each one.
+## t-radicals
+T1 :: Test it with $x = 3$: what is $sqrt(9 + 16)$?
+T2 :: Roots split over multiplication: $sqrt(4x) = sqrt(4)·sqrt(x)$.
+T3 :: Squaring undoes the square root.
+T4 :: Try $x = -5$. What comes out?
+T5 :: Keep both terms and flip the sign between them.
+T6 :: Use $(A - B)(A + B) = A^2 - B^2$ with $A = sqrt(a)$ and $B = sqrt(b)$.
+A* :: Find the biggest perfect square (4, 9, 16, 25, …) that divides the number. Its root comes outside.
+V* :: Ask which number, multiplied by itself, gives this. Square your answer to check.
+C* :: Use $(A - B)(A + B) = A^2 - B^2$. The middle terms cancel.
+J* :: Keep both terms and flip the sign between them.
+R* :: Multiply top and bottom by the root (or the conjugate) that is on the bottom.
+## t-graphs
+T1 :: Put in a few easy numbers, like 0, 1 and $-1$, and picture the points.
+T2 :: The 5 is subtracted **after** $f$, so it changes the heights.
+T3 :: A change inside the parentheses moves left or right, and it goes the opposite way from what you might expect.
+T4 :: Every height changes its sign. Where do the points above the axis go?
+T5 :: The 2 multiplies every output. What happens to a height of 3?
+T6 :: A square is smallest when it is 0. Which $x$ makes $(x - 3)^2 = 0$?
+P* :: Check a few points: what is the height at $x = 0$ and at $x = 1$? Is there a part with no graph?
+W* :: Inside the parentheses moves left or right (opposite to the sign). Outside moves up or down (same as the sign).
+T* :: Find one key point, like the lowest point or the corner. How far over and how far up did it move?
+F* :: Find the key point (lowest point or corner) at $(h, k)$. Then use $f(x - h) + k$.
+H* :: Flip or stretch first. Then slide the key point onto the target.
+V* :: Which $x$ makes the inside equal 0? That gives the key point's $x$. The number added at the end gives its height.
+## t-compose
+T1 :: Try $f(x) = x^2$ and $g(x) = x + 1$ with $x = 1$, in both orders.
+T2 :: $f(g(x))$ puts one function **into** the other.
+T3 :: If $x$ were 2, what would you work out first?
+T4 :: If $x$ were 2, what would you work out first?
+T5 :: If $x$ were 2, what would you work out first, before squaring?
+T6 :: Call the inside $u$. What is done to $u$ last?
+N* :: Work from the inside out: find the inner function's value first, then put it into the outer one.
+I* :: If you had a number for $x$, what would you work out first?
+C* :: Take the whole inside function, put parentheses around it, and put it in for $x$ in the outside function.
+O* :: Cover the inside with your thumb and call it $u$. What is being done to $u$?
+L* :: Pretend $x$ is a number and count each separate thing you would do to it, in order.
+## t-inverse
+T1 :: The inverse undoes $f$. What is left if you do something and then undo it?
+T2 :: An inverse trades inputs and outputs.
+T3 :: No height can be reached twice. Which kind of line checks for that?
+T4 :: Are there two different inputs that give the same output? Try 2 and $-2$.
+T5 :: The inputs of the inverse are the outputs of $f$.
+T6 :: What undoes cubing?
+P* :: The inverse runs backward: which input gave this output?
+S* :: An inverse trades inputs and outputs, so trade the two coordinates.
+V* :: Set $f(x)$ equal to the number and solve for $x$.
+I* :: Write $y = f(x)$, trade $x$ and $y$, then solve for $y$.
+K* :: Put all of $g(x)$ in for $x$ in $f$, then simplify.
+G* :: Try $x = 0$, 1, 2 and $-1$ until the output matches.
+R* :: What undoes this function? Check your choice with one number.
+## t-explog
+T1 :: Test it with $a = 1$ and $b = 1$. Logs turn **products** into sums.
+T2 :: $ln(1)$ asks: $e$ to what power is 1?
+T3 :: Dividing inside a log becomes which operation outside?
+T4 :: Think about $e^(-2) = frac{1}{e^2}$. Is it ever 0 or negative?
+T5 :: $ln(x)$ asks "$e$ to what power is $x$?" Can $e$ to a power be 0 or negative?
+T6 :: The rule brings down a power that is **inside** the log. Where is the 2 here?
+T7 :: One of $sinh$ and $cosh$ is a sum and the other is a difference. Put in $x = 0$: $cosh(0) = 1$.
+V* :: $e$ and $ln$ undo each other. Rewrite the inside as a power of $e$.
+M* :: Logs and powers are the same fact written two ways: $e^b = a$ means $b = ln(a)$.
+X* :: Products become sums, quotients become differences, and powers come down in front.
+S*~ln :: Get the log alone, then make both sides a power of $e$ to undo it.
+S* :: Get the exponential alone, then take $ln$ of both sides.
+C* :: Work the log rules backward: a number in front becomes a power, adding becomes multiplying, subtracting becomes dividing.
+Z* :: Combine or split until you see $e^(ln(…))$ or $ln(e^(…))$. Those undo each other.
+## t-circle
+T1 :: At angle 0 the point is $(1, 0)$. Which of sine and cosine is 1 at 0?
+T2 :: All the way around is $2pi$ radians. How many degrees is half of that?
+T3 :: Cosine is the $x$-coordinate and sine is the $y$-coordinate. Where are both negative?
+T4 :: $frac{pi}{2}$ is straight up. What is the height there?
+T5 :: Cosine is $x$ and sine is $y$. What does $x^2 + y^2$ equal on a circle of radius 1?
+T6 :: Angle 0 is at the far right. What is the $x$-coordinate there?
+D* :: $180°$ is $pi$ radians. What fraction of 180 is this angle?
+R* :: Replace $pi$ with $180°$ and simplify.
+A* :: Start at the right side and turn counterclockwise. Half a turn is $pi$; the bottom number tells you how finely $pi$ is cut.
+F* :: Find the angle on the unit circle. Cosine is the $x$-coordinate, sine is the $y$-coordinate, and the quadrant gives the sign.
+G* :: Find the quadrant first; it gives the sign. Then find the matching angle in the first quadrant.
+W* :: Cosine is how far across and sine is how high. There is usually more than one point, so look on both sides.
+## t-trig
+T1 :: Secant is 1 over one of the two basic functions. It is not sine.
+T2 :: Divide $sin^2(x) + cos^2(x) = 1$ by $cos^2(x)$.
+T3 :: Test it with $x = frac{pi}{2}$.
+T4 :: The angle $-x$ is the same turn, but below the axis. What happens to the height?
+T5 :: The angle $-x$ is the mirror image below the axis. What happens to the $x$-coordinate?
+T6 :: Here the $-1$ means "inverse", as in $f^(-1)$.
+T7 :: $tan = frac{sin}{cos}$. What is $cos(frac{pi}{2})$?
+V* :: Write it with sine and cosine first, then use the unit circle.
+W* :: $tan$ and $cot$ are sine and cosine divided. $sec$ and $csc$ are 1 over cosine and 1 over sine.
+I* :: Start from $sin^2 + cos^2 = 1$ or a double-angle rule. You can test a choice by putting in an easy angle.
+P* :: Use $sin^2(theta) + cos^2(theta) = 1$, or draw the right triangle. The quadrant decides the sign.
+S* :: Get the trig function alone. Then look for that height (sine) or that $x$-coordinate (cosine), and check both sides of the circle.
+Z* :: Rewrite everything with sine and cosine, then cancel.
+N* :: Ask which angle has that value. Inverse sine and tangent answer between $-frac{pi}{2}$ and $frac{pi}{2}$; inverse cosine between 0 and $pi$.
+## limits-intro
+t01 :: A limit is about where the graph is **heading**. Does it care about the point itself?
+t02 :: Think of a graph with a hole. Can it still head toward a height?
+t03 :: For a two-sided limit, both sides have to head to the same height.
+t05 :: A limit is about where the heights are heading, not about the value at $a$.
+t06 :: The little minus sign means "from the minus side", where the numbers are smaller.
+t07 :: Compare the two sides. Do they head to the same number?
+t08 :: Do the two sides agree? Does the filled point matter to a limit?
+t11 :: Think of a graph with a hole at $x = 5$. Can it still head toward a height?
+*~table :: Look at the values just above and just below the missing row. What number are both sides closing in on?
+*~^limit both :: Trace the graph from the left, then from the right. If both sides head to the same height, that is the limit. If not, it is DNE.
+*~^limit left :: Start to the left of that $x$ and trace toward it. What height are you heading to? Ignore the other side.
+*~^limit right :: Start to the right of that $x$ and trace toward it. What height are you heading to? Ignore the other side.
+*~^value :: This asks for the value, not the limit. Look for the **filled** dot above or below that $x$.
+## l-infinite
+T1 :: $infty$ is not a number you reach. What are the outputs doing?
+T2 :: A nonzero number divided by something tiny is huge. What decides if it is hugely positive or negative?
+T3 :: For a two-sided limit, both sides have to do the same thing.
+T4 :: The heights shoot up or down next to one vertical line. What is that line called?
+T5 :: Can a square be negative?
+T6 :: Write $tan(x) = frac{sin(x)}{cos(x)}$. Just left of $frac{pi}{2}$, what is $sin$ close to? Is $cos$ tiny positive or tiny negative?
+T7 :: Check both sides. Try $x = 0.01$ and $x = -0.01$.
+P* :: Work out the top and the bottom separately. Which of them is 0?
+B* :: Pick a number just to that side (add or subtract 0.01) and put it in.
+L*~\^-\]|\^\+\] :: Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.
+L* :: Check each side by itself: what sign does the fraction have just left and just right? If the sides agree, it is $infty$ or $-infty$. If not, it is DNE.
+## l-evaluate
+G* :: Go to that $x$-value and look for the **filled** dot or the curve. An open circle does not count.
+H* :: Replace every $x$ with the whole input in parentheses, then multiply out.
+* :: Replace every $x$ with the number. Put parentheses around a negative number.
+## l-vasym
+A* :: **Factor the bottom first** (the top too, if you can). Cancel anything that matches. Then ask what makes the bottom that is left equal 0.
+H* :: Factor the top and the bottom. Does the factor that is 0 there cancel completely, or is some of it still on the bottom?
+Z* :: Get $x$ by itself: undo the adding or subtracting first, then the multiplying.
+## l-laws
+T1 :: To split a limit into pieces, each piece needs to have an answer of its own.
+T2 :: You are about to divide by $lim g$. What can you never divide by?
+T3 :: A polynomial's graph has no holes, jumps or breaks. Where is it heading, compared with where it is?
+T4 :: Try two examples as $x -> 0$: $frac{5x}{x}$ and $frac{x^2}{x}$. Both are $frac{0}{0}$. Do they have limits?
+T5 :: Roots work like the other laws: the limit can go inside.
+T6 :: The only thing that can go wrong when you plug in is dividing by 0.
+C* :: Split the limit into pieces. Put the limit of $f$ in for $f(x)$ and the limit of $g$ in for $g(x)$, then do the arithmetic.
+D* :: Nothing goes wrong here, so you can plug the number in for $x$.
+Q*~sqrt\(x :: Nothing goes wrong here. Plug the number in and work out the root.
+Q* :: Is the bottom 0 when you plug in? If not, just plug in on the top and the bottom.
+K* :: Work out the top and the bottom separately. Is either one 0? Are both?
+W* :: Compare the two sides. What was in between the pieces that got split: a plus, a times, a divide, or a number in front?
+## l-factor
+T1 :: Both parts are 0 at the same number, so they share something. How do you get it out?
+T2 :: Try $p(x) = x^2 - 4$ with $a = 2$.
+T3 :: The two are the same everywhere except $x = 2$. Does a limit look at $x = 2$ itself?
+T4 :: A nonzero number over something tiny is huge. Is that one answer, or do the signs matter?
+T5 :: This is a difference of squares: $a^2 - b^2 = (a - b)(a + b)$.
+X* :: Factor the bottom and cancel one matching piece. Some of it is still on the bottom, so check the sign on each side.
+* :: Factor the top and the bottom. The piece that is 0 at the number $x$ is heading to is the piece they share.
+## l-sqrt
+T1 :: Keep both terms and flip the sign between them.
+T2 :: Multiply it out. What happens to the two middle terms?
+T3 :: You want something to cancel. Is that easier to see when the bottom is factored or multiplied out?
+T4 :: The conjugate gets rid of a root. When does a root cause trouble in a limit?
+C* :: Find the part with the square root in it. Keep both terms and flip the sign between them.
+U* :: Use $(A - B)(A + B) = A^2 - B^2$. Squaring a square root removes it.
+D* :: Plug in first. If you get a number, or a nonzero number over 0, you do not need the conjugate.
+## l-complex
+T1 :: How do you add fractions with different bottoms?
+T2 :: The sum law needs each piece to have a limit of its own. Does $frac{1}{x}$ have one at 0?
+T3 :: Dividing by $c$ is the same as multiplying by $frac{1}{c}$.
+C* :: Make a common denominator. A plain number like 1 can be written as the bottom over itself.
+S* :: Dividing by something is the same as multiplying by 1 over it. Then cancel what matches.
+## l-sqroots
+S* :: Find the biggest perfect square (4, 9, 16, 25, …) that divides the number. Its root comes outside.
+R* :: Multiply top and bottom by the root (or the conjugate) that is on the bottom.
+C* :: Use $(A - B)(A + B) = A^2 - B^2$. The middle terms cancel.
+Q* :: Get the root alone, then square both sides.
+A* :: Try $x = -3$. What comes out?
+## l-fractions
+N* :: Find a number that divides both the top and the bottom.
+R* :: Factor the top and the bottom first. Cancel only factors that match.
+C* :: Make a common denominator: multiply the two bottoms. Then fix each top.
+T* :: Test it with a number, like $x = 1$ or $x = 2$. Remember that you cannot cancel through a plus sign.
+## l-atinf
+T1 :: For huge $x$, the higher power wins. What if the top wins? The bottom? A tie?
+T2 :: Far to the right, the heights settle at $L$. What kind of line is that?
+T3 :: Does $sin(x)$ ever settle down to one height?
+T4 :: Try $x = -10$: $e^(-10) = frac{1}{e^10}$.
+T5 :: It grows slowly. Does it ever stop growing?
+T6 :: An even power is positive on both sides. What does the minus sign do?
+P* :: Only the term with the highest power matters. Is that term positive or negative when $x$ is huge (or hugely negative)?
+R*~e\^x :: For huge $x$, $e^x$ is far bigger than everything else. Keep only the $e^x$ terms.
+R* :: Keep only the highest-power term on the top and on the bottom. Simplify, then let $x$ get huge.
+Q* :: For huge $x$, keep the leading term inside the root. Remember that $sqrt(x^2) = |x|$, which is $-x$ when $x$ is negative.
+E*~sin\(x\)\}\{x :: The top stays between $-1$ and 1. What happens when you divide that by something huge?
+E*~frac\{1\}\{x\} :: What happens to $frac{1}{x}$ when $x$ is a huge negative number?
+E*~sin|E*~cos :: Does it ever settle down to one height?
+E* :: Picture the graph. Far out in that direction, does it climb, level off, or keep bouncing?
+## l-squeeze
+T1 :: "Squeeze" means trapped between two walls. What must the two walls do?
+T2 :: They are coordinates of a point on the unit circle.
+T3 :: The walls are 1 and 3. Do they come together?
+W* :: Find the limit of the left wall and the limit of the right wall. If they match, the middle has no choice.
+N* :: Find the limit of each wall. Do they head to the same number?
+S* :: The sine or cosine part stays between $-1$ and 1. Multiply by the part in front: where do both walls go?
+B* :: Start with $-1 <= sin <= 1$ (the same is true for cosine). Multiply all three parts by what is in front.
+M* :: Do the same thing to all three parts.
+## l-trig
+T1 :: Picture tiny $x$. Near 0, $sin(x)$ is almost exactly $x$, and $cos(x)$ is almost exactly 1.
+T2 :: Near 0, $cos(x)$ is so close to 1 that the top shrinks much faster than the bottom.
+T3 :: The bottom has to match what is inside the sine.
+T4 :: What are $sin(0)$ and the bottom when $x = 0$?
+K* :: To get the new bottom you multiplied it by a number. Put the same number in front to balance it.
+B* :: Divide the top and the bottom by $x$. Each piece becomes a $frac{sin(u)}{u}$ with a number in front.
+*~1 - cos|cos\(x\) - 1 :: You know $lim[x->0] frac{1 - cos(x)}{x} = 0$. Rewrite the problem so that piece shows up.
+*~tan :: Write $tan$ as $frac{sin}{cos}$. The cosine heads to 1.
+*~sin :: Make the bottom match the inside of the sine, then balance with a number in front. $frac{sin(u)}{u}$ heads to 1.
+* :: Plug in first. If it is not $frac{0}{0}$, you may already be done.
+## l-cont
+T1 :: Picture tracing the graph through $x = a$ without lifting your pencil. What has to be true there?
+T2 :: Picture each one. Which can be fixed with one point? Where do the sides miss each other?
+T3 :: Can you draw any polynomial without lifting your pencil?
+T4 :: The words "on their domains" leave out the places where the bottom is 0.
+T5 :: Continuous means the graph goes exactly where it is heading.
+T6 :: If the graph could jump, it could skip a height. What prevents that?
+G* :: Check in order: is there a filled dot, do both sides agree, and does the dot match?
+K* :: Trace both sides. Do they meet at one height, miss each other, or shoot off?
+P* :: Put the number into both pieces and set them equal. Then solve for $k$.
+C* :: Put the number into both pieces. Do you get the same height?
+W* :: Where is the bottom 0, or where could the pieces fail to meet? Those are the only places to check.
+I* :: Is $f$ continuous there? Is one of the two heights positive and the other negative?
+V* :: Continuous means you can plug the number in.
+## l-combo
+T1 :: Think of a graph with a hole.
+T2 :: $frac{0}{0}$ could turn out to be anything. Try $frac{5x}{x}$ as $x -> 0$.
+T3 :: A polynomial's graph has no holes, jumps or breaks.
+T4 :: The laws need each piece to have a limit. Try $f(x) = g(x) = frac{1}{x}$ at 0.
+T5 :: The quotient law works if the bottom's limit is not 0. Plug 3 into the bottom.
+T7 :: When $a ≠ 0$, can $frac{a}{0}$ ever settle at an ordinary number?
+T8 :: Near 0, $cos(x)$ is so close to 1 that the top shrinks much faster than the bottom.
+W* :: Plug in first. If it is not finished, look for the clue: a square root, a fraction in a fraction, sine or cosine, or something you can factor.
+O* :: The bottom is heading to 0 and the top is not. Try a number a tiny bit to that side and check the signs.
+*~\|pi :: Plug in first. The top heads to $cos(pi)$. Can the bottom be negative?
+*~sqrt :: Plug in first. If you get $frac{0}{0}$, multiply top and bottom by the conjugate.
+*~1/x|frac\{1\}\{x\} :: Plug in first. If you get $frac{0}{0}$, combine the small fractions over a common denominator.
+*~\(x - \d\)\^2 :: Plug in first. Which part is 0? Remember that a square is never negative.
+*~sin|tan|cos :: Plug in first. If you get $frac{0}{0}$, aim for $frac{sin(u)}{u}$, which heads to 1.
+*~x\^3 :: Plug in first. If you get $frac{0}{0}$, use $a^3 - b^3 = (a - b)(a^2 + ab + b^2)$.
+M* :: Plug in first. A number means you are done. $frac{0}{0}$ means factor and cancel. A nonzero number over 0 means check the sign on each side.
+## l-precise
+T1 :: Think of a challenge: one person names how close, and the other has to answer.
+T2 :: The definition says $0 < |x - a|$. What does that leave out?
+T3 :: $|x - a|$ is the distance between $x$ and $a$.
+D* :: For a line, a step of $delta$ in $x$ changes the height by slope times $delta$. That has to fit inside $epsilon$.
+C11 :: If everything in a wide strip works, what about a narrower strip inside it?
+C12 :: Read $|A - B|$ as "the distance between $A$ and $B$".
+C13 :: Who goes first, $epsilon$ or $delta$?
+## review1
+* :: Plug in first. If it is not finished, look for the clue: a square root, a fraction in a fraction, sine or cosine, or something you can factor.

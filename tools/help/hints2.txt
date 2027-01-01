@@ -1,0 +1,439 @@
+## d-defn
+T1 :: Slope is rise over run. The rise is the change in $f$.
+T2 :: Slide the two points of the secant together. Which line do you end up with?
+T3 :: What does the bottom become if $h = 0$?
+T4 :: How many points does each line use: two, or just one?
+T5 :: Use point-slope form with the point $(a, f(a))$ and the slope $f'(a)$.
+T7 :: A derivative tells you how fast something changes.
+T8 :: Find the slope just left of 0 and just right of 0. Do they agree?
+S* :: Slope is rise over run: $frac{f(b) - f(a)}{b - a}$.
+A* :: Replace every $x$ with the whole input in parentheses, then multiply out.
+Q* :: Subtract on top first; the plain numbers should cancel. Then every term has an $h$ to cancel.
+H* :: Let $h$ shrink to 0 in the simplified expression.
+T4* :: Use $y = f'(a)(x - a) + f(a)$. You are given the slope and the height.
+## d-func
+T1 :: To have a slope at a point, the graph cannot be broken there.
+T2 :: Think of $|x|$ at 0: no break, but what about the slope?
+T3 :: Where could you not draw one clear tangent line with an ordinary slope?
+T4 :: Going uphill, what sign do the slopes have?
+T5 :: Going downhill, the slopes are negative. Where does a graph sit when its heights are negative?
+T6 :: Each derivative asks how fast the one before it is changing.
+T7 :: The little 2 means "do it twice".
+T8 :: $h$ shrinks away to 0. Which letter is left?
+G*~positive, negative :: Picture the tangent line there. Uphill is positive, downhill is negative, flat is zero.
+G* :: Match slopes, not heights: where $f$ is flat, $f'$ is 0. Where $f$ goes uphill, $f'$ is above the axis.
+A* :: Replace every $x$ with $(x + h)$ in parentheses, then multiply out.
+Q* :: Every term has an $h$. Cancel one from each.
+H* :: Let $h$ shrink to 0 and keep what is left.
+V* :: The derivative of position is velocity, and the derivative of velocity is acceleration.
+## d-rules
+T1 :: Start with the ones you know best, then use what is left.
+T2 :: Each part has one function left alone and one differentiated.
+T3 :: Test it with $x·x$. Is the derivative of $x^2$ equal to $1·1$?
+T4 :: Low d-high minus high d-low, over low squared.
+T5 :: Moving a power from the bottom to the top changes the sign of its exponent.
+T6 :: A square root is a fraction power.
+T7 :: Is there an $x$ anywhere in $pi^2$?
+T8 :: Derivatives go through plus and minus one term at a time.
+X* :: A root is a fraction power, and a power on the bottom is a negative power.
+F* :: Product rule: $gk' + g'k$. Work out which piece is missing, and differentiate the right function.
+U* :: Quotient rule: $frac{kg' - gk'}{k^2}$. Work out which piece is missing.
+* :: Rewrite roots and fractions as powers of $x$. Then bring each power down and subtract 1 from it. A plain number becomes 0.
+## d-trigrev
+V* :: Find the angle on the unit circle. Cosine is $x$, sine is $y$, and tangent is $frac{y}{x}$.
+R* :: $180°$ is $pi$ radians. What fraction of 180 is this angle?
+I* :: Start from $sin^2 + cos^2 = 1$ or the definitions. You can test a choice by putting in an easy angle.
+S* :: Find that height or $x$-coordinate on the unit circle. Look for a second answer on the other side.
+## d-trig
+T1 :: Sine and cosine turn into each other. Only one of them picks up a minus sign.
+T2 :: The functions that start with "c" pick up a minus sign.
+T3 :: Look at the graph of cosine just after 0. Is it going up or down?
+T5 :: The derivatives repeat every 4. What is the remainder when you divide 47 by 4?
+T6 :: Tangent can be written as a fraction of two functions you do know.
+V* :: Take the derivative first. Then put in the number.
+F* :: Product rule: $gk' + g'k$. Work out which function still needs its derivative.
+C* :: Write out the first four derivatives. The pattern repeats every 4.
+B* :: Go one term at a time. Numbers in front stay. Functions that start with "c" pick up a minus sign.
+S* :: Find the derivative first, then plug in the $x$-value.
+## d-compose
+V* :: Work from the inside out.
+T* :: Find the inner value in the table first. Then use it as the $x$ for the outer function.
+B*,C* :: Put the whole inside function, in parentheses, in for $x$ in the outside function.
+I* :: If you had a number for $x$, what would you work out first?
+## d-chain
+T1 :: Look for one function sitting **inside** another, not two being multiplied or added.
+T2 :: Outside first (leave the inside alone), then multiply by the derivative of the inside.
+T3 :: The $du$'s should look like they cancel.
+T4 :: The inside should be left alone: still $x^2$. Is there a second factor?
+T5 :: First you deal with the outside only. What happens to the inside in that step?
+T6 :: They took care of the outside. What about the inside?
+T7 :: Count the layers. Each layer gives one factor.
+T8 :: Look for two functions of $x$ being **multiplied**.
+I* :: If you had a number for $x$, what would you work out first?
+O* :: Cover the inside and call it $u$. What is being done to $u$?
+D* :: Treat $u$ like a plain variable and use the basic rules.
+P* :: Put the inside function in everywhere you see $u$. Nothing else changes.
+F*,G* :: The outside is done. What is still missing is the derivative of the inside.
+C* :: Derivative of the outside (leave the inside alone), times the derivative of the inside.
+## d-exp
+T1 :: This is the one function that is its own slope.
+T2 :: Chain rule: the exponential stays the same, then multiply by something.
+T3 :: It is almost the same as $e^x$, with an extra constant that depends on $b$.
+T4 :: There is a function in the exponent. Which rule do you need?
+T5 :: Write out $a^2·a^3$ and count, then do the same for the others.
+T6 :: The $x$ is in the **base** and the exponent is a constant. Which rule is that?
+T7 :: This number is the slope of $e^x$ at 0, and it has to match $e^0$.
+R* :: Multiplying adds exponents, dividing subtracts them, and a power of a power multiplies them.
+F* :: The exponential part is there already. What is the derivative of the exponent?
+P* :: Product rule: $gk' + g'k$. Work out which piece is missing.
+* :: The exponential stays the same. Multiply by the derivative of the exponent (and by $ln(b)$ if the base is not $e$).
+## d-log
+T1 :: Think about the slope of $ln(x)$: steep near 0 and flatter as $x$ grows.
+T2 :: Chain rule: 1 over the inside, times the derivative of the inside.
+T3 :: Do not forget the derivative of the inside. Or split it: $ln(2) + ln(x)$.
+T4 :: Logs turn multiplying into adding, dividing into subtracting, and powers into multiplying.
+T5 :: Write it as $frac{ln(x)}{ln(b)}$. The bottom is just a number.
+T6 :: The slope of an inverse is 1 over a slope of $f$. At which point?
+T7 :: An inverse trades $x$ and $y$.
+R* :: A power inside the log comes down in front. Write roots and fractions as powers first.
+F* :: The top is the derivative of the inside.
+I* :: Try small whole numbers until $f(x)$ matches.
+C54 :: The whole log is being cubed, so the cube is the outside.
+* :: The derivative of $ln(g)$ is $frac{g'}{g}$. It can help to split the log with log rules first. For another base, divide by $ln(b)$ too.
+## d-logdiff
+T1 :: The power rule needs a constant exponent, and the exponential rule needs a constant base. When does neither one work?
+T2 :: Chain rule on $ln(y)$, where $y$ is a function of $x$.
+T3 :: The power rule needs a constant exponent. Is this one constant?
+T4 :: You have $frac{y'}{y}$ and you want $y'$.
+T5 :: Logs turn products into sums. Is a sum easier?
+T6 :: The exponent comes down in front of the log.
+A* :: Take $ln$ of the right side. Exponents come down in front, products become sums, and quotients become differences.
+B* :: It is a product, so use the product rule. The derivative of $ln(g)$ is $frac{g'}{g}$.
+C* :: Multiply by $y$, and write $y$ as the original function.
+## d-hyper
+T1 :: These are like the trig derivatives, but with fewer minus signs.
+T2 :: Differentiate $frac{e^x + e^(-x)}{2}$. Is there a minus sign in front of the whole answer?
+T3 :: It has to be 0 when $x = 0$.
+V* :: Use $sinh(x) = frac{e^x - e^(-x)}{2}$ and $cosh(x) = frac{e^x + e^(-x)}{2}$.
+D* :: $sinh$ and $cosh$ turn into each other, with no minus sign. Then use the product or chain rule as usual.
+## d-implicit
+T1 :: $y$ is secretly a function of $x$. Which rule handles a function inside a square?
+T2 :: Think of $y$ as an inside function. What is missing?
+T3 :: Derivative of the outside with $y$ left alone, then times the derivative of $y$.
+T4 :: This is a product of $x^2$ and $y$.
+T5 :: You cannot solve for $y'$ until it shows up. What makes it show up?
+T6 :: A formula with both letters needs both coordinates.
+T7 :: How fast does the number 25 change?
+B* :: $y$ is a function of $x$. Each time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule.
+P* :: The power rule works for fractions too: bring it down, then subtract 1.
+S* :: Move every term with $y'$ to one side, factor out $y'$, and divide.
+V* :: Put in both coordinates, $x$ and $y$.
+## d-invtrig
+T1 :: Arcsine and arccosine are the same except for a sign. Arctangent has no square root.
+T2 :: Here the $-1$ means "inverse", as in $f^(-1)$.
+T3 :: Start with $y = arcsin(x)$ and rewrite it without the "arc".
+T4 :: Use $frac{1}{1 + u^2}$ with $u$ as the inside. Then the chain rule.
+T5 :: Find the hypotenuse with the Pythagorean Theorem. Cosine is adjacent over hypotenuse.
+T6 :: It looks like arcsine with the order under the root switched, plus one more factor on the bottom.
+T2* :: Draw a right triangle for the inside part, and find the missing side with the Pythagorean Theorem.
+F* :: Take the derivative of the inside function only.
+S* :: Find the derivative first. Then plug in the $x$-value.
+C* :: Look for a product or a quotient first. Use $frac{1}{sqrt(1 - u^2)}$ for arcsine and $frac{1}{1 + u^2}$ for arctangent, then the chain rule.
+* :: Use $frac{1}{sqrt(1 - u^2)}$ for arcsine (negative for arccosine) and $frac{1}{1 + u^2}$ for arctangent. Then multiply by the derivative of the inside.
+## d-solvey
+R* :: Get $y^2$ alone, then take the square root. You want the positive one.
+* :: Get every term with $y$ on one side. If there is more than one, factor out the $y$. Then divide.
+## d-invfun
+F* :: Write $y = f(x)$, trade $x$ and $y$, then solve for $y$.
+P* :: The inverse runs backward: which input gave this output?
+G* :: An inverse trades inputs and outputs, so trade the two coordinates.
+V* :: Try $x = 0$, 1, 2 and $-1$ until the output matches.
+T32 :: Look for the one that never gives the same output twice.
+T33 :: Do something, then undo it. What is left?
+T34 :: No height can be reached twice. Which kind of line checks for that?
+T35 :: The inputs of the inverse are the outputs of $f$.
+T36 :: Try $f(x) = 2x$. Is "undoing" it the same as "1 over" it?
+## d-invtrigrev
+V* :: Ask which angle has that value. Arcsine and arctangent answer between $-frac{pi}{2}$ and $frac{pi}{2}$; arccosine between 0 and $pi$.
+T* :: Let the inside be an angle. Draw its right triangle and find the missing side with the Pythagorean Theorem.
+R28,R29 :: Which numbers can be a sine or a cosine? Which can be a tangent?
+R30 :: Here the $-1$ means "inverse", as in $f^(-1)$.
+R31 :: Work out the inside first. The answer has to be between $-frac{pi}{2}$ and $frac{pi}{2}$.
+R* :: The output is an angle, and each input can have only one. Which part of the circle covers every value once?
+## review2
+* :: What is the **last** thing you would do if you worked it out with a number? Multiplying means product rule, dividing means quotient rule, and something done to an inside means chain rule.
+## geom
+F17 :: Add the curved half circle and the straight diameter.
+F18 :: Split it in half to get a right triangle with hypotenuse $s$ and base $frac{s}{2}$.
+F19 :: Solve $C = 2pi r$ for $r$, then put it into the area formula.
+F20 :: A full circle is $2pi$ radians. Take that fraction of the circle's area.
+F9 :: Add the two circles (top and bottom) to the curved side.
+F13 :: Count the sides: one bottom and four walls, with no top.
+F23,F24 :: Put $2r$ in for $r$ in the formula. What happens to the 2?
+F25,U20,U21 :: In similar triangles, matching sides have the same ratio. Set up a proportion.
+U11,U12,U13,U17,U19 :: Look for the right triangle and use $a^2 + b^2 = c^2$.
+U14,U15,U16 :: Write the formula, put in what you know, and solve for what is missing.
+U22 :: Each side of the base loses 2 inches at both ends. The box is 2 inches tall.
+U18 :: Average the two parallel sides, then multiply by the height.
+F8 :: Unroll the curved side into a rectangle. How wide is it, and how tall?
+F* :: Lengths have no squares, areas have two lengths multiplied, and volumes have three. The **Look up** button has every formula.
+U* :: Write down the formula first, then put in the numbers. The **Look up** button has every formula.
+## related
+D* :: Everything depends on $t$. Differentiate as usual, and multiply by that variable's rate each time.
+## related2
+D28,D29,D30,D31 :: Move the other term to the other side. Then divide by whatever is multiplying the rate you want.
+D* :: If two changing things are multiplied, use the product rule. Each variable you differentiate brings its own rate.
+## linear
+T1,T19 :: Linearization uses a height and a slope at $a$. Which line is that?
+T2 :: Put $x = a$ into $L(x)$. What is left?
+T3 :: Put $x = a$ into $L(x) = f(a) + f'(a)(x - a)$.
+T4 :: $L(x)$ is a line. Which number multiplies $x$?
+T5,T6 :: Look for a nearby number whose root you know exactly.
+T7,T8 :: Look for a nearby input where the function is easy to work out exactly.
+T9 :: Picture a curve and its tangent line. What happens as you move away from the point?
+T10 :: Draw a curve that bends up, like a cup, and its tangent line. Which one is on top?
+T11 :: One is the change along the curve, and one is the change along the tangent line.
+T12,T13 :: $dy = f'(x) dx$.
+T14 :: One follows the curve and one follows the tangent line.
+T15 :: Both are the change you choose in the input.
+T16 :: How much does the output change for a small change $dx$ in the input?
+T17 :: The line goes through $(a, f(a))$. What is its slope?
+T18 :: Which one needs less arithmetic?
+C18,C19,C20 :: $dy$ uses the derivative: $f'(x) dx$. $Δy$ is the real change: $f(x + dx) - f(x)$.
+C21 :: Find the derivative, put in $x$, and multiply by $dx$.
+C22,C23,C24,C25 :: Error in the output ≈ derivative times error in the input.
+C* :: You need two things at $a$: the height $f(a)$ and the slope $f'(a)$. Then $L(x) = f(a) + f'(a)(x - a)$.
+## newton
+T1 :: Each step looks for where a line crosses the $x$-axis.
+T2 :: Is the curve the same as its tangent line?
+T3,T26 :: Follow the tangent line until it crosses the $x$-axis.
+T4 :: Which line touches the curve at $x_0$? Which axis has height 0?
+T5 :: Start at the old guess, and subtract the height divided by the slope.
+T6,T24 :: Find the slope at the starting point. What if the tangent line is flat?
+T7 :: $f'(x_0)$ is on the bottom of a fraction.
+T8 :: A slope of 0 means what kind of line?
+T9 :: The tangent line is almost flat. How far do you travel before it reaches the axis?
+T10 :: Think about starting where the tangent line is flat.
+T11 :: Close up, a smooth curve looks a lot like its tangent line.
+T12,T25 :: Follow the guesses: 0 leads to 1, and 1 leads to where?
+T13,T14 :: Which equation has this number as a solution? Write it so one side is 0.
+T15 :: Newton's method finds where a function equals 0. Move everything to one side.
+T16 :: Put $f(x_0) = 0$ into the formula. What gets subtracted?
+T17,T18 :: Look at the sign of $frac{f}{f'}$, then subtract it.
+T22 :: The formula uses $f'$.
+T23 :: Follow the tangent line until it crosses the $x$-axis.
+C* :: Next guess = old guess − $frac{f}{f'}$, both at the old guess. If $f'$ is 0 there, the method breaks down.
+## maxmin
+t01 :: "Absolute" and "global" both mean compared with every other point.
+t02 :: Is the maximum the height or the place where it happens?
+t03 :: There is one condition on the function and one on the interval.
+t04 :: Check both conditions: continuous, and a closed interval.
+t05 :: Check the brackets. Are the endpoints included?
+t06 :: If a guarantee does not apply, does that mean it can never happen?
+t07 :: This is what the Extreme Value Theorem promises.
+t08 :: "Local" means compared with nearby points.
+t09 :: Picture a line going uphill on $[0, 1]$. Where is it highest?
+t10 :: A max or min can be at a flat spot or at a sharp point.
+t11 :: Think of $|x|$ at 0.
+t12 :: Think of $x^3$ at 0: flat, but is it a high or low point?
+t13 :: This is Fermat's Theorem. Are its conditions met?
+t14 :: Look at $x^3$ just left and just right of 0.
+t15 :: Fermat's Theorem needs $f'(c)$ to exist. Does $|x|$ have a slope at 0?
+t16 :: Peaks and valleys happen where the slope is 0 or does not exist.
+t17 :: Picture a line going uphill. Where is its highest point?
+t18 :: Which $x$-values are on the list of candidates? What do you compare at the end?
+t19,t20,t21 :: Picture the graph. Is there a highest height it actually reaches? A lowest?
+c0*,c1*~^(abs|arg)(max|min) :: Find the highest or lowest point the graph actually reaches. An open circle is not reached. Check if the question wants the height or the $x$-value.
+c19,c20,c21,c22,c23,c24,c25,c26 :: Set the derivative equal to 0 and solve. Also check for places where it does not exist.
+c* :: Find the critical points inside the interval and add the two endpoints. Plug them all into $f$ and compare.
+## mvt
+T1,T2 :: Match the names first: "extreme" means max or min, "mean" means average slope.
+T3 :: Which theorem is about a flat tangent? Which is about matching a slope?
+T4 :: Rolle's Theorem needs three things, and one is about the endpoints' heights.
+T5 :: One condition is about the function and one is about the interval.
+T6 :: The ends are at the same height, so somewhere between them the tangent is flat.
+T7 :: If the ends have the same height, what is the slope of the secant line?
+T8 :: Parallel lines have the same slope. Which two slopes are equal in the theorem?
+T9 :: Does the theorem give a location, or only a promise?
+T10 :: Picture a wavy curve. How many tangents could match the secant?
+T11 :: One of Rolle's three conditions is missing. Think of $|x|$ on $[-1, 1]$.
+T12 :: Is there a sharp corner inside the interval?
+T13,T14,T15,T16 :: Check the two conditions: continuous on the closed interval, and a slope at every point inside.
+T17 :: What was the average speed in miles per hour?
+T18 :: If the slope is always 0, can the height ever change?
+T19 :: Try $x^2$ and $x^2 + 5$.
+T20 :: It is the special case where the ends are level.
+T21 :: One promises a high or low point. The other says the slope is 0 there.
+T22 :: The theorem is about points **inside** the interval.
+C1,C2,C3,C4,C5,C6,C7 :: The ends are level, so set $f'(c) = 0$. Keep only answers inside the interval.
+C18 :: Slope is rise over run between the two endpoints.
+C19,C20 :: The most (or least) $f$ can change is the slope limit times the width.
+C21,C22 :: Average velocity is the change in position over the change in time. Then set $s'(t)$ equal to it.
+C23 :: Find the average speed: distance over time.
+C* :: Find the slope between the endpoints first. Set $f'(c)$ equal to it, solve, and keep only answers inside the interval.
+## incdec
+T1,T5 :: This is the graph of $f'$, not $f$. $f$ goes up where this graph is above the axis.
+T2,T3,T4,T6 :: This is the graph of $f'$. Look for where it **crosses** the axis, and which way.
+T9,T10 :: + means uphill and − means downhill. Draw the two slopes next to each other.
+T11 :: Downhill, flat for a moment, then downhill again. Is that a peak or a valley?
+T15 :: Think of $x^3$ at 0.
+T16 :: This is Fermat's Theorem.
+T25,T26 :: Find where $f' = 0$. Then test the sign of $f'$ in each interval.
+*~local :: Find the critical numbers, then see how the sign of $f'$ changes at each one. + to − is a max, − to + is a min.
+*~critical :: Find $f'(x)$, set it equal to 0, and solve. Check for places where $f'$ does not exist but $f$ does.
+* :: Find $f'(x)$ and where it is 0. Test one number in each interval: + means increasing, − means decreasing.
+## concavity
+T7 :: This is the graph of $f''$. $f$ is concave up where this graph is above the axis.
+T8 :: This is the graph of $f''$. Count the places where it crosses the axis.
+T12,T13 :: The slope is 0. Does the graph bend like a cup or like a frown there?
+T14 :: The test needs $f''$ to be positive or negative. Is it?
+T17 :: $f''$ tells you if the slopes are growing or shrinking.
+T18 :: Picture $sqrt(x)$: does it climb? Which way does it bend?
+T19 :: An inflection point is where the bend changes. Does the graph have to be flat there?
+*~inflection :: Find where $f'' = 0$ or does not exist. Keep only the places where its sign changes.
+* :: Find $f''(x)$ and where it is 0. Test one number in each interval: + is concave up, − is concave down.
+## domain
+R1 :: Which one never divides by 0 and never takes a root or log of a bad number?
+R2 :: Is $e$ to some power ever 0?
+R3 :: Put 0 in. Does it work?
+R4 :: Try $∛(-8)$. Is there a number whose cube is $-8$?
+R5 :: The domain comes from the **original** formula. Put in $x = 3$.
+R6 :: A square bracket means the endpoint is included. Can you ever reach ∞?
+R7 :: Two rules: the inside of the root cannot be negative, and the bottom cannot be 0.
+R8 :: Solve $x^2 - 1 >= 0$. Test a number in each region.
+* :: Look for a bottom that could be 0, an even root of something negative, or a log of something not positive. Take out only those $x$-values.
+## intercepts
+Y* :: The graph crosses the $y$-axis where $x = 0$. Put in 0.
+X* :: The graph crosses the $x$-axis where $f(x) = 0$. Set it equal to 0 and factor. For a fraction, only the top has to be 0.
+## asym
+V7,V14 :: Where does the log blow up? What can its inside not reach?
+V* :: Factor the bottom and cancel anything that matches the top. What makes the bottom that is left equal 0?
+H6,H7,H9,H12 :: Picture the graph far to the left and far to the right. Does it level off on either side?
+H* :: Compare the highest powers. Bottom wins: 0. A tie: the ratio of the leading numbers. Top wins: none.
+S11 :: The top's degree must be exactly one more than the bottom's.
+S12 :: An asymptote describes what happens far away. Does that stop the graph from crossing nearby?
+S* :: Divide the top by the bottom. The answer, without the remainder, is the line.
+## longdiv
+S* :: Divide the top by the bottom. The answer, without the remainder, is the line.
+## curve
+*~intercept :: The graph crosses the $x$-axis where $f(x) = 0$. Factor and solve.
+*~horizontal :: What height does $f$ settle at when $x$ is huge, in each direction?
+*~vertical :: Where is the bottom 0 after canceling?
+*~domain :: Look for a bottom that could be 0, or a log of something not positive.
+S* :: Place the points and asymptotes first. Then mark each region up or down and which way it bends. Connect it all at the end.
+## lhop
+TF22 :: How big is each ∞? Compare $x^2 - x$ with $x - x^2$.
+TF23 :: Try $frac{5x}{x}$ as $x -> 0$.
+TF24 :: The base is only **heading** to 1, while the power grows. Think of $(1 + frac{1}{n})^n$.
+TF25,TF26 :: Do the two parts fight each other, or push the same way?
+TF27 :: "Indeterminate" means you cannot tell yet.
+TF28 :: Can you think of two things that both go to 0 and have a ratio of 7?
+TF29 :: It is a battle. Can either side win?
+TF30 :: Is there a battle here, or does it always blow up?
+TF31 :: Count them: two quotients, one product, one difference, and the powers.
+TF32,TF33 :: For each one, ask if the two parts pull in different directions.
+TF35 :: What does multiplying by something tiny do? By something huge?
+TF36 :: One part wants to stay at 1. What does a huge power do to a number a little bigger than 1?
+TF* :: Look at each part by itself. Where is it heading? Then put the two together.
+TB27 :: Plug in first. Is it $0/0$ or $∞/∞$?
+TB28 :: Split the fraction: $1 + frac{sin x}{x}$.
+TB29 :: Think about doubling over and over, compared with a power or a log.
+TO18 :: Each one has to become a fraction first. Powers need a log.
+TO19,TO20 :: You found the limit of $ln y$. How do you undo $ln$?
+TO21 :: You want a fraction whose derivatives are simpler. Which part should go to the bottom?
+TO22 :: Two big things are being subtracted, and one has a root. What clears roots?
+TO* :: Name the form first. Turn a product into a fraction. For a power, take $ln$ first, and undo it with $e$ at the end.
+* :: Plug in first. If you get $0/0$ or $∞/∞$, differentiate the top and the bottom **separately**, then try again.
+## opt
+S60 :: Which number in the problem is fixed? Which quantity do you want to make big?
+S61 :: Could you minimize a cost, a time or a distance?
+*~being optimized :: What does the problem want to be the largest, smallest, shortest or cheapest?
+*~constraint :: What number or condition in the problem is fixed? Write an equation that uses it.
+*~function of one variable :: Write a formula for the quantity you want. Then use the constraint to replace one of the variables.
+## opt2
+S62 :: Could a critical point be the wrong kind, or not an extreme at all?
+S63 :: You need a formula before you can differentiate it. What do you need before the formula?
+## review3
+op_*~being optimized :: What does the problem want to be the largest, smallest, shortest or cheapest?
+op_*~constraint :: What number or condition in the problem is fixed? Write an equation that uses it.
+nw_* :: Next guess = old guess − $frac{f}{f'}$, both at the old guess.
+W* :: Look for the key words: "how fast" means related rates, "largest" or "cheapest" means optimization, "on $[a, b]$" means check the endpoints, and "estimate" means a tangent line.
+## w-anti
+T1 :: "Anti" means backward. What should you get if you differentiate $F$?
+T2 :: Is there only one function whose derivative is $2x$?
+T3 :: An antiderivative undoes a derivative. How do you check an undo?
+T4 :: Sums split, one term at a time. What is always added at the end?
+T5 :: What happens to a constant in front when you differentiate?
+T6 :: Which function has derivative $frac{1}{x}$?
+V* :: Differentiate $F$ and see if you get $f$.
+* :: Work backward. For a power, add 1 and divide by the new power. Check by differentiating.
+## w-indef
+T4 :: Is the answer one number, or a formula with $+ C$?
+T5 :: Which function has derivative $sec^2(x)$?
+* :: Work one term at a time and ask which function has this derivative. Split or rewrite fractions as powers first.
+## w-sumnot
+C* :: The same number is added every time. How many times?
+A* :: Write it out: put in each whole number from the bottom one to the top one, then add.
+F*,G*,H* :: Split the sum into pieces and pull numbers out in front. Then use the formulas with the given $n$. The **Look up** button has them.
+P* :: Sums split over plus and minus, and constants come out in front.
+W* :: Put $k = 1$, then $k = 2$, into each choice. Which one gives these numbers? Check how many terms too.
+## w-areas
+T1 :: Divide the length of the interval by the number of pieces.
+T2 :: Each rectangle uses its left edge. Which $x$ is never a left edge?
+T3 :: Draw an increasing curve. Does a rectangle with its right edge's height stick out above it?
+T4 :: With thinner rectangles, what happens to the gaps?
+T5 :: Height is miles per hour and width is hours. What do you get when you multiply?
+T6 :: Right endpoints start at $x_1$ and end at $x_n$.
+X* :: Divide the length of the interval by the number of pieces.
+E* :: Find $Delta x$ first. Then take $i$ steps from $a$.
+O* :: Sketch the curve and one rectangle. Does it stick out above the curve or leave a gap?
+V*~right :: Use the readings at the end of each time step, and skip the very first one. Each one is multiplied by the time step.
+V*~left :: Use the readings at the start of each time step, and skip the very last one. Each one is multiplied by the time step.
+S*~left :: Width of each piece first. Then add the heights at the left edges and multiply by the width.
+S*~right :: Width of each piece first. Then add the heights at the right edges and multiply by the width.
+## w-definite
+T1 :: Can you measure the area under a graph with no breaks?
+T2 :: How wide is the region from $a$ to $a$?
+T3 :: Going backward makes every width negative.
+T4 :: One has limits and one does not. Which one needs $+ C$?
+T5 :: Area below the axis counts as negative in one of them. In the other, it all counts as positive.
+T6 :: If one graph is always higher, what about the area under it?
+T7 :: The region is a rectangle.
+G* :: Split the region into triangles and rectangles. Area below the axis counts as negative.
+C* :: Find the area of the whole circle first, then take the right fraction of it.
+P31 :: How wide is the region?
+P36 :: The region is a rectangle.
+P* :: Intervals that meet can be added. Swapping the limits changes the sign. Constants come out in front.
+N*~total :: Find the area of each triangle and count both as positive.
+N* :: Find the area of each triangle. Count the one below the axis as negative.
+B* :: Compare the two functions on the interval. Which one is higher the whole way?
+## w-ftc
+T4 :: The top limit is a function of $x$. Which rule handles an inside function?
+* :: Put the top limit in for $t$. If the top limit is more than just $x$, multiply by its derivative. If $x$ is on the bottom, flip the limits first.
+## w-proof
+T1 :: It starts from the definition of the derivative. What is the last thing you let happen?
+T2 :: If two functions have the same slope everywhere, how can they differ?
+T3 :: $g(a)$ is an area from $a$ to where?
+## w-ftc2
+T1 :: One part is about the derivative of an integral. The other gives you a way to compute one.
+T2 :: Put $F(x) + C$ into $F(b) - F(a)$. What happens to the $C$?
+T3 :: Look at the graph: how does the part below the axis compare with the part above?
+T4 :: What is an antiderivative of $F'$?
+T5 :: Moving backward takes away from how far you have gone.
+T6 :: Gallons per hour times hours gives what?
+T7 :: Spread the area evenly over the width.
+F* :: Put in the top number, put in the bottom number, and subtract.
+D* :: Find an antiderivative. Then put in the top limit, put in the bottom limit, and subtract.
+NN* :: Integrating a rate gives the total change. Integrate from the start time to the end time.
+## w-subst
+T1 :: You are undoing a derivative that had an inside function.
+T2 :: Its derivative should also show up in the integral.
+T3 :: The question was asked in $x$.
+T4 :: Either way works, as long as the limits match the variable.
+T5 :: You cannot integrate in $u$ until everything is in $u$.
+U* :: Look for an inside function (in parentheses, under a root, in an exponent) whose derivative is also there, up to a constant.
+V* :: Take the derivative of the formula for $u$.
+W* :: The $x$'s are gone. Integrate as if $u$ were the only variable.
+K* :: Compare $du$ with the piece you actually have. What number would you multiply $du$ by to get it?
+## review4
+* :: Is it a basic antiderivative? If not, look for a shape you know, something to split or rewrite, or an inside function whose derivative is also there.

@@ -22,6 +22,7 @@
       "It is always $delta$"
      ],
      "answer": 0,
+     "hint": "Think of a challenge: one person names how close, and the other has to answer.",
      "explain": "Your $delta$ must work for every $epsilon$."
     },
     {
@@ -29,6 +30,7 @@
      "type": "tf",
      "text": "In the definition, $x = a$ itself is included.",
      "answer": false,
+     "hint": "The definition says $0 < |x - a|$. What does that leave out?",
      "explain": "$0 < |x - a|$ leaves out $x = a$: the limit never looks at the point."
     },
     {
@@ -42,6 +44,7 @@
       "$x$ is more than $delta$ from $a$"
      ],
      "answer": 0,
+     "hint": "$|x - a|$ is the distance between $x$ and $a$.",
      "explain": "Absolute value is distance."
     }
    ]
@@ -59,6 +62,7 @@
      "label": "$delta$ =",
      "tol": 0.0005,
      "level": 2,
+     "hint": "For a line, a step of $delta$ in $x$ changes the height by slope times $delta$. That has to fit inside $epsilon$.",
      "explain": "$delta = frac{epsilon}{|m|} = frac{0.3}{3} = 0.1$"
     },
     {
@@ -69,6 +73,7 @@
      "label": "$delta$ =",
      "tol": 0.0005,
      "level": 2,
+     "hint": "For a line, a step of $delta$ in $x$ changes the height by slope times $delta$. That has to fit inside $epsilon$.",
      "explain": "$delta = frac{epsilon}{|m|} = frac{0.1}{2} = 0.05$"
     },
     {
@@ -79,6 +84,7 @@
      "label": "$delta$ =",
      "tol": 0.0005,
      "level": 2,
+     "hint": "For a line, a step of $delta$ in $x$ changes the height by slope times $delta$. That has to fit inside $epsilon$.",
      "explain": "$delta = frac{epsilon}{|m|} = frac{0.05}{5} = 0.01$"
     },
     {
@@ -89,6 +95,7 @@
      "label": "$delta$ =",
      "tol": 0.0005,
      "level": 2,
+     "hint": "For a line, a step of $delta$ in $x$ changes the height by slope times $delta$. That has to fit inside $epsilon$.",
      "explain": "$delta = frac{epsilon}{|m|} = frac{0.2}{4} = 0.05$"
     },
     {
@@ -99,6 +106,7 @@
      "label": "$delta$ =",
      "tol": 0.0005,
      "level": 2,
+     "hint": "For a line, a step of $delta$ in $x$ changes the height by slope times $delta$. That has to fit inside $epsilon$.",
      "explain": "$delta = frac{epsilon}{|m|} = frac{0.4}{2} = 0.2$"
     },
     {
@@ -109,6 +117,7 @@
      "label": "$delta$ =",
      "tol": 0.0005,
      "level": 2,
+     "hint": "For a line, a step of $delta$ in $x$ changes the height by slope times $delta$. That has to fit inside $epsilon$.",
      "explain": "$delta = frac{epsilon}{|m|} = frac{0.06}{6} = 0.01$"
     },
     {
@@ -119,6 +128,7 @@
      "label": "$delta$ =",
      "tol": 0.0005,
      "level": 2,
+     "hint": "For a line, a step of $delta$ in $x$ changes the height by slope times $delta$. That has to fit inside $epsilon$.",
      "explain": "$delta = frac{epsilon}{|m|} = frac{0.01}{0.5} = 0.02$"
     },
     {
@@ -129,6 +139,7 @@
      "label": "$delta$ =",
      "tol": 0.0005,
      "level": 2,
+     "hint": "For a line, a step of $delta$ in $x$ changes the height by slope times $delta$. That has to fit inside $epsilon$.",
      "explain": "$delta = frac{epsilon}{|m|} = frac{0.5}{10} = 0.05$"
     },
     {
@@ -139,6 +150,7 @@
      "label": "$delta$ =",
      "tol": 0.0005,
      "level": 2,
+     "hint": "For a line, a step of $delta$ in $x$ changes the height by slope times $delta$. That has to fit inside $epsilon$.",
      "explain": "$delta = frac{epsilon}{|m|} = frac{0.08}{4} = 0.02$"
     },
     {
@@ -149,6 +161,7 @@
      "label": "$delta$ =",
      "tol": 0.0005,
      "level": 2,
+     "hint": "For a line, a step of $delta$ in $x$ changes the height by slope times $delta$. That has to fit inside $epsilon$.",
      "explain": "$delta = frac{epsilon}{|m|} = frac{0.07}{7} = 0.01$"
     },
     {
@@ -163,6 +176,7 @@
      ],
      "answer": 0,
      "level": 1,
+     "hint": "If everything in a wide strip works, what about a narrower strip inside it?",
      "explain": "also works."
     },
     {
@@ -177,6 +191,7 @@
      ],
      "answer": 0,
      "level": 1,
+     "hint": "Read $|A - B|$ as \"the distance between $A$ and $B$\".",
      "explain": "$f(x)$ is within $epsilon$ of $L$."
     },
     {
@@ -191,6 +206,7 @@
      ],
      "answer": 0,
      "level": 1,
+     "hint": "Who goes first, $epsilon$ or $delta$?",
      "explain": "find a $delta$ for every $epsilon > 0$."
     }
    ]

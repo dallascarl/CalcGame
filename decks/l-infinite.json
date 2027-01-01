@@ -22,12 +22,13 @@
       "$f$ is undefined at $a$"
      ],
      "answer": 0,
+     "hint": "$infty$ is not a number you reach. What are the outputs doing?",
      "explain": "It describes the behavior; the limit is still not a number."
     },
     {
      "id": "T2",
      "type": "mc",
-     "text": "You plug in $x = a$ and get $frac{4}{0}$. The limit is",
+     "text": "You plug in $x = a$ ($a$ is whatever number $x$ is heading to) and get $frac{4}{0}$. The limit is",
      "options": [
       "$infty$, $-infty$, or DNE (check the signs)",
       "0",
@@ -35,13 +36,15 @@
       "always $infty$"
      ],
      "answer": 0,
-     "explain": "A nonzero number over 0 blows up. Signs on each side decide."
+     "hint": "A nonzero number divided by something tiny is huge. What decides if it is hugely positive or negative?",
+     "explain": "Dividing 4 by something tiny gives something huge. The signs on each side decide whether it is hugely positive or hugely negative."
     },
     {
      "id": "T3",
      "type": "tf",
      "text": "If $lim[x->a^+] f(x) = infty$ and $lim[x->a^-] f(x) = -infty$, then $lim[x->a] f(x)$ does not exist.",
      "answer": true,
+     "hint": "For a two-sided limit, both sides have to do the same thing.",
      "explain": "The two sides must agree."
     },
     {
@@ -55,6 +58,7 @@
       "a jump"
      ],
      "answer": 0,
+     "hint": "The heights shoot up or down next to one vertical line. What is that line called?",
      "explain": "The graph shoots up or down along $x = a$."
     },
     {
@@ -68,6 +72,7 @@
       "always 0"
      ],
      "answer": 0,
+     "hint": "Can a square be negative?",
      "explain": "A square is never negative, so both sides blow up to $infty$."
     },
     {
@@ -76,13 +81,15 @@
      "text": "Find\n$$lim[x->pi/2^-] tan(x)$$",
      "answer": "inf",
      "label": "limit =",
-     "explain": "Just left of $frac{pi}{2}$, $sin$ is near 1 and $cos$ is a tiny positive number."
+     "hint": "Write $tan(x) = frac{sin(x)}{cos(x)}$. Just left of $frac{pi}{2}$, what is $sin$ close to? Is $cos$ tiny positive or tiny negative?",
+     "explain": "$tan(x) = frac{sin(x)}{cos(x)}$. Just left of $frac{pi}{2}$, $sin(x)$ is near 1 and $cos(x)$ is a tiny positive number, and 1 divided by a tiny positive number is huge."
     },
     {
      "id": "T7",
      "type": "tf",
      "text": "$lim[x->0] frac{1}{x}$ = $infty$.",
      "answer": false,
+     "hint": "Check both sides. Try $x = 0.01$ and $x = -0.01$.",
      "explain": "From the left it goes to $-infty$, so the two-sided limit is DNE."
     }
    ]
@@ -103,7 +110,8 @@
      "answer": 1,
      "fixed": true,
      "level": 1,
-     "explain": "The limit is $infty$, $-infty$ or DNE."
+     "hint": "Work out the top and the bottom separately. Which of them is 0?",
+     "explain": "A nonzero number divided by something tiny is huge, so the limit is $infty$, $-infty$ or DNE. The signs decide which."
     },
     {
      "id": "P2",
@@ -117,7 +125,8 @@
      "answer": 2,
      "fixed": true,
      "level": 1,
-     "explain": "Indeterminate: more algebra needed (later stops)."
+     "hint": "Work out the top and the bottom separately. Which of them is 0?",
+     "explain": "Both are heading to 0, so this alone does not tell you the limit: it could turn out to be any number. You rewrite the fraction first, which is what the next stops are about."
     },
     {
      "id": "P3",
@@ -131,6 +140,7 @@
      "answer": 0,
      "fixed": true,
      "level": 1,
+     "hint": "Work out the top and the bottom separately. Which of them is 0?",
      "explain": "Then that number is the limit."
     },
     {
@@ -145,7 +155,8 @@
      "answer": 1,
      "fixed": true,
      "level": 1,
-     "explain": "The limit is $infty$, $-infty$ or DNE."
+     "hint": "Work out the top and the bottom separately. Which of them is 0?",
+     "explain": "A nonzero number divided by something tiny is huge, so the limit is $infty$, $-infty$ or DNE. The signs decide which."
     },
     {
      "id": "P5",
@@ -159,7 +170,8 @@
      "answer": 2,
      "fixed": true,
      "level": 1,
-     "explain": "Indeterminate: more algebra needed (later stops)."
+     "hint": "Work out the top and the bottom separately. Which of them is 0?",
+     "explain": "Both are heading to 0, so this alone does not tell you the limit: it could turn out to be any number. You rewrite the fraction first, which is what the next stops are about."
     },
     {
      "id": "P6",
@@ -173,7 +185,8 @@
      "answer": 1,
      "fixed": true,
      "level": 1,
-     "explain": "The limit is $infty$, $-infty$ or DNE."
+     "hint": "Work out the top and the bottom separately. Which of them is 0?",
+     "explain": "A nonzero number divided by something tiny is huge, so the limit is $infty$, $-infty$ or DNE. The signs decide which."
     },
     {
      "id": "P7",
@@ -187,6 +200,7 @@
      "answer": 0,
      "fixed": true,
      "level": 1,
+     "hint": "Work out the top and the bottom separately. Which of them is 0?",
      "explain": "Then that number is the limit."
     },
     {
@@ -201,7 +215,8 @@
      "answer": 2,
      "fixed": true,
      "level": 1,
-     "explain": "Indeterminate: more algebra needed (later stops)."
+     "hint": "Work out the top and the bottom separately. Which of them is 0?",
+     "explain": "Both are heading to 0, so this alone does not tell you the limit: it could turn out to be any number. You rewrite the fraction first, which is what the next stops are about."
     },
     {
      "id": "P9",
@@ -215,7 +230,8 @@
      "answer": 1,
      "fixed": true,
      "level": 1,
-     "explain": "The limit is $infty$, $-infty$ or DNE."
+     "hint": "Work out the top and the bottom separately. Which of them is 0?",
+     "explain": "A nonzero number divided by something tiny is huge, so the limit is $infty$, $-infty$ or DNE. The signs decide which."
     },
     {
      "id": "P10",
@@ -229,6 +245,7 @@
      "answer": 0,
      "fixed": true,
      "level": 1,
+     "hint": "Work out the top and the bottom separately. Which of them is 0?",
      "explain": "Then that number is the limit."
     },
     {
@@ -242,6 +259,7 @@
      "answer": 0,
      "fixed": true,
      "level": 2,
+     "hint": "Pick a number just to that side (add or subtract 0.01) and put it in.",
      "explain": "Try $x = -1.99$: the bottom is positive."
     },
     {
@@ -255,6 +273,7 @@
      "answer": 0,
      "fixed": true,
      "level": 2,
+     "hint": "Pick a number just to that side (add or subtract 0.01) and put it in.",
      "explain": "Try $x = 4.01$: the bottom is positive."
     },
     {
@@ -268,6 +287,7 @@
      "answer": 1,
      "fixed": true,
      "level": 2,
+     "hint": "Pick a number just to that side (add or subtract 0.01) and put it in.",
      "explain": "Try $x = 1.99$: the bottom is negative."
     },
     {
@@ -281,6 +301,7 @@
      "answer": 0,
      "fixed": true,
      "level": 2,
+     "hint": "Pick a number just to that side (add or subtract 0.01) and put it in.",
      "explain": "Try $x = -1.01$: the bottom is positive."
     },
     {
@@ -294,6 +315,7 @@
      "answer": 0,
      "fixed": true,
      "level": 2,
+     "hint": "Pick a number just to that side (add or subtract 0.01) and put it in.",
      "explain": "Try $x = -1.99$: the bottom is positive."
     },
     {
@@ -307,6 +329,7 @@
      "answer": 1,
      "fixed": true,
      "level": 2,
+     "hint": "Pick a number just to that side (add or subtract 0.01) and put it in.",
      "explain": "Try $x = -1.01$: the bottom is negative."
     },
     {
@@ -320,6 +343,7 @@
      "answer": 0,
      "fixed": true,
      "level": 2,
+     "hint": "Pick a number just to that side (add or subtract 0.01) and put it in.",
      "explain": "Try $x = 2.01$: the bottom is positive."
     },
     {
@@ -333,6 +357,7 @@
      "answer": 0,
      "fixed": true,
      "level": 2,
+     "hint": "Pick a number just to that side (add or subtract 0.01) and put it in.",
      "explain": "Try $x = 4.01$: the bottom is positive."
     },
     {
@@ -346,6 +371,7 @@
      "answer": 1,
      "fixed": true,
      "level": 2,
+     "hint": "Pick a number just to that side (add or subtract 0.01) and put it in.",
      "explain": "Try $x = -1.01$: the bottom is negative."
     },
     {
@@ -359,6 +385,7 @@
      "answer": 0,
      "fixed": true,
      "level": 2,
+     "hint": "Pick a number just to that side (add or subtract 0.01) and put it in.",
      "explain": "Try $x = 4.01$: the bottom is positive."
     },
     {
@@ -368,6 +395,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to -2 and the bottom goes to 0 so it blows up to $-infty$."
     },
     {
@@ -377,6 +405,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to -2 and the bottom goes to 0 so it blows up to $infty$."
     },
     {
@@ -386,6 +415,7 @@
      "answer": "DNE",
      "label": "limit =",
      "level": 3,
+     "hint": "Check each side by itself: what sign does the fraction have just left and just right? If the sides agree, it is $infty$ or $-infty$. If not, it is DNE.",
      "explain": "The top goes to -2 and the bottom goes to 0 with opposite signs on the two sides, so the limit does not exist."
     },
     {
@@ -395,6 +425,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to -3 and the bottom goes to 0 so it blows up to $-infty$."
     },
     {
@@ -404,6 +435,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to -3 and the bottom goes to 0 so it blows up to $infty$."
     },
     {
@@ -413,6 +445,7 @@
      "answer": "DNE",
      "label": "limit =",
      "level": 3,
+     "hint": "Check each side by itself: what sign does the fraction have just left and just right? If the sides agree, it is $infty$ or $-infty$. If not, it is DNE.",
      "explain": "The top goes to -3 and the bottom goes to 0 with opposite signs on the two sides, so the limit does not exist."
     },
     {
@@ -422,6 +455,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to 1 and the bottom goes to 0 so it blows up to $infty$."
     },
     {
@@ -431,6 +465,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to 1 and the bottom goes to 0 so it blows up to $-infty$."
     },
     {
@@ -440,6 +475,7 @@
      "answer": "DNE",
      "label": "limit =",
      "level": 3,
+     "hint": "Check each side by itself: what sign does the fraction have just left and just right? If the sides agree, it is $infty$ or $-infty$. If not, it is DNE.",
      "explain": "The top goes to 1 and the bottom goes to 0 with opposite signs on the two sides, so the limit does not exist."
     },
     {
@@ -449,6 +485,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to -1 and the bottom goes to 0 from the same side both ways (squared), so it blows up to $-infty$."
     },
     {
@@ -458,6 +495,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to -1 and the bottom goes to 0 from the same side both ways (squared), so it blows up to $-infty$."
     },
     {
@@ -467,6 +505,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 3,
+     "hint": "Check each side by itself: what sign does the fraction have just left and just right? If the sides agree, it is $infty$ or $-infty$. If not, it is DNE.",
      "explain": "The top goes to -1 and the bottom goes to 0 from the same side both ways (squared), so it blows up to $-infty$."
     },
     {
@@ -476,6 +515,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to -2 and the bottom goes to 0 from the same side both ways (squared), so it blows up to $-infty$."
     },
     {
@@ -485,6 +525,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to -2 and the bottom goes to 0 from the same side both ways (squared), so it blows up to $-infty$."
     },
     {
@@ -494,6 +535,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 3,
+     "hint": "Check each side by itself: what sign does the fraction have just left and just right? If the sides agree, it is $infty$ or $-infty$. If not, it is DNE.",
      "explain": "The top goes to -2 and the bottom goes to 0 from the same side both ways (squared), so it blows up to $-infty$."
     },
     {
@@ -503,6 +545,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to -2 and the bottom goes to 0 so it blows up to $-infty$."
     },
     {
@@ -512,6 +555,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to -2 and the bottom goes to 0 so it blows up to $infty$."
     },
     {
@@ -521,6 +565,7 @@
      "answer": "DNE",
      "label": "limit =",
      "level": 3,
+     "hint": "Check each side by itself: what sign does the fraction have just left and just right? If the sides agree, it is $infty$ or $-infty$. If not, it is DNE.",
      "explain": "The top goes to -2 and the bottom goes to 0 with opposite signs on the two sides, so the limit does not exist."
     },
     {
@@ -530,6 +575,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to 1 and the bottom goes to 0 so it blows up to $infty$."
     },
     {
@@ -539,6 +585,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to 1 and the bottom goes to 0 so it blows up to $-infty$."
     },
     {
@@ -548,6 +595,7 @@
      "answer": "DNE",
      "label": "limit =",
      "level": 3,
+     "hint": "Check each side by itself: what sign does the fraction have just left and just right? If the sides agree, it is $infty$ or $-infty$. If not, it is DNE.",
      "explain": "The top goes to 1 and the bottom goes to 0 with opposite signs on the two sides, so the limit does not exist."
     },
     {
@@ -557,6 +605,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to 17 and the bottom goes to 0 so it blows up to $infty$."
     },
     {
@@ -566,6 +615,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to 17 and the bottom goes to 0 so it blows up to $-infty$."
     },
     {
@@ -575,6 +625,7 @@
      "answer": "DNE",
      "label": "limit =",
      "level": 3,
+     "hint": "Check each side by itself: what sign does the fraction have just left and just right? If the sides agree, it is $infty$ or $-infty$. If not, it is DNE.",
      "explain": "The top goes to 17 and the bottom goes to 0 with opposite signs on the two sides, so the limit does not exist."
     },
     {
@@ -584,6 +635,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to 2 and the bottom goes to 0 so it blows up to $infty$."
     },
     {
@@ -593,6 +645,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to 2 and the bottom goes to 0 so it blows up to $-infty$."
     },
     {
@@ -602,6 +655,7 @@
      "answer": "DNE",
      "label": "limit =",
      "level": 3,
+     "hint": "Check each side by itself: what sign does the fraction have just left and just right? If the sides agree, it is $infty$ or $-infty$. If not, it is DNE.",
      "explain": "The top goes to 2 and the bottom goes to 0 with opposite signs on the two sides, so the limit does not exist."
     },
     {
@@ -611,6 +665,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to -2 and the bottom goes to 0 so it blows up to $-infty$."
     },
     {
@@ -620,6 +675,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to -2 and the bottom goes to 0 so it blows up to $infty$."
     },
     {
@@ -629,6 +685,7 @@
      "answer": "DNE",
      "label": "limit =",
      "level": 3,
+     "hint": "Check each side by itself: what sign does the fraction have just left and just right? If the sides agree, it is $infty$ or $-infty$. If not, it is DNE.",
      "explain": "The top goes to -2 and the bottom goes to 0 with opposite signs on the two sides, so the limit does not exist."
     },
     {
@@ -638,6 +695,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to 3 and the bottom goes to 0 from the same side both ways (squared), so it blows up to $infty$."
     },
     {
@@ -647,6 +705,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to 3 and the bottom goes to 0 from the same side both ways (squared), so it blows up to $infty$."
     },
     {
@@ -656,6 +715,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 3,
+     "hint": "Check each side by itself: what sign does the fraction have just left and just right? If the sides agree, it is $infty$ or $-infty$. If not, it is DNE.",
      "explain": "The top goes to 3 and the bottom goes to 0 from the same side both ways (squared), so it blows up to $infty$."
     },
     {
@@ -665,6 +725,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to 1 and the bottom goes to 0 so it blows up to $infty$."
     },
     {
@@ -674,6 +735,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to 1 and the bottom goes to 0 so it blows up to $-infty$."
     },
     {
@@ -683,6 +745,7 @@
      "answer": "DNE",
      "label": "limit =",
      "level": 3,
+     "hint": "Check each side by itself: what sign does the fraction have just left and just right? If the sides agree, it is $infty$ or $-infty$. If not, it is DNE.",
      "explain": "The top goes to 1 and the bottom goes to 0 with opposite signs on the two sides, so the limit does not exist."
     },
     {
@@ -692,6 +755,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to 3 and the bottom goes to 0 so it blows up to $infty$."
     },
     {
@@ -701,6 +765,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to 3 and the bottom goes to 0 so it blows up to $-infty$."
     },
     {
@@ -710,6 +775,7 @@
      "answer": "DNE",
      "label": "limit =",
      "level": 3,
+     "hint": "Check each side by itself: what sign does the fraction have just left and just right? If the sides agree, it is $infty$ or $-infty$. If not, it is DNE.",
      "explain": "The top goes to 3 and the bottom goes to 0 with opposite signs on the two sides, so the limit does not exist."
     },
     {
@@ -719,6 +785,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to 1 and the bottom goes to 0 so it blows up to $infty$."
     },
     {
@@ -728,6 +795,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to 1 and the bottom goes to 0 so it blows up to $-infty$."
     },
     {
@@ -737,6 +805,7 @@
      "answer": "DNE",
      "label": "limit =",
      "level": 3,
+     "hint": "Check each side by itself: what sign does the fraction have just left and just right? If the sides agree, it is $infty$ or $-infty$. If not, it is DNE.",
      "explain": "The top goes to 1 and the bottom goes to 0 with opposite signs on the two sides, so the limit does not exist."
     },
     {
@@ -746,6 +815,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to -1 and the bottom goes to 0 from the same side both ways (squared), so it blows up to $-infty$."
     },
     {
@@ -755,6 +825,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to -1 and the bottom goes to 0 from the same side both ways (squared), so it blows up to $-infty$."
     },
     {
@@ -764,6 +835,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 3,
+     "hint": "Check each side by itself: what sign does the fraction have just left and just right? If the sides agree, it is $infty$ or $-infty$. If not, it is DNE.",
      "explain": "The top goes to -1 and the bottom goes to 0 from the same side both ways (squared), so it blows up to $-infty$."
     },
     {
@@ -773,6 +845,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to 3 and the bottom goes to 0 from the same side both ways (squared), so it blows up to $infty$."
     },
     {
@@ -782,6 +855,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to 3 and the bottom goes to 0 from the same side both ways (squared), so it blows up to $infty$."
     },
     {
@@ -791,6 +865,7 @@
      "answer": "inf",
      "label": "limit =",
      "level": 3,
+     "hint": "Check each side by itself: what sign does the fraction have just left and just right? If the sides agree, it is $infty$ or $-infty$. If not, it is DNE.",
      "explain": "The top goes to 3 and the bottom goes to 0 from the same side both ways (squared), so it blows up to $infty$."
     },
     {
@@ -800,6 +875,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to -1 and the bottom goes to 0 from the same side both ways (squared), so it blows up to $-infty$."
     },
     {
@@ -809,6 +885,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 2,
+     "hint": "Plug in to see that the bottom is heading to 0. Then try a number a tiny bit to that side and check the sign of the top and of the bottom.",
      "explain": "The top goes to -1 and the bottom goes to 0 from the same side both ways (squared), so it blows up to $-infty$."
     },
     {
@@ -818,6 +895,7 @@
      "answer": "-inf",
      "label": "limit =",
      "level": 3,
+     "hint": "Check each side by itself: what sign does the fraction have just left and just right? If the sides agree, it is $infty$ or $-infty$. If not, it is DNE.",
      "explain": "The top goes to -1 and the bottom goes to 0 from the same side both ways (squared), so it blows up to $-infty$."
     }
    ]
@@ -825,6 +903,32 @@
  },
  "lesson": {
   "slides": [
+   {
+    "id": "L0",
+    "type": "multi",
+    "title": "Divide by something tiny",
+    "text": "How many pieces of size 0.1 fit in 1? That is what $frac{1}{0.1}$ asks. Keep making the pieces smaller.",
+    "parts": [
+     {
+      "label": "$1 ÷ 0.1$ =",
+      "answer": 10,
+      "tol": 0.001
+     },
+     {
+      "label": "$1 ÷ 0.01$ =",
+      "answer": 100,
+      "tol": 0.001
+     },
+     {
+      "label": "$1 ÷ 0.001$ =",
+      "answer": 1000,
+      "tol": 0.001
+     }
+    ],
+    "picture": false,
+    "hint": "Ten pieces of size 0.1 make 1. How many pieces of size 0.01 make 1?",
+    "explain": "**The smaller the number you divide by, the bigger the answer.** If the bottom keeps shrinking toward 0, the answer grows without end."
+   },
    {
     "id": "L1",
     "type": "mc",

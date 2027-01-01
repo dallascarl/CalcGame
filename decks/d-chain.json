@@ -22,6 +22,7 @@
       "$frac{sin(x)}{x}$"
      ],
      "answer": 0,
+     "hint": "Look for one function sitting **inside** another, not two being multiplied or added.",
      "explain": "$sqrt(sin(x))$ puts $sin(x)$ inside the square root. The others combine $x$ and $sin(x)$ by multiplying, adding or dividing."
     },
     {
@@ -37,6 +38,7 @@
       "$g(x)$",
       "$h(g'(x))$"
      ],
+     "hint": "Outside first (leave the inside alone), then multiply by the derivative of the inside.",
      "explain": "Outside derivative (inside left alone) times the inside derivative."
     },
     {
@@ -50,6 +52,7 @@
       "$frac{dy}{dx} = frac{dy}{du}$"
      ],
      "answer": 0,
+     "hint": "The $du$'s should look like they cancel.",
      "explain": "It looks like the $du$'s cancel, which is a nice way to remember it."
     },
     {
@@ -57,6 +60,7 @@
      "type": "tf",
      "text": "$$frac{d}{dx} sin(x^2) = cos(2x)$$",
      "answer": false,
+     "hint": "The inside should be left alone: still $x^2$. Is there a second factor?",
      "explain": "$cos(x^2)·2x$. The inside $x^2$ stays inside the cosine, and the $2x$ multiplies on the outside."
     },
     {
@@ -64,6 +68,7 @@
      "type": "tf",
      "text": "When you take the derivative of the outside function, the inside function is left unchanged.",
      "answer": true,
+     "hint": "First you deal with the outside only. What happens to the inside in that step?",
      "explain": "That is why $(3x^2 + 1)^10$ becomes $10(3x^2 + 1)^9$, with $3x^2 + 1$ still inside."
     },
     {
@@ -77,6 +82,7 @@
       "a minus sign"
      ],
      "answer": 0,
+     "hint": "They took care of the outside. What about the inside?",
      "explain": "Always multiply by the derivative of the inside."
     },
     {
@@ -90,6 +96,7 @@
       "4"
      ],
      "answer": 0,
+     "hint": "Count the layers. Each layer gives one factor.",
      "explain": "Three layers, three factors: $cos(sin(sin(x)))·cos(sin(x))·cos(x)$."
     },
     {
@@ -103,6 +110,7 @@
       "$sqrt(cos(x))$"
      ],
      "answer": 0,
+     "hint": "Look for two functions of $x$ being **multiplied**.",
      "explain": "$x sin(x)$ is $x$ times $sin(x)$: a product."
     }
    ]
@@ -135,6 +143,7 @@
      },
      "show": "$3x^2 + 1$",
      "level": 1,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "The inside is $g(x) = 3x^2 + 1$ and the outside is $h(u) = u^10$."
     },
     {
@@ -161,6 +170,7 @@
      },
      "show": "$x^2$",
      "level": 1,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "The inside is $g(x) = x^2$ and the outside is $h(u) = sin(u)$."
     },
     {
@@ -187,6 +197,7 @@
      },
      "show": "$1 - x^2$",
      "level": 1,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "The inside is $g(x) = 1 - x^2$ and the outside is $h(u) = sqrt(u)$."
     },
     {
@@ -213,6 +224,7 @@
      },
      "show": "$tan(x)$",
      "level": 1,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "The inside is $g(x) = tan(x)$ and the outside is $h(u) = u^2$."
     },
     {
@@ -239,6 +251,7 @@
      },
      "show": "$x^2 - 2x + 5$",
      "level": 1,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "The inside is $g(x) = x^2 - 2x + 5$ and the outside is $h(u) = tan(u)$."
     },
     {
@@ -265,6 +278,7 @@
      },
      "show": "$4x^5 + 5$",
      "level": 1,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "The inside is $g(x) = 4x^5 + 5$ and the outside is $h(u) = sec(u)$."
     },
     {
@@ -291,6 +305,7 @@
      },
      "show": "$x + sin(x)$",
      "level": 1,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "The inside is $g(x) = x + sin(x)$ and the outside is $h(u) = u^3$."
     },
     {
@@ -317,6 +332,7 @@
      },
      "show": "$3x - 1$",
      "level": 1,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "The inside is $g(x) = 3x - 1$ and the outside is $h(u) = frac{1}{u^3}$."
     },
     {
@@ -343,6 +359,7 @@
      },
      "show": "$5x$",
      "level": 1,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "The inside is $g(x) = 5x$ and the outside is $h(u) = cos(u)$."
     },
     {
@@ -369,6 +386,7 @@
      },
      "show": "$x^2 - x + 1$",
      "level": 1,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "The inside is $g(x) = x^2 - x + 1$ and the outside is $h(u) = sqrt(u)$."
     },
     {
@@ -395,6 +413,7 @@
      },
      "show": "$2x^3 - x$",
      "level": 1,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "The inside is $g(x) = 2x^3 - x$ and the outside is $h(u) = u^4$."
     },
     {
@@ -421,6 +440,7 @@
      },
      "show": "$frac{1}{x}$",
      "level": 1,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "The inside is $g(x) = frac{1}{x}$ and the outside is $h(u) = sin(u)$."
     },
     {
@@ -447,6 +467,7 @@
      },
      "show": "$cos(x)$",
      "level": 1,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "The inside is $g(x) = cos(x)$ and the outside is $h(u) = u^5$."
     },
     {
@@ -467,6 +488,7 @@
      "label": "$h(u)$ =",
      "show": "$sin(u)$",
      "level": 1,
+     "hint": "Cover the inside and call it $u$. What is being done to $u$?",
      "explain": "Put $u$ where the inside was: $h(u) = sin(u)$."
     },
     {
@@ -487,6 +509,7 @@
      "label": "$h(u)$ =",
      "show": "$u^5$",
      "level": 1,
+     "hint": "Cover the inside and call it $u$. What is being done to $u$?",
      "explain": "Put $u$ where the inside was: $h(u) = u^5$."
     },
     {
@@ -507,6 +530,7 @@
      "label": "$h(u)$ =",
      "show": "$cos(u)$",
      "level": 1,
+     "hint": "Cover the inside and call it $u$. What is being done to $u$?",
      "explain": "Put $u$ where the inside was: $h(u) = cos(u)$."
     },
     {
@@ -527,6 +551,7 @@
      "label": "$h(u)$ =",
      "show": "$tan(u)$",
      "level": 1,
+     "hint": "Cover the inside and call it $u$. What is being done to $u$?",
      "explain": "Put $u$ where the inside was: $h(u) = tan(u)$."
     },
     {
@@ -547,6 +572,7 @@
      "label": "$h(u)$ =",
      "show": "$u^(-2)$",
      "level": 1,
+     "hint": "Cover the inside and call it $u$. What is being done to $u$?",
      "explain": "Put $u$ where the inside was: $h(u) = u^(-2)$."
     },
     {
@@ -567,6 +593,7 @@
      "label": "$h(u)$ =",
      "show": "$sin(u)$",
      "level": 1,
+     "hint": "Cover the inside and call it $u$. What is being done to $u$?",
      "explain": "Put $u$ where the inside was: $h(u) = sin(u)$."
     },
     {
@@ -587,6 +614,7 @@
      "label": "$h(u)$ =",
      "show": "$u^7$",
      "level": 1,
+     "hint": "Cover the inside and call it $u$. What is being done to $u$?",
      "explain": "Put $u$ where the inside was: $h(u) = u^7$."
     },
     {
@@ -607,6 +635,7 @@
      "label": "$h(u)$ =",
      "show": "$u^2$",
      "level": 1,
+     "hint": "Cover the inside and call it $u$. What is being done to $u$?",
      "explain": "Put $u$ where the inside was: $h(u) = u^2$."
     },
     {
@@ -627,6 +656,7 @@
      "label": "$h(u)$ =",
      "show": "$sqrt(u)$",
      "level": 1,
+     "hint": "Cover the inside and call it $u$. What is being done to $u$?",
      "explain": "Put $u$ where the inside was: $h(u) = sqrt(u)$."
     },
     {
@@ -647,6 +677,7 @@
      "label": "$h(u)$ =",
      "show": "$u^6$",
      "level": 1,
+     "hint": "Cover the inside and call it $u$. What is being done to $u$?",
      "explain": "Put $u$ where the inside was: $h(u) = u^6$."
     },
     {
@@ -667,6 +698,7 @@
      "label": "$h(u)$ =",
      "show": "$frac{1}{u}$",
      "level": 1,
+     "hint": "Cover the inside and call it $u$. What is being done to $u$?",
      "explain": "Put $u$ where the inside was: $h(u) = frac{1}{u}$."
     },
     {
@@ -687,6 +719,7 @@
      "label": "$h(u)$ =",
      "show": "$cos(u)$",
      "level": 1,
+     "hint": "Cover the inside and call it $u$. What is being done to $u$?",
      "explain": "Put $u$ where the inside was: $h(u) = cos(u)$."
     },
     {
@@ -707,6 +740,7 @@
      "label": "$h(u)$ =",
      "show": "$sec(u)$",
      "level": 1,
+     "hint": "Cover the inside and call it $u$. What is being done to $u$?",
      "explain": "Put $u$ where the inside was: $h(u) = sec(u)$."
     },
     {
@@ -727,6 +761,7 @@
      "label": "$h'(u)$ =",
      "show": "$10u^9$",
      "level": 1,
+     "hint": "Treat $u$ like a plain variable and use the basic rules.",
      "explain": "$h'(u) = 10u^9$"
     },
     {
@@ -747,6 +782,7 @@
      "label": "$h'(u)$ =",
      "show": "$cos(u)$",
      "level": 1,
+     "hint": "Treat $u$ like a plain variable and use the basic rules.",
      "explain": "$h'(u) = cos(u)$"
     },
     {
@@ -767,6 +803,7 @@
      "label": "$h'(u)$ =",
      "show": "$frac{1}{2sqrt(u)}$",
      "level": 1,
+     "hint": "Treat $u$ like a plain variable and use the basic rules.",
      "explain": "$h'(u) = frac{1}{2sqrt(u)}$"
     },
     {
@@ -787,6 +824,7 @@
      "label": "$h'(u)$ =",
      "show": "$-frac{3}{u^4}$",
      "level": 1,
+     "hint": "Treat $u$ like a plain variable and use the basic rules.",
      "explain": "$h'(u) = -frac{3}{u^4}$"
     },
     {
@@ -807,6 +845,7 @@
      "label": "$h'(u)$ =",
      "show": "$sec(u)^2$",
      "level": 1,
+     "hint": "Treat $u$ like a plain variable and use the basic rules.",
      "explain": "$h'(u) = sec(u)^2$"
     },
     {
@@ -827,6 +866,7 @@
      "label": "$h'(u)$ =",
      "show": "$sec(u)tan(u)$",
      "level": 1,
+     "hint": "Treat $u$ like a plain variable and use the basic rules.",
      "explain": "$h'(u) = sec(u)tan(u)$"
     },
     {
@@ -847,6 +887,7 @@
      "label": "$h'(u)$ =",
      "show": "$-2u^(-3)$",
      "level": 1,
+     "hint": "Treat $u$ like a plain variable and use the basic rules.",
      "explain": "$h'(u) = -2u^(-3)$"
     },
     {
@@ -867,11 +908,13 @@
      "label": "$h'(u)$ =",
      "show": "$-sin(u)$",
      "level": 1,
+     "hint": "Treat $u$ like a plain variable and use the basic rules.",
      "explain": "$h'(u) = -sin(u)$"
     },
     {
      "id": "P35",
      "level": 2,
+     "hint": "Put the inside function in everywhere you see $u$. Nothing else changes.",
      "explain": "Replace $u$ with $1 - x^2$ and leave it alone: $frac{1}{2sqrt(1 - x^2)}$.",
      "type": "mc",
      "text": "$f(x) = sqrt(1 - x^2)$ has outside $h(u) = sqrt(u)$, so $h'(u) = frac{1}{2sqrt(u)}$. Put the inside $g(x) = 1 - x^2$ back in.\n$h'(g(x))$ =",
@@ -907,6 +950,7 @@
      },
      "show": "$2tan(x)$",
      "level": 2,
+     "hint": "Put the inside function in everywhere you see $u$. Nothing else changes.",
      "explain": "Replace $u$ with $tan(x)$ and leave it alone: $2tan(x)$."
     },
     {
@@ -933,11 +977,13 @@
      },
      "show": "$sec(x^2 - 2x + 5)^2$",
      "level": 2,
+     "hint": "Put the inside function in everywhere you see $u$. Nothing else changes.",
      "explain": "Replace $u$ with $x^2 - 2x + 5$ and leave it alone: $sec(x^2 - 2x + 5)^2$."
     },
     {
      "id": "P38",
      "level": 2,
+     "hint": "Put the inside function in everywhere you see $u$. Nothing else changes.",
      "explain": "Replace $u$ with $4x^5 + 5$ and leave it alone: $sec(4x^5 + 5)tan(4x^5 + 5)$.",
      "type": "mc",
      "text": "$f(x) = sec(4x^5 + 5)$ has outside $h(u) = sec(u)$, so $h'(u) = sec(u)tan(u)$. Put the inside $g(x) = 4x^5 + 5$ back in.\n$h'(g(x))$ =",
@@ -973,6 +1019,7 @@
      },
      "show": "$3(x + sin(x))^2$",
      "level": 2,
+     "hint": "Put the inside function in everywhere you see $u$. Nothing else changes.",
      "explain": "Replace $u$ with $x + sin(x)$ and leave it alone: $3(x + sin(x))^2$."
     },
     {
@@ -999,6 +1046,7 @@
      },
      "show": "$-frac{3}{(3x - 1)^4}$",
      "level": 2,
+     "hint": "Put the inside function in everywhere you see $u$. Nothing else changes.",
      "explain": "Replace $u$ with $3x - 1$ and leave it alone: $-frac{3}{(3x - 1)^4}$."
     },
     {
@@ -1025,11 +1073,13 @@
      },
      "show": "$-sin(5x)$",
      "level": 2,
+     "hint": "Put the inside function in everywhere you see $u$. Nothing else changes.",
      "explain": "Replace $u$ with $5x$ and leave it alone: $-sin(5x)$."
     },
     {
      "id": "P42",
      "level": 2,
+     "hint": "Put the inside function in everywhere you see $u$. Nothing else changes.",
      "explain": "Replace $u$ with $x^2 - x + 1$ and leave it alone: $frac{1}{2sqrt(x^2 - x + 1)}$.",
      "type": "mc",
      "text": "$f(x) = sqrt(x^2 - x + 1)$ has outside $h(u) = sqrt(u)$, so $h'(u) = frac{1}{2sqrt(u)}$. Put the inside $g(x) = x^2 - x + 1$ back in.\n$h'(g(x))$ =",
@@ -1065,6 +1115,7 @@
      },
      "show": "$4(2x^3 - x)^3$",
      "level": 2,
+     "hint": "Put the inside function in everywhere you see $u$. Nothing else changes.",
      "explain": "Replace $u$ with $2x^3 - x$ and leave it alone: $4(2x^3 - x)^3$."
     },
     {
@@ -1091,6 +1142,7 @@
      },
      "show": "$cos(1/x)$",
      "level": 2,
+     "hint": "Put the inside function in everywhere you see $u$. Nothing else changes.",
      "explain": "Replace $u$ with $frac{1}{x}$ and leave it alone: $cos(1/x)$."
     },
     {
@@ -1118,6 +1170,7 @@
      },
      "show": "$6x$",
      "level": 2,
+     "hint": "The outside is done. What is still missing is the derivative of the inside.",
      "explain": "The missing factor is the derivative of the inside, $3x^2 + 1$: that's $6x$."
     },
     {
@@ -1145,6 +1198,7 @@
      },
      "show": "$2x$",
      "level": 2,
+     "hint": "The outside is done. What is still missing is the derivative of the inside.",
      "explain": "The missing factor is the derivative of the inside, $x^2$: that's $2x$."
     },
     {
@@ -1172,6 +1226,7 @@
      },
      "show": "$-2x$",
      "level": 2,
+     "hint": "The outside is done. What is still missing is the derivative of the inside.",
      "explain": "The missing factor is the derivative of the inside, $1 - x^2$: that's $-2x$."
     },
     {
@@ -1199,6 +1254,7 @@
      },
      "show": "$sec(x)^2$",
      "level": 2,
+     "hint": "The outside is done. What is still missing is the derivative of the inside.",
      "explain": "The missing factor is the derivative of the inside, $tan(x)$: that's $sec(x)^2$."
     },
     {
@@ -1226,6 +1282,7 @@
      },
      "show": "$2x - 2$",
      "level": 2,
+     "hint": "The outside is done. What is still missing is the derivative of the inside.",
      "explain": "The missing factor is the derivative of the inside, $x^2 - 2x + 5$: that's $2x - 2$."
     },
     {
@@ -1253,6 +1310,7 @@
      },
      "show": "$20x^4$",
      "level": 2,
+     "hint": "The outside is done. What is still missing is the derivative of the inside.",
      "explain": "The missing factor is the derivative of the inside, $4x^5 + 5$: that's $20x^4$."
     },
     {
@@ -1280,6 +1338,7 @@
      },
      "show": "$cos(x) + 1$",
      "level": 2,
+     "hint": "The outside is done. What is still missing is the derivative of the inside.",
      "explain": "The missing factor is the derivative of the inside, $x + sin(x)$: that's $cos(x) + 1$."
     },
     {
@@ -1307,6 +1366,7 @@
      },
      "show": "$3$",
      "level": 2,
+     "hint": "The outside is done. What is still missing is the derivative of the inside.",
      "explain": "The missing factor is the derivative of the inside, $3x - 1$: that's $3$."
     },
     {
@@ -1334,6 +1394,7 @@
      },
      "show": "$5$",
      "level": 2,
+     "hint": "The outside is done. What is still missing is the derivative of the inside.",
      "explain": "The missing factor is the derivative of the inside, $5x$: that's $5$."
     },
     {
@@ -1361,6 +1422,7 @@
      },
      "show": "$2x - 1$",
      "level": 2,
+     "hint": "The outside is done. What is still missing is the derivative of the inside.",
      "explain": "The missing factor is the derivative of the inside, $x^2 - x + 1$: that's $2x - 1$."
     },
     {
@@ -1388,6 +1450,7 @@
      },
      "show": "$6x^2 - 1$",
      "level": 2,
+     "hint": "The outside is done. What is still missing is the derivative of the inside.",
      "explain": "The missing factor is the derivative of the inside, $2x^3 - x$: that's $6x^2 - 1$."
     },
     {
@@ -1415,6 +1478,7 @@
      },
      "show": "$-frac{1}{x^2}$",
      "level": 2,
+     "hint": "The outside is done. What is still missing is the derivative of the inside.",
      "explain": "The missing factor is the derivative of the inside, $frac{1}{x}$: that's $-frac{1}{x^2}$."
     },
     {
@@ -1442,6 +1506,7 @@
      },
      "show": "$5cos(x)^4$",
      "level": 2,
+     "hint": "The outside is done. What is still missing is the derivative of the inside.",
      "explain": "The missing factor is the outside's derivative with the inside left alone: $5cos(x)^4$."
     },
     {
@@ -1469,6 +1534,7 @@
      },
      "show": "$-sin(x^3)$",
      "level": 2,
+     "hint": "The outside is done. What is still missing is the derivative of the inside.",
      "explain": "The missing factor is the outside's derivative with the inside left alone: $-sin(x^3)$."
     },
     {
@@ -1496,6 +1562,7 @@
      },
      "show": "$sec(3x)^2$",
      "level": 2,
+     "hint": "The outside is done. What is still missing is the derivative of the inside.",
      "explain": "The missing factor is the outside's derivative with the inside left alone: $sec(3x)^2$."
     },
     {
@@ -1523,6 +1590,7 @@
      },
      "show": "$-2(x^2 + 4)^(-3)$",
      "level": 2,
+     "hint": "The outside is done. What is still missing is the derivative of the inside.",
      "explain": "The missing factor is the outside's derivative with the inside left alone: $-2(x^2 + 4)^(-3)$."
     },
     {
@@ -1550,6 +1618,7 @@
      },
      "show": "$cos(sqrt(x))$",
      "level": 2,
+     "hint": "The outside is done. What is still missing is the derivative of the inside.",
      "explain": "The missing factor is the outside's derivative with the inside left alone: $cos(sqrt(x))$."
     },
     {
@@ -1577,6 +1646,7 @@
      },
      "show": "$7(1 - 4x)^6$",
      "level": 2,
+     "hint": "The outside is done. What is still missing is the derivative of the inside.",
      "explain": "The missing factor is the outside's derivative with the inside left alone: $7(1 - 4x)^6$."
     },
     {
@@ -1607,7 +1677,8 @@
         ]
        },
        "show": "$3x^2 + 1$",
-       "work": "inside: $g(x) = 3x^2 + 1$"
+       "work": "inside: $g(x) = 3x^2 + 1$",
+       "hint": "If you had a number for $x$, what would you work out first? That is the inside."
       },
       {
        "id": "W63.2",
@@ -1626,7 +1697,8 @@
        ],
        "label": "$h'(u)$ =",
        "show": "$10u^9$",
-       "work": "$h'(u) = 10u^9$"
+       "work": "$h'(u) = 10u^9$",
+       "hint": "Treat $u$ like a plain variable and take the derivative of the outside. Then put the inside back where $u$ was."
       },
       {
        "id": "W63.3",
@@ -1651,7 +1723,8 @@
         ]
        },
        "show": "$6x$",
-       "work": "$g'(x) = 6x$"
+       "work": "$g'(x) = 6x$",
+       "hint": "Look only at the inside function and take its derivative by itself."
       },
       {
        "id": "W63.4",
@@ -1664,7 +1737,8 @@
         "$(10(3x^2 + 2)^9)(6x)$",
         "$-(10(3x^2 + 1)^9)(6x)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Chain rule: the derivative of the outside (inside left alone), times the derivative of the inside."
       }
      ],
      "level": 3,
@@ -1698,7 +1772,8 @@
         ]
        },
        "show": "$1 - x^2$",
-       "work": "inside: $g(x) = 1 - x^2$"
+       "work": "inside: $g(x) = 1 - x^2$",
+       "hint": "If you had a number for $x$, what would you work out first? That is the inside."
       },
       {
        "id": "W64.2",
@@ -1717,7 +1792,8 @@
        ],
        "label": "$h'(u)$ =",
        "show": "$frac{1}{2sqrt(u)}$",
-       "work": "$h'(u) = frac{1}{2sqrt(u)}$"
+       "work": "$h'(u) = frac{1}{2sqrt(u)}$",
+       "hint": "Treat $u$ like a plain variable and take the derivative of the outside. Then put the inside back where $u$ was."
       },
       {
        "id": "W64.3",
@@ -1742,7 +1818,8 @@
         ]
        },
        "show": "$-2x$",
-       "work": "$g'(x) = -2x$"
+       "work": "$g'(x) = -2x$",
+       "hint": "Look only at the inside function and take its derivative by itself."
       },
       {
        "id": "W64.4",
@@ -1755,7 +1832,8 @@
         "$(frac{1}{2(1 - x^2)})(-2x)$",
         "$(frac{1}{2sqrt(1 - x^2)})(-1x)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Chain rule: the derivative of the outside (inside left alone), times the derivative of the inside."
       }
      ],
      "level": 3,
@@ -1789,7 +1867,8 @@
         ]
        },
        "show": "$x^2 - 2x + 5$",
-       "work": "inside: $g(x) = x^2 - 2x + 5$"
+       "work": "inside: $g(x) = x^2 - 2x + 5$",
+       "hint": "If you had a number for $x$, what would you work out first? That is the inside."
       },
       {
        "id": "W65.2",
@@ -1808,7 +1887,8 @@
        ],
        "label": "$h'(u)$ =",
        "show": "$sec(u)^2$",
-       "work": "$h'(u) = sec(u)^2$"
+       "work": "$h'(u) = sec(u)^2$",
+       "hint": "Treat $u$ like a plain variable and take the derivative of the outside. Then put the inside back where $u$ was."
       },
       {
        "id": "W65.3",
@@ -1833,7 +1913,8 @@
         ]
        },
        "show": "$2x - 2$",
-       "work": "$g'(x) = 2x - 2$"
+       "work": "$g'(x) = 2x - 2$",
+       "hint": "Look only at the inside function and take its derivative by itself."
       },
       {
        "id": "W65.4",
@@ -1846,7 +1927,8 @@
         "$(sec(x^2 - 2x + 5)^2)(2x + 2)$",
         "$(tan(x^2 - 2x + 5)^2)(2x - 2)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Chain rule: the derivative of the outside (inside left alone), times the derivative of the inside."
       }
      ],
      "level": 3,
@@ -1880,7 +1962,8 @@
         ]
        },
        "show": "$x + sin(x)$",
-       "work": "inside: $g(x) = x + sin(x)$"
+       "work": "inside: $g(x) = x + sin(x)$",
+       "hint": "If you had a number for $x$, what would you work out first? That is the inside."
       },
       {
        "id": "W66.2",
@@ -1899,7 +1982,8 @@
        ],
        "label": "$h'(u)$ =",
        "show": "$3u^2$",
-       "work": "$h'(u) = 3u^2$"
+       "work": "$h'(u) = 3u^2$",
+       "hint": "Treat $u$ like a plain variable and take the derivative of the outside. Then put the inside back where $u$ was."
       },
       {
        "id": "W66.3",
@@ -1924,7 +2008,8 @@
         ]
        },
        "show": "$cos(x) + 1$",
-       "work": "$g'(x) = cos(x) + 1$"
+       "work": "$g'(x) = cos(x) + 1$",
+       "hint": "Look only at the inside function and take its derivative by itself."
       },
       {
        "id": "W66.4",
@@ -1937,7 +2022,8 @@
         "$(3(x + sin(x))^2)(cos(x) - 1)$",
         "$(3(x + sin(x))^2)(sin(x) + 1)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Chain rule: the derivative of the outside (inside left alone), times the derivative of the inside."
       }
      ],
      "level": 3,
@@ -1971,7 +2057,8 @@
         ]
        },
        "show": "$5x$",
-       "work": "inside: $g(x) = 5x$"
+       "work": "inside: $g(x) = 5x$",
+       "hint": "If you had a number for $x$, what would you work out first? That is the inside."
       },
       {
        "id": "W67.2",
@@ -1990,7 +2077,8 @@
        ],
        "label": "$h'(u)$ =",
        "show": "$-sin(u)$",
-       "work": "$h'(u) = -sin(u)$"
+       "work": "$h'(u) = -sin(u)$",
+       "hint": "Treat $u$ like a plain variable and take the derivative of the outside. Then put the inside back where $u$ was."
       },
       {
        "id": "W67.3",
@@ -2015,7 +2103,8 @@
         ]
        },
        "show": "$5$",
-       "work": "$g'(x) = 5$"
+       "work": "$g'(x) = 5$",
+       "hint": "Look only at the inside function and take its derivative by itself."
       },
       {
        "id": "W67.4",
@@ -2040,7 +2129,8 @@
         ]
        },
        "show": "$(-sin(5x))(5)$",
-       "work": "$f'(x) = (-sin(5x))(5)$"
+       "work": "$f'(x) = (-sin(5x))(5)$",
+       "hint": "Chain rule: the derivative of the outside (inside left alone), times the derivative of the inside."
       }
      ],
      "level": 3,
@@ -2074,7 +2164,8 @@
         ]
        },
        "show": "$2x^3 - x$",
-       "work": "inside: $g(x) = 2x^3 - x$"
+       "work": "inside: $g(x) = 2x^3 - x$",
+       "hint": "If you had a number for $x$, what would you work out first? That is the inside."
       },
       {
        "id": "W68.2",
@@ -2093,7 +2184,8 @@
        ],
        "label": "$h'(u)$ =",
        "show": "$4u^3$",
-       "work": "$h'(u) = 4u^3$"
+       "work": "$h'(u) = 4u^3$",
+       "hint": "Treat $u$ like a plain variable and take the derivative of the outside. Then put the inside back where $u$ was."
       },
       {
        "id": "W68.3",
@@ -2118,7 +2210,8 @@
         ]
        },
        "show": "$6x^2 - 1$",
-       "work": "$g'(x) = 6x^2 - 1$"
+       "work": "$g'(x) = 6x^2 - 1$",
+       "hint": "Look only at the inside function and take its derivative by itself."
       },
       {
        "id": "W68.4",
@@ -2131,7 +2224,8 @@
         "$(4(2x^3 - x)^3)(6x^2 + 1)$",
         "$(4(2x^2 - x)^3)(6x^2 - 1)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Chain rule: the derivative of the outside (inside left alone), times the derivative of the inside."
       }
      ],
      "level": 3,
@@ -2165,7 +2259,8 @@
         ]
        },
        "show": "$cos(x)$",
-       "work": "inside: $g(x) = cos(x)$"
+       "work": "inside: $g(x) = cos(x)$",
+       "hint": "If you had a number for $x$, what would you work out first? That is the inside."
       },
       {
        "id": "W69.2",
@@ -2184,7 +2279,8 @@
        ],
        "label": "$h'(u)$ =",
        "show": "$5u^4$",
-       "work": "$h'(u) = 5u^4$"
+       "work": "$h'(u) = 5u^4$",
+       "hint": "Treat $u$ like a plain variable and take the derivative of the outside. Then put the inside back where $u$ was."
       },
       {
        "id": "W69.3",
@@ -2209,7 +2305,8 @@
         ]
        },
        "show": "$-sin(x)$",
-       "work": "$g'(x) = -sin(x)$"
+       "work": "$g'(x) = -sin(x)$",
+       "hint": "Look only at the inside function and take its derivative by itself."
       },
       {
        "id": "W69.4",
@@ -2222,7 +2319,8 @@
         "$(5sin(x)^4)(-sin(x))$",
         "$(5cos(x)^3)(-sin(x))$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Chain rule: the derivative of the outside (inside left alone), times the derivative of the inside."
       }
      ],
      "level": 3,
@@ -2256,7 +2354,8 @@
         ]
        },
        "show": "$3x$",
-       "work": "inside: $g(x) = 3x$"
+       "work": "inside: $g(x) = 3x$",
+       "hint": "If you had a number for $x$, what would you work out first? That is the inside."
       },
       {
        "id": "W70.2",
@@ -2275,7 +2374,8 @@
        ],
        "label": "$h'(u)$ =",
        "show": "$sec(u)^2$",
-       "work": "$h'(u) = sec(u)^2$"
+       "work": "$h'(u) = sec(u)^2$",
+       "hint": "Treat $u$ like a plain variable and take the derivative of the outside. Then put the inside back where $u$ was."
       },
       {
        "id": "W70.3",
@@ -2300,7 +2400,8 @@
         ]
        },
        "show": "$3$",
-       "work": "$g'(x) = 3$"
+       "work": "$g'(x) = 3$",
+       "hint": "Look only at the inside function and take its derivative by itself."
       },
       {
        "id": "W70.4",
@@ -2325,7 +2426,8 @@
         ]
        },
        "show": "$(sec(3x)^2)(3)$",
-       "work": "$f'(x) = (sec(3x)^2)(3)$"
+       "work": "$f'(x) = (sec(3x)^2)(3)$",
+       "hint": "Chain rule: the derivative of the outside (inside left alone), times the derivative of the inside."
       }
      ],
      "level": 3,
@@ -2359,7 +2461,8 @@
         ]
        },
        "show": "$sqrt(x)$",
-       "work": "inside: $g(x) = sqrt(x)$"
+       "work": "inside: $g(x) = sqrt(x)$",
+       "hint": "If you had a number for $x$, what would you work out first? That is the inside."
       },
       {
        "id": "W71.2",
@@ -2378,7 +2481,8 @@
        ],
        "label": "$h'(u)$ =",
        "show": "$cos(u)$",
-       "work": "$h'(u) = cos(u)$"
+       "work": "$h'(u) = cos(u)$",
+       "hint": "Treat $u$ like a plain variable and take the derivative of the outside. Then put the inside back where $u$ was."
       },
       {
        "id": "W71.3",
@@ -2403,7 +2507,8 @@
         ]
        },
        "show": "$frac{1}{2sqrt(x)}$",
-       "work": "$g'(x) = frac{1}{2sqrt(x)}$"
+       "work": "$g'(x) = frac{1}{2sqrt(x)}$",
+       "hint": "Look only at the inside function and take its derivative by itself."
       },
       {
        "id": "W71.4",
@@ -2416,7 +2521,8 @@
         "$(cos(sqrt(x)))(frac{1}{2(x)})$",
         "$(cos(sqrt(x)))(frac{2}{2sqrt(x)})$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Chain rule: the derivative of the outside (inside left alone), times the derivative of the inside."
       }
      ],
      "level": 3,
@@ -2450,7 +2556,8 @@
         ]
        },
        "show": "$sin(x)$",
-       "work": "inside: $g(x) = sin(x)$"
+       "work": "inside: $g(x) = sin(x)$",
+       "hint": "If you had a number for $x$, what would you work out first? That is the inside."
       },
       {
        "id": "W72.2",
@@ -2469,7 +2576,8 @@
        ],
        "label": "$h'(u)$ =",
        "show": "$2u$",
-       "work": "$h'(u) = 2u$"
+       "work": "$h'(u) = 2u$",
+       "hint": "Treat $u$ like a plain variable and take the derivative of the outside. Then put the inside back where $u$ was."
       },
       {
        "id": "W72.3",
@@ -2494,7 +2602,8 @@
         ]
        },
        "show": "$cos(x)$",
-       "work": "$g'(x) = cos(x)$"
+       "work": "$g'(x) = cos(x)$",
+       "hint": "Look only at the inside function and take its derivative by itself."
       },
       {
        "id": "W72.4",
@@ -2507,7 +2616,8 @@
         "$(2cos(x))(cos(x))$",
         "$-(2sin(x))(cos(x))$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Chain rule: the derivative of the outside (inside left alone), times the derivative of the inside."
       }
      ],
      "level": 3,
@@ -2541,7 +2651,8 @@
         ]
        },
        "show": "$x^2 + x$",
-       "work": "inside: $g(x) = x^2 + x$"
+       "work": "inside: $g(x) = x^2 + x$",
+       "hint": "If you had a number for $x$, what would you work out first? That is the inside."
       },
       {
        "id": "W73.2",
@@ -2560,7 +2671,8 @@
        ],
        "label": "$h'(u)$ =",
        "show": "$6u^5$",
-       "work": "$h'(u) = 6u^5$"
+       "work": "$h'(u) = 6u^5$",
+       "hint": "Treat $u$ like a plain variable and take the derivative of the outside. Then put the inside back where $u$ was."
       },
       {
        "id": "W73.3",
@@ -2585,7 +2697,8 @@
         ]
        },
        "show": "$2x + 1$",
-       "work": "$g'(x) = 2x + 1$"
+       "work": "$g'(x) = 2x + 1$",
+       "hint": "Look only at the inside function and take its derivative by itself."
       },
       {
        "id": "W73.4",
@@ -2598,7 +2711,8 @@
         "$(6(x^2 + x)^5)(2x - 1)$",
         "$(6(x^2 + x)^5)(1x + 1)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Chain rule: the derivative of the outside (inside left alone), times the derivative of the inside."
       }
      ],
      "level": 3,
@@ -2632,7 +2746,8 @@
         ]
        },
        "show": "$x^2 + 3x$",
-       "work": "inside: $g(x) = x^2 + 3x$"
+       "work": "inside: $g(x) = x^2 + 3x$",
+       "hint": "If you had a number for $x$, what would you work out first? That is the inside."
       },
       {
        "id": "W74.2",
@@ -2651,7 +2766,8 @@
        ],
        "label": "$h'(u)$ =",
        "show": "$-sin(u)$",
-       "work": "$h'(u) = -sin(u)$"
+       "work": "$h'(u) = -sin(u)$",
+       "hint": "Treat $u$ like a plain variable and take the derivative of the outside. Then put the inside back where $u$ was."
       },
       {
        "id": "W74.3",
@@ -2676,7 +2792,8 @@
         ]
        },
        "show": "$2x + 3$",
-       "work": "$g'(x) = 2x + 3$"
+       "work": "$g'(x) = 2x + 3$",
+       "hint": "Look only at the inside function and take its derivative by itself."
       },
       {
        "id": "W74.4",
@@ -2689,7 +2806,8 @@
         "$(-sin(x^2 + 3x))(2x - 3)$",
         "$(-cos(x^2 + 3x))(2x + 3)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Chain rule: the derivative of the outside (inside left alone), times the derivative of the inside."
       }
      ],
      "level": 3,
@@ -2719,6 +2837,7 @@
      },
      "show": "$-5sin(5x)$",
      "level": 3,
+     "hint": "Derivative of the outside (leave the inside alone), times the derivative of the inside.",
      "explain": "$-5sin(5x)$"
     },
     {
@@ -2745,6 +2864,7 @@
      },
      "show": "$-28(1 - 4x)^6$",
      "level": 3,
+     "hint": "Derivative of the outside (leave the inside alone), times the derivative of the inside.",
      "explain": "$-28(1 - 4x)^6$"
     },
     {
@@ -2771,6 +2891,7 @@
      },
      "show": "$3sec(3x)^2$",
      "level": 3,
+     "hint": "Derivative of the outside (leave the inside alone), times the derivative of the inside.",
      "explain": "$3sec(3x)^2$"
     },
     {
@@ -2797,6 +2918,7 @@
      },
      "show": "$2sin(x)cos(x)$",
      "level": 3,
+     "hint": "Derivative of the outside (leave the inside alone), times the derivative of the inside.",
      "explain": "$2sin(x)cos(x)$"
     },
     {
@@ -2823,6 +2945,7 @@
      },
      "show": "$frac{1}{sqrt(2x + 1)}$",
      "level": 3,
+     "hint": "Derivative of the outside (leave the inside alone), times the derivative of the inside.",
      "explain": "$frac{1}{sqrt(2x + 1)}$"
     },
     {
@@ -2849,6 +2972,7 @@
      },
      "show": "$6x(x^2 + 1)^2$",
      "level": 3,
+     "hint": "Derivative of the outside (leave the inside alone), times the derivative of the inside.",
      "explain": "$6x(x^2 + 1)^2$"
     },
     {
@@ -2875,6 +2999,7 @@
      },
      "show": "$2sec(2x)tan(2x)$",
      "level": 3,
+     "hint": "Derivative of the outside (leave the inside alone), times the derivative of the inside.",
      "explain": "$2sec(2x)tan(2x)$"
     },
     {
@@ -2901,6 +3026,7 @@
      },
      "show": "$-3x^2sin(x^3)$",
      "level": 3,
+     "hint": "Derivative of the outside (leave the inside alone), times the derivative of the inside.",
      "explain": "$-3x^2sin(x^3)$"
     },
     {
@@ -2931,7 +3057,8 @@
         ]
        },
        "show": "$2sin(sqrt(x))$",
-       "work": "the square: $2sin(sqrt(x))$"
+       "work": "the square: $2sin(sqrt(x))$",
+       "hint": "Take the derivative of just this one layer. Copy whatever is inside it without changing it."
       },
       {
        "id": "X83.2",
@@ -2956,7 +3083,8 @@
         ]
        },
        "show": "$cos(sqrt(x))$",
-       "work": "the sine: $cos(sqrt(x))$"
+       "work": "the sine: $cos(sqrt(x))$",
+       "hint": "Take the derivative of just this one layer. Copy whatever is inside it without changing it."
       },
       {
        "id": "X83.3",
@@ -2981,7 +3109,8 @@
         ]
        },
        "show": "$frac{1}{2sqrt(x)}$",
-       "work": "the square root: $1/(2sqrt(x))$"
+       "work": "the square root: $1/(2sqrt(x))$",
+       "hint": "Take the derivative of just this one layer. Copy whatever is inside it without changing it."
       },
       {
        "id": "X83.4",
@@ -2994,7 +3123,8 @@
         "$(2sin(sqrt(x)))(cos(sqrt(x)))(frac{1}{2(x)})$",
         "$(2sin(sqrt(x)))(cos(sqrt(x)))(frac{2}{2sqrt(x)})$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "You already have every piece. Just multiply them."
       }
      ],
      "level": 3,
@@ -3016,7 +3146,8 @@
         "$3sec(x^2 + 2x - 1)^2$",
         "$3tan(x^2 + 1x - 1)^2$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Take the derivative of just this one layer. Copy whatever is inside it without changing it."
       },
       {
        "id": "X84.2",
@@ -3041,7 +3172,8 @@
         ]
        },
        "show": "$sec(x^2 + 2x - 1)^2$",
-       "work": "the tangent: $sec(x^2 + 2x - 1)^2$"
+       "work": "the tangent: $sec(x^2 + 2x - 1)^2$",
+       "hint": "Take the derivative of just this one layer. Copy whatever is inside it without changing it."
       },
       {
        "id": "X84.3",
@@ -3066,7 +3198,8 @@
         ]
        },
        "show": "$2x + 2$",
-       "work": "the inside polynomial: $2x + 2$"
+       "work": "the inside polynomial: $2x + 2$",
+       "hint": "Take the derivative of just this one layer. Copy whatever is inside it without changing it."
       },
       {
        "id": "X84.4",
@@ -3079,7 +3212,8 @@
         "$(3tan(x^2 + 2x - 1)^2)(sec(x^2 + 2x - 1)^2)(2x - 2)$",
         "$(3sec(x^2 + 2x - 1)^2)(sec(x^2 + 2x - 1)^2)(2x + 2)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "You already have every piece. Just multiply them."
       }
      ],
      "level": 3,
@@ -3101,7 +3235,8 @@
         "$-cos(sin(sin(x)))$",
         "$cos(cos(sin(x)))$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Take the derivative of just this one layer. Copy whatever is inside it without changing it."
       },
       {
        "id": "X85.2",
@@ -3126,7 +3261,8 @@
         ]
        },
        "show": "$cos(sin(x))$",
-       "work": "the middle sine: $cos(sin(x))$"
+       "work": "the middle sine: $cos(sin(x))$",
+       "hint": "Take the derivative of just this one layer. Copy whatever is inside it without changing it."
       },
       {
        "id": "X85.3",
@@ -3151,7 +3287,8 @@
         ]
        },
        "show": "$cos(x)$",
-       "work": "the inner sine: $cos(x)$"
+       "work": "the inner sine: $cos(x)$",
+       "hint": "Take the derivative of just this one layer. Copy whatever is inside it without changing it."
       },
       {
        "id": "X85.4",
@@ -3164,7 +3301,8 @@
         "$(cos(sin(sin(x))))(cos(sin(x)))(sin(x))$",
         "$-(cos(sin(sin(x))))(cos(sin(x)))(cos(x))$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "You already have every piece. Just multiply them."
       }
      ],
      "level": 3,
@@ -3186,7 +3324,8 @@
         "$frac{1}{2sqrt(cos(x^3 + 1))}$",
         "$frac{(2sqrt(cos(x^2 + 1)))}{1}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Take the derivative of just this one layer. Copy whatever is inside it without changing it."
       },
       {
        "id": "X86.2",
@@ -3211,7 +3350,8 @@
         ]
        },
        "show": "$-sin(x^2 + 1)$",
-       "work": "the cosine: $-sin(x^2 + 1)$"
+       "work": "the cosine: $-sin(x^2 + 1)$",
+       "hint": "Take the derivative of just this one layer. Copy whatever is inside it without changing it."
       },
       {
        "id": "X86.3",
@@ -3236,7 +3376,8 @@
         ]
        },
        "show": "$2x$",
-       "work": "the inside polynomial: $2x$"
+       "work": "the inside polynomial: $2x$",
+       "hint": "Take the derivative of just this one layer. Copy whatever is inside it without changing it."
       },
       {
        "id": "X86.4",
@@ -3249,7 +3390,8 @@
         "$(frac{1}{2sqrt(cos(x^2 + 1))})(-cos(x^2 + 1))(2x)$",
         "$(frac{1}{2sqrt(cos(x^2 + 1))})(-sin(x^3 + 1))(2x)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "You already have every piece. Just multiply them."
       }
      ],
      "level": 3,
@@ -3283,7 +3425,8 @@
         ]
        },
        "show": "$2cos(3x)$",
-       "work": "the square: $2cos(3x)$"
+       "work": "the square: $2cos(3x)$",
+       "hint": "Take the derivative of just this one layer. Copy whatever is inside it without changing it."
       },
       {
        "id": "X87.2",
@@ -3308,7 +3451,8 @@
         ]
        },
        "show": "$-sin(3x)$",
-       "work": "the cosine: $-sin(3x)$"
+       "work": "the cosine: $-sin(3x)$",
+       "hint": "Take the derivative of just this one layer. Copy whatever is inside it without changing it."
       },
       {
        "id": "X87.3",
@@ -3333,7 +3477,8 @@
         ]
        },
        "show": "$3$",
-       "work": "the inside $3x$: $3$"
+       "work": "the inside $3x$: $3$",
+       "hint": "Take the derivative of just this one layer. Copy whatever is inside it without changing it."
       },
       {
        "id": "X87.4",
@@ -3346,7 +3491,8 @@
         "$(2sin(3x))(-sin(3x))(3)$",
         "$(2cos(3x))(-sin(3x))(2)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "You already have every piece. Just multiply them."
       }
      ],
      "level": 3,

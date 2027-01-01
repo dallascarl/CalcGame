@@ -22,6 +22,7 @@
       "$cos(frac{1}{x})$"
      ],
      "answer": 0,
+     "hint": "Secant is 1 over one of the two basic functions. It is not sine.",
      "explain": "Secant is the reciprocal of cosine."
     },
     {
@@ -35,6 +36,7 @@
       "1"
      ],
      "answer": 0,
+     "hint": "Divide $sin^2(x) + cos^2(x) = 1$ by $cos^2(x)$.",
      "explain": "Divide $sin^2(x) + cos^2(x) = 1$ by $cos^2(x)$."
     },
     {
@@ -42,6 +44,7 @@
      "type": "tf",
      "text": "$sin(2x) = 2sin(x)$",
      "answer": false,
+     "hint": "Test it with $x = frac{pi}{2}$.",
      "explain": "A 2 inside the function does not come out. The true identity is $sin(2x) = 2sin(x)cos(x)$."
     },
     {
@@ -55,6 +58,7 @@
       "$-cos(x)$"
      ],
      "answer": 0,
+     "hint": "The angle $-x$ is the same turn, but below the axis. What happens to the height?",
      "explain": "Going clockwise instead flips the height: sine is an odd function."
     },
     {
@@ -68,6 +72,7 @@
       "$-sin(x)$"
      ],
      "answer": 0,
+     "hint": "The angle $-x$ is the mirror image below the axis. What happens to the $x$-coordinate?",
      "explain": "Going clockwise instead leaves the $x$-coordinate alone: cosine is an even function."
     },
     {
@@ -75,6 +80,7 @@
      "type": "tf",
      "text": "$sin^(-1)(x)$ means $frac{1}{sin(x)}$.",
      "answer": false,
+     "hint": "Here the $-1$ means \"inverse\", as in $f^(-1)$.",
      "explain": "$sin^(-1)(x)$ is the inverse function, arcsine. $frac{1}{sin(x)}$ is $csc(x)$."
     },
     {
@@ -88,6 +94,7 @@
       "$∞$, a very large number"
      ],
      "answer": 0,
+     "hint": "$tan = frac{sin}{cos}$. What is $cos(frac{pi}{2})$?",
      "explain": "$tan = frac{sin}{cos}$, and you cannot divide by 0. That is where the graph of tangent has its vertical asymptotes."
     }
    ]
@@ -109,6 +116,7 @@
      "label": "$tan(frac{pi}{4})$ =",
      "show": "$1$",
      "level": 1,
+     "hint": "Write it with sine and cosine first, then use the unit circle.",
      "explain": "Here $sin = frac{sqrt(2)}{2}$ and $cos = frac{sqrt(2)}{2}$, so $tan(frac{pi}{4}) = 1$."
     },
     {
@@ -123,6 +131,7 @@
      "label": "$tan(frac{pi}{3})$ =",
      "show": "$sqrt(3)$",
      "level": 1,
+     "hint": "Write it with sine and cosine first, then use the unit circle.",
      "explain": "Here $sin = frac{sqrt(3)}{2}$ and $cos = frac{1}{2}$, so $tan(frac{pi}{3}) = sqrt(3)$."
     },
     {
@@ -137,6 +146,7 @@
      "label": "$tan(frac{pi}{6})$ =",
      "show": "$frac{sqrt(3)}{3}$",
      "level": 1,
+     "hint": "Write it with sine and cosine first, then use the unit circle.",
      "explain": "Here $sin = frac{1}{2}$ and $cos = frac{sqrt(3)}{2}$, so $tan(frac{pi}{6}) = frac{sqrt(3)}{3}$."
     },
     {
@@ -151,6 +161,7 @@
      "label": "$tan(0)$ =",
      "show": "$0$",
      "level": 1,
+     "hint": "Write it with sine and cosine first, then use the unit circle.",
      "explain": "Here $sin = 0$ and $cos = 1$, so $tan(0) = 0$."
     },
     {
@@ -165,6 +176,7 @@
      "label": "$sec(0)$ =",
      "show": "$1$",
      "level": 1,
+     "hint": "Write it with sine and cosine first, then use the unit circle.",
      "explain": "Here $sin = 0$ and $cos = 1$, so $sec(0) = 1$."
     },
     {
@@ -179,6 +191,7 @@
      "label": "$sec(frac{pi}{3})$ =",
      "show": "$2$",
      "level": 1,
+     "hint": "Write it with sine and cosine first, then use the unit circle.",
      "explain": "Here $sin = frac{sqrt(3)}{2}$ and $cos = frac{1}{2}$, so $sec(frac{pi}{3}) = 2$."
     },
     {
@@ -193,6 +206,7 @@
      "label": "$csc(frac{pi}{6})$ =",
      "show": "$2$",
      "level": 1,
+     "hint": "Write it with sine and cosine first, then use the unit circle.",
      "explain": "Here $sin = frac{1}{2}$ and $cos = frac{sqrt(3)}{2}$, so $csc(frac{pi}{6}) = 2$."
     },
     {
@@ -207,6 +221,7 @@
      "label": "$csc(frac{pi}{2})$ =",
      "show": "$1$",
      "level": 1,
+     "hint": "Write it with sine and cosine first, then use the unit circle.",
      "explain": "Here $sin = 1$ and $cos = 0$, so $csc(frac{pi}{2}) = 1$."
     },
     {
@@ -221,6 +236,7 @@
      "label": "$cot(frac{pi}{4})$ =",
      "show": "$1$",
      "level": 1,
+     "hint": "Write it with sine and cosine first, then use the unit circle.",
      "explain": "Here $sin = frac{sqrt(2)}{2}$ and $cos = frac{sqrt(2)}{2}$, so $cot(frac{pi}{4}) = 1$."
     },
     {
@@ -235,6 +251,7 @@
      "label": "$sec(pi)$ =",
      "show": "$-1$",
      "level": 1,
+     "hint": "Write it with sine and cosine first, then use the unit circle.",
      "explain": "Here $sin = 0$ and $cos = -1$, so $sec(pi) = -1$."
     },
     {
@@ -249,6 +266,7 @@
      "label": "$tan(frac{3pi}{4})$ =",
      "show": "$-1$",
      "level": 1,
+     "hint": "Write it with sine and cosine first, then use the unit circle.",
      "explain": "Here $sin = frac{sqrt(2)}{2}$ and $cos = -frac{sqrt(2)}{2}$, so $tan(frac{3pi}{4}) = -1$."
     },
     {
@@ -263,6 +281,7 @@
      "label": "$sec(frac{pi}{4})$ =",
      "show": "$sqrt(2)$",
      "level": 1,
+     "hint": "Write it with sine and cosine first, then use the unit circle.",
      "explain": "Here $sin = frac{sqrt(2)}{2}$ and $cos = frac{sqrt(2)}{2}$, so $sec(frac{pi}{4}) = sqrt(2)$."
     },
     {
@@ -277,6 +296,7 @@
      ],
      "answer": 0,
      "level": 1,
+     "hint": "$tan$ and $cot$ are sine and cosine divided. $sec$ and $csc$ are 1 over cosine and 1 over sine.",
      "explain": "$tan(x) = frac{sin(x)}{cos(x)}$"
     },
     {
@@ -291,6 +311,7 @@
      ],
      "answer": 0,
      "level": 1,
+     "hint": "$tan$ and $cot$ are sine and cosine divided. $sec$ and $csc$ are 1 over cosine and 1 over sine.",
      "explain": "$sec(x) = frac{1}{cos(x)}$"
     },
     {
@@ -305,6 +326,7 @@
      ],
      "answer": 0,
      "level": 1,
+     "hint": "$tan$ and $cot$ are sine and cosine divided. $sec$ and $csc$ are 1 over cosine and 1 over sine.",
      "explain": "$csc(x) = frac{1}{sin(x)}$"
     },
     {
@@ -319,6 +341,7 @@
      ],
      "answer": 0,
      "level": 1,
+     "hint": "$tan$ and $cot$ are sine and cosine divided. $sec$ and $csc$ are 1 over cosine and 1 over sine.",
      "explain": "$cot(x) = frac{cos(x)}{sin(x)}$"
     },
     {
@@ -333,6 +356,7 @@
      ],
      "answer": 0,
      "level": 1,
+     "hint": "$tan$ and $cot$ are sine and cosine divided. $sec$ and $csc$ are 1 over cosine and 1 over sine.",
      "explain": "$tan(x)cos(x) = sin(x)$"
     },
     {
@@ -347,6 +371,7 @@
      ],
      "answer": 0,
      "level": 1,
+     "hint": "$tan$ and $cot$ are sine and cosine divided. $sec$ and $csc$ are 1 over cosine and 1 over sine.",
      "explain": "$frac{1}{sec(x)} = cos(x)$"
     },
     {
@@ -361,6 +386,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Start from $sin^2 + cos^2 = 1$ or a double-angle rule. You can test a choice by putting in an easy angle.",
      "explain": "$sin^2(x) + cos^2(x) = 1$"
     },
     {
@@ -375,6 +401,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Start from $sin^2 + cos^2 = 1$ or a double-angle rule. You can test a choice by putting in an easy angle.",
      "explain": "$1 + tan^2(x) = sec^2(x)$"
     },
     {
@@ -389,6 +416,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Start from $sin^2 + cos^2 = 1$ or a double-angle rule. You can test a choice by putting in an easy angle.",
      "explain": "$1 - cos^2(x) = sin^2(x)$"
     },
     {
@@ -403,6 +431,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Start from $sin^2 + cos^2 = 1$ or a double-angle rule. You can test a choice by putting in an easy angle.",
      "explain": "$1 - sin^2(x) = cos^2(x)$"
     },
     {
@@ -417,6 +446,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Start from $sin^2 + cos^2 = 1$ or a double-angle rule. You can test a choice by putting in an easy angle.",
      "explain": "$sin(2x) = 2sin(x)cos(x)$"
     },
     {
@@ -431,6 +461,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Start from $sin^2 + cos^2 = 1$ or a double-angle rule. You can test a choice by putting in an easy angle.",
      "explain": "$sec^2(x) - 1 = tan^2(x)$"
     },
     {
@@ -445,6 +476,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Start from $sin^2 + cos^2 = 1$ or a double-angle rule. You can test a choice by putting in an easy angle.",
      "explain": "$sin(-x) = -sin(x)$"
     },
     {
@@ -459,6 +491,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Start from $sin^2 + cos^2 = 1$ or a double-angle rule. You can test a choice by putting in an easy angle.",
      "explain": "$cos(-x) = cos(x)$"
     },
     {
@@ -473,6 +506,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Start from $sin^2 + cos^2 = 1$ or a double-angle rule. You can test a choice by putting in an easy angle.",
      "explain": "$sin(x + 2pi) = sin(x)$"
     },
     {
@@ -487,6 +521,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Start from $sin^2 + cos^2 = 1$ or a double-angle rule. You can test a choice by putting in an easy angle.",
      "explain": "$frac{sin(x)}{cos(x)} = tan(x)$"
     },
     {
@@ -496,6 +531,7 @@
      "answer": 0.8,
      "label": "$cos(theta)$ =",
      "level": 2,
+     "hint": "Use $sin^2(theta) + cos^2(theta) = 1$, or draw the right triangle. The quadrant decides the sign.",
      "explain": "Use $sin^2 + cos^2 = 1$ for the size, and the quadrant for the sign: $frac{4}{5}$."
     },
     {
@@ -505,6 +541,7 @@
      "answer": 0.923077,
      "label": "$sin(theta)$ =",
      "level": 2,
+     "hint": "Use $sin^2(theta) + cos^2(theta) = 1$, or draw the right triangle. The quadrant decides the sign.",
      "explain": "Use $sin^2 + cos^2 = 1$ for the size, and the quadrant for the sign: $frac{12}{13}$."
     },
     {
@@ -514,6 +551,7 @@
      "answer": -0.6,
      "label": "$cos(theta)$ =",
      "level": 2,
+     "hint": "Use $sin^2(theta) + cos^2(theta) = 1$, or draw the right triangle. The quadrant decides the sign.",
      "explain": "Use $sin^2 + cos^2 = 1$ for the size, and the quadrant for the sign: $-frac{3}{5}$."
     },
     {
@@ -523,6 +561,7 @@
      "answer": 0.8,
      "label": "$sin(theta)$ =",
      "level": 2,
+     "hint": "Use $sin^2(theta) + cos^2(theta) = 1$, or draw the right triangle. The quadrant decides the sign.",
      "explain": "Use $sin^2 + cos^2 = 1$ for the size, and the quadrant for the sign: $frac{4}{5}$."
     },
     {
@@ -532,6 +571,7 @@
      "answer": 0.923077,
      "label": "$cos(theta)$ =",
      "level": 2,
+     "hint": "Use $sin^2(theta) + cos^2(theta) = 1$, or draw the right triangle. The quadrant decides the sign.",
      "explain": "Use $sin^2 + cos^2 = 1$ for the size, and the quadrant for the sign: $frac{12}{13}$."
     },
     {
@@ -541,6 +581,7 @@
      "answer": 0.882353,
      "label": "$sin(theta)$ =",
      "level": 2,
+     "hint": "Use $sin^2(theta) + cos^2(theta) = 1$, or draw the right triangle. The quadrant decides the sign.",
      "explain": "Use $sin^2 + cos^2 = 1$ for the size, and the quadrant for the sign: $frac{15}{17}$."
     },
     {
@@ -553,6 +594,7 @@
       5
      ],
      "level": 3,
+     "hint": "Get the trig function alone. Then look for that height (sine) or that $x$-coordinate (cosine), and check both sides of the circle.",
      "explain": "The solutions are $theta = frac{pi}{3}$, $frac{2pi}{3}$."
     },
     {
@@ -565,6 +607,7 @@
       11
      ],
      "level": 3,
+     "hint": "Get the trig function alone. Then look for that height (sine) or that $x$-coordinate (cosine), and check both sides of the circle.",
      "explain": "The solutions are $theta = frac{2pi}{3}$, $frac{4pi}{3}$."
     },
     {
@@ -577,6 +620,7 @@
       10
      ],
      "level": 3,
+     "hint": "Get the trig function alone. Then look for that height (sine) or that $x$-coordinate (cosine), and check both sides of the circle.",
      "explain": "The solutions are $theta = frac{pi}{4}$, $frac{5pi}{4}$."
     },
     {
@@ -589,6 +633,7 @@
       8
      ],
      "level": 3,
+     "hint": "Get the trig function alone. Then look for that height (sine) or that $x$-coordinate (cosine), and check both sides of the circle.",
      "explain": "The solutions are $theta = 0$, $pi$."
     },
     {
@@ -601,6 +646,7 @@
       12
      ],
      "level": 3,
+     "hint": "Get the trig function alone. Then look for that height (sine) or that $x$-coordinate (cosine), and check both sides of the circle.",
      "explain": "The solutions are $theta = frac{pi}{2}$, $frac{3pi}{2}$."
     },
     {
@@ -613,6 +659,7 @@
       7
      ],
      "level": 3,
+     "hint": "Get the trig function alone. Then look for that height (sine) or that $x$-coordinate (cosine), and check both sides of the circle.",
      "explain": "The solutions are $theta = frac{pi}{6}$, $frac{5pi}{6}$."
     },
     {
@@ -624,6 +671,7 @@
       12
      ],
      "level": 3,
+     "hint": "Get the trig function alone. Then look for that height (sine) or that $x$-coordinate (cosine), and check both sides of the circle.",
      "explain": "The solutions are $theta = frac{3pi}{2}$."
     },
     {
@@ -635,6 +683,7 @@
       0
      ],
      "level": 3,
+     "hint": "Get the trig function alone. Then look for that height (sine) or that $x$-coordinate (cosine), and check both sides of the circle.",
      "explain": "The solutions are $theta = 0$."
     },
     {
@@ -649,6 +698,7 @@
       15
      ],
      "level": 3,
+     "hint": "Get the trig function alone. Then look for that height (sine) or that $x$-coordinate (cosine), and check both sides of the circle.",
      "explain": "The solutions are $theta = frac{pi}{6}$, $frac{5pi}{6}$, $frac{7pi}{6}$, $frac{11pi}{6}$."
     },
     {
@@ -661,6 +711,7 @@
       9
      ],
      "level": 3,
+     "hint": "Get the trig function alone. Then look for that height (sine) or that $x$-coordinate (cosine), and check both sides of the circle.",
      "explain": "The solutions are $theta = frac{5pi}{6}$, $frac{7pi}{6}$."
     },
     {
@@ -673,6 +724,7 @@
       14
      ],
      "level": 3,
+     "hint": "Get the trig function alone. Then look for that height (sine) or that $x$-coordinate (cosine), and check both sides of the circle.",
      "explain": "The solutions are $theta = frac{3pi}{4}$, $frac{7pi}{4}$."
     },
     {
@@ -685,6 +737,7 @@
       8
      ],
      "level": 3,
+     "hint": "Get the trig function alone. Then look for that height (sine) or that $x$-coordinate (cosine), and check both sides of the circle.",
      "explain": "The solutions are $theta = 0$, $pi$."
     },
     {
@@ -711,6 +764,7 @@
      },
      "show": "$sin(x)$",
      "level": 3,
+     "hint": "Rewrite everything with sine and cosine, then cancel.",
      "explain": "Rewrite everything with sine and cosine, then cancel or use $sin^2 + cos^2 = 1$: $sin(x)$.",
      "maxLen": 3
     },
@@ -738,6 +792,7 @@
      },
      "show": "$1$",
      "level": 3,
+     "hint": "Rewrite everything with sine and cosine, then cancel.",
      "explain": "Rewrite everything with sine and cosine, then cancel or use $sin^2 + cos^2 = 1$: $1$.",
      "maxLen": 2
     },
@@ -765,6 +820,7 @@
      },
      "show": "$sin(x)$",
      "level": 3,
+     "hint": "Rewrite everything with sine and cosine, then cancel.",
      "explain": "Rewrite everything with sine and cosine, then cancel or use $sin^2 + cos^2 = 1$: $sin(x)$.",
      "maxLen": 3
     },
@@ -792,6 +848,7 @@
      },
      "show": "$cos(x)$",
      "level": 3,
+     "hint": "Rewrite everything with sine and cosine, then cancel.",
      "explain": "Rewrite everything with sine and cosine, then cancel or use $sin^2 + cos^2 = 1$: $cos(x)$.",
      "maxLen": 3
     },
@@ -819,6 +876,7 @@
      },
      "show": "$1$",
      "level": 3,
+     "hint": "Rewrite everything with sine and cosine, then cancel.",
      "explain": "Rewrite everything with sine and cosine, then cancel or use $sin^2 + cos^2 = 1$: $1$.",
      "maxLen": 2
     },
@@ -846,6 +904,7 @@
      },
      "show": "$cos(x)^2$",
      "level": 3,
+     "hint": "Rewrite everything with sine and cosine, then cancel.",
      "explain": "Rewrite everything with sine and cosine, then cancel or use $sin^2 + cos^2 = 1$: $cos(x)^2$.",
      "maxLen": 5
     },
@@ -861,6 +920,7 @@
      "label": "$arcsin(frac{1}{2})$ =",
      "show": "$frac{pi}{6}$",
      "level": 3,
+     "hint": "Ask which angle has that value. Inverse sine and tangent answer between $-frac{pi}{2}$ and $frac{pi}{2}$; inverse cosine between 0 and $pi$.",
      "explain": "The angle is $frac{pi}{6}$. Inverse trig functions hand back an **angle**."
     },
     {
@@ -875,6 +935,7 @@
      "label": "$arccos(0)$ =",
      "show": "$frac{pi}{2}$",
      "level": 3,
+     "hint": "Ask which angle has that value. Inverse sine and tangent answer between $-frac{pi}{2}$ and $frac{pi}{2}$; inverse cosine between 0 and $pi$.",
      "explain": "The angle is $frac{pi}{2}$. Inverse trig functions hand back an **angle**."
     },
     {
@@ -889,6 +950,7 @@
      "label": "$arctan(1)$ =",
      "show": "$frac{pi}{4}$",
      "level": 3,
+     "hint": "Ask which angle has that value. Inverse sine and tangent answer between $-frac{pi}{2}$ and $frac{pi}{2}$; inverse cosine between 0 and $pi$.",
      "explain": "The angle is $frac{pi}{4}$. Inverse trig functions hand back an **angle**."
     },
     {
@@ -903,6 +965,7 @@
      "label": "$arcsin(1)$ =",
      "show": "$frac{pi}{2}$",
      "level": 3,
+     "hint": "Ask which angle has that value. Inverse sine and tangent answer between $-frac{pi}{2}$ and $frac{pi}{2}$; inverse cosine between 0 and $pi$.",
      "explain": "The angle is $frac{pi}{2}$. Inverse trig functions hand back an **angle**."
     },
     {
@@ -917,6 +980,7 @@
      "label": "$arccos(frac{1}{2})$ =",
      "show": "$frac{pi}{3}$",
      "level": 3,
+     "hint": "Ask which angle has that value. Inverse sine and tangent answer between $-frac{pi}{2}$ and $frac{pi}{2}$; inverse cosine between 0 and $pi$.",
      "explain": "The angle is $frac{pi}{3}$. Inverse trig functions hand back an **angle**."
     },
     {
@@ -931,6 +995,7 @@
      "label": "$arctan(0)$ =",
      "show": "$0$",
      "level": 3,
+     "hint": "Ask which angle has that value. Inverse sine and tangent answer between $-frac{pi}{2}$ and $frac{pi}{2}$; inverse cosine between 0 and $pi$.",
      "explain": "The angle is $0$. Inverse trig functions hand back an **angle**."
     }
    ]

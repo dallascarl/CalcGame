@@ -21,6 +21,7 @@
       "The height (minimize)"
      ],
      "answer": 0,
+     "hint": "What does the problem want to be the largest, smallest, shortest or cheapest?",
      "explain": "Read the question at the end: that names the quantity to make biggest or smallest. Everything else is a constraint.",
      "figure": "<svg viewBox=\"0 0 320 170\" role=\"img\"><ellipse class=\"f-line\" cx=\"160\" cy=\"30\" rx=\"60\" ry=\"13\" style=\"stroke-dasharray:5 4\"/><path class=\"f-fill\" d=\"M100 30 V140 A60 13 0 0 0 220 140 V30\"/><line class=\"f-acc\" x1=\"160\" y1=\"140\" x2=\"220\" y2=\"140\"/><text x=\"190\" y=\"134\" text-anchor=\"middle\">r</text><text x=\"232\" y=\"90\" text-anchor=\"start\">h</text><text x=\"160\" y=\"20\" text-anchor=\"middle\" class=\"f-s\">open top</text></svg>",
      "id": "S10"
@@ -34,6 +35,7 @@
       "$pi r^2 + 2pi r h = 24pi$"
      ],
      "answer": 1,
+     "hint": "What number or condition in the problem is fixed? Write an equation that uses it.",
      "explain": "The constraint is the fixed condition you must obey. You use it to eliminate a variable.",
      "id": "S12"
     },
@@ -47,6 +49,7 @@
       "The height $y$ (maximize)"
      ],
      "answer": 0,
+     "hint": "What does the problem want to be the largest, smallest, shortest or cheapest?",
      "explain": "Read the question at the end: that names the quantity to make biggest or smallest. Everything else is a constraint.",
      "id": "S46"
     },
@@ -59,6 +62,7 @@
       "They forgot units"
      ],
      "answer": 0,
+     "hint": "Which number in the problem is fixed? Which quantity do you want to make big?",
      "explain": "The perimeter is 40 (constraint). The area is the thing to maximize, and it is a function, not a number.",
      "id": "S60"
     },
@@ -66,6 +70,7 @@
      "type": "tf",
      "text": "In an optimization problem, the quantity being optimized is always an area or a volume.",
      "answer": false,
+     "hint": "Could you minimize a cost, a time or a distance?",
      "explain": "It can be a cost, a time, a distance, a profit, even a slope.",
      "id": "S61"
     },
@@ -93,6 +98,7 @@
       "The width $x$ (maximize)"
      ],
      "answer": 1,
+     "hint": "What does the problem want to be the largest, smallest, shortest or cheapest?",
      "explain": "Read the question at the end: that names the quantity to make biggest or smallest. Everything else is a constraint.",
      "figure": "<svg viewBox=\"0 0 320 170\" role=\"img\"><path class=\"f-acc\" style=\"stroke:var(--teal)\" d=\"M20 30 Q40 20 60 30 T100 30 T140 30 T180 30 T220 30 T260 30 T300 30\"/><text x=\"300\" y=\"18\" text-anchor=\"end\" class=\"f-s\">river</text><path class=\"f-line\" d=\"M80 36 V140 H240 V36\"/><text x=\"66\" y=\"92\" text-anchor=\"end\">x</text><text x=\"160\" y=\"158\" text-anchor=\"middle\">y</text><text x=\"254\" y=\"92\" text-anchor=\"start\">x</text></svg>",
      "id": "S1",
@@ -107,6 +113,7 @@
      ],
      "label": "$A(x)$ =",
      "show": "$x(1200-2x)$",
+     "hint": "Write a formula for the quantity you want. Then use the constraint to replace one of the variables.",
      "explain": "$y = 1200 - 2x$, so $A = xy = x(1200 - 2x)$.",
      "id": "S2",
      "level": 2
@@ -120,6 +127,7 @@
       "$2x + y = 1200$"
      ],
      "answer": 2,
+     "hint": "What number or condition in the problem is fixed? Write an equation that uses it.",
      "explain": "The constraint is the fixed condition you must obey. You use it to eliminate a variable.",
      "id": "S3",
      "level": 1
@@ -134,6 +142,7 @@
       "The perimeter (maximize)"
      ],
      "answer": 2,
+     "hint": "What does the problem want to be the largest, smallest, shortest or cheapest?",
      "explain": "Read the question at the end: that names the quantity to make biggest or smallest. Everything else is a constraint.",
      "figure": "<svg viewBox=\"0 0 320 170\" role=\"img\"><line class=\"f-line\" style=\"stroke-width:6\" x1=\"60\" y1=\"30\" x2=\"260\" y2=\"30\"/><text x=\"160\" y=\"22\" text-anchor=\"middle\" class=\"f-s\">wall</text><path class=\"f-line\" d=\"M80 33 V140 H240 V33\"/><text x=\"66\" y=\"92\" text-anchor=\"end\">x</text><text x=\"160\" y=\"158\" text-anchor=\"middle\">y</text><text x=\"254\" y=\"92\" text-anchor=\"start\">x</text></svg>",
      "id": "S4",
@@ -148,6 +157,7 @@
      ],
      "label": "$A(x)$ =",
      "show": "$x(120-2x)$",
+     "hint": "Write a formula for the quantity you want. Then use the constraint to replace one of the variables.",
      "explain": "$y = 120 - 2x$, so $A = x(120 - 2x)$.",
      "id": "S5",
      "level": 2
@@ -161,6 +171,7 @@
       "$x + y = 120$"
      ],
      "answer": 0,
+     "hint": "What number or condition in the problem is fixed? Write an equation that uses it.",
      "explain": "The constraint is the fixed condition you must obey. You use it to eliminate a variable.",
      "id": "S6",
      "level": 1
@@ -181,6 +192,7 @@
         "The product $xy$ (minimize)"
        ],
        "answer": 2,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Read the question at the end: that names the quantity to make biggest or smallest. Everything else is a constraint.",
        "id": "U1.1"
       },
@@ -193,6 +205,7 @@
         "$xy = 192$"
        ],
        "answer": 2,
+       "hint": "What number in the problem is fixed and cannot change? Write an equation that uses it.",
        "explain": "The constraint is the fixed condition you must obey. You use it to eliminate a variable.",
        "id": "U1.2"
       },
@@ -205,6 +218,7 @@
        ],
        "label": "$S(x)$ =",
        "show": "$x + frac{576}{x}$",
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "$y = frac{192}{x}$, so $S = x + 3 · frac{192}{x} = x + frac{576}{x}$.",
        "id": "U1.3"
       }
@@ -214,6 +228,7 @@
     {
      "id": "S11",
      "level": 2,
+     "hint": "Write a formula for the quantity you want. Then use the constraint to replace one of the variables.",
      "explain": "$h = frac{24}{r^2}$. Cost = $0.15pi r^2$ (bottom) + $0.05 · 2pi r h = frac{2.4pi}{r}$ (side). Different prices mean different coefficients.",
      "type": "mc",
      "text": "**Write it as a function of one variable.**\nAn open-top cylindrical can must hold 24π in³. The bottom costs \\$0.15 per in² and the curved side costs \\$0.05 per in². Find the radius that makes the can cheapest.\n$C(r)$ =",
@@ -235,6 +250,7 @@
       "The area of the photo (maximize)"
      ],
      "answer": 0,
+     "hint": "What does the problem want to be the largest, smallest, shortest or cheapest?",
      "explain": "Read the question at the end: that names the quantity to make biggest or smallest. Everything else is a constraint.",
      "figure": "<svg viewBox=\"0 0 320 190\" role=\"img\"><rect class=\"f-line\" x=\"100\" y=\"10\" width=\"120\" height=\"155\"/><rect class=\"f-fill\" x=\"120\" y=\"40\" width=\"80\" height=\"95\"/><text x=\"160\" y=\"92\" text-anchor=\"middle\" class=\"f-s\">72 in²</text><text x=\"160\" y=\"30\" text-anchor=\"middle\" class=\"f-s\">4</text><text x=\"160\" y=\"153\" text-anchor=\"middle\" class=\"f-s\">4</text><text x=\"110\" y=\"92\" text-anchor=\"middle\" class=\"f-s\">2</text><text x=\"210\" y=\"92\" text-anchor=\"middle\" class=\"f-s\">2</text><text x=\"160\" y=\"182\" text-anchor=\"middle\">x</text><text x=\"92\" y=\"92\" text-anchor=\"end\">y</text></svg>",
      "id": "S13",
@@ -249,6 +265,7 @@
      ],
      "label": "$A(x)$ =",
      "show": "$(x + 4)(frac{72}{x} + 8)$",
+     "hint": "Write a formula for the quantity you want. Then use the constraint to replace one of the variables.",
      "explain": "Photo $x$ by $y$ with $y = frac{72}{x}$. Poster is $(x + 4)$ by $(y + 8)$.",
      "id": "S14",
      "level": 2
@@ -262,6 +279,7 @@
       "$(x + 4)(y + 8) = 72$"
      ],
      "answer": 0,
+     "hint": "What number or condition in the problem is fixed? Write an equation that uses it.",
      "explain": "The constraint is the fixed condition you must obey. You use it to eliminate a variable.",
      "id": "S15",
      "level": 1
@@ -282,6 +300,7 @@
         "The total travel time (minimize)"
        ],
        "answer": 3,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Read the question at the end: that names the quantity to make biggest or smallest. Everything else is a constraint.",
        "figure": "<svg viewBox=\"0 0 320 160\" role=\"img\"><line class=\"f-line\" x1=\"20\" y1=\"120\" x2=\"300\" y2=\"120\"/><circle class=\"f-dot\" cx=\"60\" cy=\"40\" r=\"5\"/><circle class=\"f-dot\" cx=\"280\" cy=\"120\" r=\"5\"/><line class=\"f-dash\" x1=\"60\" y1=\"40\" x2=\"60\" y2=\"120\"/><line class=\"f-acc\" x1=\"60\" y1=\"40\" x2=\"140\" y2=\"120\"/><line class=\"f-acc\" style=\"stroke:var(--teal)\" x1=\"140\" y1=\"120\" x2=\"280\" y2=\"120\"/><text x=\"48\" y=\"84\" text-anchor=\"end\" class=\"f-s\">2 mi</text><text x=\"100\" y=\"136\" text-anchor=\"middle\">x</text><text x=\"170\" y=\"150\" text-anchor=\"middle\" class=\"f-s\">6 mi along the shore</text><text x=\"60\" y=\"30\" text-anchor=\"middle\" class=\"f-s\">boat</text><text x=\"280\" y=\"140\" text-anchor=\"middle\" class=\"f-s\"><line class=\"f-line\" x1=\"20\" y1=\"120\" x2=\"300\" y2=\"120\"/><circle class=\"f-dot\" cx=\"60\" cy=\"40\" r=\"5\"/><circle class=\"f-dot\" cx=\"280\" cy=\"120\" r=\"5\"/><line class=\"f-dash\" x1=\"60\" y1=\"40\" x2=\"60\" y2=\"120\"/><line class=\"f-acc\" x1=\"60\" y1=\"40\" x2=\"140\" y2=\"120\"/><line class=\"f-acc\" style=\"stroke:var(--teal)\" x1=\"140\" y1=\"120\" x2=\"280\" y2=\"120\"/></text></svg>",
        "id": "U2.1"
@@ -295,11 +314,13 @@
         "rowing time = walking time"
        ],
        "answer": 0,
+       "hint": "What number in the problem is fixed and cannot change? Write an equation that uses it.",
        "explain": "The constraint is the fixed condition you must obey. You use it to eliminate a variable.",
        "id": "U2.2"
       },
       {
        "id": "U2.3",
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "Row $sqrt(4 + x^2)$ at 3 mi/h, then walk $6 - x$ at 5 mi/h.",
        "type": "mc",
        "text": "**Write it as a function of one variable.**\n$T(x)$ =",
@@ -324,6 +345,7 @@
       "The volume (maximize)"
      ],
      "answer": 0,
+     "hint": "What does the problem want to be the largest, smallest, shortest or cheapest?",
      "explain": "Read the question at the end: that names the quantity to make biggest or smallest. Everything else is a constraint.",
      "figure": "<svg viewBox=\"0 0 320 170\" role=\"img\"><path class=\"f-fill\" d=\"M90 60 h120 v80 h-120 Z\"/><path class=\"f-fill\" d=\"M210 60 l40 -30 v80 l-40 30 Z\"/><path class=\"f-line\" d=\"M90 60 l40 -30 h120\"/><text x=\"150\" y=\"158\" text-anchor=\"middle\">x</text><text x=\"240\" y=\"140\" text-anchor=\"middle\">x</text><text x=\"78\" y=\"104\" text-anchor=\"end\">h</text></svg>",
      "id": "S19",
@@ -338,6 +360,7 @@
      ],
      "label": "$S(x)$ =",
      "show": "$x^2 + frac{4000}{x}$",
+     "hint": "Write a formula for the quantity you want. Then use the constraint to replace one of the variables.",
      "explain": "Bottom $x^2$ plus four sides $4xh$, with $h = frac{1000}{x^2}$.",
      "id": "S20",
      "level": 2
@@ -351,6 +374,7 @@
       "$4x + h = 1000$"
      ],
      "answer": 1,
+     "hint": "What number or condition in the problem is fixed? Write an equation that uses it.",
      "explain": "The constraint is the fixed condition you must obey. You use it to eliminate a variable.",
      "id": "S21",
      "level": 1
@@ -365,6 +389,7 @@
       "The total time (minimize)"
      ],
      "answer": 3,
+     "hint": "What does the problem want to be the largest, smallest, shortest or cheapest?",
      "explain": "Read the question at the end: that names the quantity to make biggest or smallest. Everything else is a constraint.",
      "figure": "<svg viewBox=\"0 0 320 160\" role=\"img\"><line class=\"f-line\" x1=\"20\" y1=\"120\" x2=\"300\" y2=\"120\"/><circle class=\"f-dot\" cx=\"60\" cy=\"40\" r=\"5\"/><circle class=\"f-dot\" cx=\"280\" cy=\"120\" r=\"5\"/><line class=\"f-dash\" x1=\"60\" y1=\"40\" x2=\"60\" y2=\"120\"/><line class=\"f-acc\" x1=\"60\" y1=\"40\" x2=\"140\" y2=\"120\"/><line class=\"f-acc\" style=\"stroke:var(--teal)\" x1=\"140\" y1=\"120\" x2=\"280\" y2=\"120\"/><text x=\"48\" y=\"84\" text-anchor=\"end\" class=\"f-s\">2 mi</text><text x=\"100\" y=\"136\" text-anchor=\"middle\">x</text><text x=\"170\" y=\"150\" text-anchor=\"middle\" class=\"f-s\">6 mi along the shore</text><text x=\"60\" y=\"30\" text-anchor=\"middle\" class=\"f-s\">island</text><text x=\"280\" y=\"140\" text-anchor=\"middle\" class=\"f-s\"><line class=\"f-line\" x1=\"20\" y1=\"120\" x2=\"300\" y2=\"120\"/><circle class=\"f-dot\" cx=\"60\" cy=\"40\" r=\"5\"/><circle class=\"f-dot\" cx=\"280\" cy=\"120\" r=\"5\"/><line class=\"f-dash\" x1=\"60\" y1=\"40\" x2=\"60\" y2=\"120\"/><line class=\"f-acc\" x1=\"60\" y1=\"40\" x2=\"140\" y2=\"120\"/><line class=\"f-acc\" style=\"stroke:var(--teal)\" x1=\"140\" y1=\"120\" x2=\"280\" y2=\"120\"/></text></svg>",
      "id": "S22",
@@ -373,6 +398,7 @@
     {
      "id": "S23",
      "level": 2,
+     "hint": "Write a formula for the quantity you want. Then use the constraint to replace one of the variables.",
      "explain": "Run $6 - x$ at 8 mi/h; swim $sqrt(4 + x^2)$ at 3 mi/h.",
      "type": "mc",
      "text": "**Write it as a function of one variable.**\nAn island is 2 mi offshore. A visitor is at a cabin on the shore 6 mi from the point nearest the island. They run along the shore at 8 mi/h, then swim at 3 mi/h straight to the island. Let $x$ be the distance from the nearest point where they start swimming. Minimize the total time.\n$T(x)$ =",
@@ -393,6 +419,7 @@
       "time = distance ÷ rate for each leg"
      ],
      "answer": 2,
+     "hint": "What number or condition in the problem is fixed? Write an equation that uses it.",
      "explain": "The constraint is the fixed condition you must obey. You use it to eliminate a variable.",
      "id": "S24",
      "level": 1
@@ -413,6 +440,7 @@
         "The area of the square alone (minimize)"
        ],
        "answer": 0,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Read the question at the end: that names the quantity to make biggest or smallest. Everything else is a constraint.",
        "id": "U3.1"
       },
@@ -425,11 +453,13 @@
         "square area = circle area"
        ],
        "answer": 1,
+       "hint": "What number in the problem is fixed and cannot change? Write an equation that uses it.",
        "explain": "The constraint is the fixed condition you must obey. You use it to eliminate a variable.",
        "id": "U3.2"
       },
       {
        "id": "U3.3",
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "Square side $frac{x}{4}$. Circle circumference $4 - x$, so $r = frac{4 - x}{2pi}$ and its area is $frac{(4 - x)^2}{4pi}$.",
        "type": "mc",
        "text": "**Write it as a function of one variable.**\n$A(x)$ =",
@@ -454,6 +484,7 @@
       "The cleaning cost (minimize)"
      ],
      "answer": 1,
+     "hint": "What does the problem want to be the largest, smallest, shortest or cheapest?",
      "explain": "Read the question at the end: that names the quantity to make biggest or smallest. Everything else is a constraint.",
      "id": "S28",
      "level": 1
@@ -461,6 +492,7 @@
     {
      "id": "S29",
      "level": 2,
+     "hint": "Write a formula for the quantity you want. Then use the constraint to replace one of the variables.",
      "explain": "Each car earns $p - 10$ after cleaning; there are $n$ cars; subtract \\$500.",
      "type": "mc",
      "text": "**Write it as a function of one variable.**\nA car rental company rents $n = 1000 - 5p$ cars per day at a price of $p$ dollars ($50 ≤ p ≤ 200$). Each rental costs \\$10 to clean, plus \\$500 a day overhead. What price maximizes profit?\n$P(p)$ =",
@@ -481,6 +513,7 @@
       "$n = 1000 - 5p$"
      ],
      "answer": 2,
+     "hint": "What number or condition in the problem is fixed? Write an equation that uses it.",
      "explain": "The constraint is the fixed condition you must obey. You use it to eliminate a variable.",
      "id": "S30",
      "level": 1
@@ -495,6 +528,7 @@
       "The height of the rectangle (maximize)"
      ],
      "answer": 2,
+     "hint": "What does the problem want to be the largest, smallest, shortest or cheapest?",
      "explain": "Read the question at the end: that names the quantity to make biggest or smallest. Everything else is a constraint.",
      "figure": "<svg viewBox=\"0 0 320 175\" role=\"img\"><path class=\"f-fill\" d=\"M120 150 V80 A40 40 0 0 1 200 80 V150 Z\"/><line class=\"f-dash\" x1=\"120\" y1=\"80\" x2=\"200\" y2=\"80\"/><line class=\"f-acc\" x1=\"160\" y1=\"80\" x2=\"200\" y2=\"80\"/><text x=\"180\" y=\"74\" text-anchor=\"middle\">r</text><text x=\"110\" y=\"118\" text-anchor=\"end\">h</text><text x=\"160\" y=\"166\" text-anchor=\"middle\">2r</text></svg>",
      "id": "S31",
@@ -503,6 +537,7 @@
     {
      "id": "S32",
      "level": 2,
+     "hint": "Write a formula for the quantity you want. Then use the constraint to replace one of the variables.",
      "explain": "$h = frac{20 - 2r - pi r}{2}$. Area = $2rh + frac{1}{2}pi r^2$, which simplifies to $20r - 2r^2 - frac{pi r^2}{2}$.",
      "type": "mc",
      "text": "**Write it as a function of one variable.**\nA window is a rectangle with a semicircle on top. The outer frame (the perimeter) is 20 ft. Let $r$ be the radius of the semicircle. What $r$ lets in the most light (largest area)?\n$A(r)$ =",
@@ -523,6 +558,7 @@
       "$2rh + frac{pi r^2}{2} = 20$"
      ],
      "answer": 1,
+     "hint": "What number or condition in the problem is fixed? Write an equation that uses it.",
      "explain": "The constraint is the fixed condition you must obey. You use it to eliminate a variable.",
      "id": "S33",
      "level": 1
@@ -543,6 +579,7 @@
         "The page width (maximize)"
        ],
        "answer": 1,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Read the question at the end: that names the quantity to make biggest or smallest. Everything else is a constraint.",
        "id": "U4.1"
       },
@@ -555,11 +592,13 @@
         "$(w - 1)(h - 4) = 400$"
        ],
        "answer": 0,
+       "hint": "What number in the problem is fixed and cannot change? Write an equation that uses it.",
        "explain": "The constraint is the fixed condition you must obey. You use it to eliminate a variable.",
        "id": "U4.2"
       },
       {
        "id": "U4.3",
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "Printed width $w - 1$, printed height $h - 4$ with $h = frac{400}{w}$.",
        "type": "mc",
        "text": "**Write it as a function of one variable.**\n$P(w)$ =",
@@ -584,6 +623,7 @@
       "The radius (maximize)"
      ],
      "answer": 0,
+     "hint": "What does the problem want to be the largest, smallest, shortest or cheapest?",
      "explain": "Read the question at the end: that names the quantity to make biggest or smallest. Everything else is a constraint.",
      "id": "S37",
      "level": 1
@@ -591,6 +631,7 @@
     {
      "id": "S38",
      "level": 2,
+     "hint": "Write a formula for the quantity you want. Then use the constraint to replace one of the variables.",
      "explain": "Half-base $sqrt(25 - x^2)$, height $5 + x$. Area = half-base × height.",
      "type": "mc",
      "text": "**Write it as a function of one variable.**\nAn isosceles triangle is inscribed in a circle of radius 5, with its apex at the top of the circle. Let $x$ be the distance from the center down to the base. Maximize the area.\n$A(x)$ =",
@@ -611,6 +652,7 @@
       "base · height = 25"
      ],
      "answer": 1,
+     "hint": "What number or condition in the problem is fixed? Write an equation that uses it.",
      "explain": "The constraint is the fixed condition you must obey. You use it to eliminate a variable.",
      "id": "S39",
      "level": 1
@@ -625,6 +667,7 @@
       "The $x$-value (minimize)"
      ],
      "answer": 1,
+     "hint": "What does the problem want to be the largest, smallest, shortest or cheapest?",
      "explain": "Read the question at the end: that names the quantity to make biggest or smallest. Everything else is a constraint.",
      "id": "S40",
      "level": 1
@@ -638,6 +681,7 @@
      ],
      "label": "$d^2(x)$ =",
      "show": "$(x - 3)^2 + x$",
+     "hint": "Write a formula for the quantity you want. Then use the constraint to replace one of the variables.",
      "explain": "$d^2 = (x - 3)^2 + y^2 = (x - 3)^2 + x$.",
      "id": "S41",
      "level": 2
@@ -651,6 +695,7 @@
       "$y = sqrt x$"
      ],
      "answer": 2,
+     "hint": "What number or condition in the problem is fixed? Write an equation that uses it.",
      "explain": "The constraint is the fixed condition you must obey. You use it to eliminate a variable.",
      "id": "S42",
      "level": 1
@@ -671,6 +716,7 @@
         "The crust length (maximize)"
        ],
        "answer": 2,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Read the question at the end: that names the quantity to make biggest or smallest. Everything else is a constraint.",
        "id": "U5.1"
       },
@@ -683,6 +729,7 @@
         "$2pi r = 32$"
        ],
        "answer": 0,
+       "hint": "What number in the problem is fixed and cannot change? Write an equation that uses it.",
        "explain": "The constraint is the fixed condition you must obey. You use it to eliminate a variable.",
        "id": "U5.2"
       },
@@ -695,6 +742,7 @@
        ],
        "label": "$A(r)$ =",
        "show": "$16r - r^2$",
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "$A = frac{1}{2}r^2 θ$ with $rθ = 32 - 2r$, so $A = frac{1}{2}r(32 - 2r) = 16r - r^2$.",
        "id": "U5.3"
       }
@@ -710,6 +758,7 @@
      ],
      "label": "$m(x) = y'$ =",
      "show": "$120x^2 - 15x^4$",
+     "hint": "Write a formula for the quantity you want. Then use the constraint to replace one of the variables.",
      "explain": "The quantity to optimize is the slope itself: $m = y' = 120x^2 - 15x^4$.",
      "id": "S47",
      "level": 2
@@ -724,6 +773,7 @@
       "The height reached on the building (maximize)"
      ],
      "answer": 2,
+     "hint": "What does the problem want to be the largest, smallest, shortest or cheapest?",
      "explain": "Read the question at the end: that names the quantity to make biggest or smallest. Everything else is a constraint.",
      "figure": "<svg viewBox=\"0 0 320 170\" role=\"img\"><line class=\"f-line\" x1=\"10\" y1=\"150\" x2=\"310\" y2=\"150\"/><line class=\"f-line\" style=\"stroke-width:5\" x1=\"260\" y1=\"150\" x2=\"260\" y2=\"10\"/><line class=\"f-line\" style=\"stroke-width:4\" x1=\"190\" y1=\"150\" x2=\"190\" y2=\"96\"/><line class=\"f-acc\" x1=\"70\" y1=\"150\" x2=\"260\" y2=\"20\"/><text x=\"225\" y=\"166\" text-anchor=\"middle\" class=\"f-s\">4 ft</text><text x=\"180\" y=\"126\" text-anchor=\"end\" class=\"f-s\">8 ft</text><text x=\"254\" y=\"8\" text-anchor=\"end\" class=\"f-s\">building</text><text x=\"130\" y=\"166\" text-anchor=\"middle\">x</text></svg>",
      "id": "S48",
@@ -732,6 +782,7 @@
     {
      "id": "S49",
      "level": 2,
+     "hint": "Write a formula for the quantity you want. Then use the constraint to replace one of the variables.",
      "explain": "The ladder rises 8 ft over a run of $x$, so over the full run $x + 4$ its length is $(x + 4) · frac{sqrt(x^2 + 64)}{x}$.",
      "type": "mc",
      "text": "**Write it as a function of one variable.**\nAn 8-ft fence stands 4 ft from a building. Find the shortest ladder that reaches from the ground, over the fence, to the building. Let $x$ be the distance from the foot of the ladder to the fence.\n$L(x)$ =",
@@ -752,6 +803,7 @@
       "the ladder touches the top of the fence (similar triangles)"
      ],
      "answer": 2,
+     "hint": "What number or condition in the problem is fixed? Write an equation that uses it.",
      "explain": "The constraint is the fixed condition you must obey. You use it to eliminate a variable.",
      "id": "S50",
      "level": 1
@@ -772,6 +824,7 @@
         "$y$ (maximize)"
        ],
        "answer": 1,
+       "hint": "What does the problem want to be the largest, smallest, shortest or cheapest? That is the quantity.",
        "explain": "Read the question at the end: that names the quantity to make biggest or smallest. Everything else is a constraint.",
        "id": "U6.1"
       },
@@ -784,6 +837,7 @@
         "$xy = 10$"
        ],
        "answer": 0,
+       "hint": "What number in the problem is fixed and cannot change? Write an equation that uses it.",
        "explain": "The constraint is the fixed condition you must obey. You use it to eliminate a variable.",
        "id": "U6.2"
       },
@@ -796,6 +850,7 @@
        ],
        "label": "$f(x)$ =",
        "show": "$10 - x - frac{1}{x}$",
+       "hint": "Write a formula for the quantity first. Then use the constraint to replace one of the variables.",
        "explain": "$y = 10 - x$.",
        "id": "U6.3"
       }
@@ -812,6 +867,7 @@
       "$x + y$ (minimize)"
      ],
      "answer": 2,
+     "hint": "What does the problem want to be the largest, smallest, shortest or cheapest?",
      "explain": "Read the question at the end: that names the quantity to make biggest or smallest. Everything else is a constraint.",
      "id": "S54",
      "level": 1
@@ -825,6 +881,7 @@
      ],
      "label": "$f(x)$ =",
      "show": "$frac{1}{10 - x} + frac{4}{x}$",
+     "hint": "Write a formula for the quantity you want. Then use the constraint to replace one of the variables.",
      "explain": "$y = 10 - x$.",
      "id": "S55",
      "level": 2
@@ -838,6 +895,7 @@
       "$y = 4x$"
      ],
      "answer": 0,
+     "hint": "What number or condition in the problem is fixed? Write an equation that uses it.",
      "explain": "The constraint is the fixed condition you must obey. You use it to eliminate a variable.",
      "id": "S56",
      "level": 1
@@ -852,6 +910,7 @@
       "The cut size (minimize)"
      ],
      "answer": 0,
+     "hint": "What does the problem want to be the largest, smallest, shortest or cheapest?",
      "explain": "Read the question at the end: that names the quantity to make biggest or smallest. Everything else is a constraint.",
      "figure": "<svg viewBox=\"0 0 320 175\" role=\"img\"><rect class=\"f-fill\" x=\"90\" y=\"15\" width=\"140\" height=\"140\"/><rect x=\"90\" y=\"15\" width=\"30\" height=\"30\" style=\"fill:var(--curve);opacity:.35\"/><rect x=\"200\" y=\"15\" width=\"30\" height=\"30\" style=\"fill:var(--curve);opacity:.35\"/><rect x=\"90\" y=\"125\" width=\"30\" height=\"30\" style=\"fill:var(--curve);opacity:.35\"/><rect x=\"200\" y=\"125\" width=\"30\" height=\"30\" style=\"fill:var(--curve);opacity:.35\"/><rect class=\"f-dash\" x=\"120\" y=\"45\" width=\"80\" height=\"80\"/><text x=\"105\" y=\"62\" text-anchor=\"middle\" class=\"f-s\">x</text><text x=\"160\" y=\"170\" text-anchor=\"middle\" class=\"f-s\">12 in</text></svg>",
      "id": "S57",
@@ -866,6 +925,7 @@
      ],
      "label": "$V(x)$ =",
      "show": "$x(12 - 2x)^2$",
+     "hint": "Write a formula for the quantity you want. Then use the constraint to replace one of the variables.",
      "explain": "The base is $(12 - 2x)$ square and the height is $x$.",
      "id": "S58",
      "level": 2
@@ -879,6 +939,7 @@
       "base edge = $12 - 2x$"
      ],
      "answer": 2,
+     "hint": "What number or condition in the problem is fixed? Write an equation that uses it.",
      "explain": "The constraint is the fixed condition you must obey. You use it to eliminate a variable.",
      "id": "S59",
      "level": 1

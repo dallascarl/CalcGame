@@ -146,6 +146,7 @@
       1,
       2
      ],
+     "hint": "Picture tracing the graph through $x = a$ without lifting your pencil. What has to be true there?",
      "explain": "Just those three."
     },
     {
@@ -166,6 +167,7 @@
        "a vertical asymptote"
       ]
      ],
+     "hint": "Picture each one. Which can be fixed with one point? Where do the sides miss each other?",
      "explain": "Removable ones can be fixed by redefining one point."
     },
     {
@@ -173,6 +175,7 @@
      "type": "tf",
      "text": "Polynomials are continuous everywhere.",
      "answer": true,
+     "hint": "Can you draw any polynomial without lifting your pencil?",
      "explain": "No holes, jumps or asymptotes."
     },
     {
@@ -180,6 +183,7 @@
      "type": "tf",
      "text": "Rational functions are continuous everywhere on their domains.",
      "answer": true,
+     "hint": "The words \"on their domains\" leave out the places where the bottom is 0.",
      "explain": "They only break where the bottom is 0."
     },
     {
@@ -193,6 +197,7 @@
       "$infty$"
      ],
      "answer": 0,
+     "hint": "Continuous means the graph goes exactly where it is heading.",
      "explain": "That is what makes plugging in work."
     },
     {
@@ -206,6 +211,7 @@
       "increasing"
      ],
      "answer": 0,
+     "hint": "If the graph could jump, it could skip a height. What prevents that?",
      "explain": "A break could let $f$ skip over a height."
     }
    ]
@@ -228,6 +234,7 @@
      "answer": 3,
      "fixed": true,
      "level": 1,
+     "hint": "Check in order: is there a filled dot, do both sides agree, and does the dot match?",
      "explain": "No: the limit and the value are different.",
      "graph": "rem"
     },
@@ -243,6 +250,7 @@
      "answer": 0,
      "fixed": true,
      "level": 2,
+     "hint": "Trace both sides. Do they meet at one height, miss each other, or shoot off?",
      "explain": "Removable.",
      "graph": "rem"
     },
@@ -260,6 +268,7 @@
      "answer": 2,
      "fixed": true,
      "level": 1,
+     "hint": "Check in order: is there a filled dot, do both sides agree, and does the dot match?",
      "explain": "No: the limit does not exist.",
      "graph": "jump"
     },
@@ -275,6 +284,7 @@
      "answer": 1,
      "fixed": true,
      "level": 2,
+     "hint": "Trace both sides. Do they meet at one height, miss each other, or shoot off?",
      "explain": "Jump.",
      "graph": "jump"
     },
@@ -292,6 +302,7 @@
      "answer": 4,
      "fixed": true,
      "level": 1,
+     "hint": "Check in order: is there a filled dot, do both sides agree, and does the dot match?",
      "explain": "No: the function blows up.",
      "graph": "inf"
     },
@@ -307,6 +318,7 @@
      "answer": 2,
      "fixed": true,
      "level": 2,
+     "hint": "Trace both sides. Do they meet at one height, miss each other, or shoot off?",
      "explain": "Infinite.",
      "graph": "inf"
     },
@@ -324,6 +336,7 @@
      "answer": 0,
      "fixed": true,
      "level": 1,
+     "hint": "Check in order: is there a filled dot, do both sides agree, and does the dot match?",
      "explain": "Yes.",
      "graph": "cont"
     },
@@ -341,6 +354,7 @@
      "answer": 1,
      "fixed": true,
      "level": 1,
+     "hint": "Check in order: is there a filled dot, do both sides agree, and does the dot match?",
      "explain": "No: $f(2)$ is undefined.",
      "graph": "undef"
     },
@@ -356,6 +370,7 @@
      "answer": 0,
      "fixed": true,
      "level": 2,
+     "hint": "Trace both sides. Do they meet at one height, miss each other, or shoot off?",
      "explain": "Removable.",
      "graph": "undef"
     },
@@ -366,6 +381,7 @@
      "answer": 2,
      "label": "$k$ =",
      "level": 2,
+     "hint": "Put the number into both pieces and set them equal. Then solve for $k$.",
      "explain": "Make the pieces meet at $x = 2$: $k = 2$."
     },
     {
@@ -375,6 +391,7 @@
      "answer": 2.666667,
      "label": "$k$ =",
      "level": 2,
+     "hint": "Put the number into both pieces and set them equal. Then solve for $k$.",
      "explain": "Make the pieces meet at $x = 3$: $k = 8/3$."
     },
     {
@@ -384,6 +401,7 @@
      "answer": 4,
      "label": "$k$ =",
      "level": 2,
+     "hint": "Put the number into both pieces and set them equal. Then solve for $k$.",
      "explain": "Make the pieces meet at $x = 1$: $k = 4$."
     },
     {
@@ -393,6 +411,7 @@
      "answer": 2,
      "label": "$k$ =",
      "level": 2,
+     "hint": "Put the number into both pieces and set them equal. Then solve for $k$.",
      "explain": "Make the pieces meet at $x = 2$: $k = 2$."
     },
     {
@@ -402,6 +421,7 @@
      "answer": 6,
      "label": "$k$ =",
      "level": 2,
+     "hint": "Put the number into both pieces and set them equal. Then solve for $k$.",
      "explain": "Make the pieces meet at $x = 2$: $k = 6$."
     },
     {
@@ -411,6 +431,7 @@
      "answer": 2,
      "label": "$k$ =",
      "level": 2,
+     "hint": "Put the number into both pieces and set them equal. Then solve for $k$.",
      "explain": "Make the pieces meet at $x = 1$: $k = 2$."
     },
     {
@@ -420,6 +441,7 @@
      "answer": 4,
      "label": "$k$ =",
      "level": 2,
+     "hint": "Put the number into both pieces and set them equal. Then solve for $k$.",
      "explain": "Make the pieces meet at $x = 2$: $k = 4$."
     },
     {
@@ -429,6 +451,7 @@
      "answer": 3,
      "label": "$k$ =",
      "level": 2,
+     "hint": "Put the number into both pieces and set them equal. Then solve for $k$.",
      "explain": "Make the pieces meet at $x = 9$: $k = 3$."
     },
     {
@@ -442,6 +465,7 @@
      "answer": 1,
      "fixed": true,
      "level": 2,
+     "hint": "Put the number into both pieces. Do you get the same height?",
      "explain": "Left side → -5, right side and $f(3)$ = 4. They do not match."
     },
     {
@@ -455,6 +479,7 @@
      "answer": 0,
      "fixed": true,
      "level": 2,
+     "hint": "Put the number into both pieces. Do you get the same height?",
      "explain": "Left side → 2, right side and $f(1)$ = 2. They match."
     },
     {
@@ -468,6 +493,7 @@
      "answer": 0,
      "fixed": true,
      "level": 2,
+     "hint": "Put the number into both pieces. Do you get the same height?",
      "explain": "Left side → 4, right side and $f(2)$ = 4. They match."
     },
     {
@@ -481,6 +507,7 @@
      "answer": 1,
      "fixed": true,
      "level": 2,
+     "hint": "Put the number into both pieces. Do you get the same height?",
      "explain": "Left side → 4, right side and $f(2)$ = 5. They do not match."
     },
     {
@@ -494,6 +521,7 @@
      "answer": 0,
      "fixed": true,
      "level": 2,
+     "hint": "Put the number into both pieces. Do you get the same height?",
      "explain": "Left side → 1, right side and $f(2)$ = 1. They match."
     },
     {
@@ -507,6 +535,7 @@
      "answer": 1,
      "fixed": true,
      "level": 2,
+     "hint": "Put the number into both pieces. Do you get the same height?",
      "explain": "Left side → 2, right side and $f(4)$ = 3. They do not match."
     },
     {
@@ -521,6 +550,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Where is the bottom 0, or where could the pieces fail to meet? Those are the only places to check.",
      "explain": "$x = 2$ only."
     },
     {
@@ -535,6 +565,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Where is the bottom 0, or where could the pieces fail to meet? Those are the only places to check.",
      "explain": "$x = 3$ and $x = -3$."
     },
     {
@@ -549,6 +580,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Where is the bottom 0, or where could the pieces fail to meet? Those are the only places to check.",
      "explain": "nowhere."
     },
     {
@@ -563,6 +595,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Where is the bottom 0, or where could the pieces fail to meet? Those are the only places to check.",
      "explain": "nowhere."
     },
     {
@@ -577,6 +610,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Where is the bottom 0, or where could the pieces fail to meet? Those are the only places to check.",
      "explain": "$x = frac{pi}{2} + kpi$ (odd multiples of $frac{pi}{2}$)."
     },
     {
@@ -591,6 +625,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Where is the bottom 0, or where could the pieces fail to meet? Those are the only places to check.",
      "explain": "$x = 0$ and $x = 5$."
     },
     {
@@ -604,6 +639,7 @@
      "answer": 0,
      "fixed": true,
      "level": 3,
+     "hint": "Is $f$ continuous there? Is one of the two heights positive and the other negative?",
      "explain": "0 is between them, and $f$ is continuous."
     },
     {
@@ -617,6 +653,7 @@
      "answer": 0,
      "fixed": true,
      "level": 3,
+     "hint": "Is $f$ continuous there? Is one of the two heights positive and the other negative?",
      "explain": "0 is between them, and $f$ is continuous."
     },
     {
@@ -630,6 +667,7 @@
      "answer": 1,
      "fixed": true,
      "level": 3,
+     "hint": "Is $f$ continuous there? Is one of the two heights positive and the other negative?",
      "explain": "Both values have the same sign, so the IVT promises nothing."
     },
     {
@@ -643,6 +681,7 @@
      "answer": 0,
      "fixed": true,
      "level": 3,
+     "hint": "Is $f$ continuous there? Is one of the two heights positive and the other negative?",
      "explain": "0 is between them, and $f$ is continuous."
     },
     {
@@ -656,6 +695,7 @@
      "answer": 0,
      "fixed": true,
      "level": 3,
+     "hint": "Is $f$ continuous there? Is one of the two heights positive and the other negative?",
      "explain": "0 is between them, and $f$ is continuous."
     },
     {
@@ -669,6 +709,7 @@
      "answer": 1,
      "fixed": true,
      "level": 3,
+     "hint": "Is $f$ continuous there? Is one of the two heights positive and the other negative?",
      "explain": "Both values have the same sign, so the IVT promises nothing."
     },
     {
@@ -678,6 +719,7 @@
      "answer": 1,
      "label": "limit =",
      "level": 1,
+     "hint": "Continuous means you can plug the number in.",
      "explain": "Continuous, so just plug in: 1."
     },
     {
@@ -687,6 +729,7 @@
      "answer": 0.5,
      "label": "limit =",
      "level": 1,
+     "hint": "Continuous means you can plug the number in.",
      "explain": "Continuous, so just plug in: 1/2."
     },
     {
@@ -696,6 +739,7 @@
      "answer": 5,
      "label": "limit =",
      "level": 1,
+     "hint": "Continuous means you can plug the number in.",
      "explain": "Continuous, so just plug in: 5."
     },
     {
@@ -705,6 +749,7 @@
      "answer": 1,
      "label": "limit =",
      "level": 1,
+     "hint": "Continuous means you can plug the number in.",
      "explain": "Continuous, so just plug in: 1."
     },
     {
@@ -714,6 +759,7 @@
      "answer": 0,
      "label": "limit =",
      "level": 1,
+     "hint": "Continuous means you can plug the number in.",
      "explain": "Continuous, so just plug in: 0."
     },
     {
@@ -723,6 +769,7 @@
      "answer": 1,
      "label": "limit =",
      "level": 1,
+     "hint": "Continuous means you can plug the number in.",
      "explain": "Continuous, so just plug in: 1."
     }
    ]

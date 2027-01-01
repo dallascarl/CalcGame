@@ -61,6 +61,7 @@
       "$frac{5}{8}$"
      ],
      "answer": 0,
+     "hint": "Divide the length of the interval by the number of pieces.",
      "explain": "$frac{5 - 1}{8} = frac{1}{2}$"
     },
     {
@@ -74,6 +75,7 @@
       "the highest point of each piece"
      ],
      "answer": 0,
+     "hint": "Each rectangle uses its left edge. Which $x$ is never a left edge?",
      "explain": "Left: start at $x_0 = a$, stop one short of $b$."
     },
     {
@@ -81,6 +83,7 @@
      "type": "tf",
      "text": "For an increasing function, the right endpoint sum is an overestimate.",
      "answer": true,
+     "hint": "Draw an increasing curve. Does a rectangle with its right edge's height stick out above it?",
      "explain": "Each right rectangle uses the tallest height on its piece."
     },
     {
@@ -94,6 +97,7 @@
       "stays the same"
      ],
      "answer": 0,
+     "hint": "With thinner rectangles, what happens to the gaps?",
      "explain": "The exact area is the limit as $n -> infty$."
     },
     {
@@ -107,6 +111,7 @@
       "the final position"
      ],
      "answer": 0,
+     "hint": "Height is miles per hour and width is hours. What do you get when you multiply?",
      "explain": "Speed × time, added up."
     },
     {
@@ -120,6 +125,7 @@
       "$sum[i=1,n] f(Delta x)$"
      ],
      "answer": 0,
+     "hint": "Right endpoints start at $x_1$ and end at $x_n$.",
      "explain": "Right endpoints are $x_1$ through $x_n$."
     }
    ]
@@ -135,6 +141,7 @@
      "answer": 0.5,
      "label": "$Delta x$ =",
      "level": 1,
+     "hint": "Divide the length of the interval by the number of pieces.",
      "explain": "$frac{2 - (0)}{4} = 1/2$"
     },
     {
@@ -144,6 +151,7 @@
      "answer": 0.5,
      "label": "$Delta x$ =",
      "level": 1,
+     "hint": "Divide the length of the interval by the number of pieces.",
      "explain": "$frac{5 - (1)}{8} = 1/2$"
     },
     {
@@ -153,6 +161,7 @@
      "answer": 0.5,
      "label": "$Delta x$ =",
      "level": 1,
+     "hint": "Divide the length of the interval by the number of pieces.",
      "explain": "$frac{3 - (0)}{6} = 1/2$"
     },
     {
@@ -162,6 +171,7 @@
      "answer": 0.4,
      "label": "$Delta x$ =",
      "level": 1,
+     "hint": "Divide the length of the interval by the number of pieces.",
      "explain": "$frac{4 - (2)}{5} = 2/5$"
     },
     {
@@ -171,6 +181,7 @@
      "answer": 0.5,
      "label": "$Delta x$ =",
      "level": 1,
+     "hint": "Divide the length of the interval by the number of pieces.",
      "explain": "$frac{1 - (-1)}{4} = 1/2$"
     },
     {
@@ -180,6 +191,7 @@
      "answer": 0.1,
      "label": "$Delta x$ =",
      "level": 1,
+     "hint": "Divide the length of the interval by the number of pieces.",
      "explain": "$frac{1 - (0)}{10} = 1/10$"
     },
     {
@@ -189,6 +201,7 @@
      "answer": 0.5,
      "label": "$Delta x$ =",
      "level": 1,
+     "hint": "Divide the length of the interval by the number of pieces.",
      "explain": "$frac{6 - (3)}{6} = 1/2$"
     },
     {
@@ -198,6 +211,7 @@
      "answer": 2,
      "label": "$Delta x$ =",
      "level": 1,
+     "hint": "Divide the length of the interval by the number of pieces.",
      "explain": "$frac{10 - (0)}{5} = 2$"
     },
     {
@@ -207,6 +221,7 @@
      "answer": 1.5,
      "label": "$x_3$ =",
      "level": 1,
+     "hint": "Find $Delta x$ first. Then take $i$ steps from $a$.",
      "explain": "$Delta x = 1/2$, so $x_3 = 0 + 3·1/2 = 3/2$."
     },
     {
@@ -216,6 +231,7 @@
      "answer": 2,
      "label": "$x_2$ =",
      "level": 1,
+     "hint": "Find $Delta x$ first. Then take $i$ steps from $a$.",
      "explain": "$Delta x = 1/2$, so $x_2 = 1 + 2·1/2 = 2$."
     },
     {
@@ -225,6 +241,7 @@
      "answer": 2.5,
      "label": "$x_5$ =",
      "level": 1,
+     "hint": "Find $Delta x$ first. Then take $i$ steps from $a$.",
      "explain": "$Delta x = 1/2$, so $x_5 = 0 + 5·1/2 = 5/2$."
     },
     {
@@ -234,6 +251,7 @@
      "answer": 2.4,
      "label": "$x_1$ =",
      "level": 1,
+     "hint": "Find $Delta x$ first. Then take $i$ steps from $a$.",
      "explain": "$Delta x = 2/5$, so $x_1 = 2 + 1·2/5 = 12/5$."
     },
     {
@@ -243,6 +261,7 @@
      "answer": 0.5,
      "label": "$x_3$ =",
      "level": 1,
+     "hint": "Find $Delta x$ first. Then take $i$ steps from $a$.",
      "explain": "$Delta x = 1/2$, so $x_3 = -1 + 3·1/2 = 1/2$."
     },
     {
@@ -252,6 +271,7 @@
      "answer": 0.7,
      "label": "$x_7$ =",
      "level": 1,
+     "hint": "Find $Delta x$ first. Then take $i$ steps from $a$.",
      "explain": "$Delta x = 1/10$, so $x_7 = 0 + 7·1/10 = 7/10$."
     },
     {
@@ -261,6 +281,7 @@
      "answer": 5,
      "label": "$x_4$ =",
      "level": 1,
+     "hint": "Find $Delta x$ first. Then take $i$ steps from $a$.",
      "explain": "$Delta x = 1/2$, so $x_4 = 3 + 4·1/2 = 5$."
     },
     {
@@ -270,6 +291,7 @@
      "answer": 4,
      "label": "$x_2$ =",
      "level": 1,
+     "hint": "Find $Delta x$ first. Then take $i$ steps from $a$.",
      "explain": "$Delta x = 2$, so $x_2 = 0 + 2·2 = 4$."
     },
     {
@@ -280,6 +302,7 @@
      "label": "$L_4$ =",
      "tol": 0.01,
      "level": 2,
+     "hint": "Width of each piece first. Then add the heights at the left edges and multiply by the width.",
      "explain": "$Delta x = 1/2$ and the heights at $x$ = 0, 1/2, 1, 3/2 add to 3.5, so $L_4 = 1.75$."
     },
     {
@@ -293,7 +316,8 @@
        "text": "",
        "answer": 0.5,
        "label": "$Delta x$ =",
-       "work": "$Delta x = 1/2$"
+       "work": "$Delta x = 1/2$",
+       "hint": "Width of each piece: the length of the interval divided by the number of pieces."
       },
       {
        "id": "W18.2",
@@ -302,7 +326,8 @@
        "answer": 3.5,
        "label": "sum of heights =",
        "tol": 0.01,
-       "work": "heights add to 3.5"
+       "work": "heights add to 3.5",
+       "hint": "Put each listed $x$ into $f$ and add the results."
       },
       {
        "id": "W18.3",
@@ -311,7 +336,8 @@
        "answer": 1.75,
        "label": "$L_4$ =",
        "tol": 0.01,
-       "work": "$L_4 = 1.75$"
+       "work": "$L_4 = 1.75$",
+       "hint": "Area of a rectangle is height times width. You added the heights already."
       }
      ],
      "level": 3,
@@ -325,6 +351,7 @@
      "label": "$R_3$ =",
      "tol": 0.01,
      "level": 2,
+     "hint": "Width of each piece first. Then add the heights at the right edges and multiply by the width.",
      "explain": "$Delta x = 1$ and the heights at $x$ = 1, 2, 3 add to 17, so $R_3 = 17$."
     },
     {
@@ -338,7 +365,8 @@
        "text": "",
        "answer": 1,
        "label": "$Delta x$ =",
-       "work": "$Delta x = 1$"
+       "work": "$Delta x = 1$",
+       "hint": "Width of each piece: the length of the interval divided by the number of pieces."
       },
       {
        "id": "W20.2",
@@ -347,7 +375,8 @@
        "answer": 17,
        "label": "sum of heights =",
        "tol": 0.01,
-       "work": "heights add to 17"
+       "work": "heights add to 17",
+       "hint": "Put each listed $x$ into $f$ and add the results."
       },
       {
        "id": "W20.3",
@@ -356,7 +385,8 @@
        "answer": 17,
        "label": "$R_3$ =",
        "tol": 0.01,
-       "work": "$R_3 = 17$"
+       "work": "$R_3 = 17$",
+       "hint": "Area of a rectangle is height times width. You added the heights already."
       }
      ],
      "level": 3,
@@ -370,6 +400,7 @@
      "label": "$L_4$ =",
      "tol": 0.01,
      "level": 2,
+     "hint": "Width of each piece first. Then add the heights at the left edges and multiply by the width.",
      "explain": "$Delta x = 1$ and the heights at $x$ = 0, 1, 2, 3 add to 16, so $L_4 = 16$."
     },
     {
@@ -383,7 +414,8 @@
        "text": "",
        "answer": 1,
        "label": "$Delta x$ =",
-       "work": "$Delta x = 1$"
+       "work": "$Delta x = 1$",
+       "hint": "Width of each piece: the length of the interval divided by the number of pieces."
       },
       {
        "id": "W22.2",
@@ -392,7 +424,8 @@
        "answer": 16,
        "label": "sum of heights =",
        "tol": 0.01,
-       "work": "heights add to 16"
+       "work": "heights add to 16",
+       "hint": "Put each listed $x$ into $f$ and add the results."
       },
       {
        "id": "W22.3",
@@ -401,7 +434,8 @@
        "answer": 16,
        "label": "$L_4$ =",
        "tol": 0.01,
-       "work": "$L_4 = 16$"
+       "work": "$L_4 = 16$",
+       "hint": "Area of a rectangle is height times width. You added the heights already."
       }
      ],
      "level": 3,
@@ -415,6 +449,7 @@
      "label": "$R_4$ =",
      "tol": 0.01,
      "level": 2,
+     "hint": "Width of each piece first. Then add the heights at the right edges and multiply by the width.",
      "explain": "$Delta x = 1/4$ and the heights at $x$ = 5/4, 3/2, 7/4, 2 add to 29.125, so $R_4 = 7.28125$."
     },
     {
@@ -428,7 +463,8 @@
        "text": "",
        "answer": 0.25,
        "label": "$Delta x$ =",
-       "work": "$Delta x = 1/4$"
+       "work": "$Delta x = 1/4$",
+       "hint": "Width of each piece: the length of the interval divided by the number of pieces."
       },
       {
        "id": "W24.2",
@@ -437,7 +473,8 @@
        "answer": 29.125,
        "label": "sum of heights =",
        "tol": 0.01,
-       "work": "heights add to 29.125"
+       "work": "heights add to 29.125",
+       "hint": "Put each listed $x$ into $f$ and add the results."
       },
       {
        "id": "W24.3",
@@ -446,7 +483,8 @@
        "answer": 7.28125,
        "label": "$R_4$ =",
        "tol": 0.01,
-       "work": "$R_4 = 7.28125$"
+       "work": "$R_4 = 7.28125$",
+       "hint": "Area of a rectangle is height times width. You added the heights already."
       }
      ],
      "level": 3,
@@ -460,6 +498,7 @@
      "label": "$L_2$ =",
      "tol": 0.01,
      "level": 2,
+     "hint": "Width of each piece first. Then add the heights at the left edges and multiply by the width.",
      "explain": "$Delta x = 1$ and the heights at $x$ = 0, 1 add to 1, so $L_2 = 1$."
     },
     {
@@ -473,7 +512,8 @@
        "text": "",
        "answer": 1,
        "label": "$Delta x$ =",
-       "work": "$Delta x = 1$"
+       "work": "$Delta x = 1$",
+       "hint": "Width of each piece: the length of the interval divided by the number of pieces."
       },
       {
        "id": "W26.2",
@@ -482,7 +522,8 @@
        "answer": 1,
        "label": "sum of heights =",
        "tol": 0.01,
-       "work": "heights add to 1"
+       "work": "heights add to 1",
+       "hint": "Put each listed $x$ into $f$ and add the results."
       },
       {
        "id": "W26.3",
@@ -491,7 +532,8 @@
        "answer": 1,
        "label": "$L_2$ =",
        "tol": 0.01,
-       "work": "$L_2 = 1$"
+       "work": "$L_2 = 1$",
+       "hint": "Area of a rectangle is height times width. You added the heights already."
       }
      ],
      "level": 3,
@@ -505,6 +547,7 @@
      "label": "$R_4$ =",
      "tol": 0.01,
      "level": 2,
+     "hint": "Width of each piece first. Then add the heights at the right edges and multiply by the width.",
      "explain": "$Delta x = 1$ and the heights at $x$ = 1, 2, 3, 4 add to 6, so $R_4 = 6$."
     },
     {
@@ -518,7 +561,8 @@
        "text": "",
        "answer": 1,
        "label": "$Delta x$ =",
-       "work": "$Delta x = 1$"
+       "work": "$Delta x = 1$",
+       "hint": "Width of each piece: the length of the interval divided by the number of pieces."
       },
       {
        "id": "W28.2",
@@ -527,7 +571,8 @@
        "answer": 6,
        "label": "sum of heights =",
        "tol": 0.01,
-       "work": "heights add to 6"
+       "work": "heights add to 6",
+       "hint": "Put each listed $x$ into $f$ and add the results."
       },
       {
        "id": "W28.3",
@@ -536,7 +581,8 @@
        "answer": 6,
        "label": "$R_4$ =",
        "tol": 0.01,
-       "work": "$R_4 = 6$"
+       "work": "$R_4 = 6$",
+       "hint": "Area of a rectangle is height times width. You added the heights already."
       }
      ],
      "level": 3,
@@ -550,6 +596,7 @@
      "label": "$L_4$ =",
      "tol": 0.01,
      "level": 2,
+     "hint": "Width of each piece first. Then add the heights at the left edges and multiply by the width.",
      "explain": "$Delta x = 1/2$ and the heights at $x$ = 1, 3/2, 2, 5/2 add to 13.5, so $L_4 = 6.75$."
     },
     {
@@ -563,7 +610,8 @@
        "text": "",
        "answer": 0.5,
        "label": "$Delta x$ =",
-       "work": "$Delta x = 1/2$"
+       "work": "$Delta x = 1/2$",
+       "hint": "Width of each piece: the length of the interval divided by the number of pieces."
       },
       {
        "id": "W30.2",
@@ -572,7 +620,8 @@
        "answer": 13.5,
        "label": "sum of heights =",
        "tol": 0.01,
-       "work": "heights add to 13.5"
+       "work": "heights add to 13.5",
+       "hint": "Put each listed $x$ into $f$ and add the results."
       },
       {
        "id": "W30.3",
@@ -581,7 +630,8 @@
        "answer": 6.75,
        "label": "$L_4$ =",
        "tol": 0.01,
-       "work": "$L_4 = 6.75$"
+       "work": "$L_4 = 6.75$",
+       "hint": "Area of a rectangle is height times width. You added the heights already."
       }
      ],
      "level": 3,
@@ -595,6 +645,7 @@
      "label": "$R_4$ =",
      "tol": 0.01,
      "level": 2,
+     "hint": "Width of each piece first. Then add the heights at the right edges and multiply by the width.",
      "explain": "$Delta x = 1$ and the heights at $x$ = 1, 2, 3, 4 add to 6.146264, so $R_4 = 6.146264$."
     },
     {
@@ -608,7 +659,8 @@
        "text": "",
        "answer": 1,
        "label": "$Delta x$ =",
-       "work": "$Delta x = 1$"
+       "work": "$Delta x = 1$",
+       "hint": "Width of each piece: the length of the interval divided by the number of pieces."
       },
       {
        "id": "W32.2",
@@ -617,7 +669,8 @@
        "answer": 6.146264,
        "label": "sum of heights =",
        "tol": 0.01,
-       "work": "heights add to 6.146264"
+       "work": "heights add to 6.146264",
+       "hint": "Put each listed $x$ into $f$ and add the results."
       },
       {
        "id": "W32.3",
@@ -626,7 +679,8 @@
        "answer": 6.146264,
        "label": "$R_4$ =",
        "tol": 0.01,
-       "work": "$R_4 = 6.146264$"
+       "work": "$R_4 = 6.146264$",
+       "hint": "Area of a rectangle is height times width. You added the heights already."
       }
      ],
      "level": 3,
@@ -640,6 +694,7 @@
      "label": "$L_2$ =",
      "tol": 0.01,
      "level": 2,
+     "hint": "Width of each piece first. Then add the heights at the left edges and multiply by the width.",
      "explain": "$Delta x = 1$ and the heights at $x$ = 1, 2 add to 1.5, so $L_2 = 1.5$."
     },
     {
@@ -653,7 +708,8 @@
        "text": "",
        "answer": 1,
        "label": "$Delta x$ =",
-       "work": "$Delta x = 1$"
+       "work": "$Delta x = 1$",
+       "hint": "Width of each piece: the length of the interval divided by the number of pieces."
       },
       {
        "id": "W34.2",
@@ -662,7 +718,8 @@
        "answer": 1.5,
        "label": "sum of heights =",
        "tol": 0.01,
-       "work": "heights add to 1.5"
+       "work": "heights add to 1.5",
+       "hint": "Put each listed $x$ into $f$ and add the results."
       },
       {
        "id": "W34.3",
@@ -671,7 +728,8 @@
        "answer": 1.5,
        "label": "$L_2$ =",
        "tol": 0.01,
-       "work": "$L_2 = 1.5$"
+       "work": "$L_2 = 1.5$",
+       "hint": "Area of a rectangle is height times width. You added the heights already."
       }
      ],
      "level": 3,
@@ -685,6 +743,7 @@
      "label": "$R_3$ =",
      "tol": 0.01,
      "level": 2,
+     "hint": "Width of each piece first. Then add the heights at the right edges and multiply by the width.",
      "explain": "$Delta x = 1$ and the heights at $x$ = 2, 3, 4 add to 20, so $R_3 = 20$."
     },
     {
@@ -698,7 +757,8 @@
        "text": "",
        "answer": 1,
        "label": "$Delta x$ =",
-       "work": "$Delta x = 1$"
+       "work": "$Delta x = 1$",
+       "hint": "Width of each piece: the length of the interval divided by the number of pieces."
       },
       {
        "id": "W36.2",
@@ -707,7 +767,8 @@
        "answer": 20,
        "label": "sum of heights =",
        "tol": 0.01,
-       "work": "heights add to 20"
+       "work": "heights add to 20",
+       "hint": "Put each listed $x$ into $f$ and add the results."
       },
       {
        "id": "W36.3",
@@ -716,7 +777,8 @@
        "answer": 20,
        "label": "$R_3$ =",
        "tol": 0.01,
-       "work": "$R_3 = 20$"
+       "work": "$R_3 = 20$",
+       "hint": "Area of a rectangle is height times width. You added the heights already."
       }
      ],
      "level": 3,
@@ -733,6 +795,7 @@
      "answer": 1,
      "fixed": true,
      "level": 2,
+     "hint": "Sketch the curve and one rectangle. Does it stick out above the curve or leave a gap?",
      "explain": "Increasing: the left endpoints give the shortest height on each piece."
     },
     {
@@ -746,6 +809,7 @@
      "answer": 0,
      "fixed": true,
      "level": 2,
+     "hint": "Sketch the curve and one rectangle. Does it stick out above the curve or leave a gap?",
      "explain": "Increasing: the right endpoints give the tallest height on each piece."
     },
     {
@@ -759,6 +823,7 @@
      "answer": 0,
      "fixed": true,
      "level": 2,
+     "hint": "Sketch the curve and one rectangle. Does it stick out above the curve or leave a gap?",
      "explain": "Decreasing: the left endpoints give the tallest height on each piece."
     },
     {
@@ -772,6 +837,7 @@
      "answer": 1,
      "fixed": true,
      "level": 2,
+     "hint": "Sketch the curve and one rectangle. Does it stick out above the curve or leave a gap?",
      "explain": "Decreasing: the right endpoints give the shortest height on each piece."
     },
     {
@@ -785,6 +851,7 @@
      "answer": 1,
      "fixed": true,
      "level": 2,
+     "hint": "Sketch the curve and one rectangle. Does it stick out above the curve or leave a gap?",
      "explain": "Increasing: the left endpoints give the shortest height on each piece."
     },
     {
@@ -798,6 +865,7 @@
      "answer": 0,
      "fixed": true,
      "level": 2,
+     "hint": "Sketch the curve and one rectangle. Does it stick out above the curve or leave a gap?",
      "explain": "Increasing: the right endpoints give the tallest height on each piece."
     },
     {
@@ -811,6 +879,7 @@
      "answer": 0,
      "fixed": true,
      "level": 2,
+     "hint": "Sketch the curve and one rectangle. Does it stick out above the curve or leave a gap?",
      "explain": "Decreasing: the left endpoints give the tallest height on each piece."
     },
     {
@@ -824,6 +893,7 @@
      "answer": 1,
      "fixed": true,
      "level": 2,
+     "hint": "Sketch the curve and one rectangle. Does it stick out above the curve or leave a gap?",
      "explain": "Decreasing: the right endpoints give the shortest height on each piece."
     },
     {
@@ -837,6 +907,7 @@
      "answer": 1,
      "fixed": true,
      "level": 2,
+     "hint": "Sketch the curve and one rectangle. Does it stick out above the curve or leave a gap?",
      "explain": "Increasing: the left endpoints give the shortest height on each piece."
     },
     {
@@ -850,6 +921,7 @@
      "answer": 0,
      "fixed": true,
      "level": 2,
+     "hint": "Sketch the curve and one rectangle. Does it stick out above the curve or leave a gap?",
      "explain": "Increasing: the right endpoints give the tallest height on each piece."
     },
     {
@@ -863,6 +935,7 @@
      "answer": 0,
      "fixed": true,
      "level": 2,
+     "hint": "Sketch the curve and one rectangle. Does it stick out above the curve or leave a gap?",
      "explain": "Decreasing: the left endpoints give the tallest height on each piece."
     },
     {
@@ -876,6 +949,7 @@
      "answer": 1,
      "fixed": true,
      "level": 2,
+     "hint": "Sketch the curve and one rectangle. Does it stick out above the curve or leave a gap?",
      "explain": "Decreasing: the right endpoints give the shortest height on each piece."
     },
     {
@@ -885,6 +959,7 @@
      "answer": 44,
      "label": "distance =",
      "level": 3,
+     "hint": "Use the readings at the start of each time step, and skip the very last one. Each one is multiplied by the time step.",
      "explain": "Each piece lasts 1 s. Using the left readings: $1 × (10 + 14 + 20) = 44$ ft."
     },
     {
@@ -894,6 +969,7 @@
      "answer": 46,
      "label": "distance =",
      "level": 3,
+     "hint": "Use the readings at the end of each time step, and skip the very first one. Each one is multiplied by the time step.",
      "explain": "Each piece lasts 2 s. Using the right readings: $2 × (8 + 6 + 9) = 46$ ft."
     },
     {
@@ -903,6 +979,7 @@
      "answer": 26,
      "label": "distance =",
      "level": 3,
+     "hint": "Use the readings at the start of each time step, and skip the very last one. Each one is multiplied by the time step.",
      "explain": "Each piece lasts 1 s. Using the left readings: $1 × (0 + 3 + 8 + 15) = 26$ ft."
     },
     {
@@ -912,6 +989,7 @@
      "answer": 365,
      "label": "distance =",
      "level": 3,
+     "hint": "Use the readings at the end of each time step, and skip the very first one. Each one is multiplied by the time step.",
      "explain": "Each piece lasts 5 s. Using the right readings: $5 × (28 + 25 + 20) = 365$ ft."
     }
    ]

@@ -22,7 +22,8 @@
      "label": "Asymptote at $x$ =",
      "noneText": "There are none",
      "level": 1,
-     "explain": "Bottom = 0 and the factor does not cancel: $x = 3$."
+     "hint": "**Factor the bottom first** (the top too, if you can). Cancel anything that matches. Then ask what makes the bottom that is left equal 0.",
+     "explain": "The bottom is 0 at $x = 3$, so the graph blows up there."
     },
     {
      "id": "A2",
@@ -36,7 +37,8 @@
      "label": "Asymptote at $x$ =",
      "noneText": "There are none",
      "level": 2,
-     "explain": "Bottom = 0 and the factor does not cancel: $x = 3$, $x = -3$."
+     "hint": "**Factor the bottom first** (the top too, if you can). Cancel anything that matches. Then ask what makes the bottom that is left equal 0.",
+     "explain": "The bottom factors as $(x - 3)(x + 3)$. The bottom is 0 at $x = -3$ and $x = 3$, so the graph blows up there."
     },
     {
      "id": "A3",
@@ -47,7 +49,8 @@
      "label": "Asymptote at $x$ =",
      "noneText": "There are none",
      "level": 2,
-     "explain": "Bottom = 0 and the factor does not cancel: none."
+     "hint": "**Factor the bottom first** (the top too, if you can). Cancel anything that matches. Then ask what makes the bottom that is left equal 0.",
+     "explain": "The factor that is 0 at $x = 2$ cancels with the top, so there is a hole there. Nothing is left on the bottom to make an asymptote."
     },
     {
      "id": "A4",
@@ -58,7 +61,8 @@
      "label": "Asymptote at $x$ =",
      "noneText": "There are none",
      "level": 2,
-     "explain": "Bottom = 0 and the factor does not cancel: none."
+     "hint": "**Factor the bottom first** (the top too, if you can). Cancel anything that matches. Then ask what makes the bottom that is left equal 0.",
+     "explain": "$x^2 + 1 = 0$ has no real solution: the bottom is never 0."
     },
     {
      "id": "A5",
@@ -72,7 +76,8 @@
      "label": "Asymptote at $x$ =",
      "noneText": "There are none",
      "level": 2,
-     "explain": "Bottom = 0 and the factor does not cancel: $x = 3$, $x = -2$."
+     "hint": "**Factor the bottom first** (the top too, if you can). Cancel anything that matches. Then ask what makes the bottom that is left equal 0.",
+     "explain": "The bottom factors as $(x - 3)(x + 2)$. The bottom is 0 at $x = -2$ and $x = 3$, so the graph blows up there."
     },
     {
      "id": "A6",
@@ -85,7 +90,8 @@
      "label": "Asymptote at $x$ =",
      "noneText": "There are none",
      "level": 1,
-     "explain": "Bottom = 0 and the factor does not cancel: $x = 2$."
+     "hint": "**Factor the bottom first** (the top too, if you can). Cancel anything that matches. Then ask what makes the bottom that is left equal 0.",
+     "explain": "The bottom factors as $(x - 2)(x + 2)$. The factor that is 0 at $x = -2$ cancels with the top, so there is a hole there. What is left on the bottom is 0 at $x = 2$, so the graph blows up there."
     },
     {
      "id": "A7",
@@ -98,7 +104,8 @@
      "label": "Asymptote at $x$ =",
      "noneText": "There are none",
      "level": 1,
-     "explain": "Bottom = 0 and the factor does not cancel: $x = 0$."
+     "hint": "**Factor the bottom first** (the top too, if you can). Cancel anything that matches. Then ask what makes the bottom that is left equal 0.",
+     "explain": "The bottom is 0 at $x = 0$, so the graph blows up there."
     },
     {
      "id": "A8",
@@ -111,7 +118,8 @@
      "label": "Asymptote at $x$ =",
      "noneText": "There are none",
      "level": 1,
-     "explain": "Bottom = 0 and the factor does not cancel: $x = 1$."
+     "hint": "**Factor the bottom first** (the top too, if you can). Cancel anything that matches. Then ask what makes the bottom that is left equal 0.",
+     "explain": "The bottom is 0 at $x = 1$, so the graph blows up there."
     },
     {
      "id": "A9",
@@ -124,7 +132,8 @@
      "label": "Asymptote at $x$ =",
      "noneText": "There are none",
      "level": 1,
-     "explain": "Bottom = 0 and the factor does not cancel: $x = -2$."
+     "hint": "**Factor the bottom first** (the top too, if you can). Cancel anything that matches. Then ask what makes the bottom that is left equal 0.",
+     "explain": "The bottom factors as $(x + 2)(x + 3)$. The factor that is 0 at $x = -3$ cancels with the top, so there is a hole there. What is left on the bottom is 0 at $x = -2$, so the graph blows up there."
     },
     {
      "id": "A10",
@@ -138,7 +147,8 @@
      "label": "Asymptote at $x$ =",
      "noneText": "There are none",
      "level": 2,
-     "explain": "Bottom = 0 and the factor does not cancel: $x = 0$, $x = 5$."
+     "hint": "**Factor the bottom first** (the top too, if you can). Cancel anything that matches. Then ask what makes the bottom that is left equal 0.",
+     "explain": "The bottom factors as $x(x - 5)$. The bottom is 0 at $x = 0$ and $x = 5$, so the graph blows up there."
     },
     {
      "id": "A11",
@@ -151,7 +161,8 @@
      "label": "Asymptote at $x$ =",
      "noneText": "There are none",
      "level": 1,
-     "explain": "Bottom = 0 and the factor does not cancel: $x = 0.5$."
+     "hint": "**Factor the bottom first** (the top too, if you can). Cancel anything that matches. Then ask what makes the bottom that is left equal 0.",
+     "explain": "The bottom is 0 at $x = 1/2$, so the graph blows up there."
     },
     {
      "id": "A12",
@@ -166,7 +177,8 @@
      "label": "Asymptote at $x$ =",
      "noneText": "There are none",
      "level": 2,
-     "explain": "Bottom = 0 and the factor does not cancel: $x = 0$, $x = 1$, $x = -1$."
+     "hint": "**Factor the bottom first** (the top too, if you can). Cancel anything that matches. Then ask what makes the bottom that is left equal 0.",
+     "explain": "The bottom factors as $x(x - 1)(x + 1)$. The bottom is 0 at $x = -1$ and $x = 0$ and $x = 1$, so the graph blows up there."
     },
     {
      "id": "A13",
@@ -179,7 +191,8 @@
      "label": "Asymptote at $x$ =",
      "noneText": "There are none",
      "level": 1,
-     "explain": "Bottom = 0 and the factor does not cancel: $x = -4$."
+     "hint": "**Factor the bottom first** (the top too, if you can). Cancel anything that matches. Then ask what makes the bottom that is left equal 0.",
+     "explain": "The bottom factors as $(x - 4)(x + 4)$. The factor that is 0 at $x = 4$ cancels with the top, so there is a hole there. What is left on the bottom is 0 at $x = -4$, so the graph blows up there."
     },
     {
      "id": "A14",
@@ -190,7 +203,8 @@
      "label": "Asymptote at $x$ =",
      "noneText": "There are none",
      "level": 2,
-     "explain": "Bottom = 0 and the factor does not cancel: none."
+     "hint": "**Factor the bottom first** (the top too, if you can). Cancel anything that matches. Then ask what makes the bottom that is left equal 0.",
+     "explain": "$x^2 + 4 = 0$ has no real solution: the bottom is never 0."
     },
     {
      "id": "A15",
@@ -201,7 +215,8 @@
      "label": "Asymptote at $x$ =",
      "noneText": "There are none",
      "level": 2,
-     "explain": "Bottom = 0 and the factor does not cancel: none."
+     "hint": "**Factor the bottom first** (the top too, if you can). Cancel anything that matches. Then ask what makes the bottom that is left equal 0.",
+     "explain": "The factor that is 0 at $x = -3$ cancels with the top, so there is a hole there. Nothing is left on the bottom to make an asymptote."
     },
     {
      "id": "A16",
@@ -214,7 +229,8 @@
      "label": "Asymptote at $x$ =",
      "noneText": "There are none",
      "level": 1,
-     "explain": "Bottom = 0 and the factor does not cancel: $x = 1$."
+     "hint": "**Factor the bottom first** (the top too, if you can). Cancel anything that matches. Then ask what makes the bottom that is left equal 0.",
+     "explain": "The bottom factors as $(x - 1)^2$. The bottom is 0 at $x = 1$, so the graph blows up there."
     },
     {
      "id": "H17",
@@ -227,7 +243,8 @@
      "answer": 0,
      "fixed": true,
      "level": 3,
-     "explain": "The factor cancels: a hole."
+     "hint": "Factor the top and the bottom. Does the factor that is 0 there cancel completely, or is some of it still on the bottom?",
+     "explain": "At $x = 2$ the top and the bottom are both 0, and the factor cancels completely. One point is missing: a hole."
     },
     {
      "id": "H18",
@@ -240,7 +257,8 @@
      "answer": 1,
      "fixed": true,
      "level": 3,
-     "explain": "The factor stays on the bottom: an asymptote."
+     "hint": "Factor the top and the bottom. Does the factor that is 0 there cancel completely, or is some of it still on the bottom?",
+     "explain": "At $x = 3$ the bottom is 0 and nothing cancels it, so the graph blows up: an asymptote."
     },
     {
      "id": "H19",
@@ -253,7 +271,8 @@
      "answer": 0,
      "fixed": true,
      "level": 3,
-     "explain": "The factor cancels: a hole."
+     "hint": "Factor the top and the bottom. Does the factor that is 0 there cancel completely, or is some of it still on the bottom?",
+     "explain": "At $x = -1$ the top and the bottom are both 0, and the factor cancels completely. One point is missing: a hole."
     },
     {
      "id": "H20",
@@ -266,7 +285,8 @@
      "answer": 1,
      "fixed": true,
      "level": 3,
-     "explain": "The factor stays on the bottom: an asymptote."
+     "hint": "Factor the top and the bottom. Does the factor that is 0 there cancel completely, or is some of it still on the bottom?",
+     "explain": "The bottom factors as $(x - 3)(x + 3)$. At $x = 3$ the bottom is 0 and nothing cancels it, so the graph blows up: an asymptote."
     },
     {
      "id": "H21",
@@ -279,7 +299,8 @@
      "answer": 0,
      "fixed": true,
      "level": 3,
-     "explain": "The factor cancels: a hole."
+     "hint": "Factor the top and the bottom. Does the factor that is 0 there cancel completely, or is some of it still on the bottom?",
+     "explain": "The bottom factors as $(x - 5)(x + 5)$. At $x = 5$ the top and the bottom are both 0, and the factor cancels completely. One point is missing: a hole."
     },
     {
      "id": "H22",
@@ -292,7 +313,8 @@
      "answer": 1,
      "fixed": true,
      "level": 3,
-     "explain": "The factor stays on the bottom: an asymptote."
+     "hint": "Factor the top and the bottom. Does the factor that is 0 there cancel completely, or is some of it still on the bottom?",
+     "explain": "The bottom factors as $(x - 5)(x + 5)$. At $x = -5$ the bottom is 0 and nothing cancels it, so the graph blows up: an asymptote."
     },
     {
      "id": "H23",
@@ -305,7 +327,8 @@
      "answer": 0,
      "fixed": true,
      "level": 3,
-     "explain": "The factor cancels: a hole."
+     "hint": "Factor the top and the bottom. Does the factor that is 0 there cancel completely, or is some of it still on the bottom?",
+     "explain": "At $x = 0$ the top and the bottom are both 0, and the factor cancels completely. One point is missing: a hole."
     },
     {
      "id": "H24",
@@ -318,7 +341,8 @@
      "answer": 1,
      "fixed": true,
      "level": 3,
-     "explain": "The factor stays on the bottom: an asymptote."
+     "hint": "Factor the top and the bottom. Does the factor that is 0 there cancel completely, or is some of it still on the bottom?",
+     "explain": "At $x = 2$ the bottom is 0 and nothing cancels it, so the graph blows up: an asymptote."
     },
     {
      "id": "Z25",
@@ -327,6 +351,7 @@
      "answer": 3,
      "label": "$x$ =",
      "level": 1,
+     "hint": "Get $x$ by itself: undo the adding or subtracting first, then the multiplying.",
      "explain": "$x = 3$"
     },
     {
@@ -336,6 +361,7 @@
      "answer": -7,
      "label": "$x$ =",
      "level": 1,
+     "hint": "Get $x$ by itself: undo the adding or subtracting first, then the multiplying.",
      "explain": "$x = -7$"
     },
     {
@@ -345,6 +371,7 @@
      "answer": -0.5,
      "label": "$x$ =",
      "level": 1,
+     "hint": "Get $x$ by itself: undo the adding or subtracting first, then the multiplying.",
      "explain": "$x = -1/2$"
     },
     {
@@ -354,6 +381,7 @@
      "answer": 0,
      "label": "$x$ =",
      "level": 1,
+     "hint": "Get $x$ by itself: undo the adding or subtracting first, then the multiplying.",
      "explain": "$x = 0$"
     },
     {
@@ -363,6 +391,7 @@
      "answer": 5,
      "label": "$x$ =",
      "level": 1,
+     "hint": "Get $x$ by itself: undo the adding or subtracting first, then the multiplying.",
      "explain": "$x = 5$"
     },
     {
@@ -372,6 +401,7 @@
      "answer": 0.666667,
      "label": "$x$ =",
      "level": 1,
+     "hint": "Get $x$ by itself: undo the adding or subtracting first, then the multiplying.",
      "explain": "$x = 2/3$"
     }
    ]
@@ -382,7 +412,7 @@
    {
     "id": "L1",
     "type": "mc",
-    "text": "A rational function has a **vertical asymptote** where the bottom is 0 and the top is not. Where is the vertical asymptote of\n$$f(x) = frac{x + 1}{x - 3}$$",
+    "text": "A rational function (a polynomial over a polynomial) has a **vertical asymptote** where the bottom is 0 and the top is not. Where is the vertical asymptote of\n$$f(x) = frac{x + 1}{x - 3}$$",
     "options": [
      "$x = 3$",
      "$x = -1$",
@@ -391,12 +421,69 @@
     ],
     "answer": 0,
     "hint": "Set the bottom equal to 0.",
-    "explain": "$x - 3 = 0$ at $x = 3$, and the top is 4 there."
+    "explain": "$x - 3 = 0$ at $x = 3$, and the top is 4 there. Dividing 4 by something tiny gives something huge."
+   },
+   {
+    "id": "L3",
+    "type": "steps",
+    "text": "When the bottom is not already factored, **factor it first**. Then you can see where it is 0.\n$$f(x) = frac{x + 5}{x^2 - x - 6}$$",
+    "steps": [
+     {
+      "id": "L3.1",
+      "type": "expr",
+      "text": "Factor the bottom, $x^2 - x - 6$. Fill in the missing factor.",
+      "answer": "x + 2",
+      "vars": [
+       "x"
+      ],
+      "label": "$(x - 3)·($",
+      "post": "$)$",
+      "show": "$x + 2$",
+      "hint": "Two numbers that multiply to $-6$ and add to $-1$: one is $-3$.",
+      "work": "bottom: $(x - 3)(x + 2)$"
+     },
+     {
+      "id": "L3.2",
+      "type": "crit",
+      "text": "List every $x$ that makes the bottom 0.",
+      "answers": [
+       3,
+       -2
+      ],
+      "var": "x",
+      "label": "Asymptote at $x$ =",
+      "noneText": "There are none",
+      "hint": "A product is 0 when one of its factors is 0.",
+      "explain": "The top is not 0 at either one, so both are vertical asymptotes.",
+      "work": "asymptotes: $x = 3$ and $x = -2$"
+     }
+    ]
+   },
+   {
+    "id": "L4",
+    "type": "multi",
+    "title": "What if the top is 0 too?",
+    "text": "At $x = 2$ this one is $frac{0}{0}$. Does it blow up there? Check close to 2.\n$$f(x) = frac{x^2 - 4}{x - 2} = frac{(x - 2)(x + 2)}{x - 2}$$",
+    "parts": [
+     {
+      "label": "$f(1.99)$ =",
+      "answer": 3.99,
+      "tol": 0.0005
+     },
+     {
+      "label": "$f(2.01)$ =",
+      "answer": 4.01,
+      "tol": 0.0005
+     }
+    ],
+    "picture": false,
+    "hint": "Away from 2, the $(x - 2)$ cancels and leaves $x + 2$.",
+    "explain": "No blow-up: the heights close in on 4. But $f(2)$ itself is $frac{0}{0}$, which is undefined, so the graph is missing that one point. A single missing point is called a **hole**."
    },
    {
     "id": "L2",
     "type": "mc",
-    "text": "Careful: $f(x) = frac{x^2 - 4}{x - 2}$ has bottom 0 at $x = 2$, but the top is 0 too. It cancels to $x + 2$. So at $x = 2$ there is",
+    "text": "So the top **and** the bottom of $f(x) = frac{x^2 - 4}{x - 2}$ are 0 at $x = 2$, and the $(x - 2)$ cancels completely. At $x = 2$ there is",
     "options": [
      "a hole, not an asymptote",
      "a vertical asymptote",
@@ -404,8 +491,21 @@
      "nothing at all"
     ],
     "answer": 0,
-    "hint": "Does the $(x - 2)$ cancel?",
-    "explain": "Canceled factors make holes. Only factors left on the bottom make asymptotes."
+    "hint": "Do the heights near $x = 2$ blow up, or is just one point missing?",
+    "explain": "A factor that cancels completely leaves a hole. A factor that is still on the bottom after canceling makes an asymptote."
+   },
+   {
+    "id": "L5",
+    "type": "crit",
+    "text": "Put it together: factor, cancel, then look at what is left on the bottom. List every vertical asymptote of\n$$f(x) = frac{x - 1}{x^2 + 2x - 3}$$",
+    "answers": [
+     -3
+    ],
+    "var": "x",
+    "label": "Asymptote at $x$ =",
+    "noneText": "There are none",
+    "hint": "$x^2 + 2x - 3 = (x - 1)(x + 3)$. Which factor cancels?",
+    "explain": "$frac{x - 1}{(x - 1)(x + 3)}$: the $(x - 1)$ cancels, so there is a hole at $x = 1$. The $(x + 3)$ stays, so there is an asymptote at $x = -3$."
    }
   ]
  },

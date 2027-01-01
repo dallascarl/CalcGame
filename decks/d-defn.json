@@ -59,6 +59,7 @@
       "$f(b) - f(a)$"
      ],
      "answer": 0,
+     "hint": "Slope is rise over run. The rise is the change in $f$.",
      "explain": "Rise over run: change in $y$ over change in $x$."
     },
     {
@@ -72,6 +73,7 @@
       "line through the origin and $(a, f(a))$"
      ],
      "answer": 0,
+     "hint": "Slide the two points of the secant together. Which line do you end up with?",
      "explain": "The derivative at a point is the slope of the tangent line there: how steep the graph is right at $x = a$."
     },
     {
@@ -79,6 +81,7 @@
      "type": "tf",
      "text": "To find $f'(a)$, you can just plug $h = 0$ into $frac{f(a+h) - f(a)}{h}$.",
      "answer": false,
+     "hint": "What does the bottom become if $h = 0$?",
      "explain": "That gives $frac{0}{0}$. Simplify first (cancel the $h$), then let $h -> 0$."
     },
     {
@@ -103,6 +106,7 @@
        "the slope of the tangent line at $x = a$"
       ]
      ],
+     "hint": "How many points does each line use: two, or just one?",
      "explain": "The difference quotient is a secant slope. Its limit as $h -> 0$ is the derivative."
     },
     {
@@ -116,6 +120,7 @@
       "$y = f'(a)x$"
      ],
      "answer": 0,
+     "hint": "Use point-slope form with the point $(a, f(a))$ and the slope $f'(a)$.",
      "explain": "Point-slope form with slope $f'(a)$ through the point $(a, f(a))$."
     },
     {
@@ -129,6 +134,7 @@
       "the highest temperature"
      ],
      "answer": 0,
+     "hint": "A derivative tells you how fast something changes.",
      "explain": "A derivative is a rate of change."
     },
     {
@@ -142,6 +148,7 @@
       "−1"
      ],
      "answer": 0,
+     "hint": "Find the slope just left of 0 and just right of 0. Do they agree?",
      "explain": "From the left the slopes are −1, from the right they are 1. They do not agree, so there is no single tangent line."
     }
    ]
@@ -157,6 +164,7 @@
      "answer": 2,
      "label": "$m$ =",
      "level": 1,
+     "hint": "Slope is rise over run: $frac{f(b) - f(a)}{b - a}$.",
      "explain": "$f(2) = 4$ and $f(0) = 0$, so $m = frac{4 - (0)}{2 - (0)} = 2$."
     },
     {
@@ -166,6 +174,7 @@
      "answer": 2,
      "label": "$m$ =",
      "level": 1,
+     "hint": "Slope is rise over run: $frac{f(b) - f(a)}{b - a}$.",
      "explain": "$f(1) = 2$ and $f(0) = 0$, so $m = frac{2 - (0)}{1 - (0)} = 2$."
     },
     {
@@ -175,6 +184,7 @@
      "answer": 2,
      "label": "$m$ =",
      "level": 1,
+     "hint": "Slope is rise over run: $frac{f(b) - f(a)}{b - a}$.",
      "explain": "$f(2) = 9$ and $f(-1) = 3$, so $m = frac{9 - (3)}{2 - (-1)} = 2$."
     },
     {
@@ -184,6 +194,7 @@
      "answer": -1,
      "label": "$m$ =",
      "level": 1,
+     "hint": "Slope is rise over run: $frac{f(b) - f(a)}{b - a}$.",
      "explain": "$f(2) = 3$ and $f(-1) = 6$, so $m = frac{3 - (6)}{2 - (-1)} = -1$."
     },
     {
@@ -193,6 +204,7 @@
      "answer": -7,
      "label": "$m$ =",
      "level": 1,
+     "hint": "Slope is rise over run: $frac{f(b) - f(a)}{b - a}$.",
      "explain": "$f(0) = 1$ and $f(-1) = 8$, so $m = frac{1 - (8)}{0 - (-1)} = -7$."
     },
     {
@@ -202,6 +214,7 @@
      "answer": 3,
      "label": "$m$ =",
      "level": 1,
+     "hint": "Slope is rise over run: $frac{f(b) - f(a)}{b - a}$.",
      "explain": "$f(3) = 5$ and $f(0) = -4$, so $m = frac{5 - (-4)}{3 - (0)} = 3$."
     },
     {
@@ -211,6 +224,7 @@
      "answer": 1,
      "label": "$m$ =",
      "level": 1,
+     "hint": "Slope is rise over run: $frac{f(b) - f(a)}{b - a}$.",
      "explain": "$f(1) = 1$ and $f(0) = 0$, so $m = frac{1 - (0)}{1 - (0)} = 1$."
     },
     {
@@ -220,6 +234,7 @@
      "answer": 9,
      "label": "$m$ =",
      "level": 1,
+     "hint": "Slope is rise over run: $frac{f(b) - f(a)}{b - a}$.",
      "explain": "$f(3) = 15$ and $f(2) = 6$, so $m = frac{15 - (6)}{3 - (2)} = 9$."
     },
     {
@@ -229,6 +244,7 @@
      "answer": 2,
      "label": "$m$ =",
      "level": 1,
+     "hint": "Slope is rise over run: $frac{f(b) - f(a)}{b - a}$.",
      "explain": "$f(0) = -2$ and $f(-1) = -4$, so $m = frac{-2 - (-4)}{0 - (-1)} = 2$."
     },
     {
@@ -238,6 +254,7 @@
      "answer": -2,
      "label": "$m$ =",
      "level": 1,
+     "hint": "Slope is rise over run: $frac{f(b) - f(a)}{b - a}$.",
      "explain": "$f(2) = -3$ and $f(-1) = 3$, so $m = frac{-3 - (3)}{2 - (-1)} = -2$."
     },
     {
@@ -247,6 +264,7 @@
      "answer": 4,
      "label": "$m$ =",
      "level": 1,
+     "hint": "Slope is rise over run: $frac{f(b) - f(a)}{b - a}$.",
      "explain": "$f(3) = 7$ and $f(2) = 3$, so $m = frac{7 - (3)}{3 - (2)} = 4$."
     },
     {
@@ -256,6 +274,7 @@
      "answer": 0,
      "label": "$m$ =",
      "level": 1,
+     "hint": "Slope is rise over run: $frac{f(b) - f(a)}{b - a}$.",
      "explain": "$f(1) = 1$ and $f(-1) = 1$, so $m = frac{1 - (1)}{1 - (-1)} = 0$."
     },
     {
@@ -269,6 +288,7 @@
      "label": "$f(3 + h)$ =",
      "show": "$h^2 + 4h + 6$",
      "level": 1,
+     "hint": "Replace every $x$ with the whole input in parentheses, then multiply out.",
      "explain": "Replace each $x$ with $(3 + h)$ and expand."
     },
     {
@@ -282,6 +302,7 @@
      "label": "$f(3 + h)$ =",
      "show": "$h^2 + 9h + 16$",
      "level": 1,
+     "hint": "Replace every $x$ with the whole input in parentheses, then multiply out.",
      "explain": "Replace each $x$ with $(3 + h)$ and expand."
     },
     {
@@ -295,6 +316,7 @@
      "label": "$f(-1 + h)$ =",
      "show": "$h^2 - h$",
      "level": 1,
+     "hint": "Replace every $x$ with the whole input in parentheses, then multiply out.",
      "explain": "Replace each $x$ with $(-1 + h)$ and expand."
     },
     {
@@ -308,6 +330,7 @@
      "label": "$f(-2 + h)$ =",
      "show": "$-h^2 + 6h - 8$",
      "level": 1,
+     "hint": "Replace every $x$ with the whole input in parentheses, then multiply out.",
      "explain": "Replace each $x$ with $(-2 + h)$ and expand."
     },
     {
@@ -321,6 +344,7 @@
      "label": "$f(1 + h)$ =",
      "show": "$4h^2 + 8h + 1$",
      "level": 1,
+     "hint": "Replace every $x$ with the whole input in parentheses, then multiply out.",
      "explain": "Replace each $x$ with $(1 + h)$ and expand."
     },
     {
@@ -334,6 +358,7 @@
      "label": "$f(3 + h)$ =",
      "show": "$3h^2 + 14h + 16$",
      "level": 1,
+     "hint": "Replace every $x$ with the whole input in parentheses, then multiply out.",
      "explain": "Replace each $x$ with $(3 + h)$ and expand."
     },
     {
@@ -347,6 +372,7 @@
      "label": "$f(1 + h)$ =",
      "show": "$-2h^2 - 4h + 3$",
      "level": 1,
+     "hint": "Replace every $x$ with the whole input in parentheses, then multiply out.",
      "explain": "Replace each $x$ with $(1 + h)$ and expand."
     },
     {
@@ -360,6 +386,7 @@
      "label": "$f(-2 + h)$ =",
      "show": "$2h^2 - 8h + 9$",
      "level": 1,
+     "hint": "Replace every $x$ with the whole input in parentheses, then multiply out.",
      "explain": "Replace each $x$ with $(-2 + h)$ and expand."
     },
     {
@@ -373,6 +400,7 @@
      "label": "$f(-2 + h)$ =",
      "show": "$2h^2 - 9h + 10$",
      "level": 1,
+     "hint": "Replace every $x$ with the whole input in parentheses, then multiply out.",
      "explain": "Replace each $x$ with $(-2 + h)$ and expand."
     },
     {
@@ -386,6 +414,7 @@
      "label": "$f(3 + h)$ =",
      "show": "$h^2 + 6h + 9$",
      "level": 1,
+     "hint": "Replace every $x$ with the whole input in parentheses, then multiply out.",
      "explain": "Replace each $x$ with $(3 + h)$ and expand."
     },
     {
@@ -399,6 +428,7 @@
      "label": "$frac{f(3+h) - f(3)}{h}$ =",
      "show": "$h + 7$",
      "level": 2,
+     "hint": "Subtract on top first; the plain numbers should cancel. Then every term has an $h$ to cancel.",
      "explain": "Subtract $f(3)$, then divide every term by $h$: $h + 7$."
     },
     {
@@ -412,6 +442,7 @@
      "label": "$frac{f(-1+h) - f(-1)}{h}$ =",
      "show": "$h + 1$",
      "level": 2,
+     "hint": "Subtract on top first; the plain numbers should cancel. Then every term has an $h$ to cancel.",
      "explain": "Subtract $f(-1)$, then divide every term by $h$: $h + 1$."
     },
     {
@@ -425,6 +456,7 @@
      "label": "$frac{f(2+h) - f(2)}{h}$ =",
      "show": "$h + 2$",
      "level": 2,
+     "hint": "Subtract on top first; the plain numbers should cancel. Then every term has an $h$ to cancel.",
      "explain": "Subtract $f(2)$, then divide every term by $h$: $h + 2$."
     },
     {
@@ -438,6 +470,7 @@
      "label": "$frac{f(4+h) - f(4)}{h}$ =",
      "show": "$h + 7$",
      "level": 2,
+     "hint": "Subtract on top first; the plain numbers should cancel. Then every term has an $h$ to cancel.",
      "explain": "Subtract $f(4)$, then divide every term by $h$: $h + 7$."
     },
     {
@@ -451,6 +484,7 @@
      "label": "$frac{f(4+h) - f(4)}{h}$ =",
      "show": "$h + 8$",
      "level": 2,
+     "hint": "Subtract on top first; the plain numbers should cancel. Then every term has an $h$ to cancel.",
      "explain": "Subtract $f(4)$, then divide every term by $h$: $h + 8$."
     },
     {
@@ -464,6 +498,7 @@
      "label": "$frac{f(4+h) - f(4)}{h}$ =",
      "show": "$h + 8$",
      "level": 2,
+     "hint": "Subtract on top first; the plain numbers should cancel. Then every term has an $h$ to cancel.",
      "explain": "Subtract $f(4)$, then divide every term by $h$: $h + 8$."
     },
     {
@@ -477,6 +512,7 @@
      "label": "$frac{f(-2+h) - f(-2)}{h}$ =",
      "show": "$2h - 9$",
      "level": 2,
+     "hint": "Subtract on top first; the plain numbers should cancel. Then every term has an $h$ to cancel.",
      "explain": "Subtract $f(-2)$, then divide every term by $h$: $2h - 9$."
     },
     {
@@ -490,6 +526,7 @@
      "label": "$frac{f(3+h) - f(3)}{h}$ =",
      "show": "$2h + 12$",
      "level": 2,
+     "hint": "Subtract on top first; the plain numbers should cancel. Then every term has an $h$ to cancel.",
      "explain": "Subtract $f(3)$, then divide every term by $h$: $2h + 12$."
     },
     {
@@ -503,6 +540,7 @@
      "label": "$frac{f(1+h) - f(1)}{h}$ =",
      "show": "$-2h - 4$",
      "level": 2,
+     "hint": "Subtract on top first; the plain numbers should cancel. Then every term has an $h$ to cancel.",
      "explain": "Subtract $f(1)$, then divide every term by $h$: $-2h - 4$."
     },
     {
@@ -516,6 +554,7 @@
      "label": "$frac{f(4+h) - f(4)}{h}$ =",
      "show": "$3h + 20$",
      "level": 2,
+     "hint": "Subtract on top first; the plain numbers should cancel. Then every term has an $h$ to cancel.",
      "explain": "Subtract $f(4)$, then divide every term by $h$: $3h + 20$."
     },
     {
@@ -525,6 +564,7 @@
      "answer": 4,
      "label": "$f'(3)$ =",
      "level": 2,
+     "hint": "Let $h$ shrink to 0 in the simplified expression.",
      "explain": "Let $h -> 0$: $3h + 4 -> 4$."
     },
     {
@@ -534,6 +574,7 @@
      "answer": 6,
      "label": "$f'(3)$ =",
      "level": 2,
+     "hint": "Let $h$ shrink to 0 in the simplified expression.",
      "explain": "Let $h -> 0$: $-h + 6 -> 6$."
     },
     {
@@ -543,6 +584,7 @@
      "answer": 6,
      "label": "$f'(3)$ =",
      "level": 2,
+     "hint": "Let $h$ shrink to 0 in the simplified expression.",
      "explain": "Let $h -> 0$: $h + 6 -> 6$."
     },
     {
@@ -552,6 +594,7 @@
      "answer": 7,
      "label": "$f'(3)$ =",
      "level": 2,
+     "hint": "Let $h$ shrink to 0 in the simplified expression.",
      "explain": "Let $h -> 0$: $4h + 7 -> 7$."
     },
     {
@@ -561,6 +604,7 @@
      "answer": 6,
      "label": "$f'(3)$ =",
      "level": 2,
+     "hint": "Let $h$ shrink to 0 in the simplified expression.",
      "explain": "Let $h -> 0$: $h + 6 -> 6$."
     },
     {
@@ -570,6 +614,7 @@
      "answer": 7,
      "label": "$f'(3)$ =",
      "level": 2,
+     "hint": "Let $h$ shrink to 0 in the simplified expression.",
      "explain": "Let $h -> 0$: $4h + 7 -> 7$."
     },
     {
@@ -579,6 +624,7 @@
      "answer": 2,
      "label": "$f'(3)$ =",
      "level": 2,
+     "hint": "Let $h$ shrink to 0 in the simplified expression.",
      "explain": "Let $h -> 0$: $-h + 2 -> 2$."
     },
     {
@@ -588,6 +634,7 @@
      "answer": 7,
      "label": "$f'(3)$ =",
      "level": 2,
+     "hint": "Let $h$ shrink to 0 in the simplified expression.",
      "explain": "Let $h -> 0$: $-h + 7 -> 7$."
     },
     {
@@ -601,6 +648,7 @@
      "label": "$y$ =",
      "show": "$-3(x + 1) + 5$",
      "level": 2,
+     "hint": "Use $y = f'(a)(x - a) + f(a)$. You are given the slope and the height.",
      "explain": "$y = f'(a)(x - a) + f(a) = -3(x + 1) + 5$."
     },
     {
@@ -614,6 +662,7 @@
      "label": "$y$ =",
      "show": "$-(x - 1) + 5$",
      "level": 2,
+     "hint": "Use $y = f'(a)(x - a) + f(a)$. You are given the slope and the height.",
      "explain": "$y = f'(a)(x - a) + f(a) = -(x - 1) + 5$."
     },
     {
@@ -627,6 +676,7 @@
      "label": "$y$ =",
      "show": "$(x - 2) + 0$",
      "level": 2,
+     "hint": "Use $y = f'(a)(x - a) + f(a)$. You are given the slope and the height.",
      "explain": "$y = f'(a)(x - a) + f(a) = (x - 2) + 0$."
     },
     {
@@ -640,6 +690,7 @@
      "label": "$y$ =",
      "show": "$2(x + 1) + 7$",
      "level": 2,
+     "hint": "Use $y = f'(a)(x - a) + f(a)$. You are given the slope and the height.",
      "explain": "$y = f'(a)(x - a) + f(a) = 2(x + 1) + 7$."
     },
     {
@@ -653,6 +704,7 @@
      "label": "$y$ =",
      "show": "$-2(x + 2) + 5$",
      "level": 2,
+     "hint": "Use $y = f'(a)(x - a) + f(a)$. You are given the slope and the height.",
      "explain": "$y = f'(a)(x - a) + f(a) = -2(x + 2) + 5$."
     },
     {
@@ -666,6 +718,7 @@
      "label": "$y$ =",
      "show": "$-2(x - 4) + 1$",
      "level": 2,
+     "hint": "Use $y = f'(a)(x - a) + f(a)$. You are given the slope and the height.",
      "explain": "$y = f'(a)(x - a) + f(a) = -2(x - 4) + 1$."
     },
     {
@@ -679,6 +732,7 @@
      "label": "$y$ =",
      "show": "$(x - 2) + 0$",
      "level": 2,
+     "hint": "Use $y = f'(a)(x - a) + f(a)$. You are given the slope and the height.",
      "explain": "$y = f'(a)(x - a) + f(a) = (x - 2) + 0$."
     },
     {
@@ -692,6 +746,7 @@
      "label": "$y$ =",
      "show": "$(x + 2) - 2$",
      "level": 2,
+     "hint": "Use $y = f'(a)(x - a) + f(a)$. You are given the slope and the height.",
      "explain": "$y = f'(a)(x - a) + f(a) = (x + 2) - 2$."
     },
     {
@@ -708,7 +763,8 @@
        ],
        "label": "$f(-1 + h)$ =",
        "show": "$2h^2 - 4h + 3$",
-       "work": "$f(-1 + h) = 2h^2 - 4h + 3$"
+       "work": "$f(-1 + h) = 2h^2 - 4h + 3$",
+       "hint": "Put $(a + h)$ in everywhere you see $x$, with parentheses, then multiply out."
       },
       {
        "id": "W49.2",
@@ -720,7 +776,8 @@
        ],
        "label": "$f(-1+h) - f(-1)$ =",
        "show": "$2h^2 - 4h$",
-       "work": "$f(-1+h) - f(-1) = 2h^2 - 4h$"
+       "work": "$f(-1+h) - f(-1) = 2h^2 - 4h$",
+       "hint": "Put $f$ of the point in parentheses so the minus sign reaches every term. Everything without an $h$ should cancel."
       },
       {
        "id": "W49.3",
@@ -732,7 +789,8 @@
        ],
        "label": "quotient =",
        "show": "$2h - 4$",
-       "work": "$frac{f(-1+h) - f(-1)}{h} = 2h - 4$"
+       "work": "$frac{f(-1+h) - f(-1)}{h} = 2h - 4$",
+       "hint": "Every term left has an $h$ in it. Factor out one $h$ and cancel it."
       },
       {
        "id": "W49.4",
@@ -740,7 +798,8 @@
        "text": "Let $h -> 0$.",
        "answer": -4,
        "label": "$f'(-1)$ =",
-       "work": "$f'(-1) = -4$"
+       "work": "$f'(-1) = -4$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,
@@ -760,7 +819,8 @@
        ],
        "label": "$f(-2 + h)$ =",
        "show": "$h^2 - 4h$",
-       "work": "$f(-2 + h) = h^2 - 4h$"
+       "work": "$f(-2 + h) = h^2 - 4h$",
+       "hint": "Put $(a + h)$ in everywhere you see $x$, with parentheses, then multiply out."
       },
       {
        "id": "W50.2",
@@ -772,7 +832,8 @@
        ],
        "label": "$f(-2+h) - f(-2)$ =",
        "show": "$h^2 - 4h$",
-       "work": "$f(-2+h) - f(-2) = h^2 - 4h$"
+       "work": "$f(-2+h) - f(-2) = h^2 - 4h$",
+       "hint": "Put $f$ of the point in parentheses so the minus sign reaches every term. Everything without an $h$ should cancel."
       },
       {
        "id": "W50.3",
@@ -784,7 +845,8 @@
        ],
        "label": "quotient =",
        "show": "$h - 4$",
-       "work": "$frac{f(-2+h) - f(-2)}{h} = h - 4$"
+       "work": "$frac{f(-2+h) - f(-2)}{h} = h - 4$",
+       "hint": "Every term left has an $h$ in it. Factor out one $h$ and cancel it."
       },
       {
        "id": "W50.4",
@@ -792,7 +854,8 @@
        "text": "Let $h -> 0$.",
        "answer": -4,
        "label": "$f'(-2)$ =",
-       "work": "$f'(-2) = -4$"
+       "work": "$f'(-2) = -4$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,
@@ -812,7 +875,8 @@
        ],
        "label": "$f(3 + h)$ =",
        "show": "$h^2 + 9h + 16$",
-       "work": "$f(3 + h) = h^2 + 9h + 16$"
+       "work": "$f(3 + h) = h^2 + 9h + 16$",
+       "hint": "Put $(a + h)$ in everywhere you see $x$, with parentheses, then multiply out."
       },
       {
        "id": "W51.2",
@@ -824,7 +888,8 @@
        ],
        "label": "$f(3+h) - f(3)$ =",
        "show": "$h^2 + 9h$",
-       "work": "$f(3+h) - f(3) = h^2 + 9h$"
+       "work": "$f(3+h) - f(3) = h^2 + 9h$",
+       "hint": "Put $f$ of the point in parentheses so the minus sign reaches every term. Everything without an $h$ should cancel."
       },
       {
        "id": "W51.3",
@@ -836,7 +901,8 @@
        ],
        "label": "quotient =",
        "show": "$h + 9$",
-       "work": "$frac{f(3+h) - f(3)}{h} = h + 9$"
+       "work": "$frac{f(3+h) - f(3)}{h} = h + 9$",
+       "hint": "Every term left has an $h$ in it. Factor out one $h$ and cancel it."
       },
       {
        "id": "W51.4",
@@ -844,7 +910,8 @@
        "text": "Let $h -> 0$.",
        "answer": 9,
        "label": "$f'(3)$ =",
-       "work": "$f'(3) = 9$"
+       "work": "$f'(3) = 9$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,
@@ -864,7 +931,8 @@
        ],
        "label": "$f(-2 + h)$ =",
        "show": "$4h^2 - 16h + 13$",
-       "work": "$f(-2 + h) = 4h^2 - 16h + 13$"
+       "work": "$f(-2 + h) = 4h^2 - 16h + 13$",
+       "hint": "Put $(a + h)$ in everywhere you see $x$, with parentheses, then multiply out."
       },
       {
        "id": "W52.2",
@@ -876,7 +944,8 @@
        ],
        "label": "$f(-2+h) - f(-2)$ =",
        "show": "$4h^2 - 16h$",
-       "work": "$f(-2+h) - f(-2) = 4h^2 - 16h$"
+       "work": "$f(-2+h) - f(-2) = 4h^2 - 16h$",
+       "hint": "Put $f$ of the point in parentheses so the minus sign reaches every term. Everything without an $h$ should cancel."
       },
       {
        "id": "W52.3",
@@ -888,7 +957,8 @@
        ],
        "label": "quotient =",
        "show": "$4h - 16$",
-       "work": "$frac{f(-2+h) - f(-2)}{h} = 4h - 16$"
+       "work": "$frac{f(-2+h) - f(-2)}{h} = 4h - 16$",
+       "hint": "Every term left has an $h$ in it. Factor out one $h$ and cancel it."
       },
       {
        "id": "W52.4",
@@ -896,7 +966,8 @@
        "text": "Let $h -> 0$.",
        "answer": -16,
        "label": "$f'(-2)$ =",
-       "work": "$f'(-2) = -16$"
+       "work": "$f'(-2) = -16$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,
@@ -916,7 +987,8 @@
        ],
        "label": "$f(-1 + h)$ =",
        "show": "$2h^2 - 4h + 3$",
-       "work": "$f(-1 + h) = 2h^2 - 4h + 3$"
+       "work": "$f(-1 + h) = 2h^2 - 4h + 3$",
+       "hint": "Put $(a + h)$ in everywhere you see $x$, with parentheses, then multiply out."
       },
       {
        "id": "W53.2",
@@ -928,7 +1000,8 @@
        ],
        "label": "$f(-1+h) - f(-1)$ =",
        "show": "$2h^2 - 4h$",
-       "work": "$f(-1+h) - f(-1) = 2h^2 - 4h$"
+       "work": "$f(-1+h) - f(-1) = 2h^2 - 4h$",
+       "hint": "Put $f$ of the point in parentheses so the minus sign reaches every term. Everything without an $h$ should cancel."
       },
       {
        "id": "W53.3",
@@ -940,7 +1013,8 @@
        ],
        "label": "quotient =",
        "show": "$2h - 4$",
-       "work": "$frac{f(-1+h) - f(-1)}{h} = 2h - 4$"
+       "work": "$frac{f(-1+h) - f(-1)}{h} = 2h - 4$",
+       "hint": "Every term left has an $h$ in it. Factor out one $h$ and cancel it."
       },
       {
        "id": "W53.4",
@@ -948,7 +1022,8 @@
        "text": "Let $h -> 0$.",
        "answer": -4,
        "label": "$f'(-1)$ =",
-       "work": "$f'(-1) = -4$"
+       "work": "$f'(-1) = -4$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,
@@ -968,7 +1043,8 @@
        ],
        "label": "$f(3 + h)$ =",
        "show": "$h^2 + 6h + 5$",
-       "work": "$f(3 + h) = h^2 + 6h + 5$"
+       "work": "$f(3 + h) = h^2 + 6h + 5$",
+       "hint": "Put $(a + h)$ in everywhere you see $x$, with parentheses, then multiply out."
       },
       {
        "id": "W54.2",
@@ -980,7 +1056,8 @@
        ],
        "label": "$f(3+h) - f(3)$ =",
        "show": "$h^2 + 6h$",
-       "work": "$f(3+h) - f(3) = h^2 + 6h$"
+       "work": "$f(3+h) - f(3) = h^2 + 6h$",
+       "hint": "Put $f$ of the point in parentheses so the minus sign reaches every term. Everything without an $h$ should cancel."
       },
       {
        "id": "W54.3",
@@ -992,7 +1069,8 @@
        ],
        "label": "quotient =",
        "show": "$h + 6$",
-       "work": "$frac{f(3+h) - f(3)}{h} = h + 6$"
+       "work": "$frac{f(3+h) - f(3)}{h} = h + 6$",
+       "hint": "Every term left has an $h$ in it. Factor out one $h$ and cancel it."
       },
       {
        "id": "W54.4",
@@ -1000,7 +1078,8 @@
        "text": "Let $h -> 0$.",
        "answer": 6,
        "label": "$f'(3)$ =",
-       "work": "$f'(3) = 6$"
+       "work": "$f'(3) = 6$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,
@@ -1020,7 +1099,8 @@
        ],
        "label": "$f(-2 + h)$ =",
        "show": "$h^2 - h - 4$",
-       "work": "$f(-2 + h) = h^2 - h - 4$"
+       "work": "$f(-2 + h) = h^2 - h - 4$",
+       "hint": "Put $(a + h)$ in everywhere you see $x$, with parentheses, then multiply out."
       },
       {
        "id": "W55.2",
@@ -1032,7 +1112,8 @@
        ],
        "label": "$f(-2+h) - f(-2)$ =",
        "show": "$h^2 - h$",
-       "work": "$f(-2+h) - f(-2) = h^2 - h$"
+       "work": "$f(-2+h) - f(-2) = h^2 - h$",
+       "hint": "Put $f$ of the point in parentheses so the minus sign reaches every term. Everything without an $h$ should cancel."
       },
       {
        "id": "W55.3",
@@ -1044,7 +1125,8 @@
        ],
        "label": "quotient =",
        "show": "$h - 1$",
-       "work": "$frac{f(-2+h) - f(-2)}{h} = h - 1$"
+       "work": "$frac{f(-2+h) - f(-2)}{h} = h - 1$",
+       "hint": "Every term left has an $h$ in it. Factor out one $h$ and cancel it."
       },
       {
        "id": "W55.4",
@@ -1052,7 +1134,8 @@
        "text": "Let $h -> 0$.",
        "answer": -1,
        "label": "$f'(-2)$ =",
-       "work": "$f'(-2) = -1$"
+       "work": "$f'(-2) = -1$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,
@@ -1072,7 +1155,8 @@
        ],
        "label": "$f(-2 + h)$ =",
        "show": "$4h^2 - 16h + 13$",
-       "work": "$f(-2 + h) = 4h^2 - 16h + 13$"
+       "work": "$f(-2 + h) = 4h^2 - 16h + 13$",
+       "hint": "Put $(a + h)$ in everywhere you see $x$, with parentheses, then multiply out."
       },
       {
        "id": "W56.2",
@@ -1084,7 +1168,8 @@
        ],
        "label": "$f(-2+h) - f(-2)$ =",
        "show": "$4h^2 - 16h$",
-       "work": "$f(-2+h) - f(-2) = 4h^2 - 16h$"
+       "work": "$f(-2+h) - f(-2) = 4h^2 - 16h$",
+       "hint": "Put $f$ of the point in parentheses so the minus sign reaches every term. Everything without an $h$ should cancel."
       },
       {
        "id": "W56.3",
@@ -1096,7 +1181,8 @@
        ],
        "label": "quotient =",
        "show": "$4h - 16$",
-       "work": "$frac{f(-2+h) - f(-2)}{h} = 4h - 16$"
+       "work": "$frac{f(-2+h) - f(-2)}{h} = 4h - 16$",
+       "hint": "Every term left has an $h$ in it. Factor out one $h$ and cancel it."
       },
       {
        "id": "W56.4",
@@ -1104,7 +1190,8 @@
        "text": "Let $h -> 0$.",
        "answer": -16,
        "label": "$f'(-2)$ =",
-       "work": "$f'(-2) = -16$"
+       "work": "$f'(-2) = -16$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,
@@ -1124,7 +1211,8 @@
        ],
        "label": "$f(-1 + h)$ =",
        "show": "$2h^2 - 4h + 3$",
-       "work": "$f(-1 + h) = 2h^2 - 4h + 3$"
+       "work": "$f(-1 + h) = 2h^2 - 4h + 3$",
+       "hint": "Put $(a + h)$ in everywhere you see $x$, with parentheses, then multiply out."
       },
       {
        "id": "W57.2",
@@ -1136,7 +1224,8 @@
        ],
        "label": "$f(-1+h) - f(-1)$ =",
        "show": "$2h^2 - 4h$",
-       "work": "$f(-1+h) - f(-1) = 2h^2 - 4h$"
+       "work": "$f(-1+h) - f(-1) = 2h^2 - 4h$",
+       "hint": "Put $f$ of the point in parentheses so the minus sign reaches every term. Everything without an $h$ should cancel."
       },
       {
        "id": "W57.3",
@@ -1148,7 +1237,8 @@
        ],
        "label": "quotient =",
        "show": "$2h - 4$",
-       "work": "$frac{f(-1+h) - f(-1)}{h} = 2h - 4$"
+       "work": "$frac{f(-1+h) - f(-1)}{h} = 2h - 4$",
+       "hint": "Every term left has an $h$ in it. Factor out one $h$ and cancel it."
       },
       {
        "id": "W57.4",
@@ -1156,7 +1246,8 @@
        "text": "Let $h -> 0$.",
        "answer": -4,
        "label": "$f'(-1)$ =",
-       "work": "$f'(-1) = -4$"
+       "work": "$f'(-1) = -4$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,
@@ -1176,7 +1267,8 @@
        ],
        "label": "$f(-1 + h)$ =",
        "show": "$h^2 - 2h - 3$",
-       "work": "$f(-1 + h) = h^2 - 2h - 3$"
+       "work": "$f(-1 + h) = h^2 - 2h - 3$",
+       "hint": "Put $(a + h)$ in everywhere you see $x$, with parentheses, then multiply out."
       },
       {
        "id": "W58.2",
@@ -1188,7 +1280,8 @@
        ],
        "label": "$f(-1+h) - f(-1)$ =",
        "show": "$h^2 - 2h$",
-       "work": "$f(-1+h) - f(-1) = h^2 - 2h$"
+       "work": "$f(-1+h) - f(-1) = h^2 - 2h$",
+       "hint": "Put $f$ of the point in parentheses so the minus sign reaches every term. Everything without an $h$ should cancel."
       },
       {
        "id": "W58.3",
@@ -1200,7 +1293,8 @@
        ],
        "label": "quotient =",
        "show": "$h - 2$",
-       "work": "$frac{f(-1+h) - f(-1)}{h} = h - 2$"
+       "work": "$frac{f(-1+h) - f(-1)}{h} = h - 2$",
+       "hint": "Every term left has an $h$ in it. Factor out one $h$ and cancel it."
       },
       {
        "id": "W58.4",
@@ -1208,7 +1302,8 @@
        "text": "Let $h -> 0$.",
        "answer": -2,
        "label": "$f'(-1)$ =",
-       "work": "$f'(-1) = -2$"
+       "work": "$f'(-1) = -2$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,
@@ -1228,7 +1323,8 @@
        ],
        "label": "$f(-1 + h)$ =",
        "show": "$h^2 + h - 4$",
-       "work": "$f(-1 + h) = h^2 + h - 4$"
+       "work": "$f(-1 + h) = h^2 + h - 4$",
+       "hint": "Put $(a + h)$ in everywhere you see $x$, with parentheses, then multiply out."
       },
       {
        "id": "W59.2",
@@ -1240,7 +1336,8 @@
        ],
        "label": "$f(-1+h) - f(-1)$ =",
        "show": "$h^2 + h$",
-       "work": "$f(-1+h) - f(-1) = h^2 + h$"
+       "work": "$f(-1+h) - f(-1) = h^2 + h$",
+       "hint": "Put $f$ of the point in parentheses so the minus sign reaches every term. Everything without an $h$ should cancel."
       },
       {
        "id": "W59.3",
@@ -1252,7 +1349,8 @@
        ],
        "label": "quotient =",
        "show": "$h + 1$",
-       "work": "$frac{f(-1+h) - f(-1)}{h} = h + 1$"
+       "work": "$frac{f(-1+h) - f(-1)}{h} = h + 1$",
+       "hint": "Every term left has an $h$ in it. Factor out one $h$ and cancel it."
       },
       {
        "id": "W59.4",
@@ -1260,7 +1358,8 @@
        "text": "Let $h -> 0$.",
        "answer": 1,
        "label": "$f'(-1)$ =",
-       "work": "$f'(-1) = 1$"
+       "work": "$f'(-1) = 1$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,
@@ -1280,7 +1379,8 @@
        ],
        "label": "$f(2 + h)$ =",
        "show": "$4h^2 + 16h + 13$",
-       "work": "$f(2 + h) = 4h^2 + 16h + 13$"
+       "work": "$f(2 + h) = 4h^2 + 16h + 13$",
+       "hint": "Put $(a + h)$ in everywhere you see $x$, with parentheses, then multiply out."
       },
       {
        "id": "W60.2",
@@ -1292,7 +1392,8 @@
        ],
        "label": "$f(2+h) - f(2)$ =",
        "show": "$4h^2 + 16h$",
-       "work": "$f(2+h) - f(2) = 4h^2 + 16h$"
+       "work": "$f(2+h) - f(2) = 4h^2 + 16h$",
+       "hint": "Put $f$ of the point in parentheses so the minus sign reaches every term. Everything without an $h$ should cancel."
       },
       {
        "id": "W60.3",
@@ -1304,7 +1405,8 @@
        ],
        "label": "quotient =",
        "show": "$4h + 16$",
-       "work": "$frac{f(2+h) - f(2)}{h} = 4h + 16$"
+       "work": "$frac{f(2+h) - f(2)}{h} = 4h + 16$",
+       "hint": "Every term left has an $h$ in it. Factor out one $h$ and cancel it."
       },
       {
        "id": "W60.4",
@@ -1312,7 +1414,8 @@
        "text": "Let $h -> 0$.",
        "answer": 16,
        "label": "$f'(2)$ =",
-       "work": "$f'(2) = 16$"
+       "work": "$f'(2) = 16$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,
@@ -1329,7 +1432,8 @@
        "text": "",
        "answer": 8,
        "label": "$f(-1)$ =",
-       "work": "$f(-1) = 8$"
+       "work": "$f(-1) = 8$",
+       "hint": "Put the $x$-value into the original function."
       },
       {
        "id": "G61.2",
@@ -1341,7 +1445,8 @@
        ],
        "label": "$frac{f(-1+h) - f(-1)}{h}$ =",
        "show": "$3h - 10$",
-       "work": "$frac{f(-1+h) - f(-1)}{h} = 3h - 10$"
+       "work": "$frac{f(-1+h) - f(-1)}{h} = 3h - 10$",
+       "hint": "Find $f(a + h) - f(a)$ first. Everything left has an $h$, so the $h$ on the bottom cancels."
       },
       {
        "id": "G61.3",
@@ -1349,7 +1454,8 @@
        "text": "",
        "answer": -10,
        "label": "$f'(-1)$ =",
-       "work": "$f'(-1) = -10$"
+       "work": "$f'(-1) = -10$",
+       "hint": "Let $h$ shrink to 0 in the simplified difference quotient."
       },
       {
        "id": "G61.4",
@@ -1360,7 +1466,8 @@
        ],
        "label": "$y$ =",
        "show": "$-10(x + 1) + 8$",
-       "work": "$y = -10(x + 1) + 8$"
+       "work": "$y = -10(x + 1) + 8$",
+       "hint": "Use $y = f'(a)(x - a) + f(a)$ with the height and slope you found."
       }
      ],
      "level": 3,
@@ -1377,7 +1484,8 @@
        "text": "",
        "answer": 3,
        "label": "$f(-1)$ =",
-       "work": "$f(-1) = 3$"
+       "work": "$f(-1) = 3$",
+       "hint": "Put the $x$-value into the original function."
       },
       {
        "id": "G62.2",
@@ -1389,7 +1497,8 @@
        ],
        "label": "$frac{f(-1+h) - f(-1)}{h}$ =",
        "show": "$-2h + 4$",
-       "work": "$frac{f(-1+h) - f(-1)}{h} = -2h + 4$"
+       "work": "$frac{f(-1+h) - f(-1)}{h} = -2h + 4$",
+       "hint": "Find $f(a + h) - f(a)$ first. Everything left has an $h$, so the $h$ on the bottom cancels."
       },
       {
        "id": "G62.3",
@@ -1397,7 +1506,8 @@
        "text": "",
        "answer": 4,
        "label": "$f'(-1)$ =",
-       "work": "$f'(-1) = 4$"
+       "work": "$f'(-1) = 4$",
+       "hint": "Let $h$ shrink to 0 in the simplified difference quotient."
       },
       {
        "id": "G62.4",
@@ -1408,7 +1518,8 @@
        ],
        "label": "$y$ =",
        "show": "$4(x + 1) + 3$",
-       "work": "$y = 4(x + 1) + 3$"
+       "work": "$y = 4(x + 1) + 3$",
+       "hint": "Use $y = f'(a)(x - a) + f(a)$ with the height and slope you found."
       }
      ],
      "level": 3,
@@ -1425,7 +1536,8 @@
        "text": "",
        "answer": 3,
        "label": "$f(1)$ =",
-       "work": "$f(1) = 3$"
+       "work": "$f(1) = 3$",
+       "hint": "Put the $x$-value into the original function."
       },
       {
        "id": "G63.2",
@@ -1437,7 +1549,8 @@
        ],
        "label": "$frac{f(1+h) - f(1)}{h}$ =",
        "show": "$2h + 4$",
-       "work": "$frac{f(1+h) - f(1)}{h} = 2h + 4$"
+       "work": "$frac{f(1+h) - f(1)}{h} = 2h + 4$",
+       "hint": "Find $f(a + h) - f(a)$ first. Everything left has an $h$, so the $h$ on the bottom cancels."
       },
       {
        "id": "G63.3",
@@ -1445,7 +1558,8 @@
        "text": "",
        "answer": 4,
        "label": "$f'(1)$ =",
-       "work": "$f'(1) = 4$"
+       "work": "$f'(1) = 4$",
+       "hint": "Let $h$ shrink to 0 in the simplified difference quotient."
       },
       {
        "id": "G63.4",
@@ -1456,7 +1570,8 @@
        ],
        "label": "$y$ =",
        "show": "$4(x - 1) + 3$",
-       "work": "$y = 4(x - 1) + 3$"
+       "work": "$y = 4(x - 1) + 3$",
+       "hint": "Use $y = f'(a)(x - a) + f(a)$ with the height and slope you found."
       }
      ],
      "level": 3,
@@ -1473,7 +1588,8 @@
        "text": "",
        "answer": 1,
        "label": "$f(1)$ =",
-       "work": "$f(1) = 1$"
+       "work": "$f(1) = 1$",
+       "hint": "Put the $x$-value into the original function."
       },
       {
        "id": "G64.2",
@@ -1485,7 +1601,8 @@
        ],
        "label": "$frac{f(1+h) - f(1)}{h}$ =",
        "show": "$2h + 3$",
-       "work": "$frac{f(1+h) - f(1)}{h} = 2h + 3$"
+       "work": "$frac{f(1+h) - f(1)}{h} = 2h + 3$",
+       "hint": "Find $f(a + h) - f(a)$ first. Everything left has an $h$, so the $h$ on the bottom cancels."
       },
       {
        "id": "G64.3",
@@ -1493,7 +1610,8 @@
        "text": "",
        "answer": 3,
        "label": "$f'(1)$ =",
-       "work": "$f'(1) = 3$"
+       "work": "$f'(1) = 3$",
+       "hint": "Let $h$ shrink to 0 in the simplified difference quotient."
       },
       {
        "id": "G64.4",
@@ -1504,7 +1622,8 @@
        ],
        "label": "$y$ =",
        "show": "$3(x - 1) + 1$",
-       "work": "$y = 3(x - 1) + 1$"
+       "work": "$y = 3(x - 1) + 1$",
+       "hint": "Use $y = f'(a)(x - a) + f(a)$ with the height and slope you found."
       }
      ],
      "level": 3,
@@ -1521,7 +1640,8 @@
        "text": "",
        "answer": 4,
        "label": "$f(2)$ =",
-       "work": "$f(2) = 4$"
+       "work": "$f(2) = 4$",
+       "hint": "Put the $x$-value into the original function."
       },
       {
        "id": "G65.2",
@@ -1533,7 +1653,8 @@
        ],
        "label": "$frac{f(2+h) - f(2)}{h}$ =",
        "show": "$h + 4$",
-       "work": "$frac{f(2+h) - f(2)}{h} = h + 4$"
+       "work": "$frac{f(2+h) - f(2)}{h} = h + 4$",
+       "hint": "Find $f(a + h) - f(a)$ first. Everything left has an $h$, so the $h$ on the bottom cancels."
       },
       {
        "id": "G65.3",
@@ -1541,7 +1662,8 @@
        "text": "",
        "answer": 4,
        "label": "$f'(2)$ =",
-       "work": "$f'(2) = 4$"
+       "work": "$f'(2) = 4$",
+       "hint": "Let $h$ shrink to 0 in the simplified difference quotient."
       },
       {
        "id": "G65.4",
@@ -1552,7 +1674,8 @@
        ],
        "label": "$y$ =",
        "show": "$4(x - 2) + 4$",
-       "work": "$y = 4(x - 2) + 4$"
+       "work": "$y = 4(x - 2) + 4$",
+       "hint": "Use $y = f'(a)(x - a) + f(a)$ with the height and slope you found."
       }
      ],
      "level": 3,
@@ -1569,7 +1692,8 @@
        "text": "",
        "answer": 5,
        "label": "$f(3)$ =",
-       "work": "$f(3) = 5$"
+       "work": "$f(3) = 5$",
+       "hint": "Put the $x$-value into the original function."
       },
       {
        "id": "G66.2",
@@ -1581,7 +1705,8 @@
        ],
        "label": "$frac{f(3+h) - f(3)}{h}$ =",
        "show": "$h + 6$",
-       "work": "$frac{f(3+h) - f(3)}{h} = h + 6$"
+       "work": "$frac{f(3+h) - f(3)}{h} = h + 6$",
+       "hint": "Find $f(a + h) - f(a)$ first. Everything left has an $h$, so the $h$ on the bottom cancels."
       },
       {
        "id": "G66.3",
@@ -1589,7 +1714,8 @@
        "text": "",
        "answer": 6,
        "label": "$f'(3)$ =",
-       "work": "$f'(3) = 6$"
+       "work": "$f'(3) = 6$",
+       "hint": "Let $h$ shrink to 0 in the simplified difference quotient."
       },
       {
        "id": "G66.4",
@@ -1600,7 +1726,8 @@
        ],
        "label": "$y$ =",
        "show": "$6(x - 3) + 5$",
-       "work": "$y = 6(x - 3) + 5$"
+       "work": "$y = 6(x - 3) + 5$",
+       "hint": "Use $y = f'(a)(x - a) + f(a)$ with the height and slope you found."
       }
      ],
      "level": 3,
@@ -1621,7 +1748,8 @@
        ],
        "label": "$frac{f(-1+h) - f(-1)}{h}$ =",
        "show": "$-frac{4}{-1(-1 + h)}$",
-       "work": "$frac{f(-1+h) - f(-1)}{h} = -frac{4}{-1(-1 + h)}$"
+       "work": "$frac{f(-1+h) - f(-1)}{h} = -frac{4}{-1(-1 + h)}$",
+       "hint": "Multiply the small bottoms together to get a common denominator."
       },
       {
        "id": "R67.2",
@@ -1629,7 +1757,8 @@
        "text": "Let $h -> 0$.",
        "answer": -4,
        "label": "$f'(-1)$ =",
-       "work": "$f'(-1) = -4$"
+       "work": "$f'(-1) = -4$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,
@@ -1650,7 +1779,8 @@
        ],
        "label": "$frac{f(-1+h) - f(-1)}{h}$ =",
        "show": "$-frac{2}{-1(-1 + h)}$",
-       "work": "$frac{f(-1+h) - f(-1)}{h} = -frac{2}{-1(-1 + h)}$"
+       "work": "$frac{f(-1+h) - f(-1)}{h} = -frac{2}{-1(-1 + h)}$",
+       "hint": "Multiply the small bottoms together to get a common denominator."
       },
       {
        "id": "R68.2",
@@ -1658,7 +1788,8 @@
        "text": "Let $h -> 0$.",
        "answer": -2,
        "label": "$f'(-1)$ =",
-       "work": "$f'(-1) = -2$"
+       "work": "$f'(-1) = -2$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,
@@ -1679,7 +1810,8 @@
        ],
        "label": "$frac{f(3+h) - f(3)}{h}$ =",
        "show": "$-frac{4}{3(3 + h)}$",
-       "work": "$frac{f(3+h) - f(3)}{h} = -frac{4}{3(3 + h)}$"
+       "work": "$frac{f(3+h) - f(3)}{h} = -frac{4}{3(3 + h)}$",
+       "hint": "Multiply the small bottoms together to get a common denominator."
       },
       {
        "id": "R69.2",
@@ -1687,7 +1819,8 @@
        "text": "Let $h -> 0$.",
        "answer": -0.444444,
        "label": "$f'(3)$ =",
-       "work": "$f'(3) = -4/9$"
+       "work": "$f'(3) = -4/9$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,
@@ -1708,7 +1841,8 @@
        ],
        "label": "$frac{f(3+h) - f(3)}{h}$ =",
        "show": "$-frac{4}{3(3 + h)}$",
-       "work": "$frac{f(3+h) - f(3)}{h} = -frac{4}{3(3 + h)}$"
+       "work": "$frac{f(3+h) - f(3)}{h} = -frac{4}{3(3 + h)}$",
+       "hint": "Multiply the small bottoms together to get a common denominator."
       },
       {
        "id": "R70.2",
@@ -1716,7 +1850,8 @@
        "text": "Let $h -> 0$.",
        "answer": -0.444444,
        "label": "$f'(3)$ =",
-       "work": "$f'(3) = -4/9$"
+       "work": "$f'(3) = -4/9$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,

@@ -33,6 +33,7 @@
        "$(x + 3)^2$"
       ]
      ],
+     "hint": "Multiply one of the factored forms out and see which expression it matches.",
      "explain": "Multiply each one back out to check it."
     },
     {
@@ -40,6 +41,7 @@
      "type": "tf",
      "text": "$(x + 3)^2 = x^2 + 9$",
      "answer": false,
+     "hint": "Write it as $(x + 3)(x + 3)$ and multiply every term by every term.",
      "explain": "$(x + 3)^2 = (x + 3)(x + 3) = x^2 + 6x + 9$. The middle term is easy to forget and it is never zero."
     },
     {
@@ -53,6 +55,7 @@
       "Divide by $x$"
      ],
      "answer": 0,
+     "hint": "What is the biggest thing that divides both terms, including the powers of $x$?",
      "explain": "Common factor first, always: $4x^2(x - 2)$."
     },
     {
@@ -66,6 +69,7 @@
       "1 and 6"
      ],
      "answer": 0,
+     "hint": "They multiply to $+6$ and add to $-5$. What signs give a positive product and a negative sum?",
      "explain": "They multiply to $+6$ (same sign) and add to $-5$ (so both negative): $(x - 2)(x - 3)$."
     },
     {
@@ -79,6 +83,7 @@
       "$x^3 - 4x$"
      ],
      "answer": 0,
+     "hint": "In a complete factoring, no piece can be factored again. Check each piece.",
      "explain": "$x^2 - 4$ and $x^2 - 2x$ can each still be factored. The first choice cannot."
     }
    ]
@@ -100,6 +105,7 @@
      "post": "$)$",
      "show": "$2x + 3$",
      "level": 1,
+     "hint": "Divide each term by the piece that was pulled out.",
      "explain": "$6x^2 + 9x = 3x(2x + 3)$"
     },
     {
@@ -114,6 +120,7 @@
      "post": "$)$",
      "show": "$x - 2$",
      "level": 1,
+     "hint": "Divide each term by the piece that was pulled out.",
      "explain": "$4x^3 - 8x^2 = 4x^2(x - 2)$"
     },
     {
@@ -128,6 +135,7 @@
      "post": "$)$",
      "show": "$x + 2$",
      "level": 1,
+     "hint": "Divide each term by the piece that was pulled out.",
      "explain": "$5x^2 + 10x = 5x(x + 2)$"
     },
     {
@@ -142,6 +150,7 @@
      "post": "$)$",
      "show": "$x + 1$",
      "level": 1,
+     "hint": "Divide each term by the piece that was pulled out.",
      "explain": "$x^3 + x^2 = x^2(x + 1)$"
     },
     {
@@ -156,6 +165,7 @@
      "post": "$)$",
      "show": "$2x - 3$",
      "level": 1,
+     "hint": "Divide each term by the piece that was pulled out.",
      "explain": "$12x - 18 = 6(2x - 3)$"
     },
     {
@@ -170,6 +180,7 @@
      "post": "$)$",
      "show": "$x - 1$",
      "level": 1,
+     "hint": "Divide each term by the piece that was pulled out.",
      "explain": "$3x^2 - 3x = 3x(x - 1)$"
     },
     {
@@ -184,6 +195,7 @@
      "post": "$)$",
      "show": "$x^2 + 3$",
      "level": 1,
+     "hint": "Divide each term by the piece that was pulled out.",
      "explain": "$2x^3 + 6x = 2x(x^2 + 3)$"
     },
     {
@@ -198,6 +210,7 @@
      "post": "$)$",
      "show": "$x^2 - 2$",
      "level": 1,
+     "hint": "Divide each term by the piece that was pulled out.",
      "explain": "$7x^2 - 14 = 7(x^2 - 2)$"
     },
     {
@@ -212,6 +225,7 @@
      "post": "$)$",
      "show": "$2x + 1$",
      "level": 1,
+     "hint": "Divide each term by the piece that was pulled out.",
      "explain": "$8x^2 + 4x = 4x(2x + 1)$"
     },
     {
@@ -226,6 +240,7 @@
      "post": "$)$",
      "show": "$3x - 2$",
      "level": 1,
+     "hint": "Divide each term by the piece that was pulled out.",
      "explain": "$9x^3 - 6x^2 = 3x^2(3x - 2)$"
     },
     {
@@ -240,6 +255,7 @@
      "label": "number =",
      "noneText": "No such numbers",
      "level": 1,
+     "hint": "List the pairs that multiply to the last number, then check which pair adds to the middle one. Watch the signs.",
      "explain": "The numbers are 3 and 4, so $x^2 + 7x + 12 = (x + 3)(x + 4)$."
     },
     {
@@ -254,6 +270,7 @@
      "label": "number =",
      "noneText": "No such numbers",
      "level": 1,
+     "hint": "List the pairs that multiply to the last number, then check which pair adds to the middle one. Watch the signs.",
      "explain": "The numbers are 2 and 3, so $x^2 + 5x + 6 = (x + 2)(x + 3)$."
     },
     {
@@ -268,6 +285,7 @@
      "label": "number =",
      "noneText": "No such numbers",
      "level": 1,
+     "hint": "List the pairs that multiply to the last number, then check which pair adds to the middle one. Watch the signs.",
      "explain": "The numbers are -2 and -3, so $x^2 - 5x + 6 = (x - 2)(x - 3)$."
     },
     {
@@ -282,6 +300,7 @@
      "label": "number =",
      "noneText": "No such numbers",
      "level": 1,
+     "hint": "List the pairs that multiply to the last number, then check which pair adds to the middle one. Watch the signs.",
      "explain": "The numbers are 3 and -2, so $x^2 + x - 6 = (x + 3)(x - 2)$."
     },
     {
@@ -296,6 +315,7 @@
      "label": "number =",
      "noneText": "No such numbers",
      "level": 1,
+     "hint": "List the pairs that multiply to the last number, then check which pair adds to the middle one. Watch the signs.",
      "explain": "The numbers are -4 and 3, so $x^2 - x - 12 = (x - 4)(x + 3)$."
     },
     {
@@ -310,6 +330,7 @@
      "label": "number =",
      "noneText": "No such numbers",
      "level": 1,
+     "hint": "List the pairs that multiply to the last number, then check which pair adds to the middle one. Watch the signs.",
      "explain": "The numbers are 3 and 5, so $x^2 + 8x + 15 = (x + 3)(x + 5)$."
     },
     {
@@ -324,6 +345,7 @@
      "label": "number =",
      "noneText": "No such numbers",
      "level": 1,
+     "hint": "List the pairs that multiply to the last number, then check which pair adds to the middle one. Watch the signs.",
      "explain": "The numbers are -2 and -5, so $x^2 - 7x + 10 = (x - 2)(x - 5)$."
     },
     {
@@ -338,6 +360,7 @@
      "label": "number =",
      "noneText": "No such numbers",
      "level": 1,
+     "hint": "List the pairs that multiply to the last number, then check which pair adds to the middle one. Watch the signs.",
      "explain": "The numbers are 4 and -2, so $x^2 + 2x - 8 = (x + 4)(x - 2)$."
     },
     {
@@ -352,6 +375,7 @@
      "label": "number =",
      "noneText": "No such numbers",
      "level": 1,
+     "hint": "List the pairs that multiply to the last number, then check which pair adds to the middle one. Watch the signs.",
      "explain": "The numbers are -5 and 2, so $x^2 - 3x - 10 = (x - 5)(x + 2)$."
     },
     {
@@ -366,6 +390,7 @@
      "label": "number =",
      "noneText": "No such numbers",
      "level": 1,
+     "hint": "List the pairs that multiply to the last number, then check which pair adds to the middle one. Watch the signs.",
      "explain": "The numbers are 4 and 5, so $x^2 + 9x + 20 = (x + 4)(x + 5)$."
     },
     {
@@ -379,6 +404,7 @@
      "label": "$x^2 - 9$ =",
      "show": "$(x - 3)(x + 3)$",
      "level": 1,
+     "hint": "Use $a^2 - b^2 = (a - b)(a + b)$. What is being squared in each term?",
      "explain": "$x^2 - 9 = (x - 3)(x + 3)$",
      "form": "product",
      "factors": 2
@@ -394,6 +420,7 @@
      "label": "$x^2 - 25$ =",
      "show": "$(x - 5)(x + 5)$",
      "level": 1,
+     "hint": "Use $a^2 - b^2 = (a - b)(a + b)$. What is being squared in each term?",
      "explain": "$x^2 - 25 = (x - 5)(x + 5)$",
      "form": "product",
      "factors": 2
@@ -409,6 +436,7 @@
      "label": "$x^2 - 1$ =",
      "show": "$(x - 1)(x + 1)$",
      "level": 1,
+     "hint": "Use $a^2 - b^2 = (a - b)(a + b)$. What is being squared in each term?",
      "explain": "$x^2 - 1 = (x - 1)(x + 1)$",
      "form": "product",
      "factors": 2
@@ -424,6 +452,7 @@
      "label": "$4x^2 - 9$ =",
      "show": "$(2x - 3)(2x + 3)$",
      "level": 1,
+     "hint": "Use $a^2 - b^2 = (a - b)(a + b)$. What is being squared in each term?",
      "explain": "$4x^2 - 9 = (2x - 3)(2x + 3)$",
      "form": "product",
      "factors": 2
@@ -439,6 +468,7 @@
      "label": "$x^2 - 49$ =",
      "show": "$(x - 7)(x + 7)$",
      "level": 1,
+     "hint": "Use $a^2 - b^2 = (a - b)(a + b)$. What is being squared in each term?",
      "explain": "$x^2 - 49 = (x - 7)(x + 7)$",
      "form": "product",
      "factors": 2
@@ -454,6 +484,7 @@
      "label": "$9x^2 - 1$ =",
      "show": "$(3x - 1)(3x + 1)$",
      "level": 1,
+     "hint": "Use $a^2 - b^2 = (a - b)(a + b)$. What is being squared in each term?",
      "explain": "$9x^2 - 1 = (3x - 1)(3x + 1)$",
      "form": "product",
      "factors": 2
@@ -469,6 +500,7 @@
      "label": "$x^2 - 100$ =",
      "show": "$(x - 10)(x + 10)$",
      "level": 1,
+     "hint": "Use $a^2 - b^2 = (a - b)(a + b)$. What is being squared in each term?",
      "explain": "$x^2 - 100 = (x - 10)(x + 10)$",
      "form": "product",
      "factors": 2
@@ -484,6 +516,7 @@
      "label": "$25x^2 - 4$ =",
      "show": "$(5x - 2)(5x + 2)$",
      "level": 1,
+     "hint": "Use $a^2 - b^2 = (a - b)(a + b)$. What is being squared in each term?",
      "explain": "$25x^2 - 4 = (5x - 2)(5x + 2)$",
      "form": "product",
      "factors": 2
@@ -499,6 +532,7 @@
      "label": "$16 - x^2$ =",
      "show": "$(4 - x)(4 + x)$",
      "level": 1,
+     "hint": "Use $a^2 - b^2 = (a - b)(a + b)$. What is being squared in each term?",
      "explain": "$16 - x^2 = (4 - x)(4 + x)$",
      "form": "product",
      "factors": 2
@@ -514,6 +548,7 @@
      "label": "$x^2 + 7x + 12$ =",
      "show": "$(x + 3)(x + 4)$",
      "level": 2,
+     "hint": "Find two numbers that multiply to the last number and add to the middle number.",
      "explain": "Two numbers that multiply to $12$ and add to $7$: $x^2 + 7x + 12 = (x + 3)(x + 4)$.",
      "form": "product",
      "factors": 2
@@ -529,6 +564,7 @@
      "label": "$x^2 + 5x + 6$ =",
      "show": "$(x + 2)(x + 3)$",
      "level": 2,
+     "hint": "Find two numbers that multiply to the last number and add to the middle number.",
      "explain": "Two numbers that multiply to $6$ and add to $5$: $x^2 + 5x + 6 = (x + 2)(x + 3)$.",
      "form": "product",
      "factors": 2
@@ -544,6 +580,7 @@
      "label": "$x^2 - 5x + 6$ =",
      "show": "$(x - 2)(x - 3)$",
      "level": 2,
+     "hint": "Find two numbers that multiply to the last number and add to the middle number.",
      "explain": "Two numbers that multiply to $6$ and add to $-5$: $x^2 - 5x + 6 = (x - 2)(x - 3)$.",
      "form": "product",
      "factors": 2
@@ -559,6 +596,7 @@
      "label": "$x^2 - x - 6$ =",
      "show": "$(x - 3)(x + 2)$",
      "level": 2,
+     "hint": "Find two numbers that multiply to the last number and add to the middle number.",
      "explain": "Two numbers that multiply to $-6$ and add to $-1$: $x^2 - x - 6 = (x - 3)(x + 2)$.",
      "form": "product",
      "factors": 2
@@ -574,6 +612,7 @@
      "label": "$x^2 - x - 12$ =",
      "show": "$(x - 4)(x + 3)$",
      "level": 2,
+     "hint": "Find two numbers that multiply to the last number and add to the middle number.",
      "explain": "Two numbers that multiply to $-12$ and add to $-1$: $x^2 - x - 12 = (x - 4)(x + 3)$.",
      "form": "product",
      "factors": 2
@@ -589,6 +628,7 @@
      "label": "$x^2 + 8x + 15$ =",
      "show": "$(x + 3)(x + 5)$",
      "level": 2,
+     "hint": "Find two numbers that multiply to the last number and add to the middle number.",
      "explain": "Two numbers that multiply to $15$ and add to $8$: $x^2 + 8x + 15 = (x + 3)(x + 5)$.",
      "form": "product",
      "factors": 2
@@ -604,6 +644,7 @@
      "label": "$x^2 - 7x + 10$ =",
      "show": "$(x - 2)(x - 5)$",
      "level": 2,
+     "hint": "Find two numbers that multiply to the last number and add to the middle number.",
      "explain": "Two numbers that multiply to $10$ and add to $-7$: $x^2 - 7x + 10 = (x - 2)(x - 5)$.",
      "form": "product",
      "factors": 2
@@ -619,6 +660,7 @@
      "label": "$x^2 + 2x - 8$ =",
      "show": "$(x + 4)(x - 2)$",
      "level": 2,
+     "hint": "Find two numbers that multiply to the last number and add to the middle number.",
      "explain": "Two numbers that multiply to $-8$ and add to $2$: $x^2 + 2x - 8 = (x + 4)(x - 2)$.",
      "form": "product",
      "factors": 2
@@ -634,6 +676,7 @@
      "label": "$x^2 - 3x - 10$ =",
      "show": "$(x - 5)(x + 2)$",
      "level": 2,
+     "hint": "Find two numbers that multiply to the last number and add to the middle number.",
      "explain": "Two numbers that multiply to $-10$ and add to $-3$: $x^2 - 3x - 10 = (x - 5)(x + 2)$.",
      "form": "product",
      "factors": 2
@@ -649,6 +692,7 @@
      "label": "$x^2 + 9x + 20$ =",
      "show": "$(x + 4)(x + 5)$",
      "level": 2,
+     "hint": "Find two numbers that multiply to the last number and add to the middle number.",
      "explain": "Two numbers that multiply to $20$ and add to $9$: $x^2 + 9x + 20 = (x + 4)(x + 5)$.",
      "form": "product",
      "factors": 2
@@ -664,6 +708,7 @@
      "label": "$x^2 - 7x + 6$ =",
      "show": "$(x - 1)(x - 6)$",
      "level": 2,
+     "hint": "Find two numbers that multiply to the last number and add to the middle number.",
      "explain": "Two numbers that multiply to $6$ and add to $-7$: $x^2 - 7x + 6 = (x - 1)(x - 6)$.",
      "form": "product",
      "factors": 2
@@ -679,6 +724,7 @@
      "label": "$x^2 - 6x - 7$ =",
      "show": "$(x + 1)(x - 7)$",
      "level": 2,
+     "hint": "Find two numbers that multiply to the last number and add to the middle number.",
      "explain": "Two numbers that multiply to $-7$ and add to $-6$: $x^2 - 6x - 7 = (x + 1)(x - 7)$.",
      "form": "product",
      "factors": 2
@@ -694,6 +740,7 @@
      "label": "$x^2 - 4x - 12$ =",
      "show": "$(x - 6)(x + 2)$",
      "level": 2,
+     "hint": "Find two numbers that multiply to the last number and add to the middle number.",
      "explain": "Two numbers that multiply to $-12$ and add to $-4$: $x^2 - 4x - 12 = (x - 6)(x + 2)$.",
      "form": "product",
      "factors": 2
@@ -709,6 +756,7 @@
      "label": "$x^2 + 7x + 6$ =",
      "show": "$(x + 6)(x + 1)$",
      "level": 2,
+     "hint": "Find two numbers that multiply to the last number and add to the middle number.",
      "explain": "Two numbers that multiply to $6$ and add to $7$: $x^2 + 7x + 6 = (x + 6)(x + 1)$.",
      "form": "product",
      "factors": 2
@@ -724,6 +772,7 @@
      "label": "$x^2 + 6x + 9$ =",
      "show": "$(x + 3)^2$",
      "level": 2,
+     "hint": "Find two numbers that multiply to the last number and add to the middle number.",
      "explain": "The same factor twice: $x^2 + 6x + 9 = (x + 3)^2$.",
      "form": "product",
      "factors": 2
@@ -739,6 +788,7 @@
      "label": "$x^2 - 10x + 25$ =",
      "show": "$(x - 5)^2$",
      "level": 2,
+     "hint": "Find two numbers that multiply to the last number and add to the middle number.",
      "explain": "The same factor twice: $x^2 - 10x + 25 = (x - 5)^2$.",
      "form": "product",
      "factors": 2
@@ -754,6 +804,7 @@
      "label": "$x^2 + 2x + 1$ =",
      "show": "$(x + 1)^2$",
      "level": 2,
+     "hint": "Find two numbers that multiply to the last number and add to the middle number.",
      "explain": "The same factor twice: $x^2 + 2x + 1 = (x + 1)^2$.",
      "form": "product",
      "factors": 2
@@ -769,6 +820,7 @@
      "label": "$x^2 - 8x + 16$ =",
      "show": "$(x - 4)^2$",
      "level": 2,
+     "hint": "Find two numbers that multiply to the last number and add to the middle number.",
      "explain": "The same factor twice: $x^2 - 8x + 16 = (x - 4)^2$.",
      "form": "product",
      "factors": 2
@@ -784,6 +836,7 @@
      "label": "$4x^2 + 4x + 1$ =",
      "show": "$(2x + 1)^2$",
      "level": 2,
+     "hint": "Multiply the first and last numbers. Find two numbers with that product that add to the middle number, then split the middle term.",
      "explain": "The same factor twice: $4x^2 + 4x + 1 = (2x + 1)^2$.",
      "form": "product",
      "factors": 2
@@ -799,6 +852,7 @@
      "label": "$2x^2 + 10x + 12$ =",
      "show": "$2(x + 2)(x + 3)$",
      "level": 2,
+     "hint": "Pull out the common factor first. Then look at what is left and factor again.",
      "explain": "Common factor first, then factor what is left: $2(x + 2)(x + 3)$.",
      "form": "product",
      "factors": 2
@@ -814,6 +868,7 @@
      "label": "$3x^2 - 12$ =",
      "show": "$3(x - 2)(x + 2)$",
      "level": 2,
+     "hint": "Pull out the common factor first. Then look at what is left and factor again.",
      "explain": "Common factor first, then factor what is left: $3(x - 2)(x + 2)$.",
      "form": "product",
      "factors": 2
@@ -829,6 +884,7 @@
      "label": "$x^3 - 4x$ =",
      "show": "$x(x - 2)(x + 2)$",
      "level": 2,
+     "hint": "Pull out the common factor first. Then look at what is left and factor again.",
      "explain": "Common factor first, then factor what is left: $x(x - 2)(x + 2)$.",
      "form": "product",
      "factors": 3
@@ -844,6 +900,7 @@
      "label": "$x^3 + 5x^2 + 6x$ =",
      "show": "$x(x + 2)(x + 3)$",
      "level": 2,
+     "hint": "Pull out the common factor first. Then look at what is left and factor again.",
      "explain": "Common factor first, then factor what is left: $x(x + 2)(x + 3)$.",
      "form": "product",
      "factors": 3
@@ -859,6 +916,7 @@
      "label": "$5x^2 - 5$ =",
      "show": "$5(x - 1)(x + 1)$",
      "level": 2,
+     "hint": "Pull out the common factor first. Then look at what is left and factor again.",
      "explain": "Common factor first, then factor what is left: $5(x - 1)(x + 1)$.",
      "form": "product",
      "factors": 2
@@ -874,6 +932,7 @@
      "label": "$4x^2 - 16x + 16$ =",
      "show": "$4(x - 2)^2$",
      "level": 2,
+     "hint": "Pull out the common factor first. Then look at what is left and factor again.",
      "explain": "Common factor first, then factor what is left: $4(x - 2)^2$.",
      "form": "product",
      "factors": 2
@@ -889,6 +948,7 @@
      "label": "$x^3 - x$ =",
      "show": "$x(x - 1)(x + 1)$",
      "level": 2,
+     "hint": "Pull out the common factor first. Then look at what is left and factor again.",
      "explain": "Common factor first, then factor what is left: $x(x - 1)(x + 1)$.",
      "form": "product",
      "factors": 3
@@ -904,6 +964,7 @@
      "label": "$3x^2 + 3x - 18$ =",
      "show": "$3(x + 3)(x - 2)$",
      "level": 2,
+     "hint": "Pull out the common factor first. Then look at what is left and factor again.",
      "explain": "Common factor first, then factor what is left: $3(x + 3)(x - 2)$.",
      "form": "product",
      "factors": 2
@@ -919,6 +980,7 @@
      "label": "$2x^2 + 7x + 3$ =",
      "show": "$(2x + 1)(x + 3)$",
      "level": 3,
+     "hint": "Multiply the first and last numbers. Find two numbers with that product that add to the middle number, then split the middle term.",
      "explain": "$2x^2 + 7x + 3 = (2x + 1)(x + 3)$. Multiply it back out to check the middle term.",
      "form": "product",
      "factors": 2
@@ -934,6 +996,7 @@
      "label": "$3x^2 + 5x + 2$ =",
      "show": "$(3x + 2)(x + 1)$",
      "level": 3,
+     "hint": "Multiply the first and last numbers. Find two numbers with that product that add to the middle number, then split the middle term.",
      "explain": "$3x^2 + 5x + 2 = (3x + 2)(x + 1)$. Multiply it back out to check the middle term.",
      "form": "product",
      "factors": 2
@@ -949,6 +1012,7 @@
      "label": "$2x^2 - 5x - 3$ =",
      "show": "$(2x + 1)(x - 3)$",
      "level": 3,
+     "hint": "Multiply the first and last numbers. Find two numbers with that product that add to the middle number, then split the middle term.",
      "explain": "$2x^2 - 5x - 3 = (2x + 1)(x - 3)$. Multiply it back out to check the middle term.",
      "form": "product",
      "factors": 2
@@ -964,6 +1028,7 @@
      "label": "$2x^2 + x - 6$ =",
      "show": "$(2x - 3)(x + 2)$",
      "level": 3,
+     "hint": "Multiply the first and last numbers. Find two numbers with that product that add to the middle number, then split the middle term.",
      "explain": "$2x^2 + x - 6 = (2x - 3)(x + 2)$. Multiply it back out to check the middle term.",
      "form": "product",
      "factors": 2
@@ -979,6 +1044,7 @@
      "label": "$3x^2 - 10x + 3$ =",
      "show": "$(3x - 1)(x - 3)$",
      "level": 3,
+     "hint": "Multiply the first and last numbers. Find two numbers with that product that add to the middle number, then split the middle term.",
      "explain": "$3x^2 - 10x + 3 = (3x - 1)(x - 3)$. Multiply it back out to check the middle term.",
      "form": "product",
      "factors": 2
@@ -994,6 +1060,7 @@
      "label": "$4x^2 - 4x - 3$ =",
      "show": "$(2x + 1)(2x - 3)$",
      "level": 3,
+     "hint": "Multiply the first and last numbers. Find two numbers with that product that add to the middle number, then split the middle term.",
      "explain": "$4x^2 - 4x - 3 = (2x + 1)(2x - 3)$. Multiply it back out to check the middle term.",
      "form": "product",
      "factors": 2
@@ -1009,6 +1076,7 @@
      "label": "$6x^2 + x - 1$ =",
      "show": "$(3x - 1)(2x + 1)$",
      "level": 3,
+     "hint": "Multiply the first and last numbers. Find two numbers with that product that add to the middle number, then split the middle term.",
      "explain": "$6x^2 + x - 1 = (3x - 1)(2x + 1)$. Multiply it back out to check the middle term.",
      "form": "product",
      "factors": 2
@@ -1024,6 +1092,7 @@
      "label": "$5x^2 + 9x - 2$ =",
      "show": "$(5x - 1)(x + 2)$",
      "level": 3,
+     "hint": "Multiply the first and last numbers. Find two numbers with that product that add to the middle number, then split the middle term.",
      "explain": "$5x^2 + 9x - 2 = (5x - 1)(x + 2)$. Multiply it back out to check the middle term.",
      "form": "product",
      "factors": 2
@@ -1039,6 +1108,7 @@
      "label": "factored =",
      "show": "$(x^2 + 3)(x + 2)$",
      "level": 3,
+     "hint": "Group the first two terms and the last two. Pull a common factor from each pair; the parentheses should match.",
      "explain": "Group the first two terms and the last two, and pull a common factor from each: $(x^2 + 3)(x + 2)$.",
      "form": "product",
      "factors": 2
@@ -1054,6 +1124,7 @@
      "label": "factored =",
      "show": "$(x^2 + 4)(x - 1)$",
      "level": 3,
+     "hint": "Group the first two terms and the last two. Pull a common factor from each pair; the parentheses should match.",
      "explain": "Group the first two terms and the last two, and pull a common factor from each: $(x^2 + 4)(x - 1)$.",
      "form": "product",
      "factors": 2
@@ -1069,6 +1140,7 @@
      "label": "factored =",
      "show": "$(x - 2)(x + 2)(x + 3)$",
      "level": 3,
+     "hint": "Group the first two terms and the last two. Pull a common factor from each pair; the parentheses should match.",
      "explain": "Group the first two terms and the last two, and pull a common factor from each: $(x - 2)(x + 2)(x + 3)$.",
      "form": "product",
      "factors": 3
@@ -1084,6 +1156,7 @@
      "label": "factored =",
      "show": "$(x^2 + 4)(2x + 1)$",
      "level": 3,
+     "hint": "Group the first two terms and the last two. Pull a common factor from each pair; the parentheses should match.",
      "explain": "Group the first two terms and the last two, and pull a common factor from each: $(x^2 + 4)(2x + 1)$.",
      "form": "product",
      "factors": 2
@@ -1100,6 +1173,7 @@
      "label": "$x$ =",
      "noneText": "There are no solutions",
      "level": 3,
+     "hint": "Factor first. A product is 0 only when one of its factors is 0, so set each factor equal to 0.",
      "explain": "$x^2 - 5x + 6 = (x - 3)(x - 2)$, and a product is 0 only when one of its factors is 0."
     },
     {
@@ -1114,6 +1188,7 @@
      "label": "$x$ =",
      "noneText": "There are no solutions",
      "level": 3,
+     "hint": "Factor first. A product is 0 only when one of its factors is 0, so set each factor equal to 0.",
      "explain": "$x^2 + 3x - 10 = (x - 2)(x + 5)$, and a product is 0 only when one of its factors is 0."
     },
     {
@@ -1128,6 +1203,7 @@
      "label": "$x$ =",
      "noneText": "There are no solutions",
      "level": 3,
+     "hint": "Factor first. A product is 0 only when one of its factors is 0, so set each factor equal to 0.",
      "explain": "$x^2 - 16 = (x - 4)(x + 4)$, and a product is 0 only when one of its factors is 0."
     },
     {
@@ -1142,6 +1218,7 @@
      "label": "$x$ =",
      "noneText": "There are no solutions",
      "level": 3,
+     "hint": "Factor first. A product is 0 only when one of its factors is 0, so set each factor equal to 0.",
      "explain": "$x^2 - 7x = x(x - 7)$, and a product is 0 only when one of its factors is 0."
     },
     {
@@ -1156,6 +1233,7 @@
      "label": "$x$ =",
      "noneText": "There are no solutions",
      "level": 3,
+     "hint": "Factor first. A product is 0 only when one of its factors is 0, so set each factor equal to 0.",
      "explain": "$2x^2 - 8x + 6 = 2(x - 3)(x - 1)$, and a product is 0 only when one of its factors is 0."
     },
     {
@@ -1171,6 +1249,7 @@
      "label": "$x$ =",
      "noneText": "There are no solutions",
      "level": 3,
+     "hint": "Factor first. A product is 0 only when one of its factors is 0, so set each factor equal to 0.",
      "explain": "$x^3 - 9x = x(x - 3)(x + 3)$, and a product is 0 only when one of its factors is 0."
     }
    ]

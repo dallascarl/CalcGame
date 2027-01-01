@@ -29,6 +29,7 @@
        "$sech^2(x)$"
       ]
      ],
+     "hint": "These are like the trig derivatives, but with fewer minus signs.",
      "explain": "No minus sign on the derivative of cosh."
     },
     {
@@ -36,6 +37,7 @@
      "type": "tf",
      "text": "$$frac{d}{dx} cosh(x) = -sinh(x)$$",
      "answer": false,
+     "hint": "Differentiate $frac{e^x + e^(-x)}{2}$. Is there a minus sign in front of the whole answer?",
      "explain": "Unlike cosine, there is no minus sign: $frac{d}{dx} cosh(x) = sinh(x)$."
     },
     {
@@ -49,6 +51,7 @@
       "$frac{e^x}{2}$"
      ],
      "answer": 0,
+     "hint": "It has to be 0 when $x = 0$.",
      "explain": "And cosh has the plus sign."
     }
    ]
@@ -77,6 +80,7 @@
      "label": "$f'(x)$ =",
      "show": "$3cosh(3x)$",
      "level": 2,
+     "hint": "$sinh$ and $cosh$ turn into each other, with no minus sign. Then use the product or chain rule as usual.",
      "explain": "$3cosh(3x)$"
     },
     {
@@ -98,6 +102,7 @@
      "label": "$f'(x)$ =",
      "show": "$2xsinh(x^2)$",
      "level": 2,
+     "hint": "$sinh$ and $cosh$ turn into each other, with no minus sign. Then use the product or chain rule as usual.",
      "explain": "$2xsinh(x^2)$"
     },
     {
@@ -119,6 +124,7 @@
      "label": "$f'(x)$ =",
      "show": "$5cosh(x)$",
      "level": 2,
+     "hint": "$sinh$ and $cosh$ turn into each other, with no minus sign. Then use the product or chain rule as usual.",
      "explain": "$5cosh(x)$"
     },
     {
@@ -140,11 +146,13 @@
      "label": "$f'(x)$ =",
      "show": "$2sinh(2x)$",
      "level": 2,
+     "hint": "$sinh$ and $cosh$ turn into each other, with no minus sign. Then use the product or chain rule as usual.",
      "explain": "$2sinh(2x)$"
     },
     {
      "id": "D5",
      "level": 2,
+     "hint": "$sinh$ and $cosh$ turn into each other, with no minus sign. Then use the product or chain rule as usual.",
      "explain": "$sinh(x) + xcosh(x)$",
      "type": "mc",
      "text": "Find the derivative of $f(x) = xsinh(x)$.\n$f'(x)$ =",
@@ -159,6 +167,7 @@
     {
      "id": "D6",
      "level": 2,
+     "hint": "$sinh$ and $cosh$ turn into each other, with no minus sign. Then use the product or chain rule as usual.",
      "explain": "$cosh(x)^2 + sinh(x)^2$",
      "type": "mc",
      "text": "Find the derivative of $f(x) = sinh(x)cosh(x)$.\n$f'(x)$ =",
@@ -189,6 +198,7 @@
      "label": "$f'(x)$ =",
      "show": "$2cosh(x)sinh(x)$",
      "level": 2,
+     "hint": "$sinh$ and $cosh$ turn into each other, with no minus sign. Then use the product or chain rule as usual.",
      "explain": "$2cosh(x)sinh(x)$"
     },
     {
@@ -210,6 +220,7 @@
      "label": "$f'(x)$ =",
      "show": "$e^xcosh(e^x)$",
      "level": 2,
+     "hint": "$sinh$ and $cosh$ turn into each other, with no minus sign. Then use the product or chain rule as usual.",
      "explain": "$e^xcosh(e^x)$"
     },
     {
@@ -231,6 +242,7 @@
      "label": "$f'(x)$ =",
      "show": "$frac{1}{cosh(x)^2}$",
      "level": 2,
+     "hint": "$sinh$ and $cosh$ turn into each other, with no minus sign. Then use the product or chain rule as usual.",
      "explain": "$frac{1}{cosh(x)^2}$"
     },
     {
@@ -252,6 +264,7 @@
      "label": "$f'(x)$ =",
      "show": "$frac{sinh(x)}{cosh(x)}$",
      "level": 2,
+     "hint": "$sinh$ and $cosh$ turn into each other, with no minus sign. Then use the product or chain rule as usual.",
      "explain": "$frac{sinh(x)}{cosh(x)}$"
     },
     {
@@ -273,11 +286,13 @@
      "label": "$f'(x)$ =",
      "show": "$cosh(x) + sinh(x)$",
      "level": 2,
+     "hint": "$sinh$ and $cosh$ turn into each other, with no minus sign. Then use the product or chain rule as usual.",
      "explain": "$cosh(x) + sinh(x)$"
     },
     {
      "id": "D12",
      "level": 2,
+     "hint": "$sinh$ and $cosh$ turn into each other, with no minus sign. Then use the product or chain rule as usual.",
      "explain": "$e^xcosh(x) + e^xsinh(x)$",
      "type": "mc",
      "text": "Find the derivative of $f(x) = e^xcosh(x)$.\n$f'(x)$ =",
@@ -308,11 +323,13 @@
      "label": "$f'(x)$ =",
      "show": "$4sinh(4x + 1)$",
      "level": 2,
+     "hint": "$sinh$ and $cosh$ turn into each other, with no minus sign. Then use the product or chain rule as usual.",
      "explain": "$4sinh(4x + 1)$"
     },
     {
      "id": "D14",
      "level": 2,
+     "hint": "$sinh$ and $cosh$ turn into each other, with no minus sign. Then use the product or chain rule as usual.",
      "explain": "$frac{cosh(sqrt(x))}{2sqrt(x)}$",
      "type": "mc",
      "text": "Find the derivative of $f(x) = sinh(sqrt(x))$.\n$f'(x)$ =",
@@ -331,6 +348,7 @@
      "answer": 0,
      "label": "$sinh(0)$ =",
      "level": 1,
+     "hint": "Use $sinh(x) = frac{e^x - e^(-x)}{2}$ and $cosh(x) = frac{e^x + e^(-x)}{2}$.",
      "explain": "Use the definition with $e^x$: $0$."
     },
     {
@@ -340,6 +358,7 @@
      "answer": 1,
      "label": "$cosh(0)$ =",
      "level": 1,
+     "hint": "Use $sinh(x) = frac{e^x - e^(-x)}{2}$ and $cosh(x) = frac{e^x + e^(-x)}{2}$.",
      "explain": "Use the definition with $e^x$: $1$."
     },
     {
@@ -349,6 +368,7 @@
      "answer": 0,
      "label": "$tanh(0)$ =",
      "level": 1,
+     "hint": "Use $sinh(x) = frac{e^x - e^(-x)}{2}$ and $cosh(x) = frac{e^x + e^(-x)}{2}$.",
      "explain": "Use the definition with $e^x$: $0$."
     },
     {
@@ -358,6 +378,7 @@
      "answer": 1.25,
      "label": "$cosh(ln(2))$ =",
      "level": 1,
+     "hint": "Use $sinh(x) = frac{e^x - e^(-x)}{2}$ and $cosh(x) = frac{e^x + e^(-x)}{2}$.",
      "explain": "Use the definition with $e^x$: $5/4$."
     },
     {
@@ -367,6 +388,7 @@
      "answer": 1.333333,
      "label": "$sinh(ln(3))$ =",
      "level": 1,
+     "hint": "Use $sinh(x) = frac{e^x - e^(-x)}{2}$ and $cosh(x) = frac{e^x + e^(-x)}{2}$.",
      "explain": "Use the definition with $e^x$: $4/3$."
     }
    ]

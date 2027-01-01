@@ -323,6 +323,7 @@ function toast(m){const t=document.createElement('div');t.className='toast';t.se
 function feedback(el,ok,msg,note){
   el.hidden=false;el.className='fb '+(ok?'good':'bad');
   el.innerHTML='<strong>'+(ok?'✓ Correct':'✗ Not quite')+'</strong>'+(msg?'<span>'+fmt(msg)+'</span>':'')+(note?'<em>'+esc(note)+'</em>':'');
+  if(CTX!=='exam')HELP.link($('span',el),new Set());
   el.scrollIntoView({block:'nearest'});
 }
 function enterKey(btn){
@@ -366,8 +367,8 @@ function mountItem(it,host,onChange){
     match:mountMatch,pick:mountPick,mvt:mountMVT,linear:mountLinear,diff:mountDiff,
     tap:mountTap,expr:mountExpr,interval:mountInterval,order:mountOrder,steps:mountSteps,sketch:mountSketch,optim:mountOptim,rr:mountRR,curvex:mountCurvex,ratio:mountRatio,
     secant:mountSecant,dtrace:mountDtrace,riemann:mountRiemann,lim:mountLim,
-    cancel:mountCancel,transform:mountTransform,ucircle:mountUcircle}[it.type];
-  return M(it,$('.ix',host),onChange,host);
+    cancel:mountCancel,transform:mountTransform,ucircle:mountUcircle,cards:mountCards}[it.type];
+  const C=M(it,$('.ix',host),onChange,host); HELP.decorate(it,host); return C;
 }
 function answerLabel(q){
   if(q.ask==='absmax')return 'Absolute maximum =';
@@ -1110,7 +1111,7 @@ function home(){
       a+=act('lesson:'+l.id,lname(d,i),pre+(st.done?'done ✓':st.at>0?'step '+(st.at+1)+' of '+l.slides.length:sug||l.slides.length+' steps'),false,WHEN.lesson);
       drillKinds(d).filter(k=>d.drills[k].after===l.id).forEach(dAct);});
     drillKinds(d).filter(k=>!d.drills[k].after||!L.some(l=>l.id===d.drills[k].after)).forEach(dAct);
-    return h+'<div class="acts">'+a+'</div>'+(isInstructor()?'<p class="tiny"><button class="link" data-go="key">Answer key: every question at a glance</button></p>':'')+ACCT.codeHTML(MAP,n);
+    return h+'<div class="acts">'+a+'</div><button class="look-b" data-look>Look up formulas and words</button>'+(isInstructor()?'<p class="tiny"><button class="link" data-go="key">Answer key: every question at a glance</button></p>':'')+ACCT.codeHTML(MAP,n);
   };
   const select=id=>{
     const n=nodeById(id),d=n.deck?DECKS[n.deck]:null; S.pos[MAP.id]=id; save(); DECK=d&&!d.error?d:null;
@@ -1140,6 +1141,32 @@ function home(){
   place(nodeById(S.pos[MAP.id])); select(S.pos[MAP.id]); ch.scrollIntoView({block:'center'});
 }
 
+/* ---------- what comes next: the Continue button at the end of a lesson or a set ---------- */
+/* the parts of a stop in the order the stop panel lists them */
+function actsOf(d){
+  const L=lessonsOf(d),K=drillKinds(d),out=[],dr=k=>out.push({to:'drill:'+k,name:d.drills[k].title,done:drillPassed(d,k),after:k==='practice'});
+  L.forEach((l,i)=>{out.push({to:'lesson:'+l.id,name:lname(d,i)+(L.length>1&&l.title?': '+l.title:''),done:lp(d,l.id).done});K.filter(k=>d.drills[k].after===l.id).forEach(dr);});
+  K.filter(k=>!L.some(l=>l.id===d.drills[k].after)).forEach(dr); return out;
+}
+/* the next stop on the main path that is not cleared yet: later in this world, then earlier, then the next worlds */
+function nextStop(){
+  const ok=n=>(n.kind==='main'||n.kind==='boss')&&n.deck&&DECKS[n.deck]&&!DECKS[n.deck].error,by=(a,b)=>a.y-b.y||a.x-b.x;
+  const here=nodeById(S.pos[MAP.id]),L=MAP.nodes.filter(ok).sort(by),pos=n=>here?by(n,here):1;
+  const pick=L.find(n=>pos(n)>0&&!nodeCleared(n))||L.find(n=>n!==here&&!nodeCleared(n));
+  if(pick)return {map:MAP,node:pick};
+  for(const w of WORLDS.slice(WORLDS.indexOf(MAP)+1)){const n=w.nodes.filter(ok).sort(by).find(x=>!nodeCleared(x));if(n)return {map:w,node:n};}
+  return null;
+}
+/* after finishing "to" (like "lesson:main"): the next unfinished part of this stop, or else the next stop */
+function nextUp(to){
+  const A=actsOf(DECK),i=A.findIndex(a=>a.to===to),a=A.slice(i+1).find(x=>!x.done)||(S.preview?null:A.slice(0,Math.max(i,0)).find(x=>!x.done)),st=nextStop();
+  const stop=st&&{go(){MAP=st.map;S.world=MAP.id;S.pos[MAP.id]=st.node.id;save();DECK=DECKS[st.node.deck];const B=actsOf(DECK);go((B.find(x=>!x.done)||B[0]).to);},name:(st.map!==MAP?'World '+st.map.world+': ':'')+st.node.title,stop:true};
+  return {main:a?{go(){go(a.to);},name:a.name,after:a.after}:stop,stop:a?stop:null};
+}
+const contBtn=N=>N.main?'<button class="btn cont" data-cont="main"><span>Continue</span><small>'+esc(N.main.name)+'</small></button>':'<button class="btn" data-go="home">Back to the map</button>';
+const stopLink=N=>N.main&&N.main.after&&N.stop?'<p class="tiny">Practice is your after-class work. Do it now, or <button class="link" data-cont="stop">go on to '+esc(N.stop.name)+'</button>.</p>':'';
+const wireCont=N=>app.querySelectorAll('[data-cont]').forEach(b=>{b.onclick=()=>N[b.dataset.cont].go();});
+
 /* ---------- lesson ---------- */
 /* The lesson remembers where the student is (also after leaving by accident). ‹ and › move freely:
    nothing is locked, but a lesson earns its game play only once every step has been done. */
@@ -1168,10 +1195,14 @@ function lesson(id){
         p.at=0;
         if(!S.preview){p.done=true;if(!miss&&!p.played){p.played=true;won=awardPlay();}ACCT.done('lesson',LS.id);}
         save();
-        const nxt=L.slice(k+1).find(l=>!lp(DECK,l.id).done),play=won?' You earned a game play!':'';
-        home(); toast(S.preview?'End of lesson (preview)':!before&&deckCleared(DECK)?'Stop cleared!'+play:
-          miss?'Lesson done. You skipped '+miss+(miss===1?' step':' steps')+'; finish '+(miss===1?'it':'them')+' for a game play.':
-          nxt?'Lesson done. Next: '+lname(DECK,L.indexOf(nxt))+', '+nxt.title+'.'+play:'Lesson done. On to the drills!'+play); return; }
+        const N=nextUp('lesson:'+LS.id);
+        screen({top:bar(lname(DECK,k),100),
+          body:'<div class="done"><p class="eyebrow">'+esc(DECK.title)+'</p><h2>'+(S.preview?'End of lesson (preview)':'Lesson done ✓')+'</h2>'+
+            (!S.preview&&!before&&deckCleared(DECK)?'<p class="verdict">Stop cleared!</p>':'')+
+            (S.preview?'':miss?'<p class="txt">You skipped '+miss+(miss===1?' step':' steps')+'. Finish '+(miss===1?'it':'them')+' for a game play. <button class="link" data-go="lesson:'+LS.id+'">Go back to the lesson</button></p>':won?'<p class="txt">You earned a game play!</p>':'')+
+            stopLink(N)+(S.plays>0?'<div class="row"><button class="btn small ghost" data-go="game">Play Match Board · '+S.plays+'</button></div>':'')+'</div>',
+          foot:'<button class="btn ghost" data-go="home">Map</button>'+contBtn(N)});
+        wireCont(N); if($('[data-cont="main"]'))enterKey($('[data-cont="main"]')); return; }
       i++; show();
     };
     goB.onclick=()=>{
@@ -1264,7 +1295,7 @@ function drill(kind){
     R.over=true; const res=answered(); let n=res.length,score=res.filter(r=>r.ok).length;
     if(mode==='all'){const f=firstTry();n=Object.keys(f).length;score=Object.values(f).filter(Boolean).length;}
     const allDone=mode!=='all'||R.ids.slice(R.i).length===0;
-    let msg='Preview mode: nothing was recorded, so no Match Board play was earned. A student who finishes this set earns a play and sees the Play Match Board button here.',cleared='',passNow=false;
+    let msg='Preview mode: nothing was recorded, so no Match Board play was earned. A student who finishes this set earns a play.',cleared='',passNow=false;
     if(!S.preview){ rollDay(); const key=DECK.id+':'+kind,before=deckCleared(DECK);
       passNow=mode==='all'?allDone:mode==='pool'?(n>=R.n&&score>=poolNeed(R.n)):exam||staged||R.passed||(n>0&&score/n>=RULES.passPct-1e-9);
       if(passNow)p.pass[kind]=true;
@@ -1285,13 +1316,17 @@ function drill(kind){
       :'<p class="txt"><strong>Not passed yet.</strong> You need '+poolNeed(R.n)+' of '+R.n+' ('+Math.round(100*RULES.passPct)+'%). A new set pulls different problems from the pool of '+all.length+'.</p>';
     else if(mode==='all')passLine=allDone?'<p class="verdict">Done ✓ Every question answered.</p>':'<p class="txt">Some questions are still waiting. Open this drill again to finish them.</p>';
     else passLine=ps?'<p class="verdict">'+(M.mastered?'Mastered ★':'Passed ✓')+'</p>':'<p class="txt">Not passed yet. Get '+RULES.passRun+' right in a row, or '+Math.round(100*RULES.passPct)+'% on a set.</p>';
+    /* passed (or only practicing): move on. Not passed yet: a new set is the main button */
+    const N=nextUp('drill:'+kind),moveOn=S.preview||ps||passNow,setName=mode==='all'?'Do it again':mode==='pool'?'New set':'Another set';
+    const again='<div class="row">'+(S.plays>0?'<button class="btn small ghost" data-go="game">Play Match Board · '+S.plays+'</button>':'')+(moveOn?'<button class="btn small ghost" data-go="drill:'+kind+'">'+setName+'</button>':N.main?'<button class="btn small ghost" data-cont="main">'+(N.main.name==='Lesson'?'Do the lesson':'Go on to '+esc(N.main.name))+'</button>':'')+'</div>'+(moveOn?stopLink(N):'');
     const head=mode==='all'?'<p class="big">'+score+'<small> of '+n+' on the first try</small></p>':'<p class="big">'+score+'<small> of '+n+'</small></p>';
     screen({top:bar(D.title,100),
       body:'<div class="done"><p class="eyebrow">'+(exam?'Practice test complete':'Set complete')+'</p>'+head+
         (exam?'<p class="txt">'+pct+'% · '+Math.floor(sec/60)+' min '+(sec%60)+' s'+(pct>=90?' · Test ready!':pct>=75?' · Close. Shore up the red topics.':' · Keep practicing the red topics.')+'</p>':'')+
         passLine+cleared+topicTable(res)+'<p class="txt">'+msg+'</p>'+
-        (mode==='all'?'':'<p class="tiny">Mastery: '+M.ok+' of the last '+M.n+' right (★ at '+Math.ceil(RULES.masterPct*M.w-1e-9)+' of '+M.w+')</p><span class="meter"><i style="width:'+(M.w?100*Math.min(1,M.ok/Math.ceil(RULES.masterPct*M.w-1e-9)):0)+'%"></i></span>')+review+'</div>',
-      foot:'<button class="btn ghost" data-go="home">Map</button>'+(S.plays>0&&(passNow||mode!=='pool')?'<button class="btn" data-go="game">Play Match Board</button>':'<button class="btn" data-go="drill:'+kind+'">'+(mode==='pool'?'New set':'Another set')+'</button>')});
+        (mode==='all'?'':'<p class="tiny">Mastery: '+M.ok+' of the last '+M.n+' right (★ at '+Math.ceil(RULES.masterPct*M.w-1e-9)+' of '+M.w+')</p><span class="meter"><i style="width:'+(M.w?100*Math.min(1,M.ok/Math.ceil(RULES.masterPct*M.w-1e-9)):0)+'%"></i></span>')+again+review+'</div>',
+      foot:'<button class="btn ghost" data-go="home">Map</button>'+(moveOn?contBtn(N):'<button class="btn" data-go="drill:'+kind+'">'+setName+'</button>')});
+    wireCont(N); if(moveOn&&$('[data-cont="main"]'))enterKey($('[data-cont="main"]'));
   };
   /* the line above each question: which part of the set this is, and (pool) how the set is going */
   const status=q=>{
@@ -1375,7 +1410,7 @@ function drill(kind){
 /* ---------- answer key (instructor only): every lesson step and drill question with its answer ---------- */
 function keyItem(q,n,stages){
   const kind={info:'info',explore:'explorer',extrema:'walk-through',newton:'Newton explorer',bisect:'bisection game',mvt:'MVT explorer',linear:'linearization explorer',diff:'differentials explorer',
-    optim:'optimization explorer',rr:'related-rates scene',curvex:'curve explorer',ratio:'limit tug-of-war',tap:'tap the graph',secant:'secant explorer',dtrace:'derivative tracer',riemann:'Riemann sum explorer',cancel:'cancel the factors',transform:'move the graph',ucircle:'unit circle'}[q.type]||q.type;
+    optim:'optimization explorer',rr:'related-rates scene',curvex:'curve explorer',ratio:'limit tug-of-war',tap:'tap the graph',secant:'secant explorer',dtrace:'derivative tracer',riemann:'Riemann sum explorer',cancel:'cancel the factors',transform:'move the graph',ucircle:'unit circle',cards:'tap-to-open cards'}[q.type]||q.type;
   let h='<div class="ak-q"><div class="ak-h"><b>'+esc(n)+'</b><span>'+esc(q.id||'')+' · '+esc(kind)+(q.stage?' · '+esc(((stages||[]).find(s=>s.id===q.stage)||{title:q.stage}).title):'')+(q.topic?' · '+esc(q.topic):'')+(q.level?' · level '+q.level:'')+'</span></div>';
   if(q.title)h+='<p><strong>'+fmt(q.title)+'</strong></p>';
   if(q.type==='bank')h+='<p>'+fmt(String(q.text).split('___').map((t,i,a)=>i<a.length-1?t+'【'+q.blanks[i]+'】':t).join(''))+'</p>';
@@ -1392,6 +1427,8 @@ function keyItem(q,n,stages){
   else if(q.type==='sketch')h+='<p class="ak-a"><strong>Data given:</strong> '+((q.data||{}).lines||[]).map(fmt).join(' · ')+'</p><div class="ak-g">'+plot({window:q.window,pieces:[{expr:q.fn,from:q.window[0],to:q.window[1]}]},false).svg+'</div>';
   else if(q.type==='newton')h+='<p class="ak-a tiny">$f(x)$ = '+fmt('$'+q.fn+'$')+(q.pick===false?', starts at '+q.start:', student picks $x_0$')+(q.slow?', one piece at a time':'')+'</p>';
   else{const a=answerText(q);if(a)h+='<p class="ak-a"><strong>Answer:</strong> '+fmt(a)+'</p>';}
+  if(q.type==='cards')h+='<ul>'+q.cards.map(c=>'<li><b>'+fmt(c[0])+'</b> '+math(c[1])+' · '+fmt(c[2])+'</li>').join('')+'</ul>';
+  if(q.hint&&q.type!=='steps')h+='<p class="tiny"><b>Hint:</b> '+fmt(q.hint)+'</p>';
   if(q.explain)h+='<p class="tiny">'+fmt(q.explain)+'</p>';
   return h+'</div>';
 }
@@ -1435,7 +1472,7 @@ function game(){
       body:'<div class="g-head"><div><span class="kick">Misses left</span><div class="lives">'+Array.from({length:RULES.misses},(_,k)=>'<i class="'+(k<G.live?'on':'')+'"></i>').join('')+'</div></div><div class="r"><span class="kick">Pairs found</span><b>'+found+' of 8</b></div></div>'+
         '<div class="board'+(G.live>0?'':' idle')+'">'+G.cards.map((v,k)=>{const up=G.matched[k]||open.includes(k);
           return '<button class="card'+(up?' up':'')+(G.matched[k]?' ok':'')+'" data-k="'+k+'" aria-label="'+(up?NAMES[v]:'Hidden card '+(k+1))+'">'+(up?face(v):'?')+'</button>';}).join('')+'</div>'+
-        '<p class="tiny">'+msg+'</p><div id="lb"></div>',
+        '<p class="tiny">'+msg+'</p><details class="g-why"><summary>What is this for?</summary><p>It is the fun part: a memory game you earn by doing calculus. Each pair is worth '+RULES.pairPts+' points, and clearing the board adds '+RULES.clearPts+' more and deals a new one.</p><p>The points are your score in the class game. '+(BACK?'They put you on the class leaderboard.':'They travel inside your app code, so your instructor can show a class leaderboard.')+' They are separate from your math progress, which comes only from the lessons and drills.</p><p>Earn a play with '+RULES.streak+' new right answers in a row, or by finishing a lesson or a set. You can earn up to '+RULES.dailyPlays+' a day, and plays you do not use are saved.</p></details><div id="lb"></div>',
       foot:G.live>0?'':'<button class="btn" id="use"'+(S.plays<1?' disabled':'')+'>'+(S.plays<1?'No plays yet':'Use a play ('+S.plays+' ready)')+'</button>'});
     if(ACCT.lbPts!==S.points){ACCT.lbPts=S.points;ACCT.leaderboard($('#lb'));}else $('#lb').innerHTML=ACCT.lbCache||'';
     if($('#use'))$('#use').onclick=()=>{if(S.plays<1)return;S.plays--;S.game.live=RULES.misses;save();draw();};
@@ -1498,11 +1535,13 @@ function validate(D){
     [...(g.holes||[]),...(g.dots||[])].forEach(p=>{if(p[0]<w[0]||p[0]>w[1]||p[1]<w[2]||p[1]>w[3])bad('point ('+p[0]+', '+p[1]+') is outside the window');});
     gOK[name]=good; if(good)add('pass','Graph '+name+' draws');
   }
+  let exam=false;
   const check=(q,where,inLesson)=>{
     const errs=[],warns=[],tag=where+' '+(q.id||'(no id)');
     if(!q.id)errs.push('missing id'); else if(seen.has(q.id))errs.push('this id is used twice'); else seen.add(q.id);
     const QT=['graph','mc','tf','bank','num','crit','multi','match','pick','expr','interval','order','steps','sketch','tap','lim','cancel','transform','ucircle'];
-    const types=inLesson?['info','explore','extrema','newton','bisect','mvt','linear','diff','optim','rr','curvex','ratio','secant','dtrace','riemann',...QT]:QT;
+    const types=inLesson?['info','explore','extrema','newton','bisect','mvt','linear','diff','optim','rr','curvex','ratio','secant','dtrace','riemann','cards',...QT]:QT;
+    if(q.type==='cards'&&!(Array.isArray(q.cards)&&q.cards.length&&q.cards.every(c=>Array.isArray(c)&&c.length===3)))errs.push('cards must be a list of [name, formula, example]');
     if(!types.includes(q.type))errs.push('type "'+q.type+'" is not allowed here');
     for(const k of ['title','text','hint','explain','after'])if(q[k]&&String(q[k]).replace(/\\\$/g,'').split('$').length%2===0)errs.push('unmatched $ in '+k);
     for(const k of ['title','text','hint','explain','after'])if(q[k]&&String(q[k]).replace(/\\\$/g,'').split('$').filter((t,i)=>i%2===0).join('').split('**').length%2===0)errs.push('a ** bold marker is not closed in '+k);
@@ -1717,6 +1756,7 @@ function validate(D){
     const isQ=['graph','mc','tf','bank','multi','match','pick','expr','interval','order','tap','lim'].includes(q.type);
     if(q.type==='lim'&&!(typeof q.answer==='number'||['inf','-inf','DNE'].includes(q.answer)))errs.push('answer must be a number, "inf", "-inf" or "DNE"');
     if(isQ&&inLesson&&!q.hint&&!/ part \d+ ·$/.test(where))warns.push('no hint for a wrong answer');
+    if((isQ||q.type==='num'||q.type==='crit')&&!inLesson&&!q.hint&&!exam)warns.push('no hint');
     if(isQ&&!inLesson&&!q.explain&&!inPart)warns.push('no explanation');
     errs.forEach(e=>add('fail',tag+': '+e)); warns.forEach(x=>add('warn',tag+': '+x));
     if(!errs.length)add('pass',tag+' ('+q.type+')');
@@ -1738,7 +1778,7 @@ function validate(D){
     else if(dr.mode==='pool'&&qs.length<2*(dr.setSize||RULES.poolSet))add('warn',name+' is a pool of only '+qs.length+'; aim for about 60 so a retry gets new problems');
     else if(!dr.mode&&qs.length<RULES.setSize)add('warn',name+' has '+qs.length+' questions, fewer than one set of '+RULES.setSize);
     if(dr.mode==='pool')qs.forEach(q=>{if(q.level!=null&&![1,2,3].includes(q.level))add('fail',name+' '+q.id+': "level" must be 1, 2 or 3');});
-    qs.forEach(q=>check(q,name,false));
+    exam=!!dr.exam; qs.forEach(q=>check(q,name,false)); exam=false;
     if(dr.stages){const sid=new Set(dr.stages.map(st=>st.id));
       dr.stages.forEach(st=>{if(!st.id||!st.title)add('fail',name+': each stage needs an id and a title');
         if(!qs.some(q=>q.stage===st.id))add('fail',name+': stage "'+st.id+'" has no questions');
@@ -1770,6 +1810,7 @@ function test(){
   let res=[]; WORLDS.forEach(w=>{res=res.concat(validateMap(w));});
   const ids=Object.keys(DECKS).filter(id=>!DECKS[id].error);
   ids.forEach(id=>{res=res.concat(validate(DECKS[id]).map(r=>({l:r.l,m:id+' · '+r.m})));});
+  res=res.concat(HELP.validate());
   const cnt=l=>res.filter(r=>r.l===l).length,f=cnt('fail'),w=cnt('warn'),p=cnt('pass');
   const li=l=>res.filter(r=>r.l===l).map(r=>'<li class="'+l+'"><b>'+(l==='fail'?'Error':l==='warn'?'Warning':'OK')+'</b>'+esc(r.m)+'</li>').join('');
   const allNodes=[].concat(...WORLDS.map(w=>w.nodes)),soon=allNodes.filter(n=>n.kind!=='start'&&!n.deck).length;
@@ -1802,6 +1843,7 @@ async function boot(){
   catch(e){app.innerHTML='<main class="body"><p class="verdict bad">'+esc(e.message)+'</p><p class="tiny">If you opened index.html straight from a folder, it cannot read the map and deck files. Open the GitHub Pages address instead.</p></main>';return;}
   const ids=[...new Set([].concat(...WORLDS.map(w=>w.nodes)).map(n=>n.deck).filter(Boolean))];
   await Promise.all(ids.map(async id=>{try{DECKS[id]=await getJSON('decks/'+id+'.json');}catch(e){DECKS[id]={error:e.message};}}));
+  try{HELP.setData(await getJSON('glossary.json'));}catch(e){}
   try{APPCODE.setRegistry((await getJSON('stops.json')).v1);}catch(e){}
   await ACCT.start();
   await APPCODE.welcome();

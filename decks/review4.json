@@ -96,6 +96,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which tool?",
+     "hint": "Is it a basic antiderivative? If not, look for a shape you know, something to split or rewrite, or an inside function whose derivative is also there.",
      "explain": "Geometry (a known shape)."
     },
     {
@@ -111,6 +112,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which tool?",
+     "hint": "Is it a basic antiderivative? If not, look for a shape you know, something to split or rewrite, or an inside function whose derivative is also there.",
      "explain": "Substitution."
     },
     {
@@ -126,6 +128,7 @@
      "answer": 0,
      "level": 2,
      "topic": "Which tool?",
+     "hint": "Is it a basic antiderivative? If not, look for a shape you know, something to split or rewrite, or an inside function whose derivative is also there.",
      "explain": "Antiderivative rules (term by term)."
     },
     {
@@ -141,6 +144,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which tool?",
+     "hint": "Is it a basic antiderivative? If not, look for a shape you know, something to split or rewrite, or an inside function whose derivative is also there.",
      "explain": "FTC part 1."
     },
     {
@@ -156,6 +160,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which tool?",
+     "hint": "Is it a basic antiderivative? If not, look for a shape you know, something to split or rewrite, or an inside function whose derivative is also there.",
      "explain": "FTC part 2 (antiderivative, then F(b) − F(a))."
     },
     {
@@ -171,6 +176,7 @@
      "answer": 0,
      "level": 2,
      "topic": "Which tool?",
+     "hint": "Is it a basic antiderivative? If not, look for a shape you know, something to split or rewrite, or an inside function whose derivative is also there.",
      "explain": "Substitution."
     },
     {
@@ -186,6 +192,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which tool?",
+     "hint": "Is it a basic antiderivative? If not, look for a shape you know, something to split or rewrite, or an inside function whose derivative is also there.",
      "explain": "Geometry (a known shape)."
     },
     {
@@ -201,6 +208,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which tool?",
+     "hint": "Is it a basic antiderivative? If not, look for a shape you know, something to split or rewrite, or an inside function whose derivative is also there.",
      "explain": "Antiderivative rules (term by term)."
     },
     {
@@ -216,6 +224,7 @@
      "answer": 0,
      "level": 2,
      "topic": "Which tool?",
+     "hint": "Is it a basic antiderivative? If not, look for a shape you know, something to split or rewrite, or an inside function whose derivative is also there.",
      "explain": "FTC part 1."
     },
     {
@@ -231,6 +240,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which tool?",
+     "hint": "Is it a basic antiderivative? If not, look for a shape you know, something to split or rewrite, or an inside function whose derivative is also there.",
      "explain": "FTC part 2 (antiderivative, then F(b) − F(a))."
     },
     {
@@ -246,6 +256,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which tool?",
+     "hint": "Is it a basic antiderivative? If not, look for a shape you know, something to split or rewrite, or an inside function whose derivative is also there.",
      "explain": "Substitution."
     },
     {
@@ -261,6 +272,7 @@
      "answer": 0,
      "level": 2,
      "topic": "Which tool?",
+     "hint": "Is it a basic antiderivative? If not, look for a shape you know, something to split or rewrite, or an inside function whose derivative is also there.",
      "explain": "Antiderivative rules (term by term)."
     },
     {
@@ -276,6 +288,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which tool?",
+     "hint": "Is it a basic antiderivative? If not, look for a shape you know, something to split or rewrite, or an inside function whose derivative is also there.",
      "explain": "Geometry (a known shape)."
     },
     {
@@ -291,6 +304,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which tool?",
+     "hint": "Is it a basic antiderivative? If not, look for a shape you know, something to split or rewrite, or an inside function whose derivative is also there.",
      "explain": "Substitution."
     },
     {
@@ -306,6 +320,7 @@
      "answer": 0,
      "level": 2,
      "topic": "Which tool?",
+     "hint": "Is it a basic antiderivative? If not, look for a shape you know, something to split or rewrite, or an inside function whose derivative is also there.",
      "explain": "FTC part 1."
     },
     {
@@ -321,6 +336,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which tool?",
+     "hint": "Is it a basic antiderivative? If not, look for a shape you know, something to split or rewrite, or an inside function whose derivative is also there.",
      "explain": "FTC part 2 (antiderivative, then F(b) − F(a))."
     },
     {
@@ -336,6 +352,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which tool?",
+     "hint": "Is it a basic antiderivative? If not, look for a shape you know, something to split or rewrite, or an inside function whose derivative is also there.",
      "explain": "Antiderivative rules (term by term)."
     },
     {
@@ -351,6 +368,7 @@
      "answer": 0,
      "level": 2,
      "topic": "Which tool?",
+     "hint": "Is it a basic antiderivative? If not, look for a shape you know, something to split or rewrite, or an inside function whose derivative is also there.",
      "explain": "Substitution."
     }
    ]

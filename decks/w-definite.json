@@ -318,6 +318,7 @@
      "type": "tf",
      "text": "If $f$ is continuous on $[a, b]$, then $f$ is integrable on $[a, b]$.",
      "answer": true,
+     "hint": "Can you measure the area under a graph with no breaks?",
      "explain": "Continuous functions always have a definite integral."
     },
     {
@@ -331,6 +332,7 @@
       "1"
      ],
      "answer": 0,
+     "hint": "How wide is the region from $a$ to $a$?",
      "explain": "No width, no area."
     },
     {
@@ -344,6 +346,7 @@
       "$2int[a,b] f(x) dx$"
      ],
      "answer": 0,
+     "hint": "Going backward makes every width negative.",
      "explain": "Running backwards flips the sign."
     },
     {
@@ -357,6 +360,7 @@
       "The second is always bigger"
      ],
      "answer": 0,
+     "hint": "One has limits and one does not. Which one needs $+ C$?",
      "explain": "Definite integrals give numbers (areas). Indefinite integrals give antiderivatives $+ C$."
     },
     {
@@ -370,6 +374,7 @@
       "Both are 18"
      ],
      "answer": 0,
+     "hint": "Area below the axis counts as negative in one of them. In the other, it all counts as positive.",
      "explain": "Two triangles of area 9, one below the axis: $-9 + 9 = 0$, but total area $9 + 9 = 18$.",
      "graph": "lin2x"
     },
@@ -378,6 +383,7 @@
      "type": "tf",
      "text": "If $f(x) >= g(x)$ on $[a, b]$, then $int[a,b] f(x) dx >= int[a,b] g(x) dx$.",
      "answer": true,
+     "hint": "If one graph is always higher, what about the area under it?",
      "explain": "A taller function has more area under it."
     },
     {
@@ -391,6 +397,7 @@
       "0"
      ],
      "answer": 0,
+     "hint": "The region is a rectangle.",
      "explain": "A rectangle of height $c$ and width $b - a$."
     }
    ]
@@ -406,6 +413,7 @@
      "answer": 4,
      "label": "integral =",
      "level": 1,
+     "hint": "Split the region into triangles and rectangles. Area below the axis counts as negative.",
      "explain": "Add the triangles and rectangles, with a minus sign below the axis: 4.",
      "graph": "pw0"
     },
@@ -416,6 +424,7 @@
      "answer": 6,
      "label": "integral =",
      "level": 1,
+     "hint": "Split the region into triangles and rectangles. Area below the axis counts as negative.",
      "explain": "Add the triangles and rectangles, with a minus sign below the axis: 6.",
      "graph": "pw0"
     },
@@ -426,6 +435,7 @@
      "answer": 0,
      "label": "integral =",
      "level": 2,
+     "hint": "Split the region into triangles and rectangles. Area below the axis counts as negative.",
      "explain": "Add the triangles and rectangles, with a minus sign below the axis: 0.",
      "graph": "pw0"
     },
@@ -436,6 +446,7 @@
      "answer": 4,
      "label": "integral =",
      "level": 2,
+     "hint": "Split the region into triangles and rectangles. Area below the axis counts as negative.",
      "explain": "Add the triangles and rectangles, with a minus sign below the axis: 4.",
      "graph": "pw0"
     },
@@ -446,6 +457,7 @@
      "answer": 4,
      "label": "integral =",
      "level": 1,
+     "hint": "Split the region into triangles and rectangles. Area below the axis counts as negative.",
      "explain": "Add the triangles and rectangles, with a minus sign below the axis: 4.",
      "graph": "pw1"
     },
@@ -456,6 +468,7 @@
      "answer": 12,
      "label": "integral =",
      "level": 1,
+     "hint": "Split the region into triangles and rectangles. Area below the axis counts as negative.",
      "explain": "Add the triangles and rectangles, with a minus sign below the axis: 12.",
      "graph": "pw1"
     },
@@ -466,6 +479,7 @@
      "answer": 12,
      "label": "integral =",
      "level": 1,
+     "hint": "Split the region into triangles and rectangles. Area below the axis counts as negative.",
      "explain": "Add the triangles and rectangles, with a minus sign below the axis: 12.",
      "graph": "pw1"
     },
@@ -476,6 +490,7 @@
      "answer": 16,
      "label": "integral =",
      "level": 1,
+     "hint": "Split the region into triangles and rectangles. Area below the axis counts as negative.",
      "explain": "Add the triangles and rectangles, with a minus sign below the axis: 16.",
      "graph": "pw1"
     },
@@ -486,6 +501,7 @@
      "answer": 4,
      "label": "integral =",
      "level": 1,
+     "hint": "Split the region into triangles and rectangles. Area below the axis counts as negative.",
      "explain": "Add the triangles and rectangles, with a minus sign below the axis: 4.",
      "graph": "pw2"
     },
@@ -496,6 +512,7 @@
      "answer": 5,
      "label": "integral =",
      "level": 1,
+     "hint": "Split the region into triangles and rectangles. Area below the axis counts as negative.",
      "explain": "Add the triangles and rectangles, with a minus sign below the axis: 5.",
      "graph": "pw2"
     },
@@ -506,6 +523,7 @@
      "answer": 5,
      "label": "integral =",
      "level": 1,
+     "hint": "Split the region into triangles and rectangles. Area below the axis counts as negative.",
      "explain": "Add the triangles and rectangles, with a minus sign below the axis: 5.",
      "graph": "pw2"
     },
@@ -516,6 +534,7 @@
      "answer": 9,
      "label": "integral =",
      "level": 1,
+     "hint": "Split the region into triangles and rectangles. Area below the axis counts as negative.",
      "explain": "Add the triangles and rectangles, with a minus sign below the axis: 9.",
      "graph": "pw2"
     },
@@ -526,6 +545,7 @@
      "answer": 0,
      "label": "integral =",
      "level": 2,
+     "hint": "Split the region into triangles and rectangles. Area below the axis counts as negative.",
      "explain": "Add the triangles and rectangles, with a minus sign below the axis: 0.",
      "graph": "pw3"
     },
@@ -536,6 +556,7 @@
      "answer": 4,
      "label": "integral =",
      "level": 2,
+     "hint": "Split the region into triangles and rectangles. Area below the axis counts as negative.",
      "explain": "Add the triangles and rectangles, with a minus sign below the axis: 4.",
      "graph": "pw3"
     },
@@ -546,6 +567,7 @@
      "answer": 4,
      "label": "integral =",
      "level": 2,
+     "hint": "Split the region into triangles and rectangles. Area below the axis counts as negative.",
      "explain": "Add the triangles and rectangles, with a minus sign below the axis: 4.",
      "graph": "pw3"
     },
@@ -556,6 +578,7 @@
      "answer": 4,
      "label": "integral =",
      "level": 2,
+     "hint": "Split the region into triangles and rectangles. Area below the axis counts as negative.",
      "explain": "Add the triangles and rectangles, with a minus sign below the axis: 4.",
      "graph": "pw3"
     },
@@ -566,6 +589,7 @@
      "answer": 6,
      "label": "integral =",
      "level": 1,
+     "hint": "Split the region into triangles and rectangles. Area below the axis counts as negative.",
      "explain": "Add the triangles and rectangles, with a minus sign below the axis: 6.",
      "graph": "pw4"
     },
@@ -576,6 +600,7 @@
      "answer": 8,
      "label": "integral =",
      "level": 1,
+     "hint": "Split the region into triangles and rectangles. Area below the axis counts as negative.",
      "explain": "Add the triangles and rectangles, with a minus sign below the axis: 8.",
      "graph": "pw4"
     },
@@ -586,6 +611,7 @@
      "answer": 0,
      "label": "integral =",
      "level": 2,
+     "hint": "Split the region into triangles and rectangles. Area below the axis counts as negative.",
      "explain": "Add the triangles and rectangles, with a minus sign below the axis: 0.",
      "graph": "pw4"
     },
@@ -596,6 +622,7 @@
      "answer": 6,
      "label": "integral =",
      "level": 2,
+     "hint": "Split the region into triangles and rectangles. Area below the axis counts as negative.",
      "explain": "Add the triangles and rectangles, with a minus sign below the axis: 6.",
      "graph": "pw4"
     },
@@ -607,6 +634,7 @@
      "label": "integral =",
      "tol": 0.01,
      "level": 2,
+     "hint": "Find the area of the whole circle first, then take the right fraction of it.",
      "explain": "$1/2·pi(2)^2 = 6.283185$",
      "graph": "circ2-2"
     },
@@ -618,6 +646,7 @@
      "label": "integral =",
      "tol": 0.01,
      "level": 2,
+     "hint": "Find the area of the whole circle first, then take the right fraction of it.",
      "explain": "$1/4·pi(3)^2 = 7.068583$",
      "graph": "circ30"
     },
@@ -629,6 +658,7 @@
      "label": "integral =",
      "tol": 0.01,
      "level": 2,
+     "hint": "Find the area of the whole circle first, then take the right fraction of it.",
      "explain": "$1/2·pi(4)^2 = 25.132741$",
      "graph": "circ4-4"
     },
@@ -640,6 +670,7 @@
      "label": "integral =",
      "tol": 0.01,
      "level": 2,
+     "hint": "Find the area of the whole circle first, then take the right fraction of it.",
      "explain": "$1/2·pi(1)^2 = 1.570796$",
      "graph": "circ1-1"
     },
@@ -650,6 +681,7 @@
      "answer": 7,
      "label": "integral =",
      "level": 1,
+     "hint": "Intervals that meet can be added. Swapping the limits changes the sign. Constants come out in front.",
      "explain": "Use the properties of integrals: 7."
     },
     {
@@ -659,6 +691,7 @@
      "answer": -8,
      "label": "integral =",
      "level": 1,
+     "hint": "Intervals that meet can be added. Swapping the limits changes the sign. Constants come out in front.",
      "explain": "Use the properties of integrals: -8."
     },
     {
@@ -668,6 +701,7 @@
      "answer": 36,
      "label": "integral =",
      "level": 1,
+     "hint": "Intervals that meet can be added. Swapping the limits changes the sign. Constants come out in front.",
      "explain": "Use the properties of integrals: 36."
     },
     {
@@ -677,6 +711,7 @@
      "answer": 1,
      "label": "integral =",
      "level": 1,
+     "hint": "Intervals that meet can be added. Swapping the limits changes the sign. Constants come out in front.",
      "explain": "Use the properties of integrals: 1."
     },
     {
@@ -686,6 +721,7 @@
      "answer": 12,
      "label": "integral =",
      "level": 2,
+     "hint": "Intervals that meet can be added. Swapping the limits changes the sign. Constants come out in front.",
      "explain": "Use the properties of integrals: 12."
     },
     {
@@ -695,6 +731,7 @@
      "answer": 14,
      "label": "integral =",
      "level": 1,
+     "hint": "Intervals that meet can be added. Swapping the limits changes the sign. Constants come out in front.",
      "explain": "Use the properties of integrals: 14."
     },
     {
@@ -704,6 +741,7 @@
      "answer": 0,
      "label": "integral =",
      "level": 1,
+     "hint": "How wide is the region?",
      "explain": "Use the properties of integrals: 0."
     },
     {
@@ -713,6 +751,7 @@
      "answer": 6,
      "label": "integral =",
      "level": 1,
+     "hint": "Intervals that meet can be added. Swapping the limits changes the sign. Constants come out in front.",
      "explain": "Use the properties of integrals: 6."
     },
     {
@@ -722,6 +761,7 @@
      "answer": 30,
      "label": "integral =",
      "level": 2,
+     "hint": "Intervals that meet can be added. Swapping the limits changes the sign. Constants come out in front.",
      "explain": "Use the properties of integrals: 30."
     },
     {
@@ -731,6 +771,7 @@
      "answer": 5,
      "label": "integral =",
      "level": 2,
+     "hint": "Intervals that meet can be added. Swapping the limits changes the sign. Constants come out in front.",
      "explain": "Use the properties of integrals: 5."
     },
     {
@@ -740,6 +781,7 @@
      "answer": -14,
      "label": "integral =",
      "level": 1,
+     "hint": "Intervals that meet can be added. Swapping the limits changes the sign. Constants come out in front.",
      "explain": "Use the properties of integrals: -14."
     },
     {
@@ -749,6 +791,7 @@
      "answer": 15,
      "label": "integral =",
      "level": 1,
+     "hint": "The region is a rectangle.",
      "explain": "Use the properties of integrals: 15."
     },
     {
@@ -758,6 +801,7 @@
      "answer": 18,
      "label": "total area =",
      "level": 2,
+     "hint": "Find the area of each triangle and count both as positive.",
      "explain": "Two triangles each of area $frac{1}{2}·3·6 = 9$, both counted positive: 18.",
      "graph": "line2"
     },
@@ -768,6 +812,7 @@
      "answer": 0,
      "label": "integral =",
      "level": 2,
+     "hint": "Find the area of each triangle. Count the one below the axis as negative.",
      "explain": "The triangle below the axis cancels the one above: 0.",
      "graph": "line2"
     },
@@ -778,6 +823,7 @@
      "answer": 9,
      "label": "total area =",
      "level": 2,
+     "hint": "Find the area of each triangle and count both as positive.",
      "explain": "Two triangles each of area $frac{1}{2}·3·3 = 9/2$, both counted positive: 9.",
      "graph": "line1"
     },
@@ -788,6 +834,7 @@
      "answer": 0,
      "label": "integral =",
      "level": 2,
+     "hint": "Find the area of each triangle. Count the one below the axis as negative.",
      "explain": "The triangle below the axis cancels the one above: 0.",
      "graph": "line1"
     },
@@ -798,6 +845,7 @@
      "answer": 27,
      "label": "total area =",
      "level": 2,
+     "hint": "Find the area of each triangle and count both as positive.",
      "explain": "Two triangles each of area $frac{1}{2}·3·9 = 27/2$, both counted positive: 27.",
      "graph": "line3"
     },
@@ -808,6 +856,7 @@
      "answer": 0,
      "label": "integral =",
      "level": 2,
+     "hint": "Find the area of each triangle. Count the one below the axis as negative.",
      "explain": "The triangle below the axis cancels the one above: 0.",
      "graph": "line3"
     },
@@ -822,6 +871,7 @@
      "answer": 1,
      "fixed": true,
      "level": 3,
+     "hint": "Compare the two functions on the interval. Which one is higher the whole way?",
      "explain": "On $[3, 5]$ one function is always at least as big as the other, so its integral is bigger."
     },
     {
@@ -835,6 +885,7 @@
      "answer": 0,
      "fixed": true,
      "level": 3,
+     "hint": "Compare the two functions on the interval. Which one is higher the whole way?",
      "explain": "On $[0, 1]$ one function is always at least as big as the other, so its integral is bigger."
     },
     {
@@ -848,6 +899,7 @@
      "answer": 1,
      "fixed": true,
      "level": 3,
+     "hint": "Compare the two functions on the interval. Which one is higher the whole way?",
      "explain": "On $[2, 3]$ one function is always at least as big as the other, so its integral is bigger."
     },
     {
@@ -861,6 +913,7 @@
      "answer": 1,
      "fixed": true,
      "level": 3,
+     "hint": "Compare the two functions on the interval. Which one is higher the whole way?",
      "explain": "On $[0, 3]$ one function is always at least as big as the other, so its integral is bigger."
     },
     {
@@ -874,6 +927,7 @@
      "answer": 1,
      "fixed": true,
      "level": 3,
+     "hint": "Compare the two functions on the interval. Which one is higher the whole way?",
      "explain": "On $[0, 1]$ one function is always at least as big as the other, so its integral is bigger."
     }
    ]

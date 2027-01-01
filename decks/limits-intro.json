@@ -490,7 +490,7 @@
     "at": 2,
     "answer": 3,
     "hint": "The limit asks where the graph is heading, not what happens at $x = 2$ itself.",
-    "explain": "Still 3. **A limit is where the graph is heading. It does not matter what happens at the point itself.**"
+    "explain": "Still 3. **A limit is where the graph is heading. It does not matter what happens at the point itself.** We write $lim[x->a] f(x)$ when we mean any spot: **$a$ stands for whatever number $x$ is heading to.** Here $a$ is 2."
    },
    {
     "id": "s12",
@@ -503,12 +503,12 @@
      "within": 0.15
     },
     "start": -0.5,
-    "after": "From the left the height closes in on 1. From the right it closes in on 3."
+    "after": "From the left the height closes in on 1. From the right it closes in on 3. **When the two sides head to different heights, the two-sided limit does not exist.** We write **DNE** for short."
    },
    {
     "id": "s16",
     "type": "graph",
-    "text": "Coming from the left ($x -> 2^-$) the graph heads to 1. From the right ($x -> 2^+$) it heads to 3. What is the two-sided limit\n$$lim[x->2] f(x)$$",
+    "text": "Same graph. Coming from the left ($x -> 2^-$) it heads to 1. From the right ($x -> 2^+$) it heads to 3. Do the sides agree? Enter the two-sided limit, or DNE if it does not exist.\n$$lim[x->2] f(x)$$",
     "graph": "L4",
     "ask": "limit",
     "side": "both",
@@ -529,6 +529,7 @@
      "type": "tf",
      "text": "If $lim[x->3] f(x) = 7$, then $f(3)$ must equal 7.",
      "answer": false,
+     "hint": "A limit is about where the graph is **heading**. Does it care about the point itself?",
      "explain": "The limit says where the graph is heading. $f(3)$ could be 7, another number, or undefined."
     },
     {
@@ -536,6 +537,7 @@
      "type": "tf",
      "text": "A function can have a limit at $x = a$ even if $f(a)$ is undefined.",
      "answer": true,
+     "hint": "Think of a graph with a hole. Can it still head toward a height?",
      "explain": "A graph with an open circle still heads toward that height from both sides."
     },
     {
@@ -543,6 +545,7 @@
      "type": "tf",
      "text": "If the left-hand and right-hand limits at $x = a$ are different numbers, the two-sided limit does not exist.",
      "answer": true,
+     "hint": "For a two-sided limit, both sides have to head to the same height.",
      "explain": "The two-sided limit needs both sides to agree."
     },
     {
@@ -556,6 +559,7 @@
       "$x$ gets close to $L$"
      ],
      "answer": 1,
+     "hint": "A limit is about where the heights are heading, not about the value at $a$.",
      "explain": "A limit describes the height the outputs approach as the inputs approach $a$."
     },
     {
@@ -569,6 +573,7 @@
       "from below the x-axis"
      ],
      "answer": 0,
+     "hint": "The little minus sign means \"from the minus side\", where the numbers are smaller.",
      "explain": "The small minus sign means from the left side, where $x$ is less than 4."
     },
     {
@@ -582,6 +587,7 @@
       "Does not exist"
      ],
      "answer": 3,
+     "hint": "Compare the two sides. Do they head to the same number?",
      "explain": "The sides disagree, so the two-sided limit does not exist. We never average them."
     },
     {
@@ -595,6 +601,7 @@
       "Does not exist"
      ],
      "answer": 0,
+     "hint": "Do the two sides agree? Does the filled point matter to a limit?",
      "explain": "Both sides head to 4. The value $f(1) = 9$ does not affect the limit."
     },
     {
@@ -602,6 +609,7 @@
      "type": "tf",
      "text": "If $f(5)$ is undefined, then $lim[x->5] f(x)$ does not exist.",
      "answer": false,
+     "hint": "Think of a graph with a hole at $x = 5$. Can it still head toward a height?",
      "explain": "A hole in the graph does not stop the graph from heading toward a height."
     }
    ]
@@ -618,6 +626,7 @@
      "side": "both",
      "at": 3,
      "answer": 5,
+     "hint": "Trace the graph from the left, then from the right. If both sides head to the same height, that is the limit. If not, it is DNE.",
      "explain": "From both sides the curve heads to the open circle at height 5. The filled point at height 2 is $f(3)$, not the limit.",
      "level": 2
     },
@@ -628,6 +637,7 @@
      "ask": "value",
      "at": 3,
      "answer": 2,
+     "hint": "This asks for the value, not the limit. Look for the **filled** dot above or below that $x$.",
      "explain": "The filled point above $x = 3$ is at height 2.",
      "level": 1
     },
@@ -639,6 +649,7 @@
      "side": "both",
      "at": 1,
      "answer": 1,
+     "hint": "Trace the graph from the left, then from the right. If both sides head to the same height, that is the limit. If not, it is DNE.",
      "explain": "Nothing unusual happens at $x = 1$. The curve heads to height 1 from both sides.",
      "level": 2
     },
@@ -650,6 +661,7 @@
      "side": "left",
      "at": 3,
      "answer": 5,
+     "hint": "Start to the left of that $x$ and trace toward it. What height are you heading to? Ignore the other side.",
      "explain": "Coming from the left, the curve climbs toward the open circle at height 5.",
      "level": 2
     },
@@ -661,6 +673,7 @@
      "side": "both",
      "at": 0,
      "answer": 2,
+     "hint": "Trace the graph from the left, then from the right. If both sides head to the same height, that is the limit. If not, it is DNE.",
      "explain": "Both sides head to the point $(0, 2)$.",
      "level": 2
     },
@@ -672,6 +685,7 @@
      "side": "left",
      "at": 0,
      "answer": 2,
+     "hint": "Start to the left of that $x$ and trace toward it. What height are you heading to? Ignore the other side.",
      "explain": "From the left, the line heads to the open circle at height 2.",
      "level": 2
     },
@@ -683,6 +697,7 @@
      "side": "right",
      "at": 0,
      "answer": 4,
+     "hint": "Start to the right of that $x$ and trace toward it. What height are you heading to? Ignore the other side.",
      "explain": "From the right, the line heads to the filled point at height 4.",
      "level": 2
     },
@@ -694,6 +709,7 @@
      "side": "both",
      "at": 0,
      "answer": "DNE",
+     "hint": "Trace the graph from the left, then from the right. If both sides head to the same height, that is the limit. If not, it is DNE.",
      "explain": "The left side heads to 2 and the right side heads to 4. They disagree, so the limit does not exist.",
      "level": 3
     },
@@ -704,6 +720,7 @@
      "ask": "value",
      "at": 0,
      "answer": 4,
+     "hint": "This asks for the value, not the limit. Look for the **filled** dot above or below that $x$.",
      "explain": "The filled point above $x = 0$ is at height 4.",
      "level": 1
     },
@@ -715,6 +732,7 @@
      "side": "both",
      "at": 2,
      "answer": 2,
+     "hint": "Trace the graph from the left, then from the right. If both sides head to the same height, that is the limit. If not, it is DNE.",
      "explain": "Away from the jump, both sides head to the same point, $(2, 2)$.",
      "level": 2
     },
@@ -726,6 +744,7 @@
      "side": "both",
      "at": -1,
      "answer": 2,
+     "hint": "Trace the graph from the left, then from the right. If both sides head to the same height, that is the limit. If not, it is DNE.",
      "explain": "Both sides head to the open circle at height 2. The filled point at height 4 does not change the limit.",
      "level": 2
     },
@@ -736,6 +755,7 @@
      "ask": "value",
      "at": -1,
      "answer": 4,
+     "hint": "This asks for the value, not the limit. Look for the **filled** dot above or below that $x$.",
      "explain": "The filled point above $x = -1$ is at height 4.",
      "level": 1
     },
@@ -747,6 +767,7 @@
      "side": "left",
      "at": 2,
      "answer": 5,
+     "hint": "Start to the left of that $x$ and trace toward it. What height are you heading to? Ignore the other side.",
      "explain": "From the left, the slanted line climbs to the filled point at height 5.",
      "level": 2
     },
@@ -758,6 +779,7 @@
      "side": "right",
      "at": 2,
      "answer": 1,
+     "hint": "Start to the right of that $x$ and trace toward it. What height are you heading to? Ignore the other side.",
      "explain": "From the right, the flat piece heads to the open circle at height 1.",
      "level": 2
     },
@@ -769,6 +791,7 @@
      "side": "both",
      "at": 2,
      "answer": "DNE",
+     "hint": "Trace the graph from the left, then from the right. If both sides head to the same height, that is the limit. If not, it is DNE.",
      "explain": "The left side heads to 5 and the right side heads to 1, so the limit does not exist.",
      "level": 3
     },
@@ -779,6 +802,7 @@
      "ask": "value",
      "at": 2,
      "answer": 5,
+     "hint": "This asks for the value, not the limit. Look for the **filled** dot above or below that $x$.",
      "explain": "The filled point above $x = 2$ is at height 5.",
      "level": 1
     },
@@ -790,6 +814,7 @@
      "side": "both",
      "at": 2,
      "answer": 1,
+     "hint": "Trace the graph from the left, then from the right. If both sides head to the same height, that is the limit. If not, it is DNE.",
      "explain": "Both sides head to the open circle at height 1.",
      "level": 2
     },
@@ -800,6 +825,7 @@
      "ask": "value",
      "at": 2,
      "answer": "UND",
+     "hint": "This asks for the value, not the limit. Look for the **filled** dot above or below that $x$.",
      "explain": "There is only an open circle above $x = 2$, so $f(2)$ has no value.",
      "level": 1
     },
@@ -811,6 +837,7 @@
      "side": "both",
      "at": 0,
      "answer": -1,
+     "hint": "Trace the graph from the left, then from the right. If both sides head to the same height, that is the limit. If not, it is DNE.",
      "explain": "The curve passes through $(0, -1)$ and heads there from both sides.",
      "level": 2
     },
@@ -822,6 +849,7 @@
      "side": "right",
      "at": 2,
      "answer": 1,
+     "hint": "Start to the right of that $x$ and trace toward it. What height are you heading to? Ignore the other side.",
      "explain": "One-sided limits also ignore the missing point. From the right the curve heads to height 1.",
      "level": 2
     },
@@ -833,6 +861,7 @@
      "side": "left",
      "at": 1,
      "answer": -1,
+     "hint": "Start to the left of that $x$ and trace toward it. What height are you heading to? Ignore the other side.",
      "explain": "From the left, the line heads down to the open circle at height −1.",
      "level": 2
     },
@@ -844,6 +873,7 @@
      "side": "right",
      "at": 1,
      "answer": 1,
+     "hint": "Start to the right of that $x$ and trace toward it. What height are you heading to? Ignore the other side.",
      "explain": "From the right, the line heads to the open circle at height 1.",
      "level": 2
     },
@@ -855,6 +885,7 @@
      "side": "both",
      "at": 1,
      "answer": "DNE",
+     "hint": "Trace the graph from the left, then from the right. If both sides head to the same height, that is the limit. If not, it is DNE.",
      "explain": "The left side heads to −1 and the right side heads to 1, so the limit does not exist.",
      "level": 3
     },
@@ -865,6 +896,7 @@
      "ask": "value",
      "at": 1,
      "answer": 3,
+     "hint": "This asks for the value, not the limit. Look for the **filled** dot above or below that $x$.",
      "explain": "Both open circles are missing points. The filled point above $x = 1$ is at height 3.",
      "level": 1
     },
@@ -875,6 +907,7 @@
      "ask": "value",
      "at": -1,
      "answer": 4,
+     "hint": "This asks for the value, not the limit. Look for the **filled** dot above or below that $x$.",
      "explain": "Read the height of the filled point (or the curve) right at $x = -1$. An open circle alone means undefined.",
      "level": 1
     },
@@ -886,6 +919,7 @@
      "at": -1,
      "answer": 2,
      "side": "both",
+     "hint": "Trace the graph from the left, then from the right. If both sides head to the same height, that is the limit. If not, it is DNE.",
      "explain": "Follow the graph toward $x = -1$ from both sides. If they disagree, the limit is DNE.",
      "level": 2
     },
@@ -896,6 +930,7 @@
      "ask": "value",
      "at": 2,
      "answer": -1,
+     "hint": "This asks for the value, not the limit. Look for the **filled** dot above or below that $x$.",
      "explain": "Read the height of the filled point (or the curve) right at $x = 2$. An open circle alone means undefined.",
      "level": 1
     },
@@ -907,6 +942,7 @@
      "at": 2,
      "answer": 2,
      "side": "left",
+     "hint": "Start to the left of that $x$ and trace toward it. What height are you heading to? Ignore the other side.",
      "explain": "Follow the graph toward $x = 2$ from the left only.",
      "level": 2
     },
@@ -918,6 +954,7 @@
      "at": 2,
      "answer": 1.999998,
      "side": "right",
+     "hint": "Start to the right of that $x$ and trace toward it. What height are you heading to? Ignore the other side.",
      "explain": "Follow the graph toward $x = 2$ from the right only.",
      "level": 2
     },
@@ -929,6 +966,7 @@
      "at": 2,
      "answer": 1.999999,
      "side": "both",
+     "hint": "Trace the graph from the left, then from the right. If both sides head to the same height, that is the limit. If not, it is DNE.",
      "explain": "Follow the graph toward $x = 2$ from both sides. If they disagree, the limit is DNE.",
      "level": 2
     },
@@ -940,6 +978,7 @@
      "at": 0,
      "answer": 2,
      "side": "both",
+     "hint": "Trace the graph from the left, then from the right. If both sides head to the same height, that is the limit. If not, it is DNE.",
      "explain": "Follow the graph toward $x = 0$ from both sides. If they disagree, the limit is DNE.",
      "level": 2
     },
@@ -951,6 +990,7 @@
      "at": 3,
      "answer": 0,
      "side": "both",
+     "hint": "Trace the graph from the left, then from the right. If both sides head to the same height, that is the limit. If not, it is DNE.",
      "explain": "Follow the graph toward $x = 3$ from both sides. If they disagree, the limit is DNE.",
      "level": 2
     },
@@ -962,6 +1002,7 @@
      "at": 1,
      "answer": 0.499999,
      "side": "left",
+     "hint": "Start to the left of that $x$ and trace toward it. What height are you heading to? Ignore the other side.",
      "explain": "Follow the graph toward $x = 1$ from the left only.",
      "level": 2
     },
@@ -973,6 +1014,7 @@
      "at": 1,
      "answer": 3.000001,
      "side": "right",
+     "hint": "Start to the right of that $x$ and trace toward it. What height are you heading to? Ignore the other side.",
      "explain": "Follow the graph toward $x = 1$ from the right only.",
      "level": 2
     },
@@ -984,6 +1026,7 @@
      "at": 1,
      "answer": "DNE",
      "side": "both",
+     "hint": "Trace the graph from the left, then from the right. If both sides head to the same height, that is the limit. If not, it is DNE.",
      "explain": "Follow the graph toward $x = 1$ from both sides. If they disagree, the limit is DNE.",
      "level": 3
     },
@@ -994,6 +1037,7 @@
      "ask": "value",
      "at": 1,
      "answer": 3,
+     "hint": "This asks for the value, not the limit. Look for the **filled** dot above or below that $x$.",
      "explain": "Read the height of the filled point (or the curve) right at $x = 1$. An open circle alone means undefined.",
      "level": 1
     },
@@ -1005,6 +1049,7 @@
      "at": -2,
      "answer": 2,
      "side": "both",
+     "hint": "Trace the graph from the left, then from the right. If both sides head to the same height, that is the limit. If not, it is DNE.",
      "explain": "Follow the graph toward $x = -2$ from both sides. If they disagree, the limit is DNE.",
      "level": 2
     },
@@ -1016,6 +1061,7 @@
      "at": 3,
      "answer": 5,
      "side": "both",
+     "hint": "Trace the graph from the left, then from the right. If both sides head to the same height, that is the limit. If not, it is DNE.",
      "explain": "Follow the graph toward $x = 3$ from both sides. If they disagree, the limit is DNE.",
      "level": 2
     },
@@ -1026,6 +1072,7 @@
      "ask": "value",
      "at": 0,
      "answer": "UND",
+     "hint": "This asks for the value, not the limit. Look for the **filled** dot above or below that $x$.",
      "explain": "Read the height of the filled point (or the curve) right at $x = 0$. An open circle alone means undefined.",
      "level": 1
     },
@@ -1037,6 +1084,7 @@
      "at": 0,
      "answer": 3,
      "side": "both",
+     "hint": "Trace the graph from the left, then from the right. If both sides head to the same height, that is the limit. If not, it is DNE.",
      "explain": "Follow the graph toward $x = 0$ from both sides. If they disagree, the limit is DNE.",
      "level": 2
     },
@@ -1048,6 +1096,7 @@
      "at": 2,
      "answer": 1,
      "side": "both",
+     "hint": "Trace the graph from the left, then from the right. If both sides head to the same height, that is the limit. If not, it is DNE.",
      "explain": "Follow the graph toward $x = 2$ from both sides. If they disagree, the limit is DNE.",
      "level": 2
     },
@@ -1059,6 +1108,7 @@
      "at": 0,
      "answer": 3,
      "side": "left",
+     "hint": "Start to the left of that $x$ and trace toward it. What height are you heading to? Ignore the other side.",
      "explain": "Follow the graph toward $x = 0$ from the left only.",
      "level": 2
     },
@@ -1069,6 +1119,7 @@
      "ask": "value",
      "at": -2,
      "answer": 1,
+     "hint": "This asks for the value, not the limit. Look for the **filled** dot above or below that $x$.",
      "explain": "Read the height of the filled point (or the curve) right at $x = -2$. An open circle alone means undefined.",
      "level": 1
     },
@@ -1080,6 +1131,7 @@
      "at": 0,
      "answer": 1.000001,
      "side": "left",
+     "hint": "Start to the left of that $x$ and trace toward it. What height are you heading to? Ignore the other side.",
      "explain": "Follow the graph toward $x = 0$ from the left only.",
      "level": 2
     },
@@ -1091,6 +1143,7 @@
      "at": 0,
      "answer": -2,
      "side": "right",
+     "hint": "Start to the right of that $x$ and trace toward it. What height are you heading to? Ignore the other side.",
      "explain": "Follow the graph toward $x = 0$ from the right only.",
      "level": 2
     },
@@ -1102,6 +1155,7 @@
      "at": 0,
      "answer": "DNE",
      "side": "both",
+     "hint": "Trace the graph from the left, then from the right. If both sides head to the same height, that is the limit. If not, it is DNE.",
      "explain": "Follow the graph toward $x = 0$ from both sides. If they disagree, the limit is DNE.",
      "level": 3
     },
@@ -1112,6 +1166,7 @@
      "ask": "value",
      "at": 0,
      "answer": "UND",
+     "hint": "This asks for the value, not the limit. Look for the **filled** dot above or below that $x$.",
      "explain": "Read the height of the filled point (or the curve) right at $x = 0$. An open circle alone means undefined.",
      "level": 1
     },
@@ -1123,6 +1178,7 @@
      "at": 2,
      "answer": 2,
      "side": "both",
+     "hint": "Trace the graph from the left, then from the right. If both sides head to the same height, that is the limit. If not, it is DNE.",
      "explain": "Follow the graph toward $x = 2$ from both sides. If they disagree, the limit is DNE.",
      "level": 2
     },
@@ -1134,6 +1190,7 @@
      "at": -2,
      "answer": 3,
      "side": "both",
+     "hint": "Trace the graph from the left, then from the right. If both sides head to the same height, that is the limit. If not, it is DNE.",
      "explain": "Follow the graph toward $x = -2$ from both sides. If they disagree, the limit is DNE.",
      "level": 2
     },
@@ -1145,6 +1202,7 @@
      "at": 1,
      "answer": 0.999998,
      "side": "left",
+     "hint": "Start to the left of that $x$ and trace toward it. What height are you heading to? Ignore the other side.",
      "explain": "Follow the graph toward $x = 1$ from the left only.",
      "level": 2
     },
@@ -1156,6 +1214,7 @@
      "at": 1,
      "answer": 2.999999,
      "side": "right",
+     "hint": "Start to the right of that $x$ and trace toward it. What height are you heading to? Ignore the other side.",
      "explain": "Follow the graph toward $x = 1$ from the right only.",
      "level": 2
     },
@@ -1166,6 +1225,7 @@
      "ask": "value",
      "at": 1,
      "answer": 1,
+     "hint": "This asks for the value, not the limit. Look for the **filled** dot above or below that $x$.",
      "explain": "Read the height of the filled point (or the curve) right at $x = 1$. An open circle alone means undefined.",
      "level": 1
     },
@@ -1177,6 +1237,7 @@
      "at": 1,
      "answer": "DNE",
      "side": "both",
+     "hint": "Trace the graph from the left, then from the right. If both sides head to the same height, that is the limit. If not, it is DNE.",
      "explain": "Follow the graph toward $x = 1$ from both sides. If they disagree, the limit is DNE.",
      "level": 3
     },
@@ -1188,6 +1249,7 @@
      "at": 3,
      "answer": 1,
      "side": "both",
+     "hint": "Trace the graph from the left, then from the right. If both sides head to the same height, that is the limit. If not, it is DNE.",
      "explain": "Follow the graph toward $x = 3$ from both sides. If they disagree, the limit is DNE.",
      "level": 2
     },
@@ -1198,6 +1260,7 @@
      "ask": "value",
      "at": 0,
      "answer": -1,
+     "hint": "This asks for the value, not the limit. Look for the **filled** dot above or below that $x$.",
      "explain": "Read the height of the filled point (or the curve) right at $x = 0$. An open circle alone means undefined.",
      "level": 1
     },
@@ -1208,6 +1271,7 @@
      "answer": 4,
      "label": "$lim[x->2] f(x)$ =",
      "tol": 0.01,
+     "hint": "Look at the values just above and just below the missing row. What number are both sides closing in on?",
      "explain": "From both sides the values close in on 4.",
      "level": 1
     },
@@ -1218,6 +1282,7 @@
      "answer": 0.333333,
      "label": "$lim[x->1] f(x)$ =",
      "tol": 0.01,
+     "hint": "Look at the values just above and just below the missing row. What number are both sides closing in on?",
      "explain": "From both sides the values close in on 1/3.",
      "level": 1
     },
@@ -1228,6 +1293,7 @@
      "answer": 1,
      "label": "$lim[x->0] f(x)$ =",
      "tol": 0.01,
+     "hint": "Look at the values just above and just below the missing row. What number are both sides closing in on?",
      "explain": "From both sides the values close in on 1.",
      "level": 1
     },
@@ -1238,6 +1304,7 @@
      "answer": 6,
      "label": "$lim[x->3] f(x)$ =",
      "tol": 0.01,
+     "hint": "Look at the values just above and just below the missing row. What number are both sides closing in on?",
      "explain": "From both sides the values close in on 6.",
      "level": 1
     }

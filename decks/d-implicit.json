@@ -22,6 +22,7 @@
       "Because $y$ is a constant"
      ],
      "answer": 0,
+     "hint": "$y$ is secretly a function of $x$. Which rule handles a function inside a square?",
      "explain": "We treat $y$ as $y(x)$. The derivative of the inside, $y$, is $y'$."
     },
     {
@@ -29,6 +30,7 @@
      "type": "tf",
      "text": "$$frac{d}{dx}(y^3) = 3y^2$$",
      "answer": false,
+     "hint": "Think of $y$ as an inside function. What is missing?",
      "explain": "$3y^2·y'$. Never forget the $y'$."
     },
     {
@@ -42,6 +44,7 @@
       "$sin(y')$"
      ],
      "answer": 0,
+     "hint": "Derivative of the outside with $y$ left alone, then times the derivative of $y$.",
      "explain": "Chain rule with $y$ inside."
     },
     {
@@ -55,6 +58,7 @@
       "$x^2 y'$"
      ],
      "answer": 0,
+     "hint": "This is a product of $x^2$ and $y$.",
      "explain": "Product rule: $(x^2)'y + x^2(y)'$."
     },
     {
@@ -67,6 +71,7 @@
       "Factor out $y'$",
       "Divide to solve for $y'$"
      ],
+     "hint": "You cannot solve for $y'$ until it shows up. What makes it show up?",
      "explain": "Differentiate, collect, factor, divide."
     },
     {
@@ -80,6 +85,7 @@
       "solve the original equation for $y$ first"
      ],
      "answer": 0,
+     "hint": "A formula with both letters needs both coordinates.",
      "explain": "$y'$ usually depends on both $x$ and $y$, so use both coordinates."
     },
     {
@@ -87,6 +93,7 @@
      "type": "tf",
      "text": "The derivative of a constant on the right side, like $x^2 + y^2 = 25$, is 0.",
      "answer": true,
+     "hint": "How fast does the number 25 change?",
      "explain": "25 never changes, so its derivative is 0."
     }
    ]
@@ -125,6 +132,7 @@
      },
      "show": "$2yy'$",
      "level": 1,
+     "hint": "$y$ is a function of $x$. Each time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule.",
      "explain": "$2yy'$. Every derivative of something with $y$ gets a $y'$."
     },
     {
@@ -157,6 +165,7 @@
      },
      "show": "$3y^2y'$",
      "level": 1,
+     "hint": "$y$ is a function of $x$. Each time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule.",
      "explain": "$3y^2y'$. Every derivative of something with $y$ gets a $y'$."
     },
     {
@@ -189,6 +198,7 @@
      },
      "show": "$4y^3y'$",
      "level": 1,
+     "hint": "$y$ is a function of $x$. Each time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule.",
      "explain": "$4y^3y'$. Every derivative of something with $y$ gets a $y'$."
     },
     {
@@ -221,6 +231,7 @@
      },
      "show": "$6yy'$",
      "level": 1,
+     "hint": "$y$ is a function of $x$. Each time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule.",
      "explain": "$6yy'$. Every derivative of something with $y$ gets a $y'$."
     },
     {
@@ -253,6 +264,7 @@
      },
      "show": "$5y^4y'$",
      "level": 1,
+     "hint": "$y$ is a function of $x$. Each time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule.",
      "explain": "$5y^4y'$. Every derivative of something with $y$ gets a $y'$."
     },
     {
@@ -285,6 +297,7 @@
      },
      "show": "$cos(y)y'$",
      "level": 1,
+     "hint": "$y$ is a function of $x$. Each time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule.",
      "explain": "$y'cos(y)$. Every derivative of something with $y$ gets a $y'$."
     },
     {
@@ -317,6 +330,7 @@
      },
      "show": "$-sin(y)y'$",
      "level": 1,
+     "hint": "$y$ is a function of $x$. Each time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule.",
      "explain": "$-y'sin(y)$. Every derivative of something with $y$ gets a $y'$."
     },
     {
@@ -350,6 +364,7 @@
      },
      "show": "$sec(y)^2y'$",
      "level": 1,
+     "hint": "$y$ is a function of $x$. Each time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule.",
      "explain": "$y'(tan(y)^2 + 1)$. Every derivative of something with $y$ gets a $y'$."
     },
     {
@@ -382,6 +397,7 @@
      },
      "show": "$frac{y'}{2sqrt(y)}$",
      "level": 1,
+     "hint": "$y$ is a function of $x$. Each time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule.",
      "explain": "$y'/(2sqrt(y))$. Every derivative of something with $y$ gets a $y'$."
     },
     {
@@ -414,6 +430,7 @@
      },
      "show": "$xy' + y$",
      "level": 1,
+     "hint": "$y$ is a function of $x$. Each time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule.",
      "explain": "$xy' + y$. Every derivative of something with $y$ gets a $y'$."
     },
     {
@@ -446,6 +463,7 @@
      },
      "show": "$x^2y' + 2xy$",
      "level": 1,
+     "hint": "$y$ is a function of $x$. Each time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule.",
      "explain": "$x^2y' + 2xy$. Every derivative of something with $y$ gets a $y'$."
     },
     {
@@ -478,6 +496,7 @@
      },
      "show": "$2xyy' + y^2$",
      "level": 1,
+     "hint": "$y$ is a function of $x$. Each time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule.",
      "explain": "$2xyy' + y^2$. Every derivative of something with $y$ gets a $y'$."
     },
     {
@@ -510,6 +529,7 @@
      },
      "show": "$-frac{y'}{y^2}$",
      "level": 1,
+     "hint": "$y$ is a function of $x$. Each time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule.",
      "explain": "$-y'/y^2$. Every derivative of something with $y$ gets a $y'$."
     },
     {
@@ -542,6 +562,7 @@
      },
      "show": "$6y^2y' + 1$",
      "level": 1,
+     "hint": "$y$ is a function of $x$. Each time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule.",
      "explain": "$6y^2y' + 1$. Every derivative of something with $y$ gets a $y'$."
     },
     {
@@ -574,11 +595,13 @@
      },
      "show": "$3x^2 + 3y^2y'$",
      "level": 1,
+     "hint": "$y$ is a function of $x$. Each time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule.",
      "explain": "$3x^2 + 3y^2y'$. Every derivative of something with $y$ gets a $y'$."
     },
     {
      "id": "B16",
      "level": 1,
+     "hint": "$y$ is a function of $x$. Each time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule.",
      "explain": "$xy'cos(y) + sin(y)$. Every derivative of something with $y$ gets a $y'$.",
      "type": "mc",
      "text": "$y$ is a function of $x$. Find\n$$frac{d}{dx}(xsin(y))$$\nderivative =",
@@ -601,6 +624,7 @@
      "label": "derivative =",
      "show": "$(2/3)x^(-1/3)$",
      "level": 1,
+     "hint": "The power rule works for fractions too: bring it down, then subtract 1.",
      "explain": "$(2/3)x^(-1/3)$"
     },
     {
@@ -614,6 +638,7 @@
      "label": "derivative =",
      "show": "$(1/3)x^(-2/3)$",
      "level": 1,
+     "hint": "The power rule works for fractions too: bring it down, then subtract 1.",
      "explain": "$(1/3)x^(-2/3)$"
     },
     {
@@ -627,6 +652,7 @@
      "label": "derivative =",
      "show": "$(3/4)x^(-1/4)$",
      "level": 1,
+     "hint": "The power rule works for fractions too: bring it down, then subtract 1.",
      "explain": "$(3/4)x^(-1/4)$"
     },
     {
@@ -640,6 +666,7 @@
      "label": "derivative =",
      "show": "$(5/2)x^(3/2)$",
      "level": 1,
+     "hint": "The power rule works for fractions too: bring it down, then subtract 1.",
      "explain": "$(5/2)x^(3/2)$"
     },
     {
@@ -653,6 +680,7 @@
      "label": "derivative =",
      "show": "$(-1/3)x^(-4/3)$",
      "level": 1,
+     "hint": "The power rule works for fractions too: bring it down, then subtract 1.",
      "explain": "$(-1/3)x^(-4/3)$"
     },
     {
@@ -666,6 +694,7 @@
      "label": "derivative =",
      "show": "$(4/3)x^(1/3)$",
      "level": 1,
+     "hint": "The power rule works for fractions too: bring it down, then subtract 1.",
      "explain": "$(4/3)x^(1/3)$"
     },
     {
@@ -693,6 +722,7 @@
      },
      "show": "$-frac{x}{y}$",
      "level": 2,
+     "hint": "Move every term with $y'$ to one side, factor out $y'$, and divide.",
      "explain": "$y' = -frac{x}{y}$"
     },
     {
@@ -720,6 +750,7 @@
      },
      "show": "$-frac{x}{3y}$",
      "level": 2,
+     "hint": "Move every term with $y'$ to one side, factor out $y'$, and divide.",
      "explain": "$y' = -frac{x}{3y}$"
     },
     {
@@ -747,6 +778,7 @@
      },
      "show": "$-frac{y}{x}$",
      "level": 2,
+     "hint": "Move every term with $y'$ to one side, factor out $y'$, and divide.",
      "explain": "$y' = -frac{y}{x}$"
     },
     {
@@ -774,6 +806,7 @@
      },
      "show": "$-frac{x^2}{y^2}$",
      "level": 2,
+     "hint": "Move every term with $y'$ to one side, factor out $y'$, and divide.",
      "explain": "$y' = -frac{x^2}{y^2}$"
     },
     {
@@ -801,6 +834,7 @@
      },
      "show": "$-frac{2y}{x}$",
      "level": 2,
+     "hint": "Move every term with $y'$ to one side, factor out $y'$, and divide.",
      "explain": "$y' = -frac{2y}{x}$"
     },
     {
@@ -828,6 +862,7 @@
      },
      "show": "$frac{3}{2y}$",
      "level": 2,
+     "hint": "Move every term with $y'$ to one side, factor out $y'$, and divide.",
      "explain": "$y' = frac{3}{2y}$"
     },
     {
@@ -855,6 +890,7 @@
      },
      "show": "$frac{y}{1 + 2x}$",
      "level": 2,
+     "hint": "Move every term with $y'$ to one side, factor out $y'$, and divide.",
      "explain": "$y' = frac{y}{1 + 2x}$"
     },
     {
@@ -882,6 +918,7 @@
      },
      "show": "$frac{x}{y}$",
      "level": 2,
+     "hint": "Move every term with $y'$ to one side, factor out $y'$, and divide.",
      "explain": "$y' = frac{x}{y}$"
     },
     {
@@ -909,6 +946,7 @@
      },
      "show": "$-frac{2x}{y}$",
      "level": 2,
+     "hint": "Move every term with $y'$ to one side, factor out $y'$, and divide.",
      "explain": "$y' = -frac{2x}{y}$"
     },
     {
@@ -936,6 +974,7 @@
      },
      "show": "$frac{2x}{cos(y)}$",
      "level": 2,
+     "hint": "Move every term with $y'$ to one side, factor out $y'$, and divide.",
      "explain": "$y' = frac{2x}{cos(y)}$"
     },
     {
@@ -963,6 +1002,7 @@
      },
      "show": "$frac{1}{3y^2 + 1}$",
      "level": 2,
+     "hint": "Move every term with $y'$ to one side, factor out $y'$, and divide.",
      "explain": "$y' = frac{1}{3y^2 + 1}$"
     },
     {
@@ -990,6 +1030,7 @@
      },
      "show": "$frac{5 - y}{1 + x}$",
      "level": 2,
+     "hint": "Move every term with $y'$ to one side, factor out $y'$, and divide.",
      "explain": "$y' = frac{5 - y}{1 + x}$"
     },
     {
@@ -999,6 +1040,7 @@
      "answer": -0.75,
      "label": "slope =",
      "level": 2,
+     "hint": "Put in both coordinates, $x$ and $y$.",
      "explain": "Plug in $x = 3$ and $y = 4$: $-3/4$."
     },
     {
@@ -1008,6 +1050,7 @@
      "answer": 0.416667,
      "label": "slope =",
      "level": 2,
+     "hint": "Put in both coordinates, $x$ and $y$.",
      "explain": "Plug in $x = -5$ and $y = 12$: $5/12$."
     },
     {
@@ -1017,6 +1060,7 @@
      "answer": -1.5,
      "label": "slope =",
      "level": 2,
+     "hint": "Put in both coordinates, $x$ and $y$.",
      "explain": "Plug in $x = 2$ and $y = 3$: $-3/2$."
     },
     {
@@ -1026,6 +1070,7 @@
      "answer": -0.25,
      "label": "slope =",
      "level": 2,
+     "hint": "Put in both coordinates, $x$ and $y$.",
      "explain": "Plug in $x = 1$ and $y = 2$: $-1/4$."
     },
     {
@@ -1035,6 +1080,7 @@
      "answer": -1,
      "label": "slope =",
      "level": 2,
+     "hint": "Put in both coordinates, $x$ and $y$.",
      "explain": "Plug in $x = 2$ and $y = 1$: $-1$."
     },
     {
@@ -1044,6 +1090,7 @@
      "answer": 2,
      "label": "slope =",
      "level": 2,
+     "hint": "Put in both coordinates, $x$ and $y$.",
      "explain": "Plug in $x = 2$ and $y = 1$: $2$."
     },
     {
@@ -1053,6 +1100,7 @@
      "answer": -1,
      "label": "slope =",
      "level": 2,
+     "hint": "Put in both coordinates, $x$ and $y$.",
      "explain": "Plug in $x = 1$ and $y = 2$: $-1$."
     },
     {
@@ -1062,6 +1110,7 @@
      "answer": 0.5,
      "label": "slope =",
      "level": 2,
+     "hint": "Put in both coordinates, $x$ and $y$.",
      "explain": "Plug in $x = 1$ and $y = 3$: $1/2$."
     },
     {
@@ -1097,7 +1146,8 @@
         ]
        },
        "show": "$2x + 2yy'$",
-       "work": "left: $2x + 2yy'$"
+       "work": "left: $2x + 2yy'$",
+       "hint": "Differentiate one term at a time with respect to $x$. Every time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule."
       },
       {
        "id": "W43.2",
@@ -1125,7 +1175,8 @@
         ]
        },
        "show": "$-frac{x}{y}$",
-       "work": "$y' = -frac{x}{y}$"
+       "work": "$y' = -frac{x}{y}$",
+       "hint": "Move every term with $y'$ to one side, factor out the $y'$, then divide."
       },
       {
        "id": "W43.3",
@@ -1133,7 +1184,8 @@
        "text": "Slope at $(3, 4)$.",
        "answer": -0.75,
        "label": "slope =",
-       "work": "slope $= -3/4$"
+       "work": "slope $= -3/4$",
+       "hint": "Put the point's $x$ and $y$ into your formula for $y'$."
       }
      ],
      "level": 3,
@@ -1172,7 +1224,8 @@
         ]
        },
        "show": "$2x + 2yy'$",
-       "work": "left: $2x + 2yy'$"
+       "work": "left: $2x + 2yy'$",
+       "hint": "Differentiate one term at a time with respect to $x$. Every time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule."
       },
       {
        "id": "W44.2",
@@ -1200,7 +1253,8 @@
         ]
        },
        "show": "$-frac{x}{y}$",
-       "work": "$y' = -frac{x}{y}$"
+       "work": "$y' = -frac{x}{y}$",
+       "hint": "Move every term with $y'$ to one side, factor out the $y'$, then divide."
       },
       {
        "id": "W44.3",
@@ -1208,7 +1262,8 @@
        "text": "Slope at $(2, 3)$.",
        "answer": -0.666667,
        "label": "slope =",
-       "work": "slope $= -2/3$"
+       "work": "slope $= -2/3$",
+       "hint": "Put the point's $x$ and $y$ into your formula for $y'$."
       }
      ],
      "level": 3,
@@ -1247,7 +1302,8 @@
         ]
        },
        "show": "$xy' + y$",
-       "work": "left: $xy' + y$"
+       "work": "left: $xy' + y$",
+       "hint": "Differentiate one term at a time with respect to $x$. Every time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule."
       },
       {
        "id": "W45.2",
@@ -1275,7 +1331,8 @@
         ]
        },
        "show": "$-frac{y}{x}$",
-       "work": "$y' = -frac{y}{x}$"
+       "work": "$y' = -frac{y}{x}$",
+       "hint": "Move every term with $y'$ to one side, factor out the $y'$, then divide."
       },
       {
        "id": "W45.3",
@@ -1283,7 +1340,8 @@
        "text": "Slope at $(2, 3)$.",
        "answer": -1.5,
        "label": "slope =",
-       "work": "slope $= -3/2$"
+       "work": "slope $= -3/2$",
+       "hint": "Put the point's $x$ and $y$ into your formula for $y'$."
       }
      ],
      "level": 3,
@@ -1322,7 +1380,8 @@
         ]
        },
        "show": "$x^2y' + 2xy$",
-       "work": "left: $x^2y' + 2xy$"
+       "work": "left: $x^2y' + 2xy$",
+       "hint": "Differentiate one term at a time with respect to $x$. Every time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule."
       },
       {
        "id": "W46.2",
@@ -1350,7 +1409,8 @@
         ]
        },
        "show": "$-frac{2y}{x}$",
-       "work": "$y' = -frac{2y}{x}$"
+       "work": "$y' = -frac{2y}{x}$",
+       "hint": "Move every term with $y'$ to one side, factor out the $y'$, then divide."
       },
       {
        "id": "W46.3",
@@ -1358,7 +1418,8 @@
        "text": "Slope at $(2, 1)$.",
        "answer": -1,
        "label": "slope =",
-       "work": "slope $= -1$"
+       "work": "slope $= -1$",
+       "hint": "Put the point's $x$ and $y$ into your formula for $y'$."
       }
      ],
      "level": 3,
@@ -1397,7 +1458,8 @@
         ]
        },
        "show": "$xy' + 2x + 2yy' + y$",
-       "work": "left: $xy' + 2x + 2yy' + y$"
+       "work": "left: $xy' + 2x + 2yy' + y$",
+       "hint": "Differentiate one term at a time with respect to $x$. Every time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule."
       },
       {
        "id": "W47.2",
@@ -1425,7 +1487,8 @@
         ]
        },
        "show": "$frac{-2x - y}{x + 2y}$",
-       "work": "$y' = frac{-2x - y}{x + 2y}$"
+       "work": "$y' = frac{-2x - y}{x + 2y}$",
+       "hint": "Move every term with $y'$ to one side, factor out the $y'$, then divide."
       },
       {
        "id": "W47.3",
@@ -1433,7 +1496,8 @@
        "text": "Slope at $(1, 2)$.",
        "answer": -0.8,
        "label": "slope =",
-       "work": "slope $= -4/5$"
+       "work": "slope $= -4/5$",
+       "hint": "Put the point's $x$ and $y$ into your formula for $y'$."
       }
      ],
      "level": 3,
@@ -1472,7 +1536,8 @@
         ]
        },
        "show": "$3y^2y' + 1$",
-       "work": "left: $3y^2y' + 1$"
+       "work": "left: $3y^2y' + 1$",
+       "hint": "Differentiate one term at a time with respect to $x$. Every time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule."
       },
       {
        "id": "W48.2",
@@ -1500,7 +1565,8 @@
         ]
        },
        "show": "$-frac{1}{3y^2}$",
-       "work": "$y' = -frac{1}{3y^2}$"
+       "work": "$y' = -frac{1}{3y^2}$",
+       "hint": "Move every term with $y'$ to one side, factor out the $y'$, then divide."
       },
       {
        "id": "W48.3",
@@ -1508,7 +1574,8 @@
        "text": "Slope at $(1, 1)$.",
        "answer": -0.333333,
        "label": "slope =",
-       "work": "slope $= -1/3$"
+       "work": "slope $= -1/3$",
+       "hint": "Put the point's $x$ and $y$ into your formula for $y'$."
       }
      ],
      "level": 3,
@@ -1547,7 +1614,8 @@
         ]
        },
        "show": "$2x - 2yy'$",
-       "work": "left: $2x - 2yy'$"
+       "work": "left: $2x - 2yy'$",
+       "hint": "Differentiate one term at a time with respect to $x$. Every time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule."
       },
       {
        "id": "W49.2",
@@ -1575,7 +1643,8 @@
         ]
        },
        "show": "$frac{x}{y}$",
-       "work": "$y' = frac{x}{y}$"
+       "work": "$y' = frac{x}{y}$",
+       "hint": "Move every term with $y'$ to one side, factor out the $y'$, then divide."
       },
       {
        "id": "W49.3",
@@ -1583,7 +1652,8 @@
        "text": "Slope at $(2, 1)$.",
        "answer": 2,
        "label": "slope =",
-       "work": "slope $= 2$"
+       "work": "slope $= 2$",
+       "hint": "Put the point's $x$ and $y$ into your formula for $y'$."
       }
      ],
      "level": 3,
@@ -1622,7 +1692,8 @@
         ]
        },
        "show": "$4x + 6yy'$",
-       "work": "left: $4x + 6yy'$"
+       "work": "left: $4x + 6yy'$",
+       "hint": "Differentiate one term at a time with respect to $x$. Every time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule."
       },
       {
        "id": "W50.2",
@@ -1650,7 +1721,8 @@
         ]
        },
        "show": "$-frac{2x}{3y}$",
-       "work": "$y' = -frac{2x}{3y}$"
+       "work": "$y' = -frac{2x}{3y}$",
+       "hint": "Move every term with $y'$ to one side, factor out the $y'$, then divide."
       },
       {
        "id": "W50.3",
@@ -1658,7 +1730,8 @@
        "text": "Slope at $(1, 2)$.",
        "answer": -0.333333,
        "label": "slope =",
-       "work": "slope $= -1/3$"
+       "work": "slope $= -1/3$",
+       "hint": "Put the point's $x$ and $y$ into your formula for $y'$."
       }
      ],
      "level": 3,
@@ -1697,7 +1770,8 @@
         ]
        },
        "show": "$2yy'$",
-       "work": "left: $2yy'$"
+       "work": "left: $2yy'$",
+       "hint": "Differentiate one term at a time with respect to $x$. Every time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule."
       },
       {
        "id": "W51.2",
@@ -1727,7 +1801,8 @@
         ]
        },
        "show": "$4$",
-       "work": "right: $4$"
+       "work": "right: $4$",
+       "hint": "Differentiate one term at a time with respect to $x$. Every time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule."
       },
       {
        "id": "W51.3",
@@ -1755,7 +1830,8 @@
         ]
        },
        "show": "$frac{2}{y}$",
-       "work": "$y' = frac{2}{y}$"
+       "work": "$y' = frac{2}{y}$",
+       "hint": "Move every term with $y'$ to one side, factor out the $y'$, then divide."
       },
       {
        "id": "W51.4",
@@ -1763,7 +1839,8 @@
        "text": "Slope at $(1, 2)$.",
        "answer": 1,
        "label": "slope =",
-       "work": "slope $= 1$"
+       "work": "slope $= 1$",
+       "hint": "Put the point's $x$ and $y$ into your formula for $y'$."
       }
      ],
      "level": 3,
@@ -1802,7 +1879,8 @@
         ]
        },
        "show": "$3xy^2y' + y^3$",
-       "work": "left: $3xy^2y' + y^3$"
+       "work": "left: $3xy^2y' + y^3$",
+       "hint": "Differentiate one term at a time with respect to $x$. Every time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule."
       },
       {
        "id": "W52.2",
@@ -1830,7 +1908,8 @@
         ]
        },
        "show": "$-frac{y}{3x}$",
-       "work": "$y' = -frac{y}{3x}$"
+       "work": "$y' = -frac{y}{3x}$",
+       "hint": "Move every term with $y'$ to one side, factor out the $y'$, then divide."
       },
       {
        "id": "W52.3",
@@ -1838,7 +1917,8 @@
        "text": "Slope at $(1, 2)$.",
        "answer": -0.666667,
        "label": "slope =",
-       "work": "slope $= -2/3$"
+       "work": "slope $= -2/3$",
+       "hint": "Put the point's $x$ and $y$ into your formula for $y'$."
       }
      ],
      "level": 3,
@@ -1877,7 +1957,8 @@
         ]
        },
        "show": "$3x^2 + 3y^2y'$",
-       "work": "left: $3x^2 + 3y^2y'$"
+       "work": "left: $3x^2 + 3y^2y'$",
+       "hint": "Differentiate one term at a time with respect to $x$. Every time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule."
       },
       {
        "id": "W53.2",
@@ -1907,7 +1988,8 @@
         ]
        },
        "show": "$3xy' + 3y$",
-       "work": "right: $3xy' + 3y$"
+       "work": "right: $3xy' + 3y$",
+       "hint": "Differentiate one term at a time with respect to $x$. Every time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule."
       },
       {
        "id": "W53.3",
@@ -1935,7 +2017,8 @@
         ]
        },
        "show": "$frac{y - x^2}{y^2 - x}$",
-       "work": "$y' = frac{y - x^2}{y^2 - x}$"
+       "work": "$y' = frac{y - x^2}{y^2 - x}$",
+       "hint": "Move every term with $y'$ to one side, factor out the $y'$, then divide."
       },
       {
        "id": "W53.4",
@@ -1943,7 +2026,8 @@
        "text": "Slope at $(3/2, 3/2)$.",
        "answer": -1,
        "label": "slope =",
-       "work": "slope $= -1$"
+       "work": "slope $= -1$",
+       "hint": "Put the point's $x$ and $y$ into your formula for $y'$."
       }
      ],
      "level": 3,
@@ -1965,7 +2049,8 @@
         "$2xyy' + y^2 - cos(x)$",
         "$3xyy' + y^2 - sin(x)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Differentiate one term at a time with respect to $x$. Every time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule."
       },
       {
        "id": "W54.2",
@@ -1995,7 +2080,8 @@
         ]
        },
        "show": "$y'$",
-       "work": "right: $y'$"
+       "work": "right: $y'$",
+       "hint": "Differentiate one term at a time with respect to $x$. Every time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule."
       },
       {
        "id": "W54.3",
@@ -2008,7 +2094,8 @@
         "$frac{cos(x) - y^2}{2xy - 1}$",
         "$frac{sin(x) - y^2}{2xy - 2}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Move every term with $y'$ to one side, factor out the $y'$, then divide."
       }
      ],
      "level": 3,
@@ -2030,7 +2117,8 @@
         "$20x^4 + tan(y)^2y'$",
         "$20x^3 + sec(y)^2y'$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Differentiate one term at a time with respect to $x$. Every time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule."
       },
       {
        "id": "W55.2",
@@ -2060,7 +2148,8 @@
         ]
        },
        "show": "$2yy' + 5$",
-       "work": "right: $2yy' + 5$"
+       "work": "right: $2yy' + 5$",
+       "hint": "Differentiate one term at a time with respect to $x$. Every time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule."
       },
       {
        "id": "W55.3",
@@ -2073,7 +2162,8 @@
         "$frac{20x^4 - 5}{2y - tan(y)^2}$",
         "$frac{20x^4 - 5}{2y - sec(y)^1}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Move every term with $y'$ to one side, factor out the $y'$, then divide."
       }
      ],
      "level": 3,
@@ -2112,7 +2202,8 @@
         ]
        },
        "show": "$2x + cos(y)y'$",
-       "work": "left: $2x + cos(y)y'$"
+       "work": "left: $2x + cos(y)y'$",
+       "hint": "Differentiate one term at a time with respect to $x$. Every time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule."
       },
       {
        "id": "W56.2",
@@ -2142,7 +2233,8 @@
         ]
        },
        "show": "$y'$",
-       "work": "right: $y'$"
+       "work": "right: $y'$",
+       "hint": "Differentiate one term at a time with respect to $x$. Every time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule."
       },
       {
        "id": "W56.3",
@@ -2170,7 +2262,8 @@
         ]
        },
        "show": "$frac{2x}{1 - cos(y)}$",
-       "work": "$y' = frac{2x}{1 - cos(y)}$"
+       "work": "$y' = frac{2x}{1 - cos(y)}$",
+       "hint": "Move every term with $y'$ to one side, factor out the $y'$, then divide."
       }
      ],
      "level": 3,
@@ -2209,7 +2302,8 @@
         ]
        },
        "show": "$2x + 8yy'$",
-       "work": "left: $2x + 8yy'$"
+       "work": "left: $2x + 8yy'$",
+       "hint": "Differentiate one term at a time with respect to $x$. Every time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule."
       },
       {
        "id": "W57.2",
@@ -2237,7 +2331,8 @@
         ]
        },
        "show": "$-frac{x}{4y}$",
-       "work": "$y' = -frac{x}{4y}$"
+       "work": "$y' = -frac{x}{4y}$",
+       "hint": "Move every term with $y'$ to one side, factor out the $y'$, then divide."
       },
       {
        "id": "W57.3",
@@ -2245,7 +2340,8 @@
        "text": "Slope at $(2, 1)$.",
        "answer": -0.5,
        "label": "slope =",
-       "work": "slope $= -1/2$"
+       "work": "slope $= -1/2$",
+       "hint": "Put the point's $x$ and $y$ into your formula for $y'$."
       }
      ],
      "level": 3,
@@ -2284,7 +2380,8 @@
         ]
        },
        "show": "$xy' + y + y'$",
-       "work": "left: $xy' + y + y'$"
+       "work": "left: $xy' + y + y'$",
+       "hint": "Differentiate one term at a time with respect to $x$. Every time you differentiate a $y$, multiply by $y'$. If $x$ and $y$ are multiplied, use the product rule."
       },
       {
        "id": "W58.2",
@@ -2312,7 +2409,8 @@
         ]
        },
        "show": "$-frac{y}{x + 1}$",
-       "work": "$y' = -frac{y}{x + 1}$"
+       "work": "$y' = -frac{y}{x + 1}$",
+       "hint": "Move every term with $y'$ to one side, factor out the $y'$, then divide."
       },
       {
        "id": "W58.3",
@@ -2320,7 +2418,8 @@
        "text": "Slope at $(1, 3)$.",
        "answer": -1.5,
        "label": "slope =",
-       "work": "slope $= -3/2$"
+       "work": "slope $= -3/2$",
+       "hint": "Put the point's $x$ and $y$ into your formula for $y'$."
       }
      ],
      "level": 3,

@@ -29,6 +29,7 @@
        "$frac{1}{1 + x^2}$"
       ]
      ],
+     "hint": "Arcsine and arccosine are the same except for a sign. Arctangent has no square root.",
      "explain": "arccos is arcsin with a minus sign."
     },
     {
@@ -36,6 +37,7 @@
      "type": "tf",
      "text": "$sin^(-1)(x)$ means $frac{1}{sin(x)}$.",
      "answer": false,
+     "hint": "Here the $-1$ means \"inverse\", as in $f^(-1)$.",
      "explain": "$sin^(-1)(x)$ is the inverse function $arcsin(x)$. $frac{1}{sin(x)}$ is $csc(x)$."
     },
     {
@@ -49,6 +51,7 @@
       "The limit definition with $h = 0$"
      ],
      "answer": 0,
+     "hint": "Start with $y = arcsin(x)$ and rewrite it without the \"arc\".",
      "explain": "Write $sin(y) = x$, differentiate, and use a triangle to write $cos(y)$ in terms of $x$."
     },
     {
@@ -62,6 +65,7 @@
       "$arctan(g'(x))$"
      ],
      "answer": 0,
+     "hint": "Use $frac{1}{1 + u^2}$ with $u$ as the inside. Then the chain rule.",
      "explain": "Chain rule."
     },
     {
@@ -75,6 +79,7 @@
       "$sqrt(1 - x^2)$"
      ],
      "answer": 0,
+     "hint": "Find the hypotenuse with the Pythagorean Theorem. Cosine is adjacent over hypotenuse.",
      "explain": "The hypotenuse is $sqrt(1 + x^2)$, and cosine is adjacent over hypotenuse."
     },
     {
@@ -88,6 +93,7 @@
       "$-frac{1}{sqrt(1 - x^2)}$"
      ],
      "answer": 0,
+     "hint": "It looks like arcsine with the order under the root switched, plus one more factor on the bottom.",
      "explain": "The less common ones: $sec^(-1)$ gives $frac{1}{|x|sqrt(x^2 - 1)}$, and $csc^(-1)$ and $cot^(-1)$ are the negatives of $sec^(-1)$ and $tan^(-1)$."
     }
    ]
@@ -119,6 +125,7 @@
      },
      "show": "$frac{3}{sqrt(1 - x^2)}$",
      "level": 1,
+     "hint": "Use $frac{1}{sqrt(1 - u^2)}$ for arcsine (negative for arccosine) and $frac{1}{1 + u^2}$ for arctangent. Then multiply by the derivative of the inside.",
      "explain": "$frac{3}{sqrt(1 - x^2)}$"
     },
     {
@@ -144,6 +151,7 @@
      },
      "show": "$1/(1 + x^2) + 2x$",
      "level": 1,
+     "hint": "Use $frac{1}{sqrt(1 - u^2)}$ for arcsine (negative for arccosine) and $frac{1}{1 + u^2}$ for arctangent. Then multiply by the derivative of the inside.",
      "explain": "$1/(1 + x^2) + 2x$"
     },
     {
@@ -169,6 +177,7 @@
      },
      "show": "$-frac{1}{sqrt(1 - x^2)}$",
      "level": 1,
+     "hint": "Use $frac{1}{sqrt(1 - u^2)}$ for arcsine (negative for arccosine) and $frac{1}{1 + u^2}$ for arctangent. Then multiply by the derivative of the inside.",
      "explain": "$-frac{1}{sqrt(1 - x^2)}$"
     },
     {
@@ -194,6 +203,7 @@
      },
      "show": "$frac{5}{1 + x^2}$",
      "level": 1,
+     "hint": "Use $frac{1}{sqrt(1 - u^2)}$ for arcsine (negative for arccosine) and $frac{1}{1 + u^2}$ for arctangent. Then multiply by the derivative of the inside.",
      "explain": "$frac{5}{1 + x^2}$"
     },
     {
@@ -219,6 +229,7 @@
      },
      "show": "$0$",
      "level": 1,
+     "hint": "Use $frac{1}{sqrt(1 - u^2)}$ for arcsine (negative for arccosine) and $frac{1}{1 + u^2}$ for arctangent. Then multiply by the derivative of the inside.",
      "explain": "$0$"
     },
     {
@@ -244,6 +255,7 @@
      },
      "show": "$1 - 1/(1 + x^2)$",
      "level": 1,
+     "hint": "Use $frac{1}{sqrt(1 - u^2)}$ for arcsine (negative for arccosine) and $frac{1}{1 + u^2}$ for arctangent. Then multiply by the derivative of the inside.",
      "explain": "$1 - 1/(1 + x^2)$"
     },
     {
@@ -269,6 +281,7 @@
      },
      "show": "$-frac{2}{sqrt(1 - x^2)}$",
      "level": 1,
+     "hint": "Use $frac{1}{sqrt(1 - u^2)}$ for arcsine (negative for arccosine) and $frac{1}{1 + u^2}$ for arctangent. Then multiply by the derivative of the inside.",
      "explain": "$-frac{2}{sqrt(1 - x^2)}$"
     },
     {
@@ -294,11 +307,13 @@
      },
      "show": "$1/(1 + x^2) - 4$",
      "level": 1,
+     "hint": "Use $frac{1}{sqrt(1 - u^2)}$ for arcsine (negative for arccosine) and $frac{1}{1 + u^2}$ for arctangent. Then multiply by the derivative of the inside.",
      "explain": "$1/(1 + x^2) - 4$"
     },
     {
      "id": "B9",
      "level": 1,
+     "hint": "Use $frac{1}{sqrt(1 - u^2)}$ for arcsine (negative for arccosine) and $frac{1}{1 + u^2}$ for arctangent. Then multiply by the derivative of the inside.",
      "explain": "$1/sqrt(1 - x^2) + 3x^2$",
      "type": "mc",
      "text": "Find the derivative of\n$$f(x) = arcsin(x) + x^3$$\n$f'(x)$ =",
@@ -333,6 +348,7 @@
      },
      "show": "$-frac{1}{sqrt(1 - x^2)}$",
      "level": 1,
+     "hint": "Use $frac{1}{sqrt(1 - u^2)}$ for arcsine (negative for arccosine) and $frac{1}{1 + u^2}$ for arctangent. Then multiply by the derivative of the inside.",
      "explain": "$-frac{1}{sqrt(1 - x^2)}$"
     },
     {
@@ -347,6 +363,7 @@
      ],
      "answer": 0,
      "level": 1,
+     "hint": "Draw a right triangle for the inside part, and find the missing side with the Pythagorean Theorem.",
      "explain": "$sin(arccos(x)) = sqrt(1 - x^2)$"
     },
     {
@@ -361,6 +378,7 @@
      ],
      "answer": 0,
      "level": 1,
+     "hint": "Draw a right triangle for the inside part, and find the missing side with the Pythagorean Theorem.",
      "explain": "$cos(arcsin(x)) = sqrt(1 - x^2)$"
     },
     {
@@ -375,6 +393,7 @@
      ],
      "answer": 0,
      "level": 1,
+     "hint": "Draw a right triangle for the inside part, and find the missing side with the Pythagorean Theorem.",
      "explain": "$sec(arctan(x)) = sqrt(1 + x^2)$"
     },
     {
@@ -389,6 +408,7 @@
      ],
      "answer": 0,
      "level": 1,
+     "hint": "Draw a right triangle for the inside part, and find the missing side with the Pythagorean Theorem.",
      "explain": "$cos(arctan(x)) = frac{1}{sqrt(1 + x^2)}$"
     },
     {
@@ -403,6 +423,7 @@
      ],
      "answer": 0,
      "level": 1,
+     "hint": "Draw a right triangle for the inside part, and find the missing side with the Pythagorean Theorem.",
      "explain": "$tan(arcsin(x)) = frac{x}{sqrt(1 - x^2)}$"
     },
     {
@@ -417,6 +438,7 @@
      ],
      "answer": 0,
      "level": 1,
+     "hint": "Draw a right triangle for the inside part, and find the missing side with the Pythagorean Theorem.",
      "explain": "$sin(arctan(x)) = frac{x}{sqrt(1 + x^2)}$"
     },
     {
@@ -445,6 +467,7 @@
      },
      "show": "$2x$",
      "level": 2,
+     "hint": "Take the derivative of the inside function only.",
      "explain": "The inside is $x^2$, and its derivative is $2x$."
     },
     {
@@ -473,6 +496,7 @@
      },
      "show": "$3$",
      "level": 2,
+     "hint": "Take the derivative of the inside function only.",
      "explain": "The inside is $3x$, and its derivative is $3$."
     },
     {
@@ -501,6 +525,7 @@
      },
      "show": "$2$",
      "level": 2,
+     "hint": "Take the derivative of the inside function only.",
      "explain": "The inside is $2x$, and its derivative is $2$."
     },
     {
@@ -529,6 +554,7 @@
      },
      "show": "$e^x$",
      "level": 2,
+     "hint": "Take the derivative of the inside function only.",
      "explain": "The inside is $e^x$, and its derivative is $e^x$."
     },
     {
@@ -557,6 +583,7 @@
      },
      "show": "$2x$",
      "level": 2,
+     "hint": "Take the derivative of the inside function only.",
      "explain": "The inside is $x^2$, and its derivative is $2x$."
     },
     {
@@ -585,6 +612,7 @@
      },
      "show": "$frac{1}{2sqrt(x)}$",
      "level": 2,
+     "hint": "Take the derivative of the inside function only.",
      "explain": "The inside is $sqrt(x)$, and its derivative is $frac{1}{2sqrt(x)}$."
     },
     {
@@ -613,6 +641,7 @@
      },
      "show": "$3$",
      "level": 2,
+     "hint": "Take the derivative of the inside function only.",
      "explain": "The inside is $3x$, and its derivative is $3$."
     },
     {
@@ -641,6 +670,7 @@
      },
      "show": "$3x^2$",
      "level": 2,
+     "hint": "Take the derivative of the inside function only.",
      "explain": "The inside is $x^3$, and its derivative is $3x^2$."
     },
     {
@@ -669,6 +699,7 @@
      },
      "show": "$frac{1}{2}$",
      "level": 2,
+     "hint": "Take the derivative of the inside function only.",
      "explain": "The inside is $x/2$, and its derivative is $frac{1}{2}$."
     },
     {
@@ -697,6 +728,7 @@
      },
      "show": "$frac{1}{x}$",
      "level": 2,
+     "hint": "Take the derivative of the inside function only.",
      "explain": "The inside is $ln(x)$, and its derivative is $frac{1}{x}$."
     },
     {
@@ -725,6 +757,7 @@
      },
      "show": "$frac{1}{2sqrt(x)}$",
      "level": 2,
+     "hint": "Take the derivative of the inside function only.",
      "explain": "The inside is $sqrt(x)$, and its derivative is $frac{1}{2sqrt(x)}$."
     },
     {
@@ -753,6 +786,7 @@
      },
      "show": "$5$",
      "level": 2,
+     "hint": "Take the derivative of the inside function only.",
      "explain": "The inside is $5x + 1$, and its derivative is $5$."
     },
     {
@@ -783,7 +817,8 @@
         ]
        },
        "show": "$frac{1}{1 + x^4}$",
-       "work": "outside: $frac{1}{1 + x^4}$"
+       "work": "outside: $frac{1}{1 + x^4}$",
+       "hint": "Take the derivative of the outside rule only. Leave the inside exactly as it is."
       },
       {
        "id": "W38.2",
@@ -808,7 +843,8 @@
         ]
        },
        "show": "$2x$",
-       "work": "inside: $2x$"
+       "work": "inside: $2x$",
+       "hint": "Look only at the inside function and take its derivative by itself."
       },
       {
        "id": "W38.3",
@@ -833,7 +869,8 @@
         ]
        },
        "show": "$(2x)(1/(1 + x^4))$",
-       "work": "$f'(x) = (2x)(1/(1 + x^4))$"
+       "work": "$f'(x) = (2x)(1/(1 + x^4))$",
+       "hint": "You already have every piece. Just multiply them."
       }
      ],
      "level": 3,
@@ -867,7 +904,8 @@
         ]
        },
        "show": "$frac{1}{1 + 9x^2}$",
-       "work": "outside: $frac{1}{1 + 9x^2}$"
+       "work": "outside: $frac{1}{1 + 9x^2}$",
+       "hint": "Take the derivative of the outside rule only. Leave the inside exactly as it is."
       },
       {
        "id": "W39.2",
@@ -892,7 +930,8 @@
         ]
        },
        "show": "$3$",
-       "work": "inside: $3$"
+       "work": "inside: $3$",
+       "hint": "Look only at the inside function and take its derivative by itself."
       },
       {
        "id": "W39.3",
@@ -917,7 +956,8 @@
         ]
        },
        "show": "$3(1/(1 + 9x^2))$",
-       "work": "$f'(x) = 3(1/(1 + 9x^2))$"
+       "work": "$f'(x) = 3(1/(1 + 9x^2))$",
+       "hint": "You already have every piece. Just multiply them."
       }
      ],
      "level": 3,
@@ -951,7 +991,8 @@
         ]
        },
        "show": "$frac{1}{sqrt(1 - 4x^2)}$",
-       "work": "outside: $frac{1}{sqrt(1 - 4x^2)}$"
+       "work": "outside: $frac{1}{sqrt(1 - 4x^2)}$",
+       "hint": "Take the derivative of the outside rule only. Leave the inside exactly as it is."
       },
       {
        "id": "W40.2",
@@ -976,7 +1017,8 @@
         ]
        },
        "show": "$2$",
-       "work": "inside: $2$"
+       "work": "inside: $2$",
+       "hint": "Look only at the inside function and take its derivative by itself."
       },
       {
        "id": "W40.3",
@@ -989,7 +1031,8 @@
         "$2(frac{2}{sqrt(1 - 4x^2)})$",
         "$-2(frac{1}{sqrt(1 - 4x^2)})$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "You already have every piece. Just multiply them."
       }
      ],
      "level": 3,
@@ -1023,7 +1066,8 @@
         ]
        },
        "show": "$frac{1}{1 + e^(2x)}$",
-       "work": "outside: $frac{1}{1 + e^(2x)}$"
+       "work": "outside: $frac{1}{1 + e^(2x)}$",
+       "hint": "Take the derivative of the outside rule only. Leave the inside exactly as it is."
       },
       {
        "id": "W41.2",
@@ -1048,7 +1092,8 @@
         ]
        },
        "show": "$e^x$",
-       "work": "inside: $e^x$"
+       "work": "inside: $e^x$",
+       "hint": "Look only at the inside function and take its derivative by itself."
       },
       {
        "id": "W41.3",
@@ -1061,7 +1106,8 @@
         "$(e^x)(frac{1}{2 + e^(2x)})$",
         "$-(e^x)(frac{1}{1 + e^(2x)})$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "You already have every piece. Just multiply them."
       }
      ],
      "level": 3,
@@ -1095,7 +1141,8 @@
         ]
        },
        "show": "$frac{1}{sqrt(1 - x^4)}$",
-       "work": "outside: $frac{1}{sqrt(1 - x^4)}$"
+       "work": "outside: $frac{1}{sqrt(1 - x^4)}$",
+       "hint": "Take the derivative of the outside rule only. Leave the inside exactly as it is."
       },
       {
        "id": "W42.2",
@@ -1120,7 +1167,8 @@
         ]
        },
        "show": "$2x$",
-       "work": "inside: $2x$"
+       "work": "inside: $2x$",
+       "hint": "Look only at the inside function and take its derivative by itself."
       },
       {
        "id": "W42.3",
@@ -1133,7 +1181,8 @@
         "$(2x)(frac{1}{1 - x^4})$",
         "$(2x)(frac{1}{sqrt(2 - x^4)})$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "You already have every piece. Just multiply them."
       }
      ],
      "level": 3,
@@ -1167,7 +1216,8 @@
         ]
        },
        "show": "$frac{1}{1 + x}$",
-       "work": "outside: $frac{1}{1 + x}$"
+       "work": "outside: $frac{1}{1 + x}$",
+       "hint": "Take the derivative of the outside rule only. Leave the inside exactly as it is."
       },
       {
        "id": "W43.2",
@@ -1192,7 +1242,8 @@
         ]
        },
        "show": "$frac{1}{2sqrt(x)}$",
-       "work": "inside: $frac{1}{2sqrt(x)}$"
+       "work": "inside: $frac{1}{2sqrt(x)}$",
+       "hint": "Look only at the inside function and take its derivative by itself."
       },
       {
        "id": "W43.3",
@@ -1205,7 +1256,8 @@
         "$(frac{1}{2(x)})(frac{1}{1 + x})$",
         "$(frac{2}{2sqrt(x)})(frac{1}{1 + x})$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "You already have every piece. Just multiply them."
       }
      ],
      "level": 3,
@@ -1239,7 +1291,8 @@
         ]
        },
        "show": "$-frac{1}{sqrt(1 - 9x^2)}$",
-       "work": "outside: $-frac{1}{sqrt(1 - 9x^2)}$"
+       "work": "outside: $-frac{1}{sqrt(1 - 9x^2)}$",
+       "hint": "Take the derivative of the outside rule only. Leave the inside exactly as it is."
       },
       {
        "id": "W44.2",
@@ -1264,7 +1317,8 @@
         ]
        },
        "show": "$3$",
-       "work": "inside: $3$"
+       "work": "inside: $3$",
+       "hint": "Look only at the inside function and take its derivative by itself."
       },
       {
        "id": "W44.3",
@@ -1277,7 +1331,8 @@
         "$3(-frac{1}{sqrt(2 - 9x^2)})$",
         "$-3(-frac{1}{sqrt(1 - 9x^2)})$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "You already have every piece. Just multiply them."
       }
      ],
      "level": 3,
@@ -1311,7 +1366,8 @@
         ]
        },
        "show": "$frac{1}{1 + x^6}$",
-       "work": "outside: $frac{1}{1 + x^6}$"
+       "work": "outside: $frac{1}{1 + x^6}$",
+       "hint": "Take the derivative of the outside rule only. Leave the inside exactly as it is."
       },
       {
        "id": "W45.2",
@@ -1336,7 +1392,8 @@
         ]
        },
        "show": "$3x^2$",
-       "work": "inside: $3x^2$"
+       "work": "inside: $3x^2$",
+       "hint": "Look only at the inside function and take its derivative by itself."
       },
       {
        "id": "W45.3",
@@ -1349,7 +1406,8 @@
         "$(3x^2)(frac{1}{1 + x^7})$",
         "$-(3x^2)(frac{1}{1 + x^6})$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "You already have every piece. Just multiply them."
       }
      ],
      "level": 3,
@@ -1383,7 +1441,8 @@
         ]
        },
        "show": "$frac{1}{sqrt(1 - x^2/4)}$",
-       "work": "outside: $frac{1}{sqrt(1 - x^2/4)}$"
+       "work": "outside: $frac{1}{sqrt(1 - x^2/4)}$",
+       "hint": "Take the derivative of the outside rule only. Leave the inside exactly as it is."
       },
       {
        "id": "W46.2",
@@ -1408,7 +1467,8 @@
         ]
        },
        "show": "$frac{1}{2}$",
-       "work": "inside: $frac{1}{2}$"
+       "work": "inside: $frac{1}{2}$",
+       "hint": "Look only at the inside function and take its derivative by itself."
       },
       {
        "id": "W46.3",
@@ -1421,7 +1481,8 @@
         "$frac{frac{1}{sqrt(1 - frac{x^3}{4})}}{2}$",
         "$frac{2}{(frac{1}{sqrt(1 - frac{x^2}{4})})}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "You already have every piece. Just multiply them."
       }
      ],
      "level": 3,
@@ -1430,6 +1491,7 @@
     {
      "id": "C47",
      "level": 3,
+     "hint": "Look for a product or a quotient first. Use $frac{1}{sqrt(1 - u^2)}$ for arcsine and $frac{1}{1 + u^2}$ for arctangent, then the chain rule.",
      "explain": "$arcsin(x) + x/sqrt(1 - x^2)$",
      "type": "mc",
      "text": "Find the derivative of $f(x) = xarcsin(x)$.\n$f'(x)$ =",
@@ -1444,6 +1506,7 @@
     {
      "id": "C48",
      "level": 3,
+     "hint": "Look for a product or a quotient first. Use $frac{1}{sqrt(1 - u^2)}$ for arcsine and $frac{1}{1 + u^2}$ for arctangent, then the chain rule.",
      "explain": "$2xarctan(x) + x^2/(1 + x^2)$",
      "type": "mc",
      "text": "Find the derivative of $f(x) = x^2arctan(x)$.\n$f'(x)$ =",
@@ -1458,6 +1521,7 @@
     {
      "id": "C49",
      "level": 3,
+     "hint": "Look for a product or a quotient first. Use $frac{1}{sqrt(1 - u^2)}$ for arcsine and $frac{1}{1 + u^2}$ for arctangent, then the chain rule.",
      "explain": "$(x/(1 + x^2) - arctan(x))/x^2$",
      "type": "mc",
      "text": "Find the derivative of $f(x) = arctan(x)/x$.\n$f'(x)$ =",
@@ -1472,6 +1536,7 @@
     {
      "id": "C50",
      "level": 3,
+     "hint": "Look for a product or a quotient first. Use $frac{1}{sqrt(1 - u^2)}$ for arcsine and $frac{1}{1 + u^2}$ for arctangent, then the chain rule.",
      "explain": "$e^xarctan(x) + e^x/(1 + x^2)$",
      "type": "mc",
      "text": "Find the derivative of $f(x) = e^xarctan(x)$.\n$f'(x)$ =",
@@ -1486,6 +1551,7 @@
     {
      "id": "C51",
      "level": 3,
+     "hint": "Look for a product or a quotient first. Use $frac{1}{sqrt(1 - u^2)}$ for arcsine and $frac{1}{1 + u^2}$ for arctangent, then the chain rule.",
      "explain": "$2arcsin(x)/sqrt(1 - x^2)$",
      "type": "mc",
      "text": "Find the derivative of $f(x) = arcsin(x)^2$.\n$f'(x)$ =",
@@ -1500,6 +1566,7 @@
     {
      "id": "C52",
      "level": 3,
+     "hint": "Look for a product or a quotient first. Use $frac{1}{sqrt(1 - u^2)}$ for arcsine and $frac{1}{1 + u^2}$ for arctangent, then the chain rule.",
      "explain": "$2^(arctan(x))ln(2)/(1 + x^2)$",
      "type": "mc",
      "text": "Find the derivative of $f(x) = 2^(arctan(x))$.\n$f'(x)$ =",
@@ -1537,6 +1604,7 @@
      },
      "show": "$frac{2x}{1 + x^4}$",
      "level": 2,
+     "hint": "Use $frac{1}{sqrt(1 - u^2)}$ for arcsine (negative for arccosine) and $frac{1}{1 + u^2}$ for arctangent. Then multiply by the derivative of the inside.",
      "explain": "$frac{2x}{1 + x^4}$"
     },
     {
@@ -1565,6 +1633,7 @@
      },
      "show": "$frac{3}{sqrt(1 - 9x^2)}$",
      "level": 3,
+     "hint": "Use $frac{1}{sqrt(1 - u^2)}$ for arcsine (negative for arccosine) and $frac{1}{1 + u^2}$ for arctangent. Then multiply by the derivative of the inside.",
      "explain": "$frac{3}{sqrt(1 - 9x^2)}$"
     },
     {
@@ -1593,6 +1662,7 @@
      },
      "show": "$-frac{1}{1 + x^2}$",
      "level": 2,
+     "hint": "Use $frac{1}{sqrt(1 - u^2)}$ for arcsine (negative for arccosine) and $frac{1}{1 + u^2}$ for arctangent. Then multiply by the derivative of the inside.",
      "explain": "$-frac{1}{1 + x^2}$"
     },
     {
@@ -1621,6 +1691,7 @@
      },
      "show": "$-frac{2x}{sqrt(1 - x^4)}$",
      "level": 3,
+     "hint": "Use $frac{1}{sqrt(1 - u^2)}$ for arcsine (negative for arccosine) and $frac{1}{1 + u^2}$ for arctangent. Then multiply by the derivative of the inside.",
      "explain": "$-frac{2x}{sqrt(1 - x^4)}$"
     },
     {
@@ -1649,11 +1720,13 @@
      },
      "show": "$frac{6x^2}{1 + 4x^6}$",
      "level": 2,
+     "hint": "Use $frac{1}{sqrt(1 - u^2)}$ for arcsine (negative for arccosine) and $frac{1}{1 + u^2}$ for arctangent. Then multiply by the derivative of the inside.",
      "explain": "$frac{6x^2}{1 + 4x^6}$"
     },
     {
      "id": "G58",
      "level": 3,
+     "hint": "Use $frac{1}{sqrt(1 - u^2)}$ for arcsine (negative for arccosine) and $frac{1}{1 + u^2}$ for arctangent. Then multiply by the derivative of the inside.",
      "explain": "$frac{2e^(2x)}{1 + e^(4x)}$",
      "type": "mc",
      "text": "Find the derivative of $f(x) = arctan(e^(2x))$.\n$f'(x)$ =",
@@ -1668,6 +1741,7 @@
     {
      "id": "G59",
      "level": 2,
+     "hint": "Use $frac{1}{sqrt(1 - u^2)}$ for arcsine (negative for arccosine) and $frac{1}{1 + u^2}$ for arctangent. Then multiply by the derivative of the inside.",
      "explain": "$frac{1}{2sqrt(x)sqrt(1 - x)}$",
      "type": "mc",
      "text": "Find the derivative of\n$$f(x) = arcsin(sqrt(x))$$\n$f'(x)$ =",
@@ -1705,6 +1779,7 @@
      },
      "show": "$frac{3}{9 + x^2}$",
      "level": 3,
+     "hint": "Use $frac{1}{sqrt(1 - u^2)}$ for arcsine (negative for arccosine) and $frac{1}{1 + u^2}$ for arctangent. Then multiply by the derivative of the inside.",
      "explain": "$frac{3}{9 + x^2}$"
     },
     {
@@ -1733,11 +1808,13 @@
      },
      "show": "$frac{5}{sqrt(1 - 25x^2)}$",
      "level": 2,
+     "hint": "Use $frac{1}{sqrt(1 - u^2)}$ for arcsine (negative for arccosine) and $frac{1}{1 + u^2}$ for arctangent. Then multiply by the derivative of the inside.",
      "explain": "$frac{5}{sqrt(1 - 25x^2)}$"
     },
     {
      "id": "G62",
      "level": 3,
+     "hint": "Use $frac{1}{sqrt(1 - u^2)}$ for arcsine (negative for arccosine) and $frac{1}{1 + u^2}$ for arctangent. Then multiply by the derivative of the inside.",
      "explain": "$frac{cos(x)}{1 + sin(x)^2}$",
      "type": "mc",
      "text": "Find the derivative of $f(x) = arctan(sin(x))$.\n$f'(x)$ =",
@@ -1757,6 +1834,7 @@
      "label": "slope =",
      "tol": 0.002,
      "level": 3,
+     "hint": "Find the derivative first. Then plug in the $x$-value.",
      "explain": "The slope is $0.5$."
     },
     {
@@ -1767,6 +1845,7 @@
      "label": "slope =",
      "tol": 0.002,
      "level": 3,
+     "hint": "Find the derivative first. Then plug in the $x$-value.",
      "explain": "The slope is $1$."
     },
     {
@@ -1777,6 +1856,7 @@
      "label": "slope =",
      "tol": 0.002,
      "level": 3,
+     "hint": "Find the derivative first. Then plug in the $x$-value.",
      "explain": "The slope is $2$."
     },
     {
@@ -1787,6 +1867,7 @@
      "label": "slope =",
      "tol": 0.002,
      "level": 3,
+     "hint": "Find the derivative first. Then plug in the $x$-value.",
      "explain": "The slope is $1.154701$."
     }
    ]

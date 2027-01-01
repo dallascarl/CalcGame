@@ -22,13 +22,15 @@
       "say the limit is 1"
      ],
      "answer": 0,
-     "explain": "$frac{0}{0}$ means there is a common factor hiding."
+     "hint": "Both parts are 0 at the same number, so they share something. How do you get it out?",
+     "explain": "$frac{0}{0}$ could turn out to be anything, so you are not done. Both parts are 0 at the same number, which means they share a factor. Cancel it and try again."
     },
     {
      "id": "T2",
      "type": "tf",
      "text": "If $p(a) = 0$ for a polynomial $p$, then $(x - a)$ is a factor of $p(x)$.",
      "answer": true,
+     "hint": "Try $p(x) = x^2 - 4$ with $a = 2$.",
      "explain": "The factor theorem."
     },
     {
@@ -36,6 +38,7 @@
      "type": "tf",
      "text": "$frac{(x - 2)(x + 2)}{x - 2}$ and $x + 2$ have the same limit as $x -> 2$.",
      "answer": true,
+     "hint": "The two are the same everywhere except $x = 2$. Does a limit look at $x = 2$ itself?",
      "explain": "They agree everywhere except $x = 2$."
     },
     {
@@ -49,6 +52,7 @@
       "still $frac{0}{0}$"
      ],
      "answer": 0,
+     "hint": "A nonzero number over something tiny is huge. Is that one answer, or do the signs matter?",
      "explain": "Now it is an infinite-limit question: check signs."
     },
     {
@@ -62,6 +66,7 @@
       "$x(x - 9)$"
      ],
      "answer": 0,
+     "hint": "This is a difference of squares: $a^2 - b^2 = (a - b)(a + b)$.",
      "explain": "Difference of squares: $a^2 - b^2 = (a - b)(a + b)$."
     }
    ]
@@ -82,6 +87,7 @@
      "post": "$)$",
      "show": "$x + 1$",
      "level": 1,
+     "hint": "**Difference of squares:** $a^2 - b^2 = (a - b)(a + b)$. Use it on the piece that looks like $x^2$ minus a number, then factor anything else.",
      "explain": "$x^2 - 1 = (x - 1)(x + 1)$"
     },
     {
@@ -96,6 +102,7 @@
      "post": "$)$",
      "show": "$x + 2$",
      "level": 1,
+     "hint": "**Difference of squares:** $a^2 - b^2 = (a - b)(a + b)$. Use it on the piece that looks like $x^2$ minus a number, then factor anything else.",
      "explain": "$x^2 - 4 = (x - 2)(x + 2)$"
     },
     {
@@ -110,6 +117,7 @@
      "post": "$)$",
      "show": "$x + 3$",
      "level": 1,
+     "hint": "**Difference of squares:** $a^2 - b^2 = (a - b)(a + b)$. Use it on the piece that looks like $x^2$ minus a number, then factor anything else.",
      "explain": "$x^2 - 9 = (x - 3)(x + 3)$"
     },
     {
@@ -124,6 +132,7 @@
      "post": "$)$",
      "show": "$x + 2$",
      "level": 1,
+     "hint": "Factor the top and the bottom. The piece that is 0 at the number $x$ is heading to is the piece they share.",
      "explain": "$x^2 + x - 2 = (x - 1)(x + 2)$"
     },
     {
@@ -138,6 +147,7 @@
      "post": "$)$",
      "show": "$x - 3$",
      "level": 1,
+     "hint": "Factor the top and the bottom. The piece that is 0 at the number $x$ is heading to is the piece they share.",
      "explain": "$x^2 - 5x + 6 = (x - 2)(x - 3)$"
     },
     {
@@ -152,6 +162,7 @@
      "post": "$)$",
      "show": "$x + 4$",
      "level": 1,
+     "hint": "Factor the top and the bottom. The piece that is 0 at the number $x$ is heading to is the piece they share.",
      "explain": "$x^2 + 2x - 8 = (x - 2)(x + 4)$"
     },
     {
@@ -166,6 +177,7 @@
      "post": "$)$",
      "show": "$x + 2$",
      "level": 1,
+     "hint": "Factor the top and the bottom. The piece that is 0 at the number $x$ is heading to is the piece they share.",
      "explain": "$x^2 - x - 6 = (x - 3)(x + 2)$"
     },
     {
@@ -180,6 +192,7 @@
      "post": "$)$",
      "show": "$x^2 + 2x + 4$",
      "level": 1,
+     "hint": "**Cubes pattern:** $a^3 - b^3 = (a - b)(a^2 + ab + b^2)$ and $a^3 + b^3 = (a + b)(a^2 - ab + b^2)$. Here $b$ is 2, because $2^3 = 8$.",
      "explain": "$x^3 - 8 = (x - 2)(x^2 + 2x + 4)$"
     },
     {
@@ -194,6 +207,7 @@
      "post": "$)$",
      "show": "$x - 4$",
      "level": 1,
+     "hint": "**Difference of squares:** $a^2 - b^2 = (a - b)(a + b)$. Use it on the piece that looks like $x^2$ minus a number, then factor anything else.",
      "explain": "$x^2 - 16 = (x + 4)(x - 4)$"
     },
     {
@@ -208,6 +222,7 @@
      "post": "$)$",
      "show": "$2x$",
      "level": 1,
+     "hint": "Factor the top and the bottom. The piece that is 0 at the number $x$ is heading to is the piece they share.",
      "explain": "$2x^2 - 2x = (x - 1)(2x)$"
     },
     {
@@ -222,6 +237,7 @@
      "post": "$)$",
      "show": "$x + 4$",
      "level": 1,
+     "hint": "Factor the top and the bottom. The piece that is 0 at the number $x$ is heading to is the piece they share.",
      "explain": "$x^2 + 5x + 4 = (x + 1)(x + 4)$"
     },
     {
@@ -236,6 +252,7 @@
      "post": "$)$",
      "show": "$x(x + 1)$",
      "level": 1,
+     "hint": "Pull out an $x$ first. What is left is a difference of squares.",
      "explain": "$x^3 - x = (x - 1)(x(x + 1))$"
     },
     {
@@ -250,6 +267,7 @@
      "post": "$)$",
      "show": "$x + 3$",
      "level": 1,
+     "hint": "Factor the top and the bottom. The piece that is 0 at the number $x$ is heading to is the piece they share.",
      "explain": "$x^2 - 2x - 15 = (x - 5)(x + 3)$"
     },
     {
@@ -264,6 +282,7 @@
      "post": "$)$",
      "show": "$x^2 - x + 1$",
      "level": 1,
+     "hint": "**Cubes pattern:** $a^3 - b^3 = (a - b)(a^2 + ab + b^2)$ and $a^3 + b^3 = (a + b)(a^2 - ab + b^2)$. Here $b$ is 1, because $1^3 = 1$.",
      "explain": "$x^3 + 1 = (x + 1)(x^2 - x + 1)$"
     },
     {
@@ -283,6 +302,7 @@
      },
      "show": "$x + 1$",
      "level": 2,
+     "hint": "**Difference of squares:** $a^2 - b^2 = (a - b)(a + b)$. Use it on the piece that looks like $x^2$ minus a number, then factor anything else.",
      "explain": "Cancel the common factor: $x + 1$."
     },
     {
@@ -302,6 +322,7 @@
      },
      "show": "$x + 2$",
      "level": 2,
+     "hint": "**Difference of squares:** $a^2 - b^2 = (a - b)(a + b)$. Use it on the piece that looks like $x^2$ minus a number, then factor anything else.",
      "explain": "Cancel the common factor: $x + 2$."
     },
     {
@@ -321,7 +342,8 @@
      },
      "show": "$(x + 2)^(-1)$",
      "level": 2,
-     "explain": "Cancel the common factor: $(x + 2)^(-1)$."
+     "hint": "Factor the top and the bottom. The piece that is 0 at the number $x$ is heading to is the piece they share.",
+     "explain": "$frac{x - 1}{(x - 1)(x + 2)}$: cancel the common factor to get $frac{1}{x + 2}$."
     },
     {
      "id": "C18",
@@ -340,6 +362,7 @@
      },
      "show": "$x - 3$",
      "level": 2,
+     "hint": "Factor the top and the bottom. The piece that is 0 at the number $x$ is heading to is the piece they share.",
      "explain": "Cancel the common factor: $x - 3$."
     },
     {
@@ -359,6 +382,7 @@
      },
      "show": "$frac{x + 4}{x + 2}$",
      "level": 2,
+     "hint": "**Difference of squares:** $a^2 - b^2 = (a - b)(a + b)$. Use it on the piece that looks like $x^2$ minus a number, then factor anything else.",
      "explain": "Cancel the common factor: $frac{x + 4}{x + 2}$."
     },
     {
@@ -378,6 +402,7 @@
      },
      "show": "$x + 2$",
      "level": 2,
+     "hint": "Factor the top and the bottom. The piece that is 0 at the number $x$ is heading to is the piece they share.",
      "explain": "Cancel the common factor: $x + 2$."
     },
     {
@@ -397,6 +422,7 @@
      },
      "show": "$x^2 + 2x + 4$",
      "level": 2,
+     "hint": "**Cubes pattern:** $a^3 - b^3 = (a - b)(a^2 + ab + b^2)$ and $a^3 + b^3 = (a + b)(a^2 - ab + b^2)$. Here $b$ is 2, because $2^3 = 8$.",
      "explain": "Cancel the common factor: $x^2 + 2x + 4$."
     },
     {
@@ -416,6 +442,7 @@
      },
      "show": "$x - 4$",
      "level": 2,
+     "hint": "**Difference of squares:** $a^2 - b^2 = (a - b)(a + b)$. Use it on the piece that looks like $x^2$ minus a number, then factor anything else.",
      "explain": "Cancel the common factor: $x - 4$."
     },
     {
@@ -435,6 +462,7 @@
      },
      "show": "$2x$",
      "level": 2,
+     "hint": "Factor the top and the bottom. The piece that is 0 at the number $x$ is heading to is the piece they share.",
      "explain": "Cancel the common factor: $2x$."
     },
     {
@@ -454,6 +482,7 @@
      },
      "show": "$frac{x + 4}{x - 1}$",
      "level": 2,
+     "hint": "**Difference of squares:** $a^2 - b^2 = (a - b)(a + b)$. Use it on the piece that looks like $x^2$ minus a number, then factor anything else.",
      "explain": "Cancel the common factor: $frac{x + 4}{x - 1}$."
     },
     {
@@ -473,6 +502,7 @@
      },
      "show": "$frac{x + 3}{x + 1}$",
      "level": 2,
+     "hint": "**Difference of squares:** $a^2 - b^2 = (a - b)(a + b)$. Use it on the piece that looks like $x^2$ minus a number, then factor anything else.",
      "explain": "Cancel the common factor: $frac{x + 3}{x + 1}$."
     },
     {
@@ -492,6 +522,7 @@
      },
      "show": "$x^2 + x$",
      "level": 2,
+     "hint": "Pull out an $x$ first. What is left is a difference of squares.",
      "explain": "Cancel the common factor: $x^2 + x$."
     },
     {
@@ -511,6 +542,7 @@
      },
      "show": "$x + 3$",
      "level": 2,
+     "hint": "Factor the top and the bottom. The piece that is 0 at the number $x$ is heading to is the piece they share.",
      "explain": "Cancel the common factor: $x + 3$."
     },
     {
@@ -530,6 +562,7 @@
      },
      "show": "$x^2 - x + 1$",
      "level": 2,
+     "hint": "**Cubes pattern:** $a^3 - b^3 = (a - b)(a^2 + ab + b^2)$ and $a^3 + b^3 = (a + b)(a^2 - ab + b^2)$. Here $b$ is 1, because $1^3 = 1$.",
      "explain": "Cancel the common factor: $x^2 - x + 1$."
     },
     {
@@ -549,6 +582,7 @@
      },
      "show": "$frac{x + 2}{x - 3}$",
      "level": 2,
+     "hint": "**Difference of squares:** $a^2 - b^2 = (a - b)(a + b)$. Use it on the piece that looks like $x^2$ minus a number, then factor anything else.",
      "explain": "Cancel the common factor: $frac{x + 2}{x - 3}$."
     },
     {
@@ -568,6 +602,7 @@
      },
      "show": "$x + 3$",
      "level": 2,
+     "hint": "Factor the top and the bottom. The piece that is 0 at the number $x$ is heading to is the piece they share.",
      "explain": "Cancel the common factor: $x + 3$."
     },
     {
@@ -585,7 +620,8 @@
         "$frac{a}{0}$ with $a ≠ 0$"
        ],
        "answer": 0,
-       "work": "$frac{0}{0}$: factor"
+       "work": "$frac{0}{0}$: factor",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       },
       {
        "id": "W31.2",
@@ -603,7 +639,8 @@
         ]
        },
        "show": "$x + 1$",
-       "work": "$= x + 1$"
+       "work": "$= x + 1$",
+       "hint": "**Difference of squares:** $a^2 - b^2 = (a - b)(a + b)$. Use it on the piece that looks like $x^2$ minus a number, then factor anything else."
       },
       {
        "id": "W31.3",
@@ -611,7 +648,8 @@
        "text": "Plug in.",
        "answer": 2,
        "label": "$lim[x->1] frac{x^2 - 1}{x - 1}$ =",
-       "work": "limit $= 2$"
+       "work": "limit $= 2$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -632,7 +670,8 @@
         "$frac{a}{0}$ with $a ≠ 0$"
        ],
        "answer": 0,
-       "work": "$frac{0}{0}$: factor"
+       "work": "$frac{0}{0}$: factor",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       },
       {
        "id": "W32.2",
@@ -650,7 +689,8 @@
         ]
        },
        "show": "$x + 2$",
-       "work": "$= x + 2$"
+       "work": "$= x + 2$",
+       "hint": "**Difference of squares:** $a^2 - b^2 = (a - b)(a + b)$. Use it on the piece that looks like $x^2$ minus a number, then factor anything else."
       },
       {
        "id": "W32.3",
@@ -658,7 +698,8 @@
        "text": "Plug in.",
        "answer": 4,
        "label": "$lim[x->2] frac{x^2 - 4}{x - 2}$ =",
-       "work": "limit $= 4$"
+       "work": "limit $= 4$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -679,7 +720,8 @@
         "$frac{a}{0}$ with $a ≠ 0$"
        ],
        "answer": 0,
-       "work": "$frac{0}{0}$: factor"
+       "work": "$frac{0}{0}$: factor",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       },
       {
        "id": "W33.2",
@@ -697,7 +739,8 @@
         ]
        },
        "show": "$(x + 2)^(-1)$",
-       "work": "$= (x + 2)^(-1)$"
+       "work": "$= (x + 2)^(-1)$",
+       "hint": "Factor the top and the bottom. Look for the factor that is 0 at the number $x$ is heading to; that is the one that cancels."
       },
       {
        "id": "W33.3",
@@ -705,7 +748,8 @@
        "text": "Plug in.",
        "answer": 0.333333,
        "label": "$lim[x->1] frac{x - 1}{x^2 + x - 2}$ =",
-       "work": "limit $= 1/3$"
+       "work": "limit $= 1/3$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -726,7 +770,8 @@
         "$frac{a}{0}$ with $a ≠ 0$"
        ],
        "answer": 0,
-       "work": "$frac{0}{0}$: factor"
+       "work": "$frac{0}{0}$: factor",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       },
       {
        "id": "W34.2",
@@ -744,7 +789,8 @@
         ]
        },
        "show": "$x - 3$",
-       "work": "$= x - 3$"
+       "work": "$= x - 3$",
+       "hint": "Factor the top and the bottom. Look for the factor that is 0 at the number $x$ is heading to; that is the one that cancels."
       },
       {
        "id": "W34.3",
@@ -752,7 +798,8 @@
        "text": "Plug in.",
        "answer": -1,
        "label": "$lim[x->2] frac{x^2 - 5x + 6}{x - 2}$ =",
-       "work": "limit $= -1$"
+       "work": "limit $= -1$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -773,7 +820,8 @@
         "$frac{a}{0}$ with $a ≠ 0$"
        ],
        "answer": 0,
-       "work": "$frac{0}{0}$: factor"
+       "work": "$frac{0}{0}$: factor",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       },
       {
        "id": "W35.2",
@@ -791,7 +839,8 @@
         ]
        },
        "show": "$frac{x + 4}{x + 2}$",
-       "work": "$= frac{x + 4}{x + 2}$"
+       "work": "$= frac{x + 4}{x + 2}$",
+       "hint": "**Difference of squares:** $a^2 - b^2 = (a - b)(a + b)$. Use it on the piece that looks like $x^2$ minus a number, then factor anything else."
       },
       {
        "id": "W35.3",
@@ -799,7 +848,8 @@
        "text": "Plug in.",
        "answer": 1.5,
        "label": "$lim[x->2] frac{x^2 + 2x - 8}{x^2 - 4}$ =",
-       "work": "limit $= 3/2$"
+       "work": "limit $= 3/2$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -820,7 +870,8 @@
         "$frac{a}{0}$ with $a ≠ 0$"
        ],
        "answer": 0,
-       "work": "$frac{0}{0}$: factor"
+       "work": "$frac{0}{0}$: factor",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       },
       {
        "id": "W36.2",
@@ -838,7 +889,8 @@
         ]
        },
        "show": "$x + 2$",
-       "work": "$= x + 2$"
+       "work": "$= x + 2$",
+       "hint": "Factor the top and the bottom. Look for the factor that is 0 at the number $x$ is heading to; that is the one that cancels."
       },
       {
        "id": "W36.3",
@@ -846,7 +898,8 @@
        "text": "Plug in.",
        "answer": 5,
        "label": "$lim[x->3] frac{x^2 - x - 6}{x - 3}$ =",
-       "work": "limit $= 5$"
+       "work": "limit $= 5$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -867,7 +920,8 @@
         "$frac{a}{0}$ with $a ≠ 0$"
        ],
        "answer": 0,
-       "work": "$frac{0}{0}$: factor"
+       "work": "$frac{0}{0}$: factor",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       },
       {
        "id": "W37.2",
@@ -885,7 +939,8 @@
         ]
        },
        "show": "$x^2 + 2x + 4$",
-       "work": "$= x^2 + 2x + 4$"
+       "work": "$= x^2 + 2x + 4$",
+       "hint": "**Cubes pattern:** $a^3 - b^3 = (a - b)(a^2 + ab + b^2)$ and $a^3 + b^3 = (a + b)(a^2 - ab + b^2)$. Here $b$ is 2, because $2^3 = 8$."
       },
       {
        "id": "W37.3",
@@ -893,7 +948,8 @@
        "text": "Plug in.",
        "answer": 12,
        "label": "$lim[x->2] frac{x^3 - 8}{x - 2}$ =",
-       "work": "limit $= 12$"
+       "work": "limit $= 12$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -914,7 +970,8 @@
         "$frac{a}{0}$ with $a ≠ 0$"
        ],
        "answer": 0,
-       "work": "$frac{0}{0}$: factor"
+       "work": "$frac{0}{0}$: factor",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       },
       {
        "id": "W38.2",
@@ -932,7 +989,8 @@
         ]
        },
        "show": "$x - 4$",
-       "work": "$= x - 4$"
+       "work": "$= x - 4$",
+       "hint": "**Difference of squares:** $a^2 - b^2 = (a - b)(a + b)$. Use it on the piece that looks like $x^2$ minus a number, then factor anything else."
       },
       {
        "id": "W38.3",
@@ -940,7 +998,8 @@
        "text": "Plug in.",
        "answer": -8,
        "label": "$lim[x->-4] frac{x^2 - 16}{x + 4}$ =",
-       "work": "limit $= -8$"
+       "work": "limit $= -8$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -961,7 +1020,8 @@
         "$frac{a}{0}$ with $a ≠ 0$"
        ],
        "answer": 0,
-       "work": "$frac{0}{0}$: factor"
+       "work": "$frac{0}{0}$: factor",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       },
       {
        "id": "W39.2",
@@ -979,7 +1039,8 @@
         ]
        },
        "show": "$2x$",
-       "work": "$= 2x$"
+       "work": "$= 2x$",
+       "hint": "Factor the top and the bottom. Look for the factor that is 0 at the number $x$ is heading to; that is the one that cancels."
       },
       {
        "id": "W39.3",
@@ -987,7 +1048,8 @@
        "text": "Plug in.",
        "answer": 2,
        "label": "$lim[x->1] frac{2x^2 - 2x}{x - 1}$ =",
-       "work": "limit $= 2$"
+       "work": "limit $= 2$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -1008,7 +1070,8 @@
         "$frac{a}{0}$ with $a ≠ 0$"
        ],
        "answer": 0,
-       "work": "$frac{0}{0}$: factor"
+       "work": "$frac{0}{0}$: factor",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       },
       {
        "id": "W40.2",
@@ -1026,7 +1089,8 @@
         ]
        },
        "show": "$frac{x + 4}{x - 1}$",
-       "work": "$= frac{x + 4}{x - 1}$"
+       "work": "$= frac{x + 4}{x - 1}$",
+       "hint": "**Difference of squares:** $a^2 - b^2 = (a - b)(a + b)$. Use it on the piece that looks like $x^2$ minus a number, then factor anything else."
       },
       {
        "id": "W40.3",
@@ -1034,7 +1098,8 @@
        "text": "Plug in.",
        "answer": -1.5,
        "label": "$lim[x->-1] frac{x^2 + 5x + 4}{x^2 - 1}$ =",
-       "work": "limit $= -3/2$"
+       "work": "limit $= -3/2$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -1055,7 +1120,8 @@
         "$frac{a}{0}$ with $a ≠ 0$"
        ],
        "answer": 0,
-       "work": "$frac{0}{0}$: factor"
+       "work": "$frac{0}{0}$: factor",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       },
       {
        "id": "W41.2",
@@ -1073,7 +1139,8 @@
         ]
        },
        "show": "$frac{x + 3}{x + 1}$",
-       "work": "$= frac{x + 3}{x + 1}$"
+       "work": "$= frac{x + 3}{x + 1}$",
+       "hint": "**Difference of squares:** $a^2 - b^2 = (a - b)(a + b)$. Use it on the piece that looks like $x^2$ minus a number, then factor anything else."
       },
       {
        "id": "W41.3",
@@ -1081,7 +1148,8 @@
        "text": "Plug in.",
        "answer": 1.5,
        "label": "$lim[x->3] frac{x^2 - 9}{x^2 - 2x - 3}$ =",
-       "work": "limit $= 3/2$"
+       "work": "limit $= 3/2$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -1102,7 +1170,8 @@
         "$frac{a}{0}$ with $a ≠ 0$"
        ],
        "answer": 0,
-       "work": "$frac{0}{0}$: factor"
+       "work": "$frac{0}{0}$: factor",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       },
       {
        "id": "W42.2",
@@ -1120,7 +1189,8 @@
         ]
        },
        "show": "$x^2 + x$",
-       "work": "$= x^2 + x$"
+       "work": "$= x^2 + x$",
+       "hint": "Pull out an $x$ first. What is left is a difference of squares."
       },
       {
        "id": "W42.3",
@@ -1128,7 +1198,8 @@
        "text": "Plug in.",
        "answer": 2,
        "label": "$lim[x->1] frac{x^3 - x}{x - 1}$ =",
-       "work": "limit $= 2$"
+       "work": "limit $= 2$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -1149,7 +1220,8 @@
         "$frac{a}{0}$ with $a ≠ 0$"
        ],
        "answer": 0,
-       "work": "$frac{0}{0}$: factor"
+       "work": "$frac{0}{0}$: factor",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       },
       {
        "id": "W43.2",
@@ -1167,7 +1239,8 @@
         ]
        },
        "show": "$x + 3$",
-       "work": "$= x + 3$"
+       "work": "$= x + 3$",
+       "hint": "Factor the top and the bottom. Look for the factor that is 0 at the number $x$ is heading to; that is the one that cancels."
       },
       {
        "id": "W43.3",
@@ -1175,7 +1248,8 @@
        "text": "Plug in.",
        "answer": 8,
        "label": "$lim[x->5] frac{x^2 - 2x - 15}{x - 5}$ =",
-       "work": "limit $= 8$"
+       "work": "limit $= 8$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -1196,7 +1270,8 @@
         "$frac{a}{0}$ with $a ≠ 0$"
        ],
        "answer": 0,
-       "work": "$frac{0}{0}$: factor"
+       "work": "$frac{0}{0}$: factor",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       },
       {
        "id": "W44.2",
@@ -1214,7 +1289,8 @@
         ]
        },
        "show": "$x^2 - x + 1$",
-       "work": "$= x^2 - x + 1$"
+       "work": "$= x^2 - x + 1$",
+       "hint": "**Cubes pattern:** $a^3 - b^3 = (a - b)(a^2 + ab + b^2)$ and $a^3 + b^3 = (a + b)(a^2 - ab + b^2)$. Here $b$ is 1, because $1^3 = 1$."
       },
       {
        "id": "W44.3",
@@ -1222,7 +1298,8 @@
        "text": "Plug in.",
        "answer": 3,
        "label": "$lim[x->-1] frac{x^3 + 1}{x + 1}$ =",
-       "work": "limit $= 3$"
+       "work": "limit $= 3$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -1243,7 +1320,8 @@
         "$frac{a}{0}$ with $a ≠ 0$"
        ],
        "answer": 0,
-       "work": "$frac{0}{0}$: factor"
+       "work": "$frac{0}{0}$: factor",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       },
       {
        "id": "W45.2",
@@ -1261,7 +1339,8 @@
         ]
        },
        "show": "$frac{x + 2}{x - 3}$",
-       "work": "$= frac{x + 2}{x - 3}$"
+       "work": "$= frac{x + 2}{x - 3}$",
+       "hint": "**Difference of squares:** $a^2 - b^2 = (a - b)(a + b)$. Use it on the piece that looks like $x^2$ minus a number, then factor anything else."
       },
       {
        "id": "W45.3",
@@ -1269,7 +1348,8 @@
        "text": "Plug in.",
        "answer": -4,
        "label": "$lim[x->2] frac{x^2 - 4}{x^2 - 5x + 6}$ =",
-       "work": "limit $= -4$"
+       "work": "limit $= -4$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -1290,7 +1370,8 @@
         "$frac{a}{0}$ with $a ≠ 0$"
        ],
        "answer": 0,
-       "work": "$frac{0}{0}$: factor"
+       "work": "$frac{0}{0}$: factor",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       },
       {
        "id": "W46.2",
@@ -1308,7 +1389,8 @@
         ]
        },
        "show": "$x + 3$",
-       "work": "$= x + 3$"
+       "work": "$= x + 3$",
+       "hint": "Factor the top and the bottom. Look for the factor that is 0 at the number $x$ is heading to; that is the one that cancels."
       },
       {
        "id": "W46.3",
@@ -1316,7 +1398,8 @@
        "text": "Plug in.",
        "answer": 3,
        "label": "$lim[x->0] frac{x^2 + 3x}{x}$ =",
-       "work": "limit $= 3$"
+       "work": "limit $= 3$",
+       "hint": "Put the number in for $x$ in the simplified expression. Nothing should be 0 on the bottom now."
       }
      ],
      "level": 3,
@@ -1329,7 +1412,8 @@
      "answer": "DNE",
      "label": "limit =",
      "level": 3,
-     "explain": "After canceling you get a nonzero number over 0: DNE."
+     "hint": "Factor the bottom and cancel one matching piece. Some of it is still on the bottom, so check the sign on each side.",
+     "explain": "$frac{x - 2}{(x - 2)^2} = frac{1}{x - 2}$. That goes to $-infty$ on the left of 2 and $infty$ on the right, so the limit does not exist."
     },
     {
      "id": "X48",
@@ -1338,7 +1422,8 @@
      "answer": "DNE",
      "label": "limit =",
      "level": 3,
-     "explain": "After canceling you get a nonzero number over 0: DNE."
+     "hint": "Factor the bottom and cancel one matching piece. Some of it is still on the bottom, so check the sign on each side.",
+     "explain": "$frac{x + 1}{(x + 1)^2} = frac{1}{x + 1}$. That goes to $-infty$ on the left of $-1$ and $infty$ on the right, so the limit does not exist."
     },
     {
      "id": "X49",
@@ -1347,7 +1432,8 @@
      "answer": "inf",
      "label": "limit =",
      "level": 3,
-     "explain": "After canceling you get a nonzero number over 0: inf."
+     "hint": "**Difference of squares:** $a^2 - b^2 = (a - b)(a + b)$. Use it on the piece that looks like $x^2$ minus a number, then factor anything else.",
+     "explain": "$frac{(x - 1)(x + 1)}{(x - 1)^3} = frac{x + 1}{(x - 1)^2}$. The top is near 2 and the bottom is tiny and positive on both sides, so the limit is $infty$."
     },
     {
      "id": "X50",
@@ -1356,7 +1442,8 @@
      "answer": "inf",
      "label": "limit =",
      "level": 3,
-     "explain": "After canceling you get a nonzero number over 0: inf."
+     "hint": "Factor the bottom and cancel one matching piece. Some of it is still on the bottom, so check the sign on each side.",
+     "explain": "$frac{x}{x^3} = frac{1}{x^2}$. The bottom is tiny and positive on both sides, so the limit is $infty$."
     }
    ]
   }
@@ -1375,7 +1462,7 @@
     ],
     "answer": 0,
     "hint": "A polynomial that is 0 at $x = 1$ has $(x - 1)$ as a factor.",
-    "explain": "That shared factor is what makes $frac{0}{0}$."
+    "explain": "That shared factor is what makes both of them 0. Cancel it and the $frac{0}{0}$ is gone."
    },
    {
     "id": "L2",

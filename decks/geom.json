@@ -23,6 +23,7 @@
      "keys": [
       "pi"
      ],
+     "hint": "Lengths have no squares, areas have two lengths multiplied, and volumes have three. The **Look up** button has every formula.",
      "explain": "Standard formula: $pir^2$.",
      "id": "F1",
      "level": 1
@@ -39,6 +40,7 @@
      "keys": [
       "pi"
      ],
+     "hint": "Lengths have no squares, areas have two lengths multiplied, and volumes have three. The **Look up** button has every formula.",
      "explain": "Standard formula: $2pir$.",
      "id": "F2",
      "level": 1
@@ -53,6 +55,7 @@
      ],
      "label": "=",
      "show": "$bh/2$",
+     "hint": "Lengths have no squares, areas have two lengths multiplied, and volumes have three. The **Look up** button has every formula.",
      "explain": "Standard formula: $bh/2$.",
      "id": "F3",
      "level": 1
@@ -69,6 +72,7 @@
      "keys": [
       "pi"
      ],
+     "hint": "Lengths have no squares, areas have two lengths multiplied, and volumes have three. The **Look up** button has every formula.",
      "explain": "Standard formula: $4/3pir^3$.",
      "id": "F4",
      "level": 1
@@ -85,6 +89,7 @@
      "keys": [
       "pi"
      ],
+     "hint": "Lengths have no squares, areas have two lengths multiplied, and volumes have three. The **Look up** button has every formula.",
      "explain": "Standard formula: $4pir^2$.",
      "id": "F5",
      "level": 1
@@ -102,6 +107,7 @@
      "keys": [
       "pi"
      ],
+     "hint": "Lengths have no squares, areas have two lengths multiplied, and volumes have three. The **Look up** button has every formula.",
      "explain": "Standard formula: $pir^2h$.",
      "id": "F6",
      "level": 1
@@ -119,6 +125,7 @@
      "keys": [
       "pi"
      ],
+     "hint": "Lengths have no squares, areas have two lengths multiplied, and volumes have three. The **Look up** button has every formula.",
      "explain": "Standard formula: $pir^2h/3$.",
      "id": "F7",
      "level": 1
@@ -136,6 +143,7 @@
      "keys": [
       "pi"
      ],
+     "hint": "Unroll the curved side into a rectangle. How wide is it, and how tall?",
      "explain": "Standard formula: $2pirh$.",
      "id": "F8",
      "level": 1
@@ -143,6 +151,7 @@
     {
      "id": "F9",
      "level": 1,
+     "hint": "Add the two circles (top and bottom) to the curved side.",
      "explain": "Standard formula: $2pir^2+2pirh$.",
      "type": "mc",
      "text": "Total surface area of a closed cylinder (radius $r$, height $h$):",
@@ -163,6 +172,7 @@
      ],
      "label": "=",
      "show": "$s^3$",
+     "hint": "Lengths have no squares, areas have two lengths multiplied, and volumes have three. The **Look up** button has every formula.",
      "explain": "Standard formula: $s^3$.",
      "id": "F10",
      "level": 1
@@ -176,6 +186,7 @@
      ],
      "label": "=",
      "show": "$6s^2$",
+     "hint": "Lengths have no squares, areas have two lengths multiplied, and volumes have three. The **Look up** button has every formula.",
      "explain": "Standard formula: $6s^2$.",
      "id": "F11",
      "level": 1
@@ -190,6 +201,7 @@
      ],
      "label": "=",
      "show": "$x^2h$",
+     "hint": "Lengths have no squares, areas have two lengths multiplied, and volumes have three. The **Look up** button has every formula.",
      "explain": "Standard formula: $x^2h$.",
      "id": "F12",
      "level": 1
@@ -204,6 +216,7 @@
      ],
      "label": "=",
      "show": "$x^2+4xh$",
+     "hint": "Count the sides: one bottom and four walls, with no top.",
      "explain": "Standard formula: $x^2+4xh$.",
      "id": "F13",
      "level": 1
@@ -221,6 +234,7 @@
      "keys": [
       "sqrt("
      ],
+     "hint": "Lengths have no squares, areas have two lengths multiplied, and volumes have three. The **Look up** button has every formula.",
      "explain": "Standard formula: $sqrt(a^2+b^2)$.",
      "id": "F14",
      "level": 1
@@ -235,6 +249,7 @@
      ],
      "label": "=",
      "show": "$2l+2w$",
+     "hint": "Lengths have no squares, areas have two lengths multiplied, and volumes have three. The **Look up** button has every formula.",
      "explain": "Standard formula: $2l+2w$.",
      "id": "F15",
      "level": 1
@@ -251,6 +266,7 @@
      "keys": [
       "pi"
      ],
+     "hint": "Lengths have no squares, areas have two lengths multiplied, and volumes have three. The **Look up** button has every formula.",
      "explain": "Standard formula: $pir^2/2$.",
      "id": "F16",
      "level": 1
@@ -267,6 +283,7 @@
      "keys": [
       "pi"
      ],
+     "hint": "Add the curved half circle and the straight diameter.",
      "explain": "Standard formula: $pir+2r$.",
      "id": "F17",
      "level": 1
@@ -283,6 +300,7 @@
      "keys": [
       "sqrt("
      ],
+     "hint": "Split it in half to get a right triangle with hypotenuse $s$ and base $frac{s}{2}$.",
      "explain": "Standard formula: $sqrt(3)/4s^2$.",
      "id": "F18",
      "level": 1
@@ -299,6 +317,7 @@
      "keys": [
       "pi"
      ],
+     "hint": "Solve $C = 2pi r$ for $r$, then put it into the area formula.",
      "explain": "Standard formula: $C^2/(4pi)$.",
      "id": "F19",
      "level": 1
@@ -313,6 +332,7 @@
      ],
      "label": "=",
      "show": "$r^2θ/2$",
+     "hint": "A full circle is $2pi$ radians. Take that fraction of the circle's area.",
      "explain": "Standard formula: $r^2θ/2$.",
      "id": "F20",
      "level": 1
@@ -327,6 +347,7 @@
       "$2pi r h$"
      ],
      "answer": 2,
+     "hint": "Lengths have no squares, areas have two lengths multiplied, and volumes have three. The **Look up** button has every formula.",
      "explain": "One third of the cylinder.",
      "id": "F21",
      "level": 1
@@ -341,6 +362,7 @@
       "$2pi r$"
      ],
      "answer": 0,
+     "hint": "Lengths have no squares, areas have two lengths multiplied, and volumes have three. The **Look up** button has every formula.",
      "explain": "$4pi r^2$: four times the area of its great circle.",
      "id": "F22",
      "level": 1
@@ -349,6 +371,7 @@
      "type": "tf",
      "text": "Doubling the radius of a sphere doubles its volume.",
      "answer": false,
+     "hint": "Put $2r$ in for $r$ in the formula. What happens to the 2?",
      "explain": "Volume grows like $r^3$: doubling $r$ multiplies the volume by 8.",
      "id": "F23",
      "level": 1
@@ -357,6 +380,7 @@
      "type": "tf",
      "text": "Doubling the radius of a circle multiplies its area by 4.",
      "answer": true,
+     "hint": "Put $2r$ in for $r$ in the formula. What happens to the 2?",
      "explain": "$pi(2r)^2 = 4pi r^2$.",
      "id": "F24",
      "level": 1
@@ -371,6 +395,7 @@
       "8"
      ],
      "answer": 2,
+     "hint": "In similar triangles, matching sides have the same ratio. Set up a proportion.",
      "explain": "Everything doubles.",
      "id": "F25",
      "level": 1
@@ -381,6 +406,7 @@
      "answer": 78.539816,
      "label": "=",
      "tol": 0.07853981633974483,
+     "hint": "Write down the formula first, then put in the numbers. The **Look up** button has every formula.",
      "explain": "$pi(5^2) = 25pi$ ≈ 78.54.",
      "id": "U1",
      "level": 2
@@ -391,6 +417,7 @@
      "answer": 43.982297,
      "label": "=",
      "tol": 0.05,
+     "hint": "Write down the formula first, then put in the numbers. The **Look up** button has every formula.",
      "explain": "$2pi(7)$ ≈ 43.98.",
      "id": "U2",
      "level": 2
@@ -401,6 +428,7 @@
      "answer": 30,
      "label": "=",
      "tol": 0.05,
+     "hint": "Write down the formula first, then put in the numbers. The **Look up** button has every formula.",
      "explain": "$frac{1}{2}(10)(6)$.",
      "id": "U3",
      "level": 2
@@ -411,6 +439,7 @@
      "answer": 904.778684,
      "label": "=",
      "tol": 0.9047786842338604,
+     "hint": "Write down the formula first, then put in the numbers. The **Look up** button has every formula.",
      "explain": "$frac{4}{3}pi(216)$ ≈ 904.78.",
      "id": "U4",
      "level": 2
@@ -421,6 +450,7 @@
      "answer": 201.06193,
      "label": "=",
      "tol": 0.20106192982974677,
+     "hint": "Write down the formula first, then put in the numbers. The **Look up** button has every formula.",
      "explain": "$4pi(16)$ ≈ 201.06.",
      "id": "U5",
      "level": 2
@@ -431,6 +461,7 @@
      "answer": 282.743339,
      "label": "=",
      "tol": 0.2827433388230814,
+     "hint": "Write down the formula first, then put in the numbers. The **Look up** button has every formula.",
      "explain": "$pi(9)(10)$ ≈ 282.74.",
      "id": "U6",
      "level": 2
@@ -441,6 +472,7 @@
      "answer": 94.24778,
      "label": "=",
      "tol": 0.0942477796076938,
+     "hint": "Write down the formula first, then put in the numbers. The **Look up** button has every formula.",
      "explain": "$frac{1}{3}pi(9)(10)$ ≈ 94.25.",
      "id": "U7",
      "level": 2
@@ -451,6 +483,7 @@
      "answer": 62.831853,
      "label": "=",
      "tol": 0.06283185307179587,
+     "hint": "Write down the formula first, then put in the numbers. The **Look up** button has every formula.",
      "explain": "$2pi(2)(5)$ ≈ 62.83.",
      "id": "U8",
      "level": 2
@@ -461,6 +494,7 @@
      "answer": 120,
      "label": "=",
      "tol": 0.12,
+     "hint": "Write down the formula first, then put in the numbers. The **Look up** button has every formula.",
      "explain": "$4·5·6$.",
      "id": "U9",
      "level": 2
@@ -471,6 +505,7 @@
      "answer": 54,
      "label": "=",
      "tol": 0.054,
+     "hint": "Write down the formula first, then put in the numbers. The **Look up** button has every formula.",
      "explain": "$6(9)$.",
      "id": "U10",
      "level": 2
@@ -481,6 +516,7 @@
      "answer": 17,
      "label": "=",
      "tol": 0.05,
+     "hint": "Look for the right triangle and use $a^2 + b^2 = c^2$.",
      "explain": "$sqrt(64 + 225)$.",
      "id": "U11",
      "level": 2
@@ -491,6 +527,7 @@
      "answer": 12,
      "label": "=",
      "tol": 0.05,
+     "hint": "Look for the right triangle and use $a^2 + b^2 = c^2$.",
      "explain": "$sqrt(169 - 25)$.",
      "id": "U12",
      "level": 2
@@ -501,6 +538,7 @@
      "answer": 8,
      "label": "=",
      "tol": 0.05,
+     "hint": "Look for the right triangle and use $a^2 + b^2 = c^2$.",
      "explain": "$sqrt(100 - 36)$.",
      "id": "U13",
      "level": 2
@@ -511,6 +549,7 @@
      "answer": 7,
      "label": "=",
      "tol": 0.05,
+     "hint": "Write the formula, put in what you know, and solve for what is missing.",
      "explain": "$r^2 = 49$.",
      "id": "U14",
      "level": 2
@@ -521,6 +560,7 @@
      "answer": 3,
      "label": "=",
      "tol": 0.05,
+     "hint": "Write the formula, put in what you know, and solve for what is missing.",
      "explain": "$frac{4}{3}r^3 = 36$, so $r^3 = 27$.",
      "id": "U15",
      "level": 2
@@ -531,6 +571,7 @@
      "answer": 5,
      "label": "=",
      "tol": 0.05,
+     "hint": "Write the formula, put in what you know, and solve for what is missing.",
      "explain": "$4pi h = 20pi$.",
      "id": "U16",
      "level": 2
@@ -541,6 +582,7 @@
      "answer": 5,
      "label": "=",
      "tol": 0.05,
+     "hint": "Look for the right triangle and use $a^2 + b^2 = c^2$.",
      "explain": "$sqrt(9 + 16)$.",
      "id": "U17",
      "level": 2
@@ -551,6 +593,7 @@
      "answer": 21,
      "label": "=",
      "tol": 0.05,
+     "hint": "Average the two parallel sides, then multiply by the height.",
      "explain": "$frac{1}{2}(14)(3)$.",
      "id": "U18",
      "level": 2
@@ -561,6 +604,7 @@
      "answer": 10,
      "label": "=",
      "tol": 0.05,
+     "hint": "Look for the right triangle and use $a^2 + b^2 = c^2$.",
      "explain": "Pythagoras.",
      "id": "U19",
      "level": 2
@@ -571,6 +615,7 @@
      "answer": 2,
      "label": "=",
      "tol": 0.05,
+     "hint": "In similar triangles, matching sides have the same ratio. Set up a proportion.",
      "explain": "$frac{r}{6} = frac{3}{9}$.",
      "id": "U20",
      "level": 2
@@ -581,6 +626,7 @@
      "answer": 6.666667,
      "label": "=",
      "tol": 0.05,
+     "hint": "In similar triangles, matching sides have the same ratio. Set up a proportion.",
      "explain": "$frac{15}{10 + s} = frac{6}{s}$ gives $s = frac{20}{3}$.",
      "id": "U21",
      "level": 2
@@ -591,6 +637,7 @@
      "answer": 72,
      "label": "=",
      "tol": 0.07200000000000001,
+     "hint": "Each side of the base loses 2 inches at both ends. The box is 2 inches tall.",
      "explain": "Base 6 by 6, height 2.",
      "id": "U22",
      "level": 2
@@ -601,6 +648,7 @@
      "answer": 25.132741,
      "label": "=",
      "tol": 0.05,
+     "hint": "Write down the formula first, then put in the numbers. The **Look up** button has every formula.",
      "explain": "$frac{1}{2}pi(16)$ ≈ 25.13.",
      "id": "U23",
      "level": 2
@@ -611,6 +659,7 @@
      "answer": 20,
      "label": "=",
      "tol": 0.05,
+     "hint": "Write down the formula first, then put in the numbers. The **Look up** button has every formula.",
      "explain": "$2(7) + 2(3)$.",
      "id": "U24",
      "level": 2

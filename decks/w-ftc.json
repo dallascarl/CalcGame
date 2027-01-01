@@ -216,6 +216,7 @@
       "$F(g(x))$"
      ],
      "answer": 0,
+     "hint": "The top limit is a function of $x$. Which rule handles an inside function?",
      "explain": "Part 1 plus the chain rule."
     },
     {
@@ -265,6 +266,7 @@
      "label": "derivative =",
      "show": "$x^3$",
      "level": 1,
+     "hint": "Put the top limit in for $t$. If the top limit is more than just $x$, multiply by its derivative. If $x$ is on the bottom, flip the limits first.",
      "explain": "Part 1: put $x$ in for $t$: $x^3$."
     },
     {
@@ -286,6 +288,7 @@
      "label": "derivative =",
      "show": "$sin(x)$",
      "level": 1,
+     "hint": "Put the top limit in for $t$. If the top limit is more than just $x$, multiply by its derivative. If $x$ is on the bottom, flip the limits first.",
      "explain": "Part 1: put $x$ in for $t$: $sin(x)$."
     },
     {
@@ -307,6 +310,7 @@
      "label": "derivative =",
      "show": "$sqrt(1 + x^2)$",
      "level": 1,
+     "hint": "Put the top limit in for $t$. If the top limit is more than just $x$, multiply by its derivative. If $x$ is on the bottom, flip the limits first.",
      "explain": "Part 1: put $x$ in for $t$: $sqrt(1 + x^2)$."
     },
     {
@@ -328,6 +332,7 @@
      "label": "derivative =",
      "show": "$e^(x^2)$",
      "level": 1,
+     "hint": "Put the top limit in for $t$. If the top limit is more than just $x$, multiply by its derivative. If $x$ is on the bottom, flip the limits first.",
      "explain": "Part 1: put $x$ in for $t$: $e^(x^2)$."
     },
     {
@@ -349,6 +354,7 @@
      "label": "derivative =",
      "show": "$cos(x) + x$",
      "level": 1,
+     "hint": "Put the top limit in for $t$. If the top limit is more than just $x$, multiply by its derivative. If $x$ is on the bottom, flip the limits first.",
      "explain": "Part 1: put $x$ in for $t$: $cos(x) + x$."
     },
     {
@@ -370,6 +376,7 @@
      "label": "derivative =",
      "show": "$frac{1}{1 + x^4}$",
      "level": 1,
+     "hint": "Put the top limit in for $t$. If the top limit is more than just $x$, multiply by its derivative. If $x$ is on the bottom, flip the limits first.",
      "explain": "Part 1: put $x$ in for $t$: $frac{1}{1 + x^4}$."
     },
     {
@@ -391,6 +398,7 @@
      "label": "derivative =",
      "show": "$ln(x)$",
      "level": 1,
+     "hint": "Put the top limit in for $t$. If the top limit is more than just $x$, multiply by its derivative. If $x$ is on the bottom, flip the limits first.",
      "explain": "Part 1: put $x$ in for $t$: $ln(x)$."
     },
     {
@@ -412,6 +420,7 @@
      "label": "derivative =",
      "show": "$x^2 - 3x$",
      "level": 1,
+     "hint": "Put the top limit in for $t$. If the top limit is more than just $x$, multiply by its derivative. If $x$ is on the bottom, flip the limits first.",
      "explain": "Part 1: put $x$ in for $t$: $x^2 - 3x$."
     },
     {
@@ -439,6 +448,7 @@
      },
      "show": "$sin(x^2)(2x)$",
      "level": 2,
+     "hint": "Put the top limit in for $t$. If the top limit is more than just $x$, multiply by its derivative. If $x$ is on the bottom, flip the limits first.",
      "explain": "$f(g(x))·g'(x) = sin(x^2)(2x)$"
     },
     {
@@ -466,6 +476,7 @@
      },
      "show": "$(2x)^3(2)$",
      "level": 2,
+     "hint": "Put the top limit in for $t$. If the top limit is more than just $x$, multiply by its derivative. If $x$ is on the bottom, flip the limits first.",
      "explain": "$f(g(x))·g'(x) = (2x)^3(2)$"
     },
     {
@@ -493,6 +504,7 @@
      },
      "show": "$cos(x^3)(3x^2)$",
      "level": 2,
+     "hint": "Put the top limit in for $t$. If the top limit is more than just $x$, multiply by its derivative. If $x$ is on the bottom, flip the limits first.",
      "explain": "$f(g(x))·g'(x) = cos(x^3)(3x^2)$"
     },
     {
@@ -520,11 +532,13 @@
      },
      "show": "$x(2x)$",
      "level": 2,
+     "hint": "Put the top limit in for $t$. If the top limit is more than just $x$, multiply by its derivative. If $x$ is on the bottom, flip the limits first.",
      "explain": "$f(g(x))·g'(x) = x(2x)$"
     },
     {
      "id": "C23",
      "level": 2,
+     "hint": "Put the top limit in for $t$. If the top limit is more than just $x$, multiply by its derivative. If $x$ is on the bottom, flip the limits first.",
      "explain": "$f(g(x))·g'(x) = e^(sin(x))cos(x)$",
      "type": "mc",
      "text": "Find\n$$frac{d}{dx} int[0,sin(x)] e^t dt$$\nderivative =",
@@ -561,6 +575,7 @@
      },
      "show": "$frac{2}{x}$",
      "level": 2,
+     "hint": "Put the top limit in for $t$. If the top limit is more than just $x$, multiply by its derivative. If $x$ is on the bottom, flip the limits first.",
      "explain": "$f(g(x))·g'(x) = 2/x$"
     },
     {
@@ -588,6 +603,7 @@
      },
      "show": "$3((3x)^2 + 1)$",
      "level": 2,
+     "hint": "Put the top limit in for $t$. If the top limit is more than just $x$, multiply by its derivative. If $x$ is on the bottom, flip the limits first.",
      "explain": "$f(g(x))·g'(x) = 3((3x)^2 + 1)$"
     },
     {
@@ -615,6 +631,7 @@
      },
      "show": "$xe^x$",
      "level": 2,
+     "hint": "Put the top limit in for $t$. If the top limit is more than just $x$, multiply by its derivative. If $x$ is on the bottom, flip the limits first.",
      "explain": "$f(g(x))·g'(x) = xe^x$"
     },
     {

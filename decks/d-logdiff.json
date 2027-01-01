@@ -22,6 +22,7 @@
       "Only for $ln(x)$"
      ],
      "answer": 0,
+     "hint": "The power rule needs a constant exponent, and the exponential rule needs a constant base. When does neither one work?",
      "explain": "$x^5$ uses the power rule, $2^x$ uses the $b^x$ rule. $x^x$ needs the trick."
     },
     {
@@ -35,6 +36,7 @@
       "$ln(y')$"
      ],
      "answer": 0,
+     "hint": "Chain rule on $ln(y)$, where $y$ is a function of $x$.",
      "explain": "Chain rule: $frac{1}{y}·y'$."
     },
     {
@@ -42,6 +44,7 @@
      "type": "tf",
      "text": "$$frac{d}{dx} x^x = x·x^(x-1)$$",
      "answer": false,
+     "hint": "The power rule needs a constant exponent. Is this one constant?",
      "explain": "The power rule needs a constant power. The right answer is $x^x(ln(x) + 1)$."
     },
     {
@@ -55,6 +58,7 @@
       "set $y' = 0$"
      ],
      "answer": 0,
+     "hint": "You have $frac{y'}{y}$ and you want $y'$.",
      "explain": "You have $frac{y'}{y} = …$, so multiply by $y$."
     },
     {
@@ -62,6 +66,7 @@
      "type": "tf",
      "text": "Logarithmic differentiation can make a long product or quotient easier to differentiate.",
      "answer": true,
+     "hint": "Logs turn products into sums. Is a sum easier?",
      "explain": "Log rules turn it into a sum of simple logs."
     },
     {
@@ -75,6 +80,7 @@
       "$sin(ln(x))$"
      ],
      "answer": 0,
+     "hint": "The exponent comes down in front of the log.",
      "explain": "The exponent $sin(x)$ comes out front."
     }
    ]
@@ -107,6 +113,7 @@
      },
      "show": "$xln(x)$",
      "level": 1,
+     "hint": "Take $ln$ of the right side. Exponents come down in front, products become sums, and quotients become differences.",
      "explain": "$ln(y) = xln(x)$"
     },
     {
@@ -133,11 +140,13 @@
      },
      "show": "$sin(x)ln(x)$",
      "level": 1,
+     "hint": "Take $ln$ of the right side. Exponents come down in front, products become sums, and quotients become differences.",
      "explain": "$ln(y) = sin(x)ln(x)$"
     },
     {
      "id": "A3",
      "level": 1,
+     "hint": "Take $ln$ of the right side. Exponents come down in front, products become sums, and quotients become differences.",
      "explain": "$ln(y) = sin(x)ln(2x^4 + 1)$",
      "type": "mc",
      "text": "$$y = (2x^4 + 1)^(sin(x))$$\nTake $ln$ of both sides and bring the power down.\n$ln(y)$ =",
@@ -173,11 +182,13 @@
      },
      "show": "$sqrt(x)ln(x)$",
      "level": 1,
+     "hint": "Take $ln$ of the right side. Exponents come down in front, products become sums, and quotients become differences.",
      "explain": "$ln(y) = sqrt(x)ln(x)$"
     },
     {
      "id": "A5",
      "level": 1,
+     "hint": "Take $ln$ of the right side. Exponents come down in front, products become sums, and quotients become differences.",
      "explain": "$ln(y) = sqrt(x)ln(x^2 + 2x + 7)$",
      "type": "mc",
      "text": "$$y = (x^2 + 2x + 7)^(sqrt(x))$$\nTake $ln$ of both sides and bring the power down.\n$ln(y)$ =",
@@ -213,6 +224,7 @@
      },
      "show": "$xln(sin(x))$",
      "level": 1,
+     "hint": "Take $ln$ of the right side. Exponents come down in front, products become sums, and quotients become differences.",
      "explain": "$ln(y) = xln(sin(x))$"
     },
     {
@@ -239,6 +251,7 @@
      },
      "show": "$xln(cos(x))$",
      "level": 1,
+     "hint": "Take $ln$ of the right side. Exponents come down in front, products become sums, and quotients become differences.",
      "explain": "$ln(y) = xln(cos(x))$"
     },
     {
@@ -265,6 +278,7 @@
      },
      "show": "$e^xln(x)$",
      "level": 1,
+     "hint": "Take $ln$ of the right side. Exponents come down in front, products become sums, and quotients become differences.",
      "explain": "$ln(y) = e^xln(x)$"
     },
     {
@@ -291,6 +305,7 @@
      },
      "show": "$ln(x)^2$",
      "level": 1,
+     "hint": "Take $ln$ of the right side. Exponents come down in front, products become sums, and quotients become differences.",
      "explain": "$ln(y) = ln(x)^2$"
     },
     {
@@ -317,6 +332,7 @@
      },
      "show": "$xln(ln(x))$",
      "level": 1,
+     "hint": "Take $ln$ of the right side. Exponents come down in front, products become sums, and quotients become differences.",
      "explain": "$ln(y) = xln(ln(x))$"
     },
     {
@@ -343,6 +359,7 @@
      },
      "show": "$xln(x^2 + 1)$",
      "level": 1,
+     "hint": "Take $ln$ of the right side. Exponents come down in front, products become sums, and quotients become differences.",
      "explain": "$ln(y) = xln(x^2 + 1)$"
     },
     {
@@ -369,6 +386,7 @@
      },
      "show": "$frac{ln(x)}{x}$",
      "level": 1,
+     "hint": "Take $ln$ of the right side. Exponents come down in front, products become sums, and quotients become differences.",
      "explain": "$ln(y) = ln(x)/x$"
     },
     {
@@ -395,6 +413,7 @@
      },
      "show": "$x^2ln(x)$",
      "level": 1,
+     "hint": "Take $ln$ of the right side. Exponents come down in front, products become sums, and quotients become differences.",
      "explain": "$ln(y) = x^2ln(x)$"
     },
     {
@@ -421,11 +440,13 @@
      },
      "show": "$xln(3x)$",
      "level": 1,
+     "hint": "Take $ln$ of the right side. Exponents come down in front, products become sums, and quotients become differences.",
      "explain": "$ln(y) = xln(3x)$"
     },
     {
      "id": "A15",
      "level": 1,
+     "hint": "Take $ln$ of the right side. Exponents come down in front, products become sums, and quotients become differences.",
      "explain": "$ln(y) = 2ln(x + 2) + 2ln(3x - 1) - ln(x + 1)/2$",
      "type": "mc",
      "text": "$$y = frac{(x + 2)^2(3x - 1)^2}{sqrt(x + 1)}$$\nTake $ln$ of both sides and expand with log rules.\n$ln(y)$ =",
@@ -440,6 +461,7 @@
     {
      "id": "A16",
      "level": 1,
+     "hint": "Take $ln$ of the right side. Exponents come down in front, products become sums, and quotients become differences.",
      "explain": "$ln(y) = (2/3)ln(x + 1) - ln(x + 2) - 5ln(x + 1)$",
      "type": "mc",
      "text": "$$y = frac{(x + 1)^(2/3)}{(x + 2)(x + 1)^5}$$\nTake $ln$ of both sides and expand with log rules.\n$ln(y)$ =",
@@ -454,6 +476,7 @@
     {
      "id": "A17",
      "level": 1,
+     "hint": "Take $ln$ of the right side. Exponents come down in front, products become sums, and quotients become differences.",
      "explain": "$ln(y) = 3ln(x) + ln(x^2 + 1)/2 - 4ln(x - 1)$",
      "type": "mc",
      "text": "$$y = frac{x^3 sqrt(x^2 + 1)}{(x - 1)^4}$$\nTake $ln$ of both sides and expand with log rules.\n$ln(y)$ =",
@@ -468,6 +491,7 @@
     {
      "id": "A18",
      "level": 1,
+     "hint": "Take $ln$ of the right side. Exponents come down in front, products become sums, and quotients become differences.",
      "explain": "$ln(y) = 2ln(x) + 5ln(x + 3) + 3ln(2x - 1)$",
      "type": "mc",
      "text": "$$y = x^2(x + 3)^5(2x - 1)^3$$\nTake $ln$ of both sides and expand with log rules.\n$ln(y)$ =",
@@ -503,11 +527,13 @@
      },
      "show": "$ln(x) + 1$",
      "level": 2,
+     "hint": "It is a product, so use the product rule. The derivative of $ln(g)$ is $frac{g'}{g}$.",
      "explain": "$frac{y'}{y} = ln(x) + 1$"
     },
     {
      "id": "B20",
      "level": 2,
+     "hint": "It is a product, so use the product rule. The derivative of $ln(g)$ is $frac{g'}{g}$.",
      "explain": "$frac{y'}{y} = cos(x)ln(x) + sin(x)/x$",
      "type": "mc",
      "text": "$ln(y) = sin(x)ln(x)$. Differentiate the right side: $frac{y'}{y} =$ ?",
@@ -522,6 +548,7 @@
     {
      "id": "B21",
      "level": 2,
+     "hint": "It is a product, so use the product rule. The derivative of $ln(g)$ is $frac{g'}{g}$.",
      "explain": "$frac{y'}{y} = cos(x)ln(2x^4 + 1) + sin(x)(8x^3)/(2x^4 + 1)$",
      "type": "mc",
      "text": "$$ln(y) = sin(x)ln(2x^4 + 1)$$\nDifferentiate the right side: $frac{y'}{y} =$ ?",
@@ -536,6 +563,7 @@
     {
      "id": "B22",
      "level": 2,
+     "hint": "It is a product, so use the product rule. The derivative of $ln(g)$ is $frac{g'}{g}$.",
      "explain": "$frac{y'}{y} = ln(x)/(2sqrt(x)) + sqrt(x)/x$",
      "type": "mc",
      "text": "$ln(y) = sqrt(x)ln(x)$. Differentiate the right side: $frac{y'}{y} =$ ?",
@@ -550,6 +578,7 @@
     {
      "id": "B23",
      "level": 2,
+     "hint": "It is a product, so use the product rule. The derivative of $ln(g)$ is $frac{g'}{g}$.",
      "explain": "$frac{y'}{y} = ln(x^2 + 2x + 7)/(2sqrt(x)) + sqrt(x)(2x + 2)/(x^2 + 2x + 7)$",
      "type": "mc",
      "text": "$$ln(y) = sqrt(x)ln(x^2 + 2x + 7)$$\nDifferentiate the right side: $frac{y'}{y} =$ ?",
@@ -564,6 +593,7 @@
     {
      "id": "B24",
      "level": 2,
+     "hint": "It is a product, so use the product rule. The derivative of $ln(g)$ is $frac{g'}{g}$.",
      "explain": "$frac{y'}{y} = ln(sin(x)) + xcos(x)/sin(x)$",
      "type": "mc",
      "text": "$ln(y) = xln(sin(x))$. Differentiate the right side: $frac{y'}{y} =$ ?",
@@ -578,6 +608,7 @@
     {
      "id": "B25",
      "level": 2,
+     "hint": "It is a product, so use the product rule. The derivative of $ln(g)$ is $frac{g'}{g}$.",
      "explain": "$frac{y'}{y} = ln(cos(x)) - xsin(x)/cos(x)$",
      "type": "mc",
      "text": "$ln(y) = xln(cos(x))$. Differentiate the right side: $frac{y'}{y} =$ ?",
@@ -613,6 +644,7 @@
      },
      "show": "$e^xln(x) + e^x/x$",
      "level": 2,
+     "hint": "It is a product, so use the product rule. The derivative of $ln(g)$ is $frac{g'}{g}$.",
      "explain": "$frac{y'}{y} = e^xln(x) + e^x/x$"
     },
     {
@@ -639,11 +671,13 @@
      },
      "show": "$frac{2ln(x)}{x}$",
      "level": 2,
+     "hint": "It is a product, so use the product rule. The derivative of $ln(g)$ is $frac{g'}{g}$.",
      "explain": "$frac{y'}{y} = 2ln(x)/x$"
     },
     {
      "id": "B28",
      "level": 2,
+     "hint": "It is a product, so use the product rule. The derivative of $ln(g)$ is $frac{g'}{g}$.",
      "explain": "$frac{y'}{y} = ln(ln(x)) + 1/ln(x)$",
      "type": "mc",
      "text": "$ln(y) = xln(ln(x))$. Differentiate the right side: $frac{y'}{y} =$ ?",
@@ -658,6 +692,7 @@
     {
      "id": "B29",
      "level": 2,
+     "hint": "It is a product, so use the product rule. The derivative of $ln(g)$ is $frac{g'}{g}$.",
      "explain": "$frac{y'}{y} = ln(x^2 + 1) + 2x^2/(x^2 + 1)$",
      "type": "mc",
      "text": "$ln(y) = xln(x^2 + 1)$. Differentiate the right side: $frac{y'}{y} =$ ?",
@@ -693,6 +728,7 @@
      },
      "show": "$frac{1 - ln(x)}{x^2}$",
      "level": 2,
+     "hint": "It is a product, so use the product rule. The derivative of $ln(g)$ is $frac{g'}{g}$.",
      "explain": "$frac{y'}{y} = (1 - ln(x))/x^2$"
     },
     {
@@ -719,6 +755,7 @@
      },
      "show": "$2xln(x) + x$",
      "level": 2,
+     "hint": "It is a product, so use the product rule. The derivative of $ln(g)$ is $frac{g'}{g}$.",
      "explain": "$frac{y'}{y} = 2xln(x) + x$"
     },
     {
@@ -745,6 +782,7 @@
      },
      "show": "$ln(3x) + 1$",
      "level": 2,
+     "hint": "It is a product, so use the product rule. The derivative of $ln(g)$ is $frac{g'}{g}$.",
      "explain": "$frac{y'}{y} = ln(3x) + 1$"
     },
     {
@@ -771,11 +809,13 @@
      },
      "show": "$x^x(ln(x) + 1)$",
      "level": 2,
+     "hint": "Multiply by $y$, and write $y$ as the original function.",
      "explain": "$y' = x^x(ln(x) + 1)$"
     },
     {
      "id": "C34",
      "level": 2,
+     "hint": "Multiply by $y$, and write $y$ as the original function.",
      "explain": "$y' = x^(sin(x))(cos(x)ln(x) + sin(x)/x)$",
      "type": "mc",
      "text": "$$y = x^(sin(x)) ;; frac{y'}{y} = cos(x)ln(x) + sin(x)/x$$\nMultiply by $y$.",
@@ -790,6 +830,7 @@
     {
      "id": "C35",
      "level": 2,
+     "hint": "Multiply by $y$, and write $y$ as the original function.",
      "explain": "$y' = (2x^4 + 1)^(sin(x))(cos(x)ln(2x^4 + 1) + sin(x)(8x^3)/(2x^4 + 1))$",
      "type": "mc",
      "text": "$$y = (2x^4 + 1)^(sin(x)) ;; frac{y'}{y} = cos(x)ln(2x^4 + 1) + sin(x)(8x^3)/(2x^4 + 1)$$\nMultiply by $y$.",
@@ -804,6 +845,7 @@
     {
      "id": "C36",
      "level": 2,
+     "hint": "Multiply by $y$, and write $y$ as the original function.",
      "explain": "$y' = x^(sqrt(x))(ln(x)/(2sqrt(x)) + sqrt(x)/x)$",
      "type": "mc",
      "text": "$$y = x^(sqrt(x)) ;; frac{y'}{y} = ln(x)/(2sqrt(x)) + sqrt(x)/x$$\nMultiply by $y$.",
@@ -818,6 +860,7 @@
     {
      "id": "C37",
      "level": 2,
+     "hint": "Multiply by $y$, and write $y$ as the original function.",
      "explain": "$y' = (x^2 + 2x + 7)^(sqrt(x))(ln(x^2 + 2x + 7)/(2sqrt(x)) + sqrt(x)(2x + 2)/(x^2 + 2x + 7))$",
      "type": "mc",
      "text": "$y = (x^2 + 2x + 7)^(sqrt(x))$ and $frac{y'}{y} = ln(x^2 + 2x + 7)/(2sqrt(x)) + sqrt(x)(2x + 2)/(x^2 + 2x + 7)$. Multiply by $y$.",
@@ -832,6 +875,7 @@
     {
      "id": "C38",
      "level": 2,
+     "hint": "Multiply by $y$, and write $y$ as the original function.",
      "explain": "$y' = (sin(x))^x(ln(sin(x)) + xcos(x)/sin(x))$",
      "type": "mc",
      "text": "$$y = (sin(x))^x ;; frac{y'}{y} = ln(sin(x)) + xcos(x)/sin(x)$$\nMultiply by $y$.",
@@ -871,7 +915,8 @@
         ]
        },
        "show": "$xln(x)$",
-       "work": "$ln(y) = xln(x)$"
+       "work": "$ln(y) = xln(x)$",
+       "hint": "Take $ln$ of the whole right side. An exponent inside $ln$ comes down in front."
       },
       {
        "id": "W39.2",
@@ -896,7 +941,8 @@
         ]
        },
        "show": "$ln(x) + 1$",
-       "work": "$frac{y'}{y} = ln(x) + 1$"
+       "work": "$frac{y'}{y} = ln(x) + 1$",
+       "hint": "It is a product of two functions, so use the product rule. Remember the chain rule inside the $ln$."
       },
       {
        "id": "W39.3",
@@ -921,7 +967,8 @@
         ]
        },
        "show": "$x^x(ln(x) + 1)$",
-       "work": "$y' = x^x(ln(x) + 1)$"
+       "work": "$y' = x^x(ln(x) + 1)$",
+       "hint": "Multiply by the original function, since $y$ is the original function."
       }
      ],
      "level": 3,
@@ -955,7 +1002,8 @@
         ]
        },
        "show": "$sin(x)ln(x)$",
-       "work": "$ln(y) = sin(x)ln(x)$"
+       "work": "$ln(y) = sin(x)ln(x)$",
+       "hint": "Take $ln$ of the whole right side. An exponent inside $ln$ comes down in front."
       },
       {
        "id": "W40.2",
@@ -968,7 +1016,8 @@
         "$cos(x)e^(x) + frac{sin(x)}{x}$",
         "$frac{x}{cos(x)ln(x) + sin(x)}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "It is a product of two functions, so use the product rule. Remember the chain rule inside the $ln$."
       },
       {
        "id": "W40.3",
@@ -981,7 +1030,8 @@
         "$x^(sin(x))(cos(x)ln(x) - frac{sin(x)}{x})$",
         "$x^(sin(x))(cos(x)e^(x) + frac{sin(x)}{x})$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Multiply by the original function, since $y$ is the original function."
       }
      ],
      "level": 3,
@@ -1003,7 +1053,8 @@
         "$sin(x)ln(2x^5 + 1)$",
         "$-sin(x)ln(2x^4 + 1)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Take $ln$ of the whole right side. An exponent inside $ln$ comes down in front."
       },
       {
        "id": "W41.2",
@@ -1016,7 +1067,8 @@
         "$cos(x)ln(2x^4 + 1) + sin(x)frac{8x^3}{2x^4 - 1}$",
         "$cos(x)ln(2x^4 + 1) + cos(x)frac{8x^3}{2x^4 + 1}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "It is a product of two functions, so use the product rule. Remember the chain rule inside the $ln$."
       },
       {
        "id": "W41.3",
@@ -1029,7 +1081,8 @@
         "$(2x^4 + 1)^(sin(x))(cos(x)ln(2x^4 + 1) - sin(x)frac{8x^3}{2x^4 + 1})$",
         "$(2x^4 + 1)^(sin(x))(cos(x)e^(2x^4 + 1) + sin(x)frac{8x^3}{2x^4 + 1})$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Multiply by the original function, since $y$ is the original function."
       }
      ],
      "level": 3,
@@ -1063,7 +1116,8 @@
         ]
        },
        "show": "$sqrt(x)ln(x)$",
-       "work": "$ln(y) = sqrt(x)ln(x)$"
+       "work": "$ln(y) = sqrt(x)ln(x)$",
+       "hint": "Take $ln$ of the whole right side. An exponent inside $ln$ comes down in front."
       },
       {
        "id": "W42.2",
@@ -1076,7 +1130,8 @@
         "$frac{e^(x)}{2sqrt(x)} + frac{sqrt(x)}{x}$",
         "$frac{sqrt(x)}{x}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "It is a product of two functions, so use the product rule. Remember the chain rule inside the $ln$."
       },
       {
        "id": "W42.3",
@@ -1089,7 +1144,8 @@
         "$x^(sqrt(x))(frac{ln(x)}{2sqrt(x)} - frac{sqrt(x)}{x})$",
         "$x^(sqrt(x))(frac{ln(x)}{2sqrt(x)} + frac{x}{x})$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Multiply by the original function, since $y$ is the original function."
       }
      ],
      "level": 3,
@@ -1111,7 +1167,8 @@
         "$(x)ln(x^2 + 2x + 7)$",
         "$sqrt(x)ln(x^2 + 2x + 6)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Take $ln$ of the whole right side. An exponent inside $ln$ comes down in front."
       },
       {
        "id": "W43.2",
@@ -1124,7 +1181,8 @@
         "$frac{ln(x^2 + 2x + 7)}{2sqrt(x)} + sqrt(x)frac{2x + 2}{x^2 + 2x - 7}$",
         "$frac{e^(x^2 + 2x + 7)}{2sqrt(x)} + sqrt(x)frac{2x + 2}{x^2 + 2x + 7}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "It is a product of two functions, so use the product rule. Remember the chain rule inside the $ln$."
       },
       {
        "id": "W43.3",
@@ -1137,7 +1195,8 @@
         "$(x^2 + 2x + 7)^(sqrt(x))(frac{ln(x^2 + 2x + 7)}{2sqrt(x)} - sqrt(x)frac{2x + 2}{x^2 + 2x + 7})$",
         "$(x^2 + 2x + 7)^((x))(frac{ln(x^2 + 2x + 7)}{2sqrt(x)} + sqrt(x)frac{2x + 2}{x^2 + 2x + 7})$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Multiply by the original function, since $y$ is the original function."
       }
      ],
      "level": 3,
@@ -1171,7 +1230,8 @@
         ]
        },
        "show": "$xln(sin(x))$",
-       "work": "$ln(y) = xln(sin(x))$"
+       "work": "$ln(y) = xln(sin(x))$",
+       "hint": "Take $ln$ of the whole right side. An exponent inside $ln$ comes down in front."
       },
       {
        "id": "W44.2",
@@ -1184,7 +1244,8 @@
         "$ln(cos(x)) + xcosfrac{x}{sin(x)}$",
         "$frac{sin(x)}{ln(sin(x)) + xcos(x)}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "It is a product of two functions, so use the product rule. Remember the chain rule inside the $ln$."
       },
       {
        "id": "W44.3",
@@ -1197,7 +1258,8 @@
         "$(sin(x))^x(e^(sin(x)) + xcosfrac{x}{sin(x)})$",
         "$-(sin(x))^x(ln(sin(x)) + xcosfrac{x}{sin(x)})$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Multiply by the original function, since $y$ is the original function."
       }
      ],
      "level": 3,
@@ -1231,7 +1293,8 @@
         ]
        },
        "show": "$xln(cos(x))$",
-       "work": "$ln(y) = xln(cos(x))$"
+       "work": "$ln(y) = xln(cos(x))$",
+       "hint": "Take $ln$ of the whole right side. An exponent inside $ln$ comes down in front."
       },
       {
        "id": "W45.2",
@@ -1244,7 +1307,8 @@
         "$e^(cos(x)) - xsinfrac{x}{cos(x)}$",
         "$frac{cos(x)}{ln(cos(x)) - xsin(x)}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "It is a product of two functions, so use the product rule. Remember the chain rule inside the $ln$."
       },
       {
        "id": "W45.3",
@@ -1257,7 +1321,8 @@
         "$(cos(x))^x(e^(cos(x)) - xsinfrac{x}{cos(x)})$",
         "$-(cos(x))^x(ln(cos(x)) - xsinfrac{x}{cos(x)})$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Multiply by the original function, since $y$ is the original function."
       }
      ],
      "level": 3,
@@ -1291,7 +1356,8 @@
         ]
        },
        "show": "$e^xln(x)$",
-       "work": "$ln(y) = e^xln(x)$"
+       "work": "$ln(y) = e^xln(x)$",
+       "hint": "Take $ln$ of the whole right side. An exponent inside $ln$ comes down in front."
       },
       {
        "id": "W46.2",
@@ -1316,7 +1382,8 @@
         ]
        },
        "show": "$e^xln(x) + e^x/x$",
-       "work": "$frac{y'}{y} = e^xln(x) + e^x/x$"
+       "work": "$frac{y'}{y} = e^xln(x) + e^x/x$",
+       "hint": "It is a product of two functions, so use the product rule. Remember the chain rule inside the $ln$."
       },
       {
        "id": "W46.3",
@@ -1329,7 +1396,8 @@
         "$x^(e^x)(e^xln(x) - frac{e^x}{x})$",
         "$-x^(e^x)(e^xln(x) + frac{e^x}{x})$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Multiply by the original function, since $y$ is the original function."
       }
      ],
      "level": 3,
@@ -1363,7 +1431,8 @@
         ]
        },
        "show": "$ln(x)^2$",
-       "work": "$ln(y) = ln(x)^2$"
+       "work": "$ln(y) = ln(x)^2$",
+       "hint": "Take $ln$ of the whole right side. An exponent inside $ln$ comes down in front."
       },
       {
        "id": "W47.2",
@@ -1388,7 +1457,8 @@
         ]
        },
        "show": "$frac{2ln(x)}{x}$",
-       "work": "$frac{y'}{y} = 2ln(x)/x$"
+       "work": "$frac{y'}{y} = 2ln(x)/x$",
+       "hint": "It is a product of two functions, so use the product rule. Remember the chain rule inside the $ln$."
       },
       {
        "id": "W47.3",
@@ -1401,7 +1471,8 @@
         "$x^(e^(x))(2frac{ln(x)}{x})$",
         "$-x^(ln(x))(2frac{ln(x)}{x})$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Multiply by the original function, since $y$ is the original function."
       }
      ],
      "level": 3,
@@ -1435,7 +1506,8 @@
         ]
        },
        "show": "$xln(ln(x))$",
-       "work": "$ln(y) = xln(ln(x))$"
+       "work": "$ln(y) = xln(ln(x))$",
+       "hint": "Take $ln$ of the whole right side. An exponent inside $ln$ comes down in front."
       },
       {
        "id": "W48.2",
@@ -1448,7 +1520,8 @@
         "$ln(ln(x)) + frac{1}{e^(x)}$",
         "$ln(ln(x)) + frac{2}{ln(x)}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "It is a product of two functions, so use the product rule. Remember the chain rule inside the $ln$."
       },
       {
        "id": "W48.3",
@@ -1461,7 +1534,8 @@
         "$(ln(x))^x(ln(ln(x)) + frac{1}{e^(x)})$",
         "$(ln(x))^x(ln(ln(x)) + frac{2}{ln(x)})$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Multiply by the original function, since $y$ is the original function."
       }
      ],
      "level": 3,
@@ -1495,7 +1569,8 @@
         ]
        },
        "show": "$xln(x^2 + 1)$",
-       "work": "$ln(y) = xln(x^2 + 1)$"
+       "work": "$ln(y) = xln(x^2 + 1)$",
+       "hint": "Take $ln$ of the whole right side. An exponent inside $ln$ comes down in front."
       },
       {
        "id": "W49.2",
@@ -1508,7 +1583,8 @@
         "$e^(x^2 + 1) + frac{2x^2}{x^2 + 1}$",
         "$ln(x^2 + 1) + frac{1x^2}{x^2 + 1}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "It is a product of two functions, so use the product rule. Remember the chain rule inside the $ln$."
       },
       {
        "id": "W49.3",
@@ -1521,7 +1597,8 @@
         "$(x^2 + 1)^x(e^(x^2 + 1) + frac{2x^2}{x^2 + 1})$",
         "$(x^2 + 1)^x(ln(x^2 + 1) + frac{3x^2}{x^2 + 1})$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Multiply by the original function, since $y$ is the original function."
       }
      ],
      "level": 3,
@@ -1555,7 +1632,8 @@
         ]
        },
        "show": "$frac{ln(x)}{x}$",
-       "work": "$ln(y) = ln(x)/x$"
+       "work": "$ln(y) = ln(x)/x$",
+       "hint": "Take $ln$ of the whole right side. An exponent inside $ln$ comes down in front."
       },
       {
        "id": "W50.2",
@@ -1580,7 +1658,8 @@
         ]
        },
        "show": "$frac{1 - ln(x)}{x^2}$",
-       "work": "$frac{y'}{y} = (1 - ln(x))/x^2$"
+       "work": "$frac{y'}{y} = (1 - ln(x))/x^2$",
+       "hint": "It is a product of two functions, so use the product rule. Remember the chain rule inside the $ln$."
       },
       {
        "id": "W50.3",
@@ -1593,7 +1672,8 @@
         "$x^(frac{1}{x})(frac{1 - e^(x)}{x^2})$",
         "$x^(frac{1}{x})(frac{1 - ln(x)}{x^3})$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Multiply by the original function, since $y$ is the original function."
       }
      ],
      "level": 3,
@@ -1627,7 +1707,8 @@
         ]
        },
        "show": "$x^2ln(x)$",
-       "work": "$ln(y) = x^2ln(x)$"
+       "work": "$ln(y) = x^2ln(x)$",
+       "hint": "Take $ln$ of the whole right side. An exponent inside $ln$ comes down in front."
       },
       {
        "id": "W51.2",
@@ -1652,7 +1733,8 @@
         ]
        },
        "show": "$2xln(x) + x$",
-       "work": "$frac{y'}{y} = 2xln(x) + x$"
+       "work": "$frac{y'}{y} = 2xln(x) + x$",
+       "hint": "It is a product of two functions, so use the product rule. Remember the chain rule inside the $ln$."
       },
       {
        "id": "W51.3",
@@ -1665,7 +1747,8 @@
         "$x^(x^2)(2xln(x) - x)$",
         "$x^(x^3)(2xln(x) + x)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Multiply by the original function, since $y$ is the original function."
       }
      ],
      "level": 3,
@@ -1699,7 +1782,8 @@
         ]
        },
        "show": "$xln(3x)$",
-       "work": "$ln(y) = xln(3x)$"
+       "work": "$ln(y) = xln(3x)$",
+       "hint": "Take $ln$ of the whole right side. An exponent inside $ln$ comes down in front."
       },
       {
        "id": "W52.2",
@@ -1724,7 +1808,8 @@
         ]
        },
        "show": "$ln(3x) + 1$",
-       "work": "$frac{y'}{y} = ln(3x) + 1$"
+       "work": "$frac{y'}{y} = ln(3x) + 1$",
+       "hint": "It is a product of two functions, so use the product rule. Remember the chain rule inside the $ln$."
       },
       {
        "id": "W52.3",
@@ -1737,7 +1822,8 @@
         "$(3x)^x(e^(3x) + 1)$",
         "$(3x)^x(ln(2x) + 1)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Multiply by the original function, since $y$ is the original function."
       }
      ],
      "level": 3,
@@ -1759,7 +1845,8 @@
         "$2ln(x + 2) + 2e^(3x - 1) - frac{ln(x + 1)}{2}$",
         "$2ln(x + 2) + 2ln(3x - 1) - frac{ln(x + 1)}{3}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Take $ln$ of the whole right side. An exponent inside $ln$ comes down in front."
       },
       {
        "id": "W53.2",
@@ -1772,7 +1859,8 @@
         "$frac{2}{x + 2} + frac{5}{3x - 1} - frac{1}{2(x + 1)}$",
         "$frac{6}{3x - 1} - frac{1}{2(x + 1)}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "It is a product of two functions, so use the product rule. Remember the chain rule inside the $ln$."
       },
       {
        "id": "W53.3",
@@ -1785,7 +1873,8 @@
         "$(frac{(x + 2)^2(3x - 1)^2}{sqrt(x + 1)})(frac{2}{x + 2} + frac{6}{3x - 1} + frac{1}{2(x + 1)})$",
         "$(frac{(x + 2)^2(3x - 1)^2}{x + 1})(frac{2}{x + 2} + frac{6}{3x - 1} - frac{1}{2(x + 1)})$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Multiply by the original function, since $y$ is the original function."
       }
      ],
      "level": 3,
@@ -1807,7 +1896,8 @@
         "$(frac{2}{3})ln(x + 1) - e^(x + 2) - 5ln(x + 1)$",
         "$(frac{3}{3})ln(x + 1) - ln(x + 2) - 5ln(x + 1)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Take $ln$ of the whole right side. An exponent inside $ln$ comes down in front."
       },
       {
        "id": "W54.2",
@@ -1820,7 +1910,8 @@
         "$frac{frac{2}{3}}{x + 1} - frac{1}{x + 3} - frac{5}{x + 1}$",
         "$frac{frac{2}{3}}{x + 1} - frac{1}{x + 2}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "It is a product of two functions, so use the product rule. Remember the chain rule inside the $ln$."
       },
       {
        "id": "W54.3",
@@ -1833,7 +1924,8 @@
         "$(frac{(x + 1)^(frac{2}{3})}{(x + 2)(x + 1)^5})(frac{frac{2}{3}}{x + 1} - frac{1}{x + 2} + frac{5}{x + 1})$",
         "$(frac{(x + 1)^(frac{2}{3})}{(x + 2)(x + 2)^5})(frac{frac{2}{3}}{x + 1} - frac{1}{x + 2} - frac{5}{x + 1})$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Multiply by the original function, since $y$ is the original function."
       }
      ],
      "level": 3,
@@ -1855,7 +1947,8 @@
         "$3ln(x) + frac{ln(x^2 + 1)}{2} - 4e^(x - 1)$",
         "$3ln(x) + frac{ln(x^2 + 2)}{2} - 4ln(x - 1)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Take $ln$ of the whole right side. An exponent inside $ln$ comes down in front."
       },
       {
        "id": "W55.2",
@@ -1868,7 +1961,8 @@
         "$frac{3}{x} + frac{x}{x^2 + 1} - frac{3}{x - 1}$",
         "$frac{3}{x} + frac{x}{x^2 + 1}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "It is a product of two functions, so use the product rule. Remember the chain rule inside the $ln$."
       },
       {
        "id": "W55.3",
@@ -1881,7 +1975,8 @@
         "$(x^3frac{sqrt(x^2 + 1)}{(x - 1)^4})(frac{3}{x} + frac{x}{x^2 + 1} + frac{4}{x - 1})$",
         "$(x^3frac{x^2 + 1}{(x - 1)^4})(frac{3}{x} + frac{x}{x^2 + 1} - frac{4}{x - 1})$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Multiply by the original function, since $y$ is the original function."
       }
      ],
      "level": 3,
@@ -1903,7 +1998,8 @@
         "$2ln(x) + 5e^(x + 3) + 3ln(2x - 1)$",
         "$2ln(x) + 5ln(x + 3) + 3ln(1x - 1)$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Take $ln$ of the whole right side. An exponent inside $ln$ comes down in front."
       },
       {
        "id": "W56.2",
@@ -1916,7 +2012,8 @@
         "$frac{2}{x} + frac{5}{x + 3} + frac{6}{1x - 1}$",
         "$frac{5}{x + 3} + frac{6}{2x - 1}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "It is a product of two functions, so use the product rule. Remember the chain rule inside the $ln$."
       },
       {
        "id": "W56.3",
@@ -1929,7 +2026,8 @@
         "$(x^2(x + 3)^5(2x - 1)^3)(frac{2}{x} - frac{5}{x + 3} + frac{6}{2x - 1})$",
         "$(x^2(x + 3)^5(2x - 1)^4)(frac{2}{x} + frac{5}{x + 3} + frac{6}{2x - 1})$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Multiply by the original function, since $y$ is the original function."
       }
      ],
      "level": 3,

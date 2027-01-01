@@ -20,6 +20,7 @@
      "var": "x",
      "label": "$x$ =",
      "noneText": "No vertical asymptotes",
+     "hint": "Factor the bottom and cancel anything that matches the top. What makes the bottom that is left equal 0?",
      "explain": "Vertical asymptotes at $x$ = 2. Check each zero of the bottom: if the function blows up there it is an asymptote; if it approaches a number, it is a hole.",
      "id": "V1",
      "level": 1
@@ -34,6 +35,7 @@
      "var": "x",
      "label": "$x$ =",
      "noneText": "No vertical asymptotes",
+     "hint": "Factor the bottom and cancel anything that matches the top. What makes the bottom that is left equal 0?",
      "explain": "Vertical asymptotes at $x$ = -2, $x$ = 2. Check each zero of the bottom: if the function blows up there it is an asymptote; if it approaches a number, it is a hole.",
      "id": "V2",
      "level": 1
@@ -45,6 +47,7 @@
      "var": "x",
      "label": "$x$ =",
      "noneText": "No vertical asymptotes",
+     "hint": "Factor the bottom and cancel anything that matches the top. What makes the bottom that is left equal 0?",
      "explain": "None. Check each zero of the bottom: if the function blows up there it is an asymptote; if it approaches a number, it is a hole.",
      "id": "V3",
      "level": 1
@@ -56,6 +59,7 @@
      "var": "x",
      "label": "$x$ =",
      "noneText": "No vertical asymptotes",
+     "hint": "Factor the bottom and cancel anything that matches the top. What makes the bottom that is left equal 0?",
      "explain": "None. Check each zero of the bottom: if the function blows up there it is an asymptote; if it approaches a number, it is a hole.",
      "id": "V4",
      "level": 1
@@ -69,6 +73,7 @@
      "var": "x",
      "label": "$x$ =",
      "noneText": "No vertical asymptotes",
+     "hint": "Factor the bottom and cancel anything that matches the top. What makes the bottom that is left equal 0?",
      "explain": "Vertical asymptotes at $x$ = -1. Check each zero of the bottom: if the function blows up there it is an asymptote; if it approaches a number, it is a hole.",
      "id": "V5",
      "level": 1
@@ -83,19 +88,21 @@
      "var": "x",
      "label": "$x$ =",
      "noneText": "No vertical asymptotes",
+     "hint": "Factor the bottom and cancel anything that matches the top. What makes the bottom that is left equal 0?",
      "explain": "Vertical asymptotes at $x$ = 0, $x$ = 5. Check each zero of the bottom: if the function blows up there it is an asymptote; if it approaches a number, it is a hole.",
      "id": "V6",
      "level": 1
     },
     {
      "type": "crit",
-     "text": "Find every vertical asymptote of $f(x) = n x$.",
+     "text": "Find every vertical asymptote of $f(x) = ln x$.",
      "answers": [
       0
      ],
      "var": "x",
      "label": "$x$ =",
      "noneText": "No vertical asymptotes",
+     "hint": "Where does the log blow up? What can its inside not reach?",
      "explain": "Vertical asymptotes at $x$ = 0. Check each zero of the bottom: if the function blows up there it is an asymptote; if it approaches a number, it is a hole.",
      "id": "V7",
      "level": 1
@@ -109,6 +116,7 @@
      "var": "x",
      "label": "$x$ =",
      "noneText": "No vertical asymptotes",
+     "hint": "Factor the bottom and cancel anything that matches the top. What makes the bottom that is left equal 0?",
      "explain": "Vertical asymptotes at $x$ = -3. Check each zero of the bottom: if the function blows up there it is an asymptote; if it approaches a number, it is a hole.",
      "id": "V8",
      "level": 1
@@ -123,6 +131,7 @@
      "var": "x",
      "label": "$x$ =",
      "noneText": "No vertical asymptotes",
+     "hint": "Factor the bottom and cancel anything that matches the top. What makes the bottom that is left equal 0?",
      "explain": "Vertical asymptotes at $x$ = -2, $x$ = 3. Check each zero of the bottom: if the function blows up there it is an asymptote; if it approaches a number, it is a hole.",
      "id": "V9",
      "level": 1
@@ -136,6 +145,7 @@
      "var": "x",
      "label": "$x$ =",
      "noneText": "No vertical asymptotes",
+     "hint": "Factor the bottom and cancel anything that matches the top. What makes the bottom that is left equal 0?",
      "explain": "Vertical asymptotes at $x$ = 2. Check each zero of the bottom: if the function blows up there it is an asymptote; if it approaches a number, it is a hole.",
      "id": "V10",
      "level": 1
@@ -149,6 +159,7 @@
      "var": "x",
      "label": "$x$ =",
      "noneText": "No vertical asymptotes",
+     "hint": "Factor the bottom and cancel anything that matches the top. What makes the bottom that is left equal 0?",
      "explain": "Vertical asymptotes at $x$ = -2. Check each zero of the bottom: if the function blows up there it is an asymptote; if it approaches a number, it is a hole.",
      "id": "V11",
      "level": 1
@@ -162,6 +173,7 @@
      "var": "x",
      "label": "$x$ =",
      "noneText": "No vertical asymptotes",
+     "hint": "Factor the bottom and cancel anything that matches the top. What makes the bottom that is left equal 0?",
      "explain": "Vertical asymptotes at $x$ = 1. Check each zero of the bottom: if the function blows up there it is an asymptote; if it approaches a number, it is a hole.",
      "id": "V12",
      "level": 1
@@ -173,6 +185,7 @@
      "var": "x",
      "label": "$x$ =",
      "noneText": "No vertical asymptotes",
+     "hint": "Factor the bottom and cancel anything that matches the top. What makes the bottom that is left equal 0?",
      "explain": "None. Check each zero of the bottom: if the function blows up there it is an asymptote; if it approaches a number, it is a hole.",
      "id": "V13",
      "level": 1
@@ -186,6 +199,7 @@
      "var": "x",
      "label": "$x$ =",
      "noneText": "No vertical asymptotes",
+     "hint": "Where does the log blow up? What can its inside not reach?",
      "explain": "Vertical asymptotes at $x$ = 3. Check each zero of the bottom: if the function blows up there it is an asymptote; if it approaches a number, it is a hole.",
      "id": "V14",
      "level": 1
@@ -201,6 +215,7 @@
      "var": "x",
      "label": "$x$ =",
      "noneText": "No vertical asymptotes",
+     "hint": "Factor the bottom and cancel anything that matches the top. What makes the bottom that is left equal 0?",
      "explain": "Vertical asymptotes at $x$ = -1, $x$ = 0, $x$ = 1. Check each zero of the bottom: if the function blows up there it is an asymptote; if it approaches a number, it is a hole.",
      "id": "V15",
      "level": 1
@@ -212,6 +227,7 @@
      "var": "x",
      "label": "$x$ =",
      "noneText": "No vertical asymptotes",
+     "hint": "Factor the bottom and cancel anything that matches the top. What makes the bottom that is left equal 0?",
      "explain": "None. Check each zero of the bottom: if the function blows up there it is an asymptote; if it approaches a number, it is a hole.",
      "id": "V16",
      "level": 1
@@ -225,6 +241,7 @@
      "var": "y",
      "label": "$y$ =",
      "noneText": "No horizontal asymptotes",
+     "hint": "Compare the highest powers. Bottom wins: 0. A tie: the ratio of the leading numbers. Top wins: none.",
      "explain": "Limits at ±∞ give $y$ = 0.",
      "id": "H1",
      "level": 2
@@ -238,6 +255,7 @@
      "var": "y",
      "label": "$y$ =",
      "noneText": "No horizontal asymptotes",
+     "hint": "Compare the highest powers. Bottom wins: 0. A tie: the ratio of the leading numbers. Top wins: none.",
      "explain": "Limits at ±∞ give $y$ = 3.",
      "id": "H2",
      "level": 2
@@ -251,6 +269,7 @@
      "var": "y",
      "label": "$y$ =",
      "noneText": "No horizontal asymptotes",
+     "hint": "Compare the highest powers. Bottom wins: 0. A tie: the ratio of the leading numbers. Top wins: none.",
      "explain": "Limits at ±∞ give $y$ = 2.",
      "id": "H3",
      "level": 2
@@ -262,6 +281,7 @@
      "var": "y",
      "label": "$y$ =",
      "noneText": "No horizontal asymptotes",
+     "hint": "Compare the highest powers. Bottom wins: 0. A tie: the ratio of the leading numbers. Top wins: none.",
      "explain": "The limits at ±∞ are infinite (or do not exist), so there is none.",
      "id": "H4",
      "level": 2
@@ -273,32 +293,35 @@
      "var": "y",
      "label": "$y$ =",
      "noneText": "No horizontal asymptotes",
+     "hint": "Compare the highest powers. Bottom wins: 0. A tie: the ratio of the leading numbers. Top wins: none.",
      "explain": "The limits at ±∞ are infinite (or do not exist), so there is none.",
      "id": "H5",
      "level": 2
     },
     {
      "type": "crit",
-     "text": "Find every horizontal asymptote of $f(x) = ^x$.",
+     "text": "Find every horizontal asymptote of $f(x) = e^x$.",
      "answers": [
       0
      ],
      "var": "y",
      "label": "$y$ =",
      "noneText": "No horizontal asymptotes",
+     "hint": "Picture the graph far to the left and far to the right. Does it level off on either side?",
      "explain": "Limits at ±∞ give $y$ = 0.",
      "id": "H6",
      "level": 2
     },
     {
      "type": "crit",
-     "text": "Find every horizontal asymptote of $f(x) = ^(-x) + 3$.",
+     "text": "Find every horizontal asymptote of $f(x) = e^(-x) + 3$.",
      "answers": [
       3
      ],
      "var": "y",
      "label": "$y$ =",
      "noneText": "No horizontal asymptotes",
+     "hint": "Picture the graph far to the left and far to the right. Does it level off on either side?",
      "explain": "Limits at ±∞ give $y$ = 3.",
      "id": "H7",
      "level": 2
@@ -313,6 +336,7 @@
      "var": "y",
      "label": "$y$ =",
      "noneText": "No horizontal asymptotes",
+     "hint": "Compare the highest powers. Bottom wins: 0. A tie: the ratio of the leading numbers. Top wins: none.",
      "explain": "Limits at ±∞ give $y$ = -1, $y$ = 1.",
      "id": "H8",
      "level": 2
@@ -327,6 +351,7 @@
      "var": "y",
      "label": "$y$ =",
      "noneText": "No horizontal asymptotes",
+     "hint": "Picture the graph far to the left and far to the right. Does it level off on either side?",
      "explain": "Limits at ±∞ give $y$ = -1.571, $y$ = 1.571. (≈ ±π/2)",
      "id": "H9",
      "level": 2
@@ -340,6 +365,7 @@
      "var": "y",
      "label": "$y$ =",
      "noneText": "No horizontal asymptotes",
+     "hint": "Compare the highest powers. Bottom wins: 0. A tie: the ratio of the leading numbers. Top wins: none.",
      "explain": "Limits at ±∞ give $y$ = 2.5.",
      "id": "H10",
      "level": 2
@@ -353,17 +379,19 @@
      "var": "y",
      "label": "$y$ =",
      "noneText": "No horizontal asymptotes",
+     "hint": "Compare the highest powers. Bottom wins: 0. A tie: the ratio of the leading numbers. Top wins: none.",
      "explain": "Limits at ±∞ give $y$ = -0.5.",
      "id": "H11",
      "level": 2
     },
     {
      "type": "crit",
-     "text": "Find every horizontal asymptote of $f(x) = n x$.",
+     "text": "Find every horizontal asymptote of $f(x) = ln x$.",
      "answers": [],
      "var": "y",
      "label": "$y$ =",
      "noneText": "No horizontal asymptotes",
+     "hint": "Picture the graph far to the left and far to the right. Does it level off on either side?",
      "explain": "The limits at ±∞ are infinite (or do not exist), so there is none.",
      "id": "H12",
      "level": 2
@@ -377,6 +405,7 @@
      "var": "y",
      "label": "$y$ =",
      "noneText": "No horizontal asymptotes",
+     "hint": "Compare the highest powers. Bottom wins: 0. A tie: the ratio of the leading numbers. Top wins: none.",
      "explain": "Limits at ±∞ give $y$ = 0.",
      "id": "H13",
      "level": 2
@@ -390,6 +419,7 @@
      "var": "y",
      "label": "$y$ =",
      "noneText": "No horizontal asymptotes",
+     "hint": "Compare the highest powers. Bottom wins: 0. A tie: the ratio of the leading numbers. Top wins: none.",
      "explain": "Limits at ±∞ give $y$ = 1.",
      "id": "H14",
      "level": 2
@@ -403,6 +433,7 @@
      "var": "y",
      "label": "$y$ =",
      "noneText": "No horizontal asymptotes",
+     "hint": "Compare the highest powers. Bottom wins: 0. A tie: the ratio of the leading numbers. Top wins: none.",
      "explain": "Limits at ±∞ give $y$ = -2.",
      "id": "H15",
      "level": 2
@@ -416,6 +447,7 @@
      "var": "y",
      "label": "$y$ =",
      "noneText": "No horizontal asymptotes",
+     "hint": "Compare the highest powers. Bottom wins: 0. A tie: the ratio of the leading numbers. Top wins: none.",
      "explain": "Limits at ±∞ give $y$ = 0.",
      "id": "H16",
      "level": 2
@@ -428,6 +460,7 @@
       "x"
      ],
      "label": "$y$ =",
+     "hint": "Divide the top by the bottom. The answer, without the remainder, is the line.",
      "explain": "Long division: $f(x) = x + 1 + frac{1}{x - 1}$. The fraction → 0, so $y = x + 1$.",
      "id": "S1",
      "level": 3
@@ -440,6 +473,7 @@
       "x"
      ],
      "label": "$y$ =",
+     "hint": "Divide the top by the bottom. The answer, without the remainder, is the line.",
      "explain": "Long division: $f(x) = x + 2 + frac{-1}{x + 1}$. The fraction → 0, so $y = x + 2$.",
      "id": "S2",
      "level": 3
@@ -452,6 +486,7 @@
       "x"
      ],
      "label": "$y$ =",
+     "hint": "Divide the top by the bottom. The answer, without the remainder, is the line.",
      "explain": "Long division: $f(x) = 2x + 5 + frac{7}{x - 2}$. The fraction → 0, so $y = 2x + 5$.",
      "id": "S3",
      "level": 3
@@ -464,6 +499,7 @@
       "x"
      ],
      "label": "$y$ =",
+     "hint": "Divide the top by the bottom. The answer, without the remainder, is the line.",
      "explain": "Long division: $f(x) = x + frac{1 - x}{x^2 + 1}$. The fraction → 0, so $y = x$.",
      "id": "S4",
      "level": 3
@@ -476,6 +512,7 @@
       "x"
      ],
      "label": "$y$ =",
+     "hint": "Divide the top by the bottom. The answer, without the remainder, is the line.",
      "explain": "Long division: $f(x) = x - 1 + frac{2}{x - 3}$. The fraction → 0, so $y = x - 1$.",
      "id": "S5",
      "level": 3
@@ -488,6 +525,7 @@
       "x"
      ],
      "label": "$y$ =",
+     "hint": "Divide the top by the bottom. The answer, without the remainder, is the line.",
      "explain": "Long division: $f(x) = 3x + frac{-2}{x}$. The fraction → 0, so $y = 3x$.",
      "id": "S6",
      "level": 3
@@ -500,6 +538,7 @@
       "x"
      ],
      "label": "$y$ =",
+     "hint": "Divide the top by the bottom. The answer, without the remainder, is the line.",
      "explain": "Long division: $f(x) = x + frac{x}{x^2 - 1}$. The fraction → 0, so $y = x$.",
      "id": "S7",
      "level": 3
@@ -512,6 +551,7 @@
       "x"
      ],
      "label": "$y$ =",
+     "hint": "Divide the top by the bottom. The answer, without the remainder, is the line.",
      "explain": "Long division: $f(x) = 2x - 1 + frac{2}{2x + 1}$. The fraction → 0, so $y = 2x - 1$.",
      "id": "S8",
      "level": 3
@@ -524,6 +564,7 @@
       "x"
      ],
      "label": "$y$ =",
+     "hint": "Divide the top by the bottom. The answer, without the remainder, is the line.",
      "explain": "Long division: $f(x) = x + frac{1}{x}$. The fraction → 0, so $y = x$.",
      "id": "S9",
      "level": 3
@@ -536,6 +577,7 @@
       "x"
      ],
      "label": "$y$ =",
+     "hint": "Divide the top by the bottom. The answer, without the remainder, is the line.",
      "explain": "Long division: $f(x) = 3 - x + frac{-3}{x + 1}$. The fraction → 0, so $y = 3 - x$.",
      "id": "S10",
      "level": 3
@@ -550,6 +592,7 @@
       "$frac{x^2 + 1}{x^2 - 2}$"
      ],
      "answer": 2,
+     "hint": "The top's degree must be exactly one more than the bottom's.",
      "explain": "The top must be exactly one degree higher than the bottom.",
      "id": "S11",
      "level": 3
@@ -562,6 +605,7 @@
       "No, never"
      ],
      "answer": 0,
+     "hint": "An asymptote describes what happens far away. Does that stop the graph from crossing nearby?",
      "explain": "$frac{sin x}{x}$ crosses $y$ = 0 again and again. Vertical asymptotes are the ones a graph never crosses.",
      "id": "S12",
      "level": 3

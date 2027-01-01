@@ -25,6 +25,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which rule?",
+     "hint": "What is the **last** thing you would do if you worked it out with a number? Multiplying means product rule, dividing means quotient rule, and something done to an inside means chain rule.",
      "explain": "Product rule. (After that, you may need other rules inside it.)"
     },
     {
@@ -40,6 +41,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which rule?",
+     "hint": "What is the **last** thing you would do if you worked it out with a number? Multiplying means product rule, dividing means quotient rule, and something done to an inside means chain rule.",
      "explain": "Quotient rule. (After that, you may need other rules inside it.)"
     },
     {
@@ -55,6 +57,7 @@
      "answer": 0,
      "level": 2,
      "topic": "Which rule?",
+     "hint": "What is the **last** thing you would do if you worked it out with a number? Multiplying means product rule, dividing means quotient rule, and something done to an inside means chain rule.",
      "explain": "Chain rule."
     },
     {
@@ -70,6 +73,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which rule?",
+     "hint": "What is the **last** thing you would do if you worked it out with a number? Multiplying means product rule, dividing means quotient rule, and something done to an inside means chain rule.",
      "explain": "Logarithmic differentiation."
     },
     {
@@ -85,6 +89,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which rule?",
+     "hint": "What is the **last** thing you would do if you worked it out with a number? Multiplying means product rule, dividing means quotient rule, and something done to an inside means chain rule.",
      "explain": "Implicit differentiation."
     },
     {
@@ -100,6 +105,7 @@
      "answer": 0,
      "level": 2,
      "topic": "Which rule?",
+     "hint": "What is the **last** thing you would do if you worked it out with a number? Multiplying means product rule, dividing means quotient rule, and something done to an inside means chain rule.",
      "explain": "Product rule. (After that, you may need other rules inside it.)"
     },
     {
@@ -115,6 +121,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which rule?",
+     "hint": "What is the **last** thing you would do if you worked it out with a number? Multiplying means product rule, dividing means quotient rule, and something done to an inside means chain rule.",
      "explain": "Chain rule."
     },
     {
@@ -130,6 +137,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which rule?",
+     "hint": "What is the **last** thing you would do if you worked it out with a number? Multiplying means product rule, dividing means quotient rule, and something done to an inside means chain rule.",
      "explain": "Quotient rule. (After that, you may need other rules inside it.)"
     },
     {
@@ -145,6 +153,7 @@
      "answer": 0,
      "level": 2,
      "topic": "Which rule?",
+     "hint": "What is the **last** thing you would do if you worked it out with a number? Multiplying means product rule, dividing means quotient rule, and something done to an inside means chain rule.",
      "explain": "Power rule (term by term)."
     },
     {
@@ -160,6 +169,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which rule?",
+     "hint": "What is the **last** thing you would do if you worked it out with a number? Multiplying means product rule, dividing means quotient rule, and something done to an inside means chain rule.",
      "explain": "Logarithmic differentiation."
     },
     {
@@ -175,6 +185,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which rule?",
+     "hint": "What is the **last** thing you would do if you worked it out with a number? Multiplying means product rule, dividing means quotient rule, and something done to an inside means chain rule.",
      "explain": "Implicit differentiation."
     },
     {
@@ -190,6 +201,7 @@
      "answer": 0,
      "level": 2,
      "topic": "Which rule?",
+     "hint": "What is the **last** thing you would do if you worked it out with a number? Multiplying means product rule, dividing means quotient rule, and something done to an inside means chain rule.",
      "explain": "Chain rule."
     },
     {
@@ -205,6 +217,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which rule?",
+     "hint": "What is the **last** thing you would do if you worked it out with a number? Multiplying means product rule, dividing means quotient rule, and something done to an inside means chain rule.",
      "explain": "Product rule. (After that, you may need other rules inside it.)"
     },
     {
@@ -220,6 +233,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which rule?",
+     "hint": "What is the **last** thing you would do if you worked it out with a number? Multiplying means product rule, dividing means quotient rule, and something done to an inside means chain rule.",
      "explain": "Chain rule."
     },
     {
@@ -235,6 +249,7 @@
      "answer": 0,
      "level": 2,
      "topic": "Which rule?",
+     "hint": "What is the **last** thing you would do if you worked it out with a number? Multiplying means product rule, dividing means quotient rule, and something done to an inside means chain rule.",
      "explain": "Power rule (term by term)."
     },
     {
@@ -250,6 +265,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which rule?",
+     "hint": "What is the **last** thing you would do if you worked it out with a number? Multiplying means product rule, dividing means quotient rule, and something done to an inside means chain rule.",
      "explain": "Chain rule."
     },
     {
@@ -265,6 +281,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which rule?",
+     "hint": "What is the **last** thing you would do if you worked it out with a number? Multiplying means product rule, dividing means quotient rule, and something done to an inside means chain rule.",
      "explain": "Logarithmic differentiation."
     },
     {
@@ -280,6 +297,7 @@
      "answer": 0,
      "level": 2,
      "topic": "Which rule?",
+     "hint": "What is the **last** thing you would do if you worked it out with a number? Multiplying means product rule, dividing means quotient rule, and something done to an inside means chain rule.",
      "explain": "Quotient rule. (After that, you may need other rules inside it.)"
     },
     {
@@ -295,6 +313,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which rule?",
+     "hint": "What is the **last** thing you would do if you worked it out with a number? Multiplying means product rule, dividing means quotient rule, and something done to an inside means chain rule.",
      "explain": "Implicit differentiation."
     },
     {
@@ -310,6 +329,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which rule?",
+     "hint": "What is the **last** thing you would do if you worked it out with a number? Multiplying means product rule, dividing means quotient rule, and something done to an inside means chain rule.",
      "explain": "Chain rule."
     },
     {
@@ -325,6 +345,7 @@
      "answer": 0,
      "level": 2,
      "topic": "Which rule?",
+     "hint": "What is the **last** thing you would do if you worked it out with a number? Multiplying means product rule, dividing means quotient rule, and something done to an inside means chain rule.",
      "explain": "Product rule. (After that, you may need other rules inside it.)"
     },
     {
@@ -340,6 +361,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which rule?",
+     "hint": "What is the **last** thing you would do if you worked it out with a number? Multiplying means product rule, dividing means quotient rule, and something done to an inside means chain rule.",
      "explain": "Power rule (term by term)."
     },
     {
@@ -355,6 +377,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which rule?",
+     "hint": "What is the **last** thing you would do if you worked it out with a number? Multiplying means product rule, dividing means quotient rule, and something done to an inside means chain rule.",
      "explain": "Product rule. (After that, you may need other rules inside it.)"
     },
     {
@@ -370,6 +393,7 @@
      "answer": 0,
      "level": 2,
      "topic": "Which rule?",
+     "hint": "What is the **last** thing you would do if you worked it out with a number? Multiplying means product rule, dividing means quotient rule, and something done to an inside means chain rule.",
      "explain": "Quotient rule. (After that, you may need other rules inside it.)"
     },
     {
@@ -385,6 +409,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which rule?",
+     "hint": "What is the **last** thing you would do if you worked it out with a number? Multiplying means product rule, dividing means quotient rule, and something done to an inside means chain rule.",
      "explain": "Logarithmic differentiation."
     },
     {
@@ -400,6 +425,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which rule?",
+     "hint": "What is the **last** thing you would do if you worked it out with a number? Multiplying means product rule, dividing means quotient rule, and something done to an inside means chain rule.",
      "explain": "Chain rule."
     },
     {
@@ -415,6 +441,7 @@
      "answer": 0,
      "level": 2,
      "topic": "Which rule?",
+     "hint": "What is the **last** thing you would do if you worked it out with a number? Multiplying means product rule, dividing means quotient rule, and something done to an inside means chain rule.",
      "explain": "Implicit differentiation."
     },
     {
@@ -430,6 +457,7 @@
      "answer": 0,
      "level": 1,
      "topic": "Which rule?",
+     "hint": "What is the **last** thing you would do if you worked it out with a number? Multiplying means product rule, dividing means quotient rule, and something done to an inside means chain rule.",
      "explain": "Power rule (term by term)."
     }
    ]

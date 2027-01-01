@@ -22,6 +22,7 @@
       "$frac{1}{ln(x)}$"
      ],
      "answer": 0,
+     "hint": "Think about the slope of $ln(x)$: steep near 0 and flatter as $x$ grows.",
      "explain": "One of the most-used derivatives in calculus."
     },
     {
@@ -35,6 +36,7 @@
       "$ln(g'(x))$"
      ],
      "answer": 0,
+     "hint": "Chain rule: 1 over the inside, times the derivative of the inside.",
      "explain": "Chain rule: $frac{1}{g(x)}·g'(x)$."
     },
     {
@@ -42,6 +44,7 @@
      "type": "tf",
      "text": "$$frac{d}{dx} ln(2x) = frac{1}{2x}$$",
      "answer": false,
+     "hint": "Do not forget the derivative of the inside. Or split it: $ln(2) + ln(x)$.",
      "explain": "$frac{2}{2x} = frac{1}{x}$. (Or: $ln(2x) = ln(2) + ln(x)$, and $ln(2)$ is a constant.)"
     },
     {
@@ -66,6 +69,7 @@
        "$1$"
       ]
      ],
+     "hint": "Logs turn multiplying into adding, dividing into subtracting, and powers into multiplying.",
      "explain": "Use these to simplify before differentiating."
     },
     {
@@ -79,6 +83,7 @@
       "$b^x ln(b)$"
      ],
      "answer": 0,
+     "hint": "Write it as $frac{ln(x)}{ln(b)}$. The bottom is just a number.",
      "explain": "$log_b(x) = frac{ln(x)}{ln(b)}$, and $ln(b)$ is a constant."
     },
     {
@@ -92,6 +97,7 @@
       "$f'(f^(-1)(a))$"
      ],
      "answer": 0,
+     "hint": "The slope of an inverse is 1 over a slope of $f$. At which point?",
      "explain": "Find where $f$ takes the value $a$, take the slope of $f$ there, and flip it."
     },
     {
@@ -105,6 +111,7 @@
       "turned upside down"
      ],
      "answer": 0,
+     "hint": "An inverse trades $x$ and $y$.",
      "explain": "Swapping $x$ and $y$ reflects over $y = x$, which turns a slope $m$ into $frac{1}{m}$."
     }
    ]
@@ -131,6 +138,7 @@
      "label": "$f'(x)$ =",
      "show": "$frac{1}{x}$",
      "level": 1,
+     "hint": "The derivative of $ln(g)$ is $frac{g'}{g}$. It can help to split the log with log rules first. For another base, divide by $ln(b)$ too.",
      "explain": "$frac{1}{x}$"
     },
     {
@@ -151,6 +159,7 @@
      "label": "$f'(x)$ =",
      "show": "$frac{3}{x}$",
      "level": 1,
+     "hint": "The derivative of $ln(g)$ is $frac{g'}{g}$. It can help to split the log with log rules first. For another base, divide by $ln(b)$ too.",
      "explain": "$frac{3}{x}$"
     },
     {
@@ -171,6 +180,7 @@
      "label": "$f'(x)$ =",
      "show": "$frac{4}{x}$",
      "level": 1,
+     "hint": "The derivative of $ln(g)$ is $frac{g'}{g}$. It can help to split the log with log rules first. For another base, divide by $ln(b)$ too.",
      "explain": "$frac{4}{x}$"
     },
     {
@@ -191,6 +201,7 @@
      "label": "$f'(x)$ =",
      "show": "$frac{1}{xln(2)}$",
      "level": 1,
+     "hint": "The derivative of $ln(g)$ is $frac{g'}{g}$. It can help to split the log with log rules first. For another base, divide by $ln(b)$ too.",
      "explain": "$frac{1}{xln(2)}$"
     },
     {
@@ -211,6 +222,7 @@
      "label": "$f'(x)$ =",
      "show": "$1/x + 2x$",
      "level": 1,
+     "hint": "The derivative of $ln(g)$ is $frac{g'}{g}$. It can help to split the log with log rules first. For another base, divide by $ln(b)$ too.",
      "explain": "$1/x + 2x$"
     },
     {
@@ -231,6 +243,7 @@
      "label": "$f'(x)$ =",
      "show": "$frac{7}{x}$",
      "level": 1,
+     "hint": "The derivative of $ln(g)$ is $frac{g'}{g}$. It can help to split the log with log rules first. For another base, divide by $ln(b)$ too.",
      "explain": "$frac{7}{x}$"
     },
     {
@@ -251,6 +264,7 @@
      "label": "$f'(x)$ =",
      "show": "$frac{1}{xln(10)}$",
      "level": 1,
+     "hint": "The derivative of $ln(g)$ is $frac{g'}{g}$. It can help to split the log with log rules first. For another base, divide by $ln(b)$ too.",
      "explain": "$frac{1}{xln(10)}$"
     },
     {
@@ -271,6 +285,7 @@
      "label": "$f'(x)$ =",
      "show": "$frac{1}{x}$",
      "level": 1,
+     "hint": "The derivative of $ln(g)$ is $frac{g'}{g}$. It can help to split the log with log rules first. For another base, divide by $ln(b)$ too.",
      "explain": "$frac{1}{x}$"
     },
     {
@@ -291,6 +306,7 @@
      "label": "$f'(x)$ =",
      "show": "$1 - 1/x$",
      "level": 1,
+     "hint": "The derivative of $ln(g)$ is $frac{g'}{g}$. It can help to split the log with log rules first. For another base, divide by $ln(b)$ too.",
      "explain": "$1 - 1/x$"
     },
     {
@@ -311,6 +327,7 @@
      "label": "$f'(x)$ =",
      "show": "$frac{1}{2x}$",
      "level": 1,
+     "hint": "The derivative of $ln(g)$ is $frac{g'}{g}$. It can help to split the log with log rules first. For another base, divide by $ln(b)$ too.",
      "explain": "$frac{1}{2x}$"
     },
     {
@@ -331,6 +348,7 @@
      "label": "$f'(x)$ =",
      "show": "$1$",
      "level": 1,
+     "hint": "The derivative of $ln(g)$ is $frac{g'}{g}$. It can help to split the log with log rules first. For another base, divide by $ln(b)$ too.",
      "explain": "$1$"
     },
     {
@@ -351,6 +369,7 @@
      "label": "$f'(x)$ =",
      "show": "$frac{1}{x}$",
      "level": 1,
+     "hint": "The derivative of $ln(g)$ is $frac{g'}{g}$. It can help to split the log with log rules first. For another base, divide by $ln(b)$ too.",
      "explain": "$frac{1}{x}$"
     },
     {
@@ -371,6 +390,7 @@
      "label": "$f'(x)$ =",
      "show": "$frac{5}{xln(3)}$",
      "level": 1,
+     "hint": "The derivative of $ln(g)$ is $frac{g'}{g}$. It can help to split the log with log rules first. For another base, divide by $ln(b)$ too.",
      "explain": "$frac{5}{xln(3)}$"
     },
     {
@@ -391,6 +411,7 @@
      "label": "$f'(x)$ =",
      "show": "$2/x + e^x$",
      "level": 1,
+     "hint": "The derivative of $ln(g)$ is $frac{g'}{g}$. It can help to split the log with log rules first. For another base, divide by $ln(b)$ too.",
      "explain": "$2/x + e^x$"
     },
     {
@@ -400,6 +421,7 @@
      "answer": 5,
      "label": "$n$ =",
      "level": 1,
+     "hint": "A power inside the log comes down in front. Write roots and fractions as powers first.",
      "explain": "$ln(x^5) = 5 ln(x)$"
     },
     {
@@ -409,6 +431,7 @@
      "answer": 0.5,
      "label": "$n$ =",
      "level": 1,
+     "hint": "A power inside the log comes down in front. Write roots and fractions as powers first.",
      "explain": "$ln(sqrt(x)) = 1/2 ln(x)$"
     },
     {
@@ -418,6 +441,7 @@
      "answer": -1,
      "label": "$n$ =",
      "level": 1,
+     "hint": "A power inside the log comes down in front. Write roots and fractions as powers first.",
      "explain": "$ln(frac{1}{x}) = -1 ln(x)$"
     },
     {
@@ -427,6 +451,7 @@
      "answer": 0.666667,
      "label": "$n$ =",
      "level": 1,
+     "hint": "A power inside the log comes down in front. Write roots and fractions as powers first.",
      "explain": "$ln(x^(2/3)) = 2/3 ln(x)$"
     },
     {
@@ -436,6 +461,7 @@
      "answer": -4,
      "label": "$n$ =",
      "level": 1,
+     "hint": "A power inside the log comes down in front. Write roots and fractions as powers first.",
      "explain": "$ln(frac{1}{x^4}) = -4 ln(x)$"
     },
     {
@@ -445,6 +471,7 @@
      "answer": 1.5,
      "label": "$n$ =",
      "level": 1,
+     "hint": "A power inside the log comes down in front. Write roots and fractions as powers first.",
      "explain": "$ln(x sqrt(x)) = 3/2 ln(x)$"
     },
     {
@@ -472,6 +499,7 @@
      },
      "show": "$2x$",
      "level": 2,
+     "hint": "The top is the derivative of the inside.",
      "explain": "The derivative of the inside: $2x$."
     },
     {
@@ -499,6 +527,7 @@
      },
      "show": "$cos(x)$",
      "level": 2,
+     "hint": "The top is the derivative of the inside.",
      "explain": "The derivative of the inside: $cos(x)$."
     },
     {
@@ -526,6 +555,7 @@
      },
      "show": "$3$",
      "level": 2,
+     "hint": "The top is the derivative of the inside.",
      "explain": "The derivative of the inside: $3$."
     },
     {
@@ -553,6 +583,7 @@
      },
      "show": "$3x^2 + 2$",
      "level": 2,
+     "hint": "The top is the derivative of the inside.",
      "explain": "The derivative of the inside: $3x^2 + 2$."
     },
     {
@@ -580,6 +611,7 @@
      },
      "show": "$-sin(x)$",
      "level": 2,
+     "hint": "The top is the derivative of the inside.",
      "explain": "The derivative of the inside: $-sin(x)$."
     },
     {
@@ -607,6 +639,7 @@
      },
      "show": "$e^x$",
      "level": 2,
+     "hint": "The top is the derivative of the inside.",
      "explain": "The derivative of the inside: $e^x$."
     },
     {
@@ -634,6 +667,7 @@
      },
      "show": "$4x^3 - 1$",
      "level": 2,
+     "hint": "The top is the derivative of the inside.",
      "explain": "The derivative of the inside: $4x^3 - 1$."
     },
     {
@@ -661,6 +695,7 @@
      },
      "show": "$4x$",
      "level": 2,
+     "hint": "The top is the derivative of the inside.",
      "explain": "The derivative of the inside: $4x$."
     },
     {
@@ -688,6 +723,7 @@
      },
      "show": "$1 + 1/(2sqrt(x))$",
      "level": 2,
+     "hint": "The top is the derivative of the inside.",
      "explain": "The derivative of the inside: $1 + 1/(2sqrt(x))$."
     },
     {
@@ -715,6 +751,7 @@
      },
      "show": "$2e^(2x)$",
      "level": 2,
+     "hint": "The top is the derivative of the inside.",
      "explain": "The derivative of the inside: $2e^(2x)$."
     },
     {
@@ -724,6 +761,7 @@
      "answer": 1,
      "label": "$f^(-1)(2)$ =",
      "level": 2,
+     "hint": "Try small whole numbers until $f(x)$ matches.",
      "explain": "$f(1) = 2$, so $f^(-1)(2) = 1$."
     },
     {
@@ -733,6 +771,7 @@
      "answer": 2,
      "label": "$f^(-1)(10)$ =",
      "level": 2,
+     "hint": "Try small whole numbers until $f(x)$ matches.",
      "explain": "$f(2) = 10$, so $f^(-1)(10) = 2$."
     },
     {
@@ -742,6 +781,7 @@
      "answer": 0,
      "label": "$f^(-1)(0)$ =",
      "level": 2,
+     "hint": "Try small whole numbers until $f(x)$ matches.",
      "explain": "$f(0) = 0$, so $f^(-1)(0) = 0$."
     },
     {
@@ -751,6 +791,7 @@
      "answer": 1,
      "label": "$f^(-1)(2)$ =",
      "level": 2,
+     "hint": "Try small whole numbers until $f(x)$ matches.",
      "explain": "$f(1) = 2$, so $f^(-1)(2) = 1$."
     },
     {
@@ -760,6 +801,7 @@
      "answer": 0,
      "label": "$f^(-1)(1)$ =",
      "level": 2,
+     "hint": "Try small whole numbers until $f(x)$ matches.",
      "explain": "$f(0) = 1$, so $f^(-1)(1) = 0$."
     },
     {
@@ -769,6 +811,7 @@
      "answer": 1,
      "label": "$f^(-1)(2)$ =",
      "level": 2,
+     "hint": "Try small whole numbers until $f(x)$ matches.",
      "explain": "$f(1) = 2$, so $f^(-1)(2) = 1$."
     },
     {
@@ -778,6 +821,7 @@
      "answer": 1,
      "label": "$f^(-1)(1)$ =",
      "level": 2,
+     "hint": "Try small whole numbers until $f(x)$ matches.",
      "explain": "$f(1) = 1$, so $f^(-1)(1) = 1$."
     },
     {
@@ -791,7 +835,8 @@
        "text": "Which $x$ gives $f(x) = 2$?",
        "answer": 1,
        "label": "$f^(-1)(2)$ =",
-       "work": "$f^(-1)(2) = 1$"
+       "work": "$f^(-1)(2) = 1$",
+       "hint": "Try small whole numbers until the output matches."
       },
       {
        "id": "V38.2",
@@ -799,7 +844,8 @@
        "text": "$f'(x) = 3x^2 + 1$",
        "answer": 4,
        "label": "$f'(1)$ =",
-       "work": "$f'(1) = 4$"
+       "work": "$f'(1) = 4$",
+       "hint": "Put the $x$-value into the derivative."
       },
       {
        "id": "V38.3",
@@ -807,7 +853,8 @@
        "text": "Flip it.",
        "answer": 0.25,
        "label": "$(f^(-1))'(2)$ =",
-       "work": "$(f^(-1))'(2) = 1/4$"
+       "work": "$(f^(-1))'(2) = 1/4$",
+       "hint": "The slope of the inverse is 1 over the slope of the original."
       }
      ],
      "level": 3,
@@ -824,7 +871,8 @@
        "text": "Which $x$ gives $f(x) = 10$?",
        "answer": 2,
        "label": "$f^(-1)(10)$ =",
-       "work": "$f^(-1)(10) = 2$"
+       "work": "$f^(-1)(10) = 2$",
+       "hint": "Try small whole numbers until the output matches."
       },
       {
        "id": "V39.2",
@@ -832,7 +880,8 @@
        "text": "$f'(x) = 3x^2 + 1$",
        "answer": 13,
        "label": "$f'(2)$ =",
-       "work": "$f'(2) = 13$"
+       "work": "$f'(2) = 13$",
+       "hint": "Put the $x$-value into the derivative."
       },
       {
        "id": "V39.3",
@@ -840,7 +889,8 @@
        "text": "Flip it.",
        "answer": 0.076923,
        "label": "$(f^(-1))'(10)$ =",
-       "work": "$(f^(-1))'(10) = 1/13$"
+       "work": "$(f^(-1))'(10) = 1/13$",
+       "hint": "The slope of the inverse is 1 over the slope of the original."
       }
      ],
      "level": 3,
@@ -857,7 +907,8 @@
        "text": "Which $x$ gives $f(x) = 0$?",
        "answer": 0,
        "label": "$f^(-1)(0)$ =",
-       "work": "$f^(-1)(0) = 0$"
+       "work": "$f^(-1)(0) = 0$",
+       "hint": "Try small whole numbers until the output matches."
       },
       {
        "id": "V40.2",
@@ -865,7 +916,8 @@
        "text": "$f'(x) = cos(x) + 2$",
        "answer": 3,
        "label": "$f'(0)$ =",
-       "work": "$f'(0) = 3$"
+       "work": "$f'(0) = 3$",
+       "hint": "Put the $x$-value into the derivative."
       },
       {
        "id": "V40.3",
@@ -873,7 +925,8 @@
        "text": "Flip it.",
        "answer": 0.333333,
        "label": "$(f^(-1))'(0)$ =",
-       "work": "$(f^(-1))'(0) = 1/3$"
+       "work": "$(f^(-1))'(0) = 1/3$",
+       "hint": "The slope of the inverse is 1 over the slope of the original."
       }
      ],
      "level": 3,
@@ -890,7 +943,8 @@
        "text": "Which $x$ gives $f(x) = 2$?",
        "answer": 1,
        "label": "$f^(-1)(2)$ =",
-       "work": "$f^(-1)(2) = 1$"
+       "work": "$f^(-1)(2) = 1$",
+       "hint": "Try small whole numbers until the output matches."
       },
       {
        "id": "V41.2",
@@ -898,7 +952,8 @@
        "text": "$f'(x) = 5x^4 + 1$",
        "answer": 6,
        "label": "$f'(1)$ =",
-       "work": "$f'(1) = 6$"
+       "work": "$f'(1) = 6$",
+       "hint": "Put the $x$-value into the derivative."
       },
       {
        "id": "V41.3",
@@ -906,7 +961,8 @@
        "text": "Flip it.",
        "answer": 0.166667,
        "label": "$(f^(-1))'(2)$ =",
-       "work": "$(f^(-1))'(2) = 1/6$"
+       "work": "$(f^(-1))'(2) = 1/6$",
+       "hint": "The slope of the inverse is 1 over the slope of the original."
       }
      ],
      "level": 3,
@@ -923,7 +979,8 @@
        "text": "Which $x$ gives $f(x) = 1$?",
        "answer": 0,
        "label": "$f^(-1)(1)$ =",
-       "work": "$f^(-1)(1) = 0$"
+       "work": "$f^(-1)(1) = 0$",
+       "hint": "Try small whole numbers until the output matches."
       },
       {
        "id": "V42.2",
@@ -931,7 +988,8 @@
        "text": "$f'(x) = e^(x) + 1$",
        "answer": 2,
        "label": "$f'(0)$ =",
-       "work": "$f'(0) = 2$"
+       "work": "$f'(0) = 2$",
+       "hint": "Put the $x$-value into the derivative."
       },
       {
        "id": "V42.3",
@@ -939,7 +997,8 @@
        "text": "Flip it.",
        "answer": 0.5,
        "label": "$(f^(-1))'(1)$ =",
-       "work": "$(f^(-1))'(1) = 1/2$"
+       "work": "$(f^(-1))'(1) = 1/2$",
+       "hint": "The slope of the inverse is 1 over the slope of the original."
       }
      ],
      "level": 3,
@@ -956,7 +1015,8 @@
        "text": "Which $x$ gives $f(x) = 2$?",
        "answer": 1,
        "label": "$f^(-1)(2)$ =",
-       "work": "$f^(-1)(2) = 1$"
+       "work": "$f^(-1)(2) = 1$",
+       "hint": "Try small whole numbers until the output matches."
       },
       {
        "id": "V43.2",
@@ -964,7 +1024,8 @@
        "text": "$f'(x) = 3x^2 + 2$",
        "answer": 5,
        "label": "$f'(1)$ =",
-       "work": "$f'(1) = 5$"
+       "work": "$f'(1) = 5$",
+       "hint": "Put the $x$-value into the derivative."
       },
       {
        "id": "V43.3",
@@ -972,7 +1033,8 @@
        "text": "Flip it.",
        "answer": 0.2,
        "label": "$(f^(-1))'(2)$ =",
-       "work": "$(f^(-1))'(2) = 1/5$"
+       "work": "$(f^(-1))'(2) = 1/5$",
+       "hint": "The slope of the inverse is 1 over the slope of the original."
       }
      ],
      "level": 3,
@@ -989,7 +1051,8 @@
        "text": "Which $x$ gives $f(x) = 1$?",
        "answer": 1,
        "label": "$f^(-1)(1)$ =",
-       "work": "$f^(-1)(1) = 1$"
+       "work": "$f^(-1)(1) = 1$",
+       "hint": "Try small whole numbers until the output matches."
       },
       {
        "id": "V44.2",
@@ -997,7 +1060,8 @@
        "text": "$f'(x) = 1 + x^(-1)$",
        "answer": 2,
        "label": "$f'(1)$ =",
-       "work": "$f'(1) = 2$"
+       "work": "$f'(1) = 2$",
+       "hint": "Put the $x$-value into the derivative."
       },
       {
        "id": "V44.3",
@@ -1005,7 +1069,8 @@
        "text": "Flip it.",
        "answer": 0.5,
        "label": "$(f^(-1))'(1)$ =",
-       "work": "$(f^(-1))'(1) = 1/2$"
+       "work": "$(f^(-1))'(1) = 1/2$",
+       "hint": "The slope of the inverse is 1 over the slope of the original."
       }
      ],
      "level": 3,
@@ -1038,7 +1103,8 @@
         ]
        },
        "show": "$2x$",
-       "work": "$g'(x) = 2x$"
+       "work": "$g'(x) = 2x$",
+       "hint": "Take the derivative of the inside only."
       },
       {
        "id": "W45.2",
@@ -1062,7 +1128,8 @@
         ]
        },
        "show": "$frac{2x}{x^2 + 1}$",
-       "work": "$f'(x) = frac{2x}{x^2 + 1}$"
+       "work": "$f'(x) = frac{2x}{x^2 + 1}$",
+       "hint": "Derivative of the inside on top, the inside itself on the bottom."
       }
      ],
      "level": 3,
@@ -1095,7 +1162,8 @@
         ]
        },
        "show": "$cos(x)$",
-       "work": "$g'(x) = cos(x)$"
+       "work": "$g'(x) = cos(x)$",
+       "hint": "Take the derivative of the inside only."
       },
       {
        "id": "W46.2",
@@ -1108,7 +1176,8 @@
         "$frac{(sin(x))}{(cos(x))}$",
         "$-frac{cos(x)}{sin(x)}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Derivative of the inside on top, the inside itself on the bottom."
       }
      ],
      "level": 3,
@@ -1141,7 +1210,8 @@
         ]
        },
        "show": "$3$",
-       "work": "$g'(x) = 3$"
+       "work": "$g'(x) = 3$",
+       "hint": "Take the derivative of the inside only."
       },
       {
        "id": "W47.2",
@@ -1165,7 +1235,8 @@
         ]
        },
        "show": "$frac{3}{3x - 2}$",
-       "work": "$f'(x) = frac{3}{3x - 2}$"
+       "work": "$f'(x) = frac{3}{3x - 2}$",
+       "hint": "Derivative of the inside on top, the inside itself on the bottom."
       }
      ],
      "level": 3,
@@ -1198,7 +1269,8 @@
         ]
        },
        "show": "$3x^2 + 2$",
-       "work": "$g'(x) = 3x^2 + 2$"
+       "work": "$g'(x) = 3x^2 + 2$",
+       "hint": "Take the derivative of the inside only."
       },
       {
        "id": "W48.2",
@@ -1211,7 +1283,8 @@
         "$frac{3x^3 + 2}{x^3 + 2x + 1}$",
         "$frac{(x^3 + 2x + 1)}{(3x^2 + 2)}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Derivative of the inside on top, the inside itself on the bottom."
       }
      ],
      "level": 3,
@@ -1244,7 +1317,8 @@
         ]
        },
        "show": "$-sin(x)$",
-       "work": "$g'(x) = -sin(x)$"
+       "work": "$g'(x) = -sin(x)$",
+       "hint": "Take the derivative of the inside only."
       },
       {
        "id": "W49.2",
@@ -1257,7 +1331,8 @@
         "$frac{(cos(x))}{(-sin(x))}$",
         "$-frac{-sin(x)}{cos(x)}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Derivative of the inside on top, the inside itself on the bottom."
       }
      ],
      "level": 3,
@@ -1290,7 +1365,8 @@
         ]
        },
        "show": "$e^x$",
-       "work": "$g'(x) = e^x$"
+       "work": "$g'(x) = e^x$",
+       "hint": "Take the derivative of the inside only."
       },
       {
        "id": "W50.2",
@@ -1314,7 +1390,8 @@
         ]
        },
        "show": "$frac{e^x}{e^x + 1}$",
-       "work": "$f'(x) = frac{e^x}{e^x + 1}$"
+       "work": "$f'(x) = frac{e^x}{e^x + 1}$",
+       "hint": "Derivative of the inside on top, the inside itself on the bottom."
       }
      ],
      "level": 3,
@@ -1343,6 +1420,7 @@
      },
      "show": "$ln(x) + 1$",
      "level": 3,
+     "hint": "The derivative of $ln(g)$ is $frac{g'}{g}$. It can help to split the log with log rules first. For another base, divide by $ln(b)$ too.",
      "explain": "$ln(x) + 1$"
     },
     {
@@ -1368,6 +1446,7 @@
      },
      "show": "$2xln(x) + x$",
      "level": 3,
+     "hint": "The derivative of $ln(g)$ is $frac{g'}{g}$. It can help to split the log with log rules first. For another base, divide by $ln(b)$ too.",
      "explain": "$2xln(x) + x$"
     },
     {
@@ -1393,11 +1472,13 @@
      },
      "show": "$frac{1 - ln(x)}{x^2}$",
      "level": 3,
+     "hint": "The derivative of $ln(g)$ is $frac{g'}{g}$. It can help to split the log with log rules first. For another base, divide by $ln(b)$ too.",
      "explain": "$frac{1 - ln(x)}{x^2}$"
     },
     {
      "id": "C54",
      "level": 3,
+     "hint": "The whole log is being cubed, so the cube is the outside.",
      "explain": "$3ln(x^2 + 1)^2(2x/(x^2 + 1))$",
      "type": "mc",
      "text": "Find the derivative of $f(x) = ln(x^2 + 1)^3$.\n$f'(x)$ =",
@@ -1432,6 +1513,7 @@
      },
      "show": "$frac{1}{xln(x)}$",
      "level": 3,
+     "hint": "The derivative of $ln(g)$ is $frac{g'}{g}$. It can help to split the log with log rules first. For another base, divide by $ln(b)$ too.",
      "explain": "$frac{1}{xln(x)}$"
     },
     {
@@ -1450,7 +1532,8 @@
         "$2ln(x) + ln(sin(x)) + ln(2x + 1)$"
        ],
        "answer": 0,
-       "work": "$y = 2ln(x) + ln(sin(x)) - ln(2x + 1)$"
+       "work": "$y = 2ln(x) + ln(sin(x)) - ln(2x + 1)$",
+       "hint": "Products become sums, quotients become differences, and powers come down in front."
       },
       {
        "id": "X56.2",
@@ -1463,7 +1546,8 @@
         "$frac{2}{x} + frac{cos(x)}{cos(x)} - frac{2}{2x + 1}$",
         "$frac{2}{x} + frac{cos(x)}{sin(x)} - frac{3}{2x + 1}$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Each piece looks like $ln(g)$, and its derivative is $frac{g'}{g}$."
       }
      ],
      "level": 3,
@@ -1480,7 +1564,8 @@
        "text": "",
        "answer": 2,
        "label": "$y(1)$ =",
-       "work": "$y(1) = log_2(4) = 2$"
+       "work": "$y(1) = log_2(4) = 2$",
+       "hint": "Put the $x$-value into the original function."
       },
       {
        "id": "X57.2",
@@ -1498,7 +1583,8 @@
        ],
        "label": "$y'$ =",
        "show": "$frac{3}{(3x + 1)ln(2)}$",
-       "work": "$y' = frac{3}{(3x + 1)ln(2)}$"
+       "work": "$y' = frac{3}{(3x + 1)ln(2)}$",
+       "hint": "Put the derivative of the inside on top. The bottom is the inside times $ln(2)$."
       },
       {
        "id": "X57.3",
@@ -1507,7 +1593,8 @@
        "answer": 1.082021,
        "label": "$y'(1)$ =",
        "tol": 0.005,
-       "work": "$y'(1) = frac{3}{4 ln(2)} ≈ 1.082$"
+       "work": "$y'(1) = frac{3}{4 ln(2)} ≈ 1.082$",
+       "hint": "Put the point's $x$ and $y$ into your formula for $y'$."
       }
      ],
      "level": 3,

@@ -18,6 +18,7 @@
      "answer": 21,
      "label": "sum =",
      "level": 1,
+     "hint": "Write it out: put in each whole number from the bottom one to the top one, then add.",
      "explain": "Plug in k = 1 to 6 and add: 21."
     },
     {
@@ -27,6 +28,7 @@
      "answer": 35,
      "label": "sum =",
      "level": 1,
+     "hint": "Write it out: put in each whole number from the bottom one to the top one, then add.",
      "explain": "Plug in k = 3 to 5 and add: 35."
     },
     {
@@ -36,6 +38,7 @@
      "answer": 1.833333,
      "label": "sum =",
      "level": 1,
+     "hint": "Write it out: put in each whole number from the bottom one to the top one, then add.",
      "explain": "Plug in k = 1 to 3 and add: 11/6."
     },
     {
@@ -45,6 +48,7 @@
      "answer": 25,
      "label": "sum =",
      "level": 1,
+     "hint": "Write it out: put in each whole number from the bottom one to the top one, then add.",
      "explain": "Plug in k = 1 to 5 and add: 25."
     },
     {
@@ -54,6 +58,7 @@
      "answer": 24,
      "label": "sum =",
      "level": 1,
+     "hint": "Write it out: put in each whole number from the bottom one to the top one, then add.",
      "explain": "Plug in i = 1 to 4 and add: 24."
     },
     {
@@ -63,6 +68,7 @@
      "answer": 30,
      "label": "sum =",
      "level": 1,
+     "hint": "Write it out: put in each whole number from the bottom one to the top one, then add.",
      "explain": "Plug in k = 1 to 4 and add: 30."
     },
     {
@@ -72,6 +78,7 @@
      "answer": 40,
      "label": "sum =",
      "level": 1,
+     "hint": "Write it out: put in each whole number from the bottom one to the top one, then add.",
      "explain": "Plug in k = 1 to 5 and add: 40."
     },
     {
@@ -81,6 +88,7 @@
      "answer": -1,
      "label": "sum =",
      "level": 1,
+     "hint": "Write it out: put in each whole number from the bottom one to the top one, then add.",
      "explain": "Plug in k = 1 to 5 and add: -1."
     },
     {
@@ -90,6 +98,7 @@
      "answer": 31,
      "label": "sum =",
      "level": 1,
+     "hint": "Write it out: put in each whole number from the bottom one to the top one, then add.",
      "explain": "Plug in k = 0 to 4 and add: 31."
     },
     {
@@ -99,6 +108,7 @@
      "answer": 20,
      "label": "sum =",
      "level": 1,
+     "hint": "Write it out: put in each whole number from the bottom one to the top one, then add.",
      "explain": "Plug in k = 1 to 3 and add: 20."
     },
     {
@@ -108,6 +118,7 @@
      "answer": 30,
      "label": "sum =",
      "level": 1,
+     "hint": "Write it out: put in each whole number from the bottom one to the top one, then add.",
      "explain": "Plug in k = 1 to 4 and add: 30."
     },
     {
@@ -117,6 +128,7 @@
      "answer": 36,
      "label": "sum =",
      "level": 1,
+     "hint": "Write it out: put in each whole number from the bottom one to the top one, then add.",
      "explain": "Plug in k = 1 to 3 and add: 36."
     },
     {
@@ -126,6 +138,7 @@
      "answer": 83,
      "label": "sum =",
      "level": 1,
+     "hint": "Write it out: put in each whole number from the bottom one to the top one, then add.",
      "explain": "Plug in k = 1 to 3 and add: 83."
     },
     {
@@ -135,6 +148,7 @@
      "answer": 0.875,
      "label": "sum =",
      "level": 1,
+     "hint": "Write it out: put in each whole number from the bottom one to the top one, then add.",
      "explain": "Plug in k = 1 to 3 and add: 7/8."
     },
     {
@@ -144,6 +158,7 @@
      "answer": 25,
      "label": "sum =",
      "level": 1,
+     "hint": "The same number is added every time. How many times?",
      "explain": "5 copies of 5: $sum[k=1,n] c = nc = 25$."
     },
     {
@@ -153,6 +168,7 @@
      "answer": 70,
      "label": "sum =",
      "level": 1,
+     "hint": "The same number is added every time. How many times?",
      "explain": "10 copies of 7: $sum[k=1,n] c = nc = 70$."
     },
     {
@@ -162,6 +178,7 @@
      "answer": 60,
      "label": "sum =",
      "level": 1,
+     "hint": "The same number is added every time. How many times?",
      "explain": "20 copies of 3: $sum[k=1,n] c = nc = 60$."
     },
     {
@@ -171,6 +188,7 @@
      "answer": -12,
      "label": "sum =",
      "level": 1,
+     "hint": "The same number is added every time. How many times?",
      "explain": "6 copies of -2: $sum[k=1,n] c = nc = -12$."
     },
     {
@@ -180,6 +198,7 @@
      "answer": 55,
      "label": "sum =",
      "level": 2,
+     "hint": "Split the sum into pieces and pull numbers out in front. Then use the formulas with the given $n$. The **Look up** button has them.",
      "explain": "$frac{10·11}{2} = 55$"
     },
     {
@@ -189,6 +208,7 @@
      "answer": 210,
      "label": "sum =",
      "level": 2,
+     "hint": "Split the sum into pieces and pull numbers out in front. Then use the formulas with the given $n$. The **Look up** button has them.",
      "explain": "$frac{20·21}{2} = 210$"
     },
     {
@@ -198,6 +218,7 @@
      "answer": 1275,
      "label": "sum =",
      "level": 2,
+     "hint": "Split the sum into pieces and pull numbers out in front. Then use the formulas with the given $n$. The **Look up** button has them.",
      "explain": "$frac{50·51}{2} = 1275$"
     },
     {
@@ -207,6 +228,7 @@
      "answer": 5050,
      "label": "sum =",
      "level": 2,
+     "hint": "Split the sum into pieces and pull numbers out in front. Then use the formulas with the given $n$. The **Look up** button has them.",
      "explain": "$frac{100·101}{2} = 5050$"
     },
     {
@@ -216,6 +238,7 @@
      "answer": 55,
      "label": "sum =",
      "level": 2,
+     "hint": "Split the sum into pieces and pull numbers out in front. Then use the formulas with the given $n$. The **Look up** button has them.",
      "explain": "$frac{5·6·11}{6} = 55$"
     },
     {
@@ -225,6 +248,7 @@
      "answer": 385,
      "label": "sum =",
      "level": 2,
+     "hint": "Split the sum into pieces and pull numbers out in front. Then use the formulas with the given $n$. The **Look up** button has them.",
      "explain": "$frac{10·11·21}{6} = 385$"
     },
     {
@@ -234,6 +258,7 @@
      "answer": 2870,
      "label": "sum =",
      "level": 2,
+     "hint": "Split the sum into pieces and pull numbers out in front. Then use the formulas with the given $n$. The **Look up** button has them.",
      "explain": "$frac{20·21·41}{6} = 2870$"
     },
     {
@@ -243,6 +268,7 @@
      "answer": -132,
      "label": "sum =",
      "level": 3,
+     "hint": "Split the sum into pieces and pull numbers out in front. Then use the formulas with the given $n$. The **Look up** button has them.",
      "explain": "Split into separate sums, use the formulas for $sum k$, $sum k^2$ and $sum k^3 = (frac{n(n+1)}{2})^2$: -132."
     },
     {
@@ -252,6 +278,7 @@
      "answer": 25497450,
      "label": "sum =",
      "level": 3,
+     "hint": "Split the sum into pieces and pull numbers out in front. Then use the formulas with the given $n$. The **Look up** button has them.",
      "explain": "Split into separate sums, use the formulas for $sum k$, $sum k^2$ and $sum k^3 = (frac{n(n+1)}{2})^2$: 25497450."
     },
     {
@@ -261,6 +288,7 @@
      "answer": 1770,
      "label": "sum =",
      "level": 3,
+     "hint": "Split the sum into pieces and pull numbers out in front. Then use the formulas with the given $n$. The **Look up** button has them.",
      "explain": "Split into separate sums, use the formulas for $sum k$, $sum k^2$ and $sum k^3 = (frac{n(n+1)}{2})^2$: 1770."
     },
     {
@@ -270,6 +298,7 @@
      "answer": 670,
      "label": "sum =",
      "level": 3,
+     "hint": "Split the sum into pieces and pull numbers out in front. Then use the formulas with the given $n$. The **Look up** button has them.",
      "explain": "Split into separate sums, use the formulas for $sum k$, $sum k^2$ and $sum k^3 = (frac{n(n+1)}{2})^2$: 670."
     },
     {
@@ -279,6 +308,7 @@
      "answer": 26,
      "label": "sum =",
      "level": 2,
+     "hint": "Sums split over plus and minus, and constants come out in front.",
      "explain": "Sums split and constants come out: $3(10) + -1(4) = 26$."
     },
     {
@@ -288,6 +318,7 @@
      "answer": 22,
      "label": "sum =",
      "level": 2,
+     "hint": "Sums split over plus and minus, and constants come out in front.",
      "explain": "Sums split and constants come out: $2(6) + 5(2) = 22$."
     },
     {
@@ -297,6 +328,7 @@
      "answer": 9,
      "label": "sum =",
      "level": 2,
+     "hint": "Sums split over plus and minus, and constants come out in front.",
      "explain": "Sums split and constants come out: $1(12) + 1(-3) = 9$."
     },
     {
@@ -306,6 +338,7 @@
      "answer": 2,
      "label": "sum =",
      "level": 2,
+     "hint": "Sums split over plus and minus, and constants come out in front.",
      "explain": "Sums split and constants come out: $-1(8) + 2(5) = 2$."
     },
     {
@@ -315,6 +348,7 @@
      "answer": 28,
      "label": "sum =",
      "level": 2,
+     "hint": "Sums split over plus and minus, and constants come out in front.",
      "explain": "Sums split and constants come out: $4(7) + 0(1) = 28$."
     },
     {
@@ -324,6 +358,7 @@
      "answer": 8,
      "label": "sum =",
      "level": 2,
+     "hint": "Sums split over plus and minus, and constants come out in front.",
      "explain": "Sums split and constants come out: $1(20) + -2(6) = 8$."
     },
     {
@@ -338,6 +373,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Put $k = 1$, then $k = 2$, into each choice. Which one gives these numbers? Check how many terms too.",
      "explain": "$sum[k=1,5] 2k$"
     },
     {
@@ -352,6 +388,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Put $k = 1$, then $k = 2$, into each choice. Which one gives these numbers? Check how many terms too.",
      "explain": "$sum[k=1,4] k^2$"
     },
     {
@@ -366,6 +403,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Put $k = 1$, then $k = 2$, into each choice. Which one gives these numbers? Check how many terms too.",
      "explain": "$sum[k=2,4] frac{1}{k}$"
     },
     {
@@ -380,6 +418,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Put $k = 1$, then $k = 2$, into each choice. Which one gives these numbers? Check how many terms too.",
      "explain": "$sum[k=1,6] 3$"
     }
    ]

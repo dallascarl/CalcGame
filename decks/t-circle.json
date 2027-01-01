@@ -22,6 +22,7 @@
       "$(tan(theta), 1)$"
      ],
      "answer": 0,
+     "hint": "At angle 0 the point is $(1, 0)$. Which of sine and cosine is 1 at 0?",
      "explain": "Cosine is across, sine is up. Alphabetical, like $x$ and $y$."
     },
     {
@@ -36,6 +37,7 @@
      ],
      "answer": 0,
      "fixed": true,
+     "hint": "All the way around is $2pi$ radians. How many degrees is half of that?",
      "explain": "Half a turn. Everything else follows from this."
     },
     {
@@ -49,6 +51,7 @@
       "IV"
      ],
      "answer": 0,
+     "hint": "Cosine is the $x$-coordinate and sine is the $y$-coordinate. Where are both negative?",
      "explain": "Left of the $y$-axis and below the $x$-axis: the third quadrant."
     },
     {
@@ -56,6 +59,7 @@
      "type": "tf",
      "text": "$$sin(frac{pi}{2}) = 1$$",
      "answer": true,
+     "hint": "$frac{pi}{2}$ is straight up. What is the height there?",
      "explain": "A quarter turn puts the point at the top of the circle, $(0, 1)$."
     },
     {
@@ -69,6 +73,7 @@
       "2"
      ],
      "answer": 0,
+     "hint": "Cosine is $x$ and sine is $y$. What does $x^2 + y^2$ equal on a circle of radius 1?",
      "explain": "It is the Pythagorean theorem for the triangle inside the circle."
     },
     {
@@ -82,6 +87,7 @@
       "undefined"
      ],
      "answer": 0,
+     "hint": "Angle 0 is at the far right. What is the $x$-coordinate there?",
      "explain": "At angle 0 the point is $(1, 0)$."
     }
    ]
@@ -104,6 +110,7 @@
      "label": "30° =",
      "show": "$frac{pi}{6}$",
      "level": 1,
+     "hint": "$180°$ is $pi$ radians. What fraction of 180 is this angle?",
      "explain": "Multiply by $frac{pi}{180}$: $frac{pi}{6}$."
     },
     {
@@ -119,6 +126,7 @@
      "label": "45° =",
      "show": "$frac{pi}{4}$",
      "level": 1,
+     "hint": "$180°$ is $pi$ radians. What fraction of 180 is this angle?",
      "explain": "Multiply by $frac{pi}{180}$: $frac{pi}{4}$."
     },
     {
@@ -134,6 +142,7 @@
      "label": "60° =",
      "show": "$frac{pi}{3}$",
      "level": 1,
+     "hint": "$180°$ is $pi$ radians. What fraction of 180 is this angle?",
      "explain": "Multiply by $frac{pi}{180}$: $frac{pi}{3}$."
     },
     {
@@ -149,6 +158,7 @@
      "label": "90° =",
      "show": "$frac{pi}{2}$",
      "level": 1,
+     "hint": "$180°$ is $pi$ radians. What fraction of 180 is this angle?",
      "explain": "Multiply by $frac{pi}{180}$: $frac{pi}{2}$."
     },
     {
@@ -164,6 +174,7 @@
      "label": "120° =",
      "show": "$frac{2pi}{3}$",
      "level": 1,
+     "hint": "$180°$ is $pi$ radians. What fraction of 180 is this angle?",
      "explain": "Multiply by $frac{pi}{180}$: $frac{2pi}{3}$."
     },
     {
@@ -179,6 +190,7 @@
      "label": "135° =",
      "show": "$frac{3pi}{4}$",
      "level": 1,
+     "hint": "$180°$ is $pi$ radians. What fraction of 180 is this angle?",
      "explain": "Multiply by $frac{pi}{180}$: $frac{3pi}{4}$."
     },
     {
@@ -194,6 +206,7 @@
      "label": "150° =",
      "show": "$frac{5pi}{6}$",
      "level": 1,
+     "hint": "$180°$ is $pi$ radians. What fraction of 180 is this angle?",
      "explain": "Multiply by $frac{pi}{180}$: $frac{5pi}{6}$."
     },
     {
@@ -209,6 +222,7 @@
      "label": "180° =",
      "show": "$pi$",
      "level": 1,
+     "hint": "$180°$ is $pi$ radians. What fraction of 180 is this angle?",
      "explain": "Multiply by $frac{pi}{180}$: $pi$."
     },
     {
@@ -224,6 +238,7 @@
      "label": "270° =",
      "show": "$frac{3pi}{2}$",
      "level": 1,
+     "hint": "$180°$ is $pi$ radians. What fraction of 180 is this angle?",
      "explain": "Multiply by $frac{pi}{180}$: $frac{3pi}{2}$."
     },
     {
@@ -239,6 +254,7 @@
      "label": "360° =",
      "show": "$2pi$",
      "level": 1,
+     "hint": "$180°$ is $pi$ radians. What fraction of 180 is this angle?",
      "explain": "Multiply by $frac{pi}{180}$: $2pi$."
     },
     {
@@ -248,6 +264,7 @@
      "answer": 30,
      "label": "degrees =",
      "level": 1,
+     "hint": "Replace $pi$ with $180°$ and simplify.",
      "explain": "Replace $pi$ with 180°: 30°."
     },
     {
@@ -257,6 +274,7 @@
      "answer": 45,
      "label": "degrees =",
      "level": 1,
+     "hint": "Replace $pi$ with $180°$ and simplify.",
      "explain": "Replace $pi$ with 180°: 45°."
     },
     {
@@ -266,6 +284,7 @@
      "answer": 60,
      "label": "degrees =",
      "level": 1,
+     "hint": "Replace $pi$ with $180°$ and simplify.",
      "explain": "Replace $pi$ with 180°: 60°."
     },
     {
@@ -275,6 +294,7 @@
      "answer": 90,
      "label": "degrees =",
      "level": 1,
+     "hint": "Replace $pi$ with $180°$ and simplify.",
      "explain": "Replace $pi$ with 180°: 90°."
     },
     {
@@ -284,6 +304,7 @@
      "answer": 120,
      "label": "degrees =",
      "level": 1,
+     "hint": "Replace $pi$ with $180°$ and simplify.",
      "explain": "Replace $pi$ with 180°: 120°."
     },
     {
@@ -293,6 +314,7 @@
      "answer": 180,
      "label": "degrees =",
      "level": 1,
+     "hint": "Replace $pi$ with $180°$ and simplify.",
      "explain": "Replace $pi$ with 180°: 180°."
     },
     {
@@ -302,6 +324,7 @@
      "answer": 270,
      "label": "degrees =",
      "level": 1,
+     "hint": "Replace $pi$ with $180°$ and simplify.",
      "explain": "Replace $pi$ with 180°: 270°."
     },
     {
@@ -311,6 +334,7 @@
      "answer": 225,
      "label": "degrees =",
      "level": 1,
+     "hint": "Replace $pi$ with $180°$ and simplify.",
      "explain": "Replace $pi$ with 180°: 225°."
     },
     {
@@ -320,6 +344,7 @@
      "ask": "angle",
      "answer": 1,
      "level": 1,
+     "hint": "Start at the right side and turn counterclockwise. Half a turn is $pi$; the bottom number tells you how finely $pi$ is cut.",
      "explain": "$frac{pi}{6}$ is 30°, counted counterclockwise from the positive $x$-axis."
     },
     {
@@ -329,6 +354,7 @@
      "ask": "angle",
      "answer": 3,
      "level": 1,
+     "hint": "Start at the right side and turn counterclockwise. Half a turn is $pi$; the bottom number tells you how finely $pi$ is cut.",
      "explain": "$frac{pi}{3}$ is 60°, counted counterclockwise from the positive $x$-axis."
     },
     {
@@ -338,6 +364,7 @@
      "ask": "angle",
      "answer": 5,
      "level": 1,
+     "hint": "Start at the right side and turn counterclockwise. Half a turn is $pi$; the bottom number tells you how finely $pi$ is cut.",
      "explain": "$frac{2pi}{3}$ is 120°, counted counterclockwise from the positive $x$-axis."
     },
     {
@@ -347,6 +374,7 @@
      "ask": "angle",
      "answer": 6,
      "level": 1,
+     "hint": "Start at the right side and turn counterclockwise. Half a turn is $pi$; the bottom number tells you how finely $pi$ is cut.",
      "explain": "$frac{3pi}{4}$ is 135°, counted counterclockwise from the positive $x$-axis."
     },
     {
@@ -356,6 +384,7 @@
      "ask": "angle",
      "answer": 7,
      "level": 1,
+     "hint": "Start at the right side and turn counterclockwise. Half a turn is $pi$; the bottom number tells you how finely $pi$ is cut.",
      "explain": "$frac{5pi}{6}$ is 150°, counted counterclockwise from the positive $x$-axis."
     },
     {
@@ -365,6 +394,7 @@
      "ask": "angle",
      "answer": 9,
      "level": 1,
+     "hint": "Start at the right side and turn counterclockwise. Half a turn is $pi$; the bottom number tells you how finely $pi$ is cut.",
      "explain": "$frac{7pi}{6}$ is 210°, counted counterclockwise from the positive $x$-axis."
     },
     {
@@ -374,6 +404,7 @@
      "ask": "angle",
      "answer": 10,
      "level": 1,
+     "hint": "Start at the right side and turn counterclockwise. Half a turn is $pi$; the bottom number tells you how finely $pi$ is cut.",
      "explain": "$frac{5pi}{4}$ is 225°, counted counterclockwise from the positive $x$-axis."
     },
     {
@@ -383,6 +414,7 @@
      "ask": "angle",
      "answer": 11,
      "level": 1,
+     "hint": "Start at the right side and turn counterclockwise. Half a turn is $pi$; the bottom number tells you how finely $pi$ is cut.",
      "explain": "$frac{4pi}{3}$ is 240°, counted counterclockwise from the positive $x$-axis."
     },
     {
@@ -392,6 +424,7 @@
      "ask": "angle",
      "answer": 13,
      "level": 1,
+     "hint": "Start at the right side and turn counterclockwise. Half a turn is $pi$; the bottom number tells you how finely $pi$ is cut.",
      "explain": "$frac{5pi}{3}$ is 300°, counted counterclockwise from the positive $x$-axis."
     },
     {
@@ -401,6 +434,7 @@
      "ask": "angle",
      "answer": 14,
      "level": 1,
+     "hint": "Start at the right side and turn counterclockwise. Half a turn is $pi$; the bottom number tells you how finely $pi$ is cut.",
      "explain": "$frac{7pi}{4}$ is 315°, counted counterclockwise from the positive $x$-axis."
     },
     {
@@ -410,6 +444,7 @@
      "ask": "angle",
      "answer": 15,
      "level": 1,
+     "hint": "Start at the right side and turn counterclockwise. Half a turn is $pi$; the bottom number tells you how finely $pi$ is cut.",
      "explain": "$frac{11pi}{6}$ is 330°, counted counterclockwise from the positive $x$-axis."
     },
     {
@@ -419,6 +454,7 @@
      "ask": "angle",
      "answer": 4,
      "level": 1,
+     "hint": "Start at the right side and turn counterclockwise. Half a turn is $pi$; the bottom number tells you how finely $pi$ is cut.",
      "explain": "$frac{pi}{2}$ is 90°, counted counterclockwise from the positive $x$-axis."
     },
     {
@@ -428,6 +464,7 @@
      "ask": "angle",
      "answer": 12,
      "level": 1,
+     "hint": "Start at the right side and turn counterclockwise. Half a turn is $pi$; the bottom number tells you how finely $pi$ is cut.",
      "explain": "$frac{3pi}{2}$ is 270°, counted counterclockwise from the positive $x$-axis."
     },
     {
@@ -437,6 +474,7 @@
      "ask": "angle",
      "answer": 8,
      "level": 1,
+     "hint": "Start at the right side and turn counterclockwise. Half a turn is $pi$; the bottom number tells you how finely $pi$ is cut.",
      "explain": "$pi$ is 180°, counted counterclockwise from the positive $x$-axis."
     },
     {
@@ -452,6 +490,7 @@
      "label": "$sin(0)$ =",
      "show": "$0$",
      "level": 2,
+     "hint": "Find the angle on the unit circle. Cosine is the $x$-coordinate, sine is the $y$-coordinate, and the quadrant gives the sign.",
      "explain": "The point at $0$ is $(1, 0)$. Sine is the $y$-coordinate."
     },
     {
@@ -467,6 +506,7 @@
      "label": "$sin(frac{pi}{6})$ =",
      "show": "$frac{1}{2}$",
      "level": 2,
+     "hint": "Find the angle on the unit circle. Cosine is the $x$-coordinate, sine is the $y$-coordinate, and the quadrant gives the sign.",
      "explain": "The point at $frac{pi}{6}$ is $(frac{sqrt(3)}{2}, frac{1}{2})$. Sine is the $y$-coordinate."
     },
     {
@@ -482,6 +522,7 @@
      "label": "$sin(frac{pi}{4})$ =",
      "show": "$frac{sqrt(2)}{2}$",
      "level": 2,
+     "hint": "Find the angle on the unit circle. Cosine is the $x$-coordinate, sine is the $y$-coordinate, and the quadrant gives the sign.",
      "explain": "The point at $frac{pi}{4}$ is $(frac{sqrt(2)}{2}, frac{sqrt(2)}{2})$. Sine is the $y$-coordinate."
     },
     {
@@ -497,6 +538,7 @@
      "label": "$sin(frac{pi}{3})$ =",
      "show": "$frac{sqrt(3)}{2}$",
      "level": 2,
+     "hint": "Find the angle on the unit circle. Cosine is the $x$-coordinate, sine is the $y$-coordinate, and the quadrant gives the sign.",
      "explain": "The point at $frac{pi}{3}$ is $(frac{1}{2}, frac{sqrt(3)}{2})$. Sine is the $y$-coordinate."
     },
     {
@@ -512,6 +554,7 @@
      "label": "$sin(frac{pi}{2})$ =",
      "show": "$1$",
      "level": 2,
+     "hint": "Find the angle on the unit circle. Cosine is the $x$-coordinate, sine is the $y$-coordinate, and the quadrant gives the sign.",
      "explain": "The point at $frac{pi}{2}$ is $(0, 1)$. Sine is the $y$-coordinate."
     },
     {
@@ -527,6 +570,7 @@
      "label": "$sin(pi)$ =",
      "show": "$0$",
      "level": 2,
+     "hint": "Find the angle on the unit circle. Cosine is the $x$-coordinate, sine is the $y$-coordinate, and the quadrant gives the sign.",
      "explain": "The point at $pi$ is $(-1, 0)$. Sine is the $y$-coordinate."
     },
     {
@@ -542,6 +586,7 @@
      "label": "$sin(frac{3pi}{2})$ =",
      "show": "$-1$",
      "level": 2,
+     "hint": "Find the angle on the unit circle. Cosine is the $x$-coordinate, sine is the $y$-coordinate, and the quadrant gives the sign.",
      "explain": "The point at $frac{3pi}{2}$ is $(0, -1)$. Sine is the $y$-coordinate."
     },
     {
@@ -557,6 +602,7 @@
      "label": "$cos(0)$ =",
      "show": "$1$",
      "level": 2,
+     "hint": "Find the angle on the unit circle. Cosine is the $x$-coordinate, sine is the $y$-coordinate, and the quadrant gives the sign.",
      "explain": "The point at $0$ is $(1, 0)$. Cosine is the $x$-coordinate."
     },
     {
@@ -572,6 +618,7 @@
      "label": "$cos(frac{pi}{6})$ =",
      "show": "$frac{sqrt(3)}{2}$",
      "level": 2,
+     "hint": "Find the angle on the unit circle. Cosine is the $x$-coordinate, sine is the $y$-coordinate, and the quadrant gives the sign.",
      "explain": "The point at $frac{pi}{6}$ is $(frac{sqrt(3)}{2}, frac{1}{2})$. Cosine is the $x$-coordinate."
     },
     {
@@ -587,6 +634,7 @@
      "label": "$cos(frac{pi}{4})$ =",
      "show": "$frac{sqrt(2)}{2}$",
      "level": 2,
+     "hint": "Find the angle on the unit circle. Cosine is the $x$-coordinate, sine is the $y$-coordinate, and the quadrant gives the sign.",
      "explain": "The point at $frac{pi}{4}$ is $(frac{sqrt(2)}{2}, frac{sqrt(2)}{2})$. Cosine is the $x$-coordinate."
     },
     {
@@ -602,6 +650,7 @@
      "label": "$cos(frac{pi}{3})$ =",
      "show": "$frac{1}{2}$",
      "level": 2,
+     "hint": "Find the angle on the unit circle. Cosine is the $x$-coordinate, sine is the $y$-coordinate, and the quadrant gives the sign.",
      "explain": "The point at $frac{pi}{3}$ is $(frac{1}{2}, frac{sqrt(3)}{2})$. Cosine is the $x$-coordinate."
     },
     {
@@ -617,6 +666,7 @@
      "label": "$cos(frac{pi}{2})$ =",
      "show": "$0$",
      "level": 2,
+     "hint": "Find the angle on the unit circle. Cosine is the $x$-coordinate, sine is the $y$-coordinate, and the quadrant gives the sign.",
      "explain": "The point at $frac{pi}{2}$ is $(0, 1)$. Cosine is the $x$-coordinate."
     },
     {
@@ -632,6 +682,7 @@
      "label": "$cos(pi)$ =",
      "show": "$-1$",
      "level": 2,
+     "hint": "Find the angle on the unit circle. Cosine is the $x$-coordinate, sine is the $y$-coordinate, and the quadrant gives the sign.",
      "explain": "The point at $pi$ is $(-1, 0)$. Cosine is the $x$-coordinate."
     },
     {
@@ -647,6 +698,7 @@
      "label": "$cos(frac{3pi}{2})$ =",
      "show": "$0$",
      "level": 2,
+     "hint": "Find the angle on the unit circle. Cosine is the $x$-coordinate, sine is the $y$-coordinate, and the quadrant gives the sign.",
      "explain": "The point at $frac{3pi}{2}$ is $(0, -1)$. Cosine is the $x$-coordinate."
     },
     {
@@ -662,6 +714,7 @@
      "label": "$sin(frac{2pi}{3})$ =",
      "show": "$frac{sqrt(3)}{2}$",
      "level": 3,
+     "hint": "Find the quadrant first; it gives the sign. Then find the matching angle in the first quadrant.",
      "explain": "The point at $frac{2pi}{3}$ is $(-frac{1}{2}, frac{sqrt(3)}{2})$. Same sizes as the first quadrant; the quadrant sets the signs."
     },
     {
@@ -677,6 +730,7 @@
      "label": "$sin(frac{5pi}{6})$ =",
      "show": "$frac{1}{2}$",
      "level": 3,
+     "hint": "Find the quadrant first; it gives the sign. Then find the matching angle in the first quadrant.",
      "explain": "The point at $frac{5pi}{6}$ is $(-frac{sqrt(3)}{2}, frac{1}{2})$. Same sizes as the first quadrant; the quadrant sets the signs."
     },
     {
@@ -692,6 +746,7 @@
      "label": "$sin(frac{7pi}{6})$ =",
      "show": "$-frac{1}{2}$",
      "level": 3,
+     "hint": "Find the quadrant first; it gives the sign. Then find the matching angle in the first quadrant.",
      "explain": "The point at $frac{7pi}{6}$ is $(-frac{sqrt(3)}{2}, -frac{1}{2})$. Same sizes as the first quadrant; the quadrant sets the signs."
     },
     {
@@ -707,6 +762,7 @@
      "label": "$sin(frac{5pi}{4})$ =",
      "show": "$-frac{sqrt(2)}{2}$",
      "level": 3,
+     "hint": "Find the quadrant first; it gives the sign. Then find the matching angle in the first quadrant.",
      "explain": "The point at $frac{5pi}{4}$ is $(-frac{sqrt(2)}{2}, -frac{sqrt(2)}{2})$. Same sizes as the first quadrant; the quadrant sets the signs."
     },
     {
@@ -722,6 +778,7 @@
      "label": "$sin(frac{4pi}{3})$ =",
      "show": "$-frac{sqrt(3)}{2}$",
      "level": 3,
+     "hint": "Find the quadrant first; it gives the sign. Then find the matching angle in the first quadrant.",
      "explain": "The point at $frac{4pi}{3}$ is $(-frac{1}{2}, -frac{sqrt(3)}{2})$. Same sizes as the first quadrant; the quadrant sets the signs."
     },
     {
@@ -737,6 +794,7 @@
      "label": "$sin(frac{7pi}{4})$ =",
      "show": "$-frac{sqrt(2)}{2}$",
      "level": 3,
+     "hint": "Find the quadrant first; it gives the sign. Then find the matching angle in the first quadrant.",
      "explain": "The point at $frac{7pi}{4}$ is $(frac{sqrt(2)}{2}, -frac{sqrt(2)}{2})$. Same sizes as the first quadrant; the quadrant sets the signs."
     },
     {
@@ -752,6 +810,7 @@
      "label": "$sin(frac{11pi}{6})$ =",
      "show": "$-frac{1}{2}$",
      "level": 3,
+     "hint": "Find the quadrant first; it gives the sign. Then find the matching angle in the first quadrant.",
      "explain": "The point at $frac{11pi}{6}$ is $(frac{sqrt(3)}{2}, -frac{1}{2})$. Same sizes as the first quadrant; the quadrant sets the signs."
     },
     {
@@ -767,6 +826,7 @@
      "label": "$cos(frac{3pi}{4})$ =",
      "show": "$-frac{sqrt(2)}{2}$",
      "level": 3,
+     "hint": "Find the quadrant first; it gives the sign. Then find the matching angle in the first quadrant.",
      "explain": "The point at $frac{3pi}{4}$ is $(-frac{sqrt(2)}{2}, frac{sqrt(2)}{2})$. Same sizes as the first quadrant; the quadrant sets the signs."
     },
     {
@@ -782,6 +842,7 @@
      "label": "$cos(frac{5pi}{6})$ =",
      "show": "$-frac{sqrt(3)}{2}$",
      "level": 3,
+     "hint": "Find the quadrant first; it gives the sign. Then find the matching angle in the first quadrant.",
      "explain": "The point at $frac{5pi}{6}$ is $(-frac{sqrt(3)}{2}, frac{1}{2})$. Same sizes as the first quadrant; the quadrant sets the signs."
     },
     {
@@ -797,6 +858,7 @@
      "label": "$cos(frac{7pi}{6})$ =",
      "show": "$-frac{sqrt(3)}{2}$",
      "level": 3,
+     "hint": "Find the quadrant first; it gives the sign. Then find the matching angle in the first quadrant.",
      "explain": "The point at $frac{7pi}{6}$ is $(-frac{sqrt(3)}{2}, -frac{1}{2})$. Same sizes as the first quadrant; the quadrant sets the signs."
     },
     {
@@ -812,6 +874,7 @@
      "label": "$cos(frac{4pi}{3})$ =",
      "show": "$-frac{1}{2}$",
      "level": 3,
+     "hint": "Find the quadrant first; it gives the sign. Then find the matching angle in the first quadrant.",
      "explain": "The point at $frac{4pi}{3}$ is $(-frac{1}{2}, -frac{sqrt(3)}{2})$. Same sizes as the first quadrant; the quadrant sets the signs."
     },
     {
@@ -827,6 +890,7 @@
      "label": "$cos(frac{5pi}{3})$ =",
      "show": "$frac{1}{2}$",
      "level": 3,
+     "hint": "Find the quadrant first; it gives the sign. Then find the matching angle in the first quadrant.",
      "explain": "The point at $frac{5pi}{3}$ is $(frac{1}{2}, -frac{sqrt(3)}{2})$. Same sizes as the first quadrant; the quadrant sets the signs."
     },
     {
@@ -842,6 +906,7 @@
      "label": "$cos(frac{11pi}{6})$ =",
      "show": "$frac{sqrt(3)}{2}$",
      "level": 3,
+     "hint": "Find the quadrant first; it gives the sign. Then find the matching angle in the first quadrant.",
      "explain": "The point at $frac{11pi}{6}$ is $(frac{sqrt(3)}{2}, -frac{1}{2})$. Same sizes as the first quadrant; the quadrant sets the signs."
     },
     {
@@ -854,6 +919,7 @@
       7
      ],
      "level": 3,
+     "hint": "Cosine is how far across and sine is how high. There is usually more than one point, so look on both sides.",
      "explain": "Sine is the height of the point, so look for every point at that level: 2 of them."
     },
     {
@@ -866,6 +932,7 @@
       13
      ],
      "level": 3,
+     "hint": "Cosine is how far across and sine is how high. There is usually more than one point, so look on both sides.",
      "explain": "Cosine is how far right or left the point is, so look for every point at that level: 2 of them."
     },
     {
@@ -878,6 +945,7 @@
       14
      ],
      "level": 3,
+     "hint": "Cosine is how far across and sine is how high. There is usually more than one point, so look on both sides.",
      "explain": "Sine is the height of the point, so look for every point at that level: 2 of them."
     },
     {
@@ -890,6 +958,7 @@
       9
      ],
      "level": 3,
+     "hint": "Cosine is how far across and sine is how high. There is usually more than one point, so look on both sides.",
      "explain": "Cosine is how far right or left the point is, so look for every point at that level: 2 of them."
     },
     {
@@ -902,6 +971,7 @@
       8
      ],
      "level": 3,
+     "hint": "Cosine is how far across and sine is how high. There is usually more than one point, so look on both sides.",
      "explain": "Sine is the height of the point, so look for every point at that level: 2 of them."
     },
     {
@@ -914,6 +984,7 @@
       12
      ],
      "level": 3,
+     "hint": "Cosine is how far across and sine is how high. There is usually more than one point, so look on both sides.",
      "explain": "Cosine is how far right or left the point is, so look for every point at that level: 2 of them."
     },
     {
@@ -926,6 +997,7 @@
       5
      ],
      "level": 3,
+     "hint": "Cosine is how far across and sine is how high. There is usually more than one point, so look on both sides.",
      "explain": "Sine is the height of the point, so look for every point at that level: 2 of them."
     },
     {
@@ -938,6 +1010,7 @@
       14
      ],
      "level": 3,
+     "hint": "Cosine is how far across and sine is how high. There is usually more than one point, so look on both sides.",
      "explain": "Cosine is how far right or left the point is, so look for every point at that level: 2 of them."
     },
     {
@@ -949,6 +1022,7 @@
       12
      ],
      "level": 3,
+     "hint": "Cosine is how far across and sine is how high. There is usually more than one point, so look on both sides.",
      "explain": "Sine is the height of the point, so look for every point at that level: 1 of them."
     },
     {
@@ -961,6 +1035,7 @@
       11
      ],
      "level": 3,
+     "hint": "Cosine is how far across and sine is how high. There is usually more than one point, so look on both sides.",
      "explain": "Cosine is how far right or left the point is, so look for every point at that level: 2 of them."
     }
    ]

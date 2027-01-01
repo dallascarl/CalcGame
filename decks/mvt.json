@@ -27,6 +27,7 @@
       1,
       2
      ],
+     "hint": "Rolle's Theorem needs three things, and one is about the endpoints' heights.",
      "explain": "Continuous, differentiable, and equal heights at the ends."
     },
     {
@@ -34,6 +35,7 @@
      "type": "tf",
      "text": "Rolle's Theorem is the special case of the Mean Value Theorem where $f(a) = f(b)$.",
      "answer": true,
+     "hint": "If the ends have the same height, what is the slope of the secant line?",
      "explain": "With equal heights the secant is flat, so \"parallel to the secant\" means flat."
     },
     {
@@ -41,6 +43,7 @@
      "type": "tf",
      "text": "The Mean Value Theorem says some tangent line is parallel to the secant line through $(a, f(a))$ and $(b, f(b))$.",
      "answer": true,
+     "hint": "Parallel lines have the same slope. Which two slopes are equal in the theorem?",
      "explain": "Equal slopes mean parallel lines."
     },
     {
@@ -48,6 +51,7 @@
      "type": "tf",
      "text": "The Mean Value Theorem tells you exactly where $c$ is.",
      "answer": false,
+     "hint": "Does the theorem give a location, or only a promise?",
      "explain": "It only promises that some $c$ exists. You find it yourself by solving $f'(c)$ = the secant slope."
     },
     {
@@ -55,6 +59,7 @@
      "type": "tf",
      "text": "The Mean Value Theorem guarantees exactly one $c$.",
      "answer": false,
+     "hint": "Picture a wavy curve. How many tangents could match the secant?",
      "explain": "**At least** one. The wavy cubic in the lesson had two."
     },
     {
@@ -67,6 +72,7 @@
       "Yes"
      ],
      "answer": 0,
+     "hint": "Is there a sharp corner inside the interval?",
      "explain": "The corner at 0 has no derivative."
     },
     {
@@ -74,6 +80,7 @@
      "type": "tf",
      "text": "If $f'(x) = 0$ for every $x$ in an interval, then $f$ is constant there.",
      "answer": true,
+     "hint": "If the slope is always 0, can the height ever change?",
      "explain": "A corollary of the MVT."
     }
    ]
@@ -104,6 +111,7 @@
        "some $c$ in $(a, b)$ has $f'(c) = frac{f(b) - f(a)}{b - a}$"
       ]
      ],
+     "hint": "Match the names first: \"extreme\" means max or min, \"mean\" means average slope.",
      "explain": "Each theorem's promise.",
      "level": 1
     },
@@ -129,6 +137,7 @@
        "a local max or min at $c$, and $f$ differentiable at $c$"
       ]
      ],
+     "hint": "Match the names first: \"extreme\" means max or min, \"mean\" means average slope.",
      "explain": "Rolle's needs exactly the MVT's conditions plus equal heights at the ends.",
      "level": 1
     },
@@ -154,6 +163,7 @@
        "Fermat's Theorem"
       ]
      ],
+     "hint": "Which theorem is about a flat tangent? Which is about matching a slope?",
      "explain": "Rolle: flat tangent. MVT: tangent ∥ secant. EVT: the max and min exist. Fermat: extremes have $f' = 0$.",
      "level": 1
     },
@@ -171,6 +181,7 @@
       0,
       1
      ],
+     "hint": "One condition is about the function and one is about the interval.",
      "explain": "Only continuity on a closed interval. No derivatives needed.",
      "level": 1
     },
@@ -187,6 +198,7 @@
       "1",
       "f′(b)"
      ],
+     "hint": "The ends are at the same height, so somewhere between them the tangent is flat.",
      "explain": "Equal heights at the ends give a flat tangent somewhere in between.",
      "level": 1
     },
@@ -195,6 +207,7 @@
      "type": "tf",
      "text": "If $f$ is continuous on $[a, b]$ and $f(a) = f(b)$, there must be a $c$ with $f'(c) = 0$.",
      "answer": false,
+     "hint": "One of Rolle's three conditions is missing. Think of $|x|$ on $[-1, 1]$.",
      "explain": "It also needs to be differentiable. $|x| - 1$ on $[-1, 1]$ has equal ends and no flat tangent.",
      "level": 1
     },
@@ -208,6 +221,7 @@
       "Yes"
      ],
      "answer": 0,
+     "hint": "Check the two conditions: continuous on the closed interval, and a slope at every point inside.",
      "explain": "$1/x$ is undefined at 0. (The MVT doesn't need equal ends.)",
      "level": 1
     },
@@ -221,6 +235,7 @@
       "No: $f$ is not differentiable"
      ],
      "answer": 0,
+     "hint": "Check the two conditions: continuous on the closed interval, and a slope at every point inside.",
      "explain": "Polynomials are continuous and differentiable everywhere. Equal ends are not required.",
      "level": 1
     },
@@ -234,6 +249,7 @@
       "Yes"
      ],
      "answer": 0,
+     "hint": "Check the two conditions: continuous on the closed interval, and a slope at every point inside.",
      "explain": "$f(-1) = f(1) = 1$, but the graph has a cusp at 0 where $f'$ does not exist.",
      "level": 1
     },
@@ -247,6 +263,7 @@
       "No: $tan 0 ≠ tan pi$"
      ],
      "answer": 0,
+     "hint": "Check the two conditions: continuous on the closed interval, and a slope at every point inside.",
      "explain": "$tan x$ has a vertical asymptote at $pi/2$.",
      "level": 1
     },
@@ -261,6 +278,7 @@
       "Nothing"
      ],
      "answer": 0,
+     "hint": "What was the average speed in miles per hour?",
      "explain": "3 miles in 1/30 hour is 90 mph on average. By the MVT the speedometer read 90 at some instant.",
      "level": 1
     },
@@ -269,6 +287,7 @@
      "type": "tf",
      "text": "If $f'(x) = g'(x)$ for every $x$, then $f(x) = g(x)$.",
      "answer": false,
+     "hint": "Try $x^2$ and $x^2 + 5$.",
      "explain": "Only $f = g + C$. For example $x^2$ and $x^2 + 5$.",
      "level": 1
     },
@@ -283,6 +302,7 @@
       "None"
      ],
      "answer": 0,
+     "hint": "It is the special case where the ends are level.",
      "explain": "Tilt the picture: subtract the secant line from $f$ and apply Rolle's Theorem.",
      "level": 1
     },
@@ -297,6 +317,7 @@
       "Newton's Method and the EVT"
      ],
      "answer": 0,
+     "hint": "One promises a high or low point. The other says the slope is 0 there.",
      "explain": "The EVT gives a max or min inside the interval; Fermat says the tangent there is flat.",
      "level": 1
     },
@@ -311,6 +332,7 @@
       "anywhere on the real line"
      ],
      "answer": 0,
+     "hint": "The theorem is about points **inside** the interval.",
      "explain": "$c$ is in the open interval $(a, b)$.",
      "level": 1
     },
@@ -331,6 +353,7 @@
        2.999
       ]
      },
+     "hint": "The ends are level, so set $f'(c) = 0$. Keep only answers inside the interval.",
      "explain": "$f(1) = f(3) = 0$. $2c - 4 = 0$ gives $c = 2$.",
      "level": 2
     },
@@ -351,6 +374,7 @@
        5.999
       ]
      },
+     "hint": "The ends are level, so set $f'(c) = 0$. Keep only answers inside the interval.",
      "explain": "$f(0) = f(6) = 0$. $2c - 6 = 0$ gives $c = 3$.",
      "level": 2
     },
@@ -371,6 +395,7 @@
        3.1405926535897932
       ]
      },
+     "hint": "The ends are level, so set $f'(c) = 0$. Keep only answers inside the interval.",
      "explain": "$sin 0 = sin pi = 0$. $cos c = 0$ gives $c = pi/2 ≈ 1.5708$.",
      "level": 2
     },
@@ -392,6 +417,7 @@
        0.999
       ]
      },
+     "hint": "The ends are level, so set $f'(c) = 0$. Keep only answers inside the interval.",
      "explain": "$3c^2 - 1 = 0$ gives $c = ±1/√3 ≈ ±0.5774$.",
      "level": 2
     },
@@ -414,6 +440,7 @@
        1.999
       ]
      },
+     "hint": "The ends are level, so set $f'(c) = 0$. Keep only answers inside the interval.",
      "explain": "$f'(c) = 4c^3 - 4c = 4c(c - 1)(c + 1) = 0$: $c = -1, 0, 1$.",
      "level": 2
     },
@@ -425,6 +452,7 @@
      "noneText": "The theorem doesn't apply",
      "text": "Find every $c$ that **Rolle's Theorem** promises for $f(x) = x^2$ on $[−1, 2]$.",
      "answers": [],
+     "hint": "The ends are level, so set $f'(c) = 0$. Keep only answers inside the interval.",
      "explain": "$f(-1) = 1$ but $f(2) = 4$. The ends don't match, so Rolle's Theorem doesn't apply.",
      "level": 2
     },
@@ -436,6 +464,7 @@
      "noneText": "The theorem doesn't apply",
      "answers": [],
      "text": "Find every $c$ that **Rolle's Theorem** promises for $f(x) = |x - 1|$ on $[0, 2]$.",
+     "hint": "The ends are level, so set $f'(c) = 0$. Keep only answers inside the interval.",
      "explain": "The ends match, but $|x - 1|$ has a corner at 1, so it is not differentiable on $(0, 2)$. The theorem doesn't apply (and indeed there's no flat tangent).",
      "level": 2
     },
@@ -456,6 +485,7 @@
        2.999
       ]
      },
+     "hint": "Find the slope between the endpoints first. Set $f'(c)$ equal to it, solve, and keep only answers inside the interval.",
      "explain": "Secant slope = (9 − 1)/2 = 4. $2c = 4$ gives $c = 2$.",
      "level": 2
     },
@@ -476,6 +506,7 @@
        2.999
       ]
      },
+     "hint": "Find the slope between the endpoints first. Set $f'(c)$ equal to it, solve, and keep only answers inside the interval.",
      "explain": "Secant slope = 27/3 = 9. $3c^2 = 9$ gives $c = √3 ≈ 1.7321$ (−√3 is outside).",
      "level": 2
     },
@@ -496,6 +527,7 @@
        3.999
       ]
      },
+     "hint": "Find the slope between the endpoints first. Set $f'(c)$ equal to it, solve, and keep only answers inside the interval.",
      "explain": "Secant slope = (2 − 1)/3 = 1/3. $frac{1}{2sqrt(c)} = frac{1}{3}$ gives $c = 2.25$.",
      "level": 2
     },
@@ -516,6 +548,7 @@
        3.999
       ]
      },
+     "hint": "Find the slope between the endpoints first. Set $f'(c)$ equal to it, solve, and keep only answers inside the interval.",
      "explain": "Secant slope = (1/4 − 1)/3 = −1/4. $-1/c^2 = -1/4$ gives $c = 2$.",
      "level": 2
     },
@@ -536,6 +569,7 @@
        1.999
       ]
      },
+     "hint": "Find the slope between the endpoints first. Set $f'(c)$ equal to it, solve, and keep only answers inside the interval.",
      "explain": "Secant slope = (4 − 0)/2 = 2. $3c^2 - 2 = 2$ gives $c = 2/√3 ≈ 1.1547$.",
      "level": 2
     },
@@ -556,6 +590,7 @@
        0.999
       ]
      },
+     "hint": "Find the slope between the endpoints first. Set $f'(c)$ equal to it, solve, and keep only answers inside the interval.",
      "explain": "Secant slope = $e - 1$. $e^c = e - 1$ gives $c = ln(e - 1) ≈ 0.5413$.",
      "level": 2
     },
@@ -576,6 +611,7 @@
        2.717281828459045
       ]
      },
+     "hint": "Find the slope between the endpoints first. Set $f'(c)$ equal to it, solve, and keep only answers inside the interval.",
      "explain": "Secant slope = $frac{1 - 0}{e - 1}$. $1/c = 1/(e - 1)$ gives $c = e - 1 ≈ 1.7183$.",
      "level": 2
     },
@@ -596,6 +632,7 @@
        1.999
       ]
      },
+     "hint": "Find the slope between the endpoints first. Set $f'(c)$ equal to it, solve, and keep only answers inside the interval.",
      "explain": "Secant slope = (16 − 1)/3 = 5. $6c + 2 = 5$ gives $c = 0.5$.",
      "level": 2
     },
@@ -617,6 +654,7 @@
        2.499
       ]
      },
+     "hint": "Find the slope between the endpoints first. Set $f'(c)$ equal to it, solve, and keep only answers inside the interval.",
      "explain": "Secant slope = (8.125 − (−2))/4.5 = 2.25. $3c^2 - 3 = 2.25$ gives $c = ±1.3229$.",
      "level": 2
     },
@@ -628,6 +666,7 @@
      "noneText": "The theorem doesn't apply",
      "answers": [],
      "text": "Find every $c$ that **the Mean Value Theorem** promises for $f(x) = frac{1}{x^2}$ on $[-1, 2]$.",
+     "hint": "Find the slope between the endpoints first. Set $f'(c)$ equal to it, solve, and keep only answers inside the interval.",
      "explain": "$1/x^2$ is not continuous at $x = 0$, which is inside $[-1, 2]$. The theorem doesn't apply.",
      "level": 2
     },
@@ -637,6 +676,7 @@
      "text": "Find the slope of the secant line for $f(x) = x^3$ on $[1, 3]$.",
      "label": "Slope =",
      "answer": 13,
+     "hint": "Slope is rise over run between the two endpoints.",
      "explain": "(27 − 1)/(3 − 1) = 13.",
      "level": 2
     },
@@ -646,6 +686,7 @@
      "text": "$f(0) = 2$ and $f'(x) ≤ 3$ for every $x$. What is the **largest** $f(4)$ could be?",
      "label": "$f(4)$ ≤",
      "answer": 14,
+     "hint": "The most (or least) $f$ can change is the slope limit times the width.",
      "explain": "By the MVT, $frac{f(4) - f(0)}{4} = f'(c) ≤ 3$, so $f(4) ≤ 2 + 12 = 14$.",
      "level": 2
     },
@@ -655,6 +696,7 @@
      "text": "$f(1) = 10$ and $f'(x) ≥ 2$ for every $x$. What is the **smallest** $f(5)$ could be?",
      "label": "$f(5)$ ≥",
      "answer": 18,
+     "hint": "The most (or least) $f$ can change is the slope limit times the width.",
      "explain": "$frac{f(5) - f(1)}{4} = f'(c) ≥ 2$, so $f(5) ≥ 10 + 8 = 18$.",
      "level": 2
     },
@@ -672,6 +714,7 @@
        "answer": 2
       }
      ],
+     "hint": "Average velocity is the change in position over the change in time. Then set $s'(t)$ equal to it.",
      "explain": "Average = (28 − 0)/4 = 7. $2c + 3 = 7$ gives $c = 2$.",
      "level": 3
     },
@@ -693,6 +736,7 @@
        "answer": 1
       }
      ],
+     "hint": "Average velocity is the change in position over the change in time. Then set $s'(t)$ equal to it.",
      "explain": "$16t^2 = 64$ gives $t = 2$. Average = −64/2 = −32 ft/s. $-32c = -32$ gives $c = 1$.",
      "level": 3
     },
@@ -702,6 +746,7 @@
      "text": "You drive 150 miles in 2.5 hours. By the MVT, at some moment your speedometer read exactly…",
      "label": "mph =",
      "answer": 60,
+     "hint": "Find the average speed: distance over time.",
      "explain": "150/2.5 = 60 mph.",
      "level": 2
     },

@@ -22,6 +22,7 @@
       "$lim f ≠ lim h$"
      ],
      "answer": 0,
+     "hint": "\"Squeeze\" means trapped between two walls. What must the two walls do?",
      "explain": "Trapped, and both walls meet at the same height."
     },
     {
@@ -35,6 +36,7 @@
       "0 and $pi$"
      ],
      "answer": 0,
+     "hint": "They are coordinates of a point on the unit circle.",
      "explain": "That is the usual starting point for a squeeze."
     },
     {
@@ -42,6 +44,7 @@
      "type": "tf",
      "text": "If $1 <= g(x) <= 3$ for all $x$, then $lim[x->0] g(x)$ must be 2.",
      "answer": false,
+     "hint": "The walls are 1 and 3. Do they come together?",
      "explain": "The walls are 1 and 3, which do not agree. $g$ could do anything in between."
     },
     {
@@ -72,6 +75,7 @@
      "answer": 7,
      "label": "$lim[x->4] g(x)$ =",
      "level": 2,
+     "hint": "Find the limit of the left wall and the limit of the right wall. If they match, the middle has no choice.",
      "explain": "Both walls go to 7 at $x = 4$, so $g$ is squeezed to 7."
     },
     {
@@ -81,6 +85,7 @@
      "answer": 2,
      "label": "$lim[x->1] g(x)$ =",
      "level": 2,
+     "hint": "Find the limit of the left wall and the limit of the right wall. If they match, the middle has no choice.",
      "explain": "Both walls go to 2 at $x = 1$, so $g$ is squeezed to 2."
     },
     {
@@ -90,6 +95,7 @@
      "answer": 1,
      "label": "$lim[x->0] g(x)$ =",
      "level": 2,
+     "hint": "Find the limit of the left wall and the limit of the right wall. If they match, the middle has no choice.",
      "explain": "Both walls go to 1 at $x = 0$, so $g$ is squeezed to 1."
     },
     {
@@ -99,6 +105,7 @@
      "answer": 1,
      "label": "$lim[x->1] g(x)$ =",
      "level": 2,
+     "hint": "Find the limit of the left wall and the limit of the right wall. If they match, the middle has no choice.",
      "explain": "Both walls go to 1 at $x = 1$, so $g$ is squeezed to 1."
     },
     {
@@ -108,6 +115,7 @@
      "answer": 1,
      "label": "$lim[x->0] g(x)$ =",
      "level": 2,
+     "hint": "Find the limit of the left wall and the limit of the right wall. If they match, the middle has no choice.",
      "explain": "Both walls go to 1 at $x = 0$, so $g$ is squeezed to 1."
     },
     {
@@ -117,6 +125,7 @@
      "answer": 9,
      "label": "$lim[x->3] g(x)$ =",
      "level": 2,
+     "hint": "Find the limit of the left wall and the limit of the right wall. If they match, the middle has no choice.",
      "explain": "Both walls go to 9 at $x = 3$, so $g$ is squeezed to 9."
     },
     {
@@ -126,6 +135,7 @@
      "answer": 1,
      "label": "$lim[x->0] g(x)$ =",
      "level": 2,
+     "hint": "Find the limit of the left wall and the limit of the right wall. If they match, the middle has no choice.",
      "explain": "Both walls go to 1 at $x = 0$, so $g$ is squeezed to 1."
     },
     {
@@ -135,6 +145,7 @@
      "answer": 2,
      "label": "$lim[x->0] g(x)$ =",
      "level": 2,
+     "hint": "Find the limit of the left wall and the limit of the right wall. If they match, the middle has no choice.",
      "explain": "Both walls go to 2 at $x = 0$, so $g$ is squeezed to 2."
     },
     {
@@ -149,6 +160,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Find the limit of each wall. Do they head to the same number?",
      "explain": "The two walls do not meet, so the Squeeze Theorem does not apply."
     },
     {
@@ -163,6 +175,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Find the limit of each wall. Do they head to the same number?",
      "explain": "The two walls do not meet, so the Squeeze Theorem does not apply."
     },
     {
@@ -177,6 +190,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Find the limit of each wall. Do they head to the same number?",
      "explain": "The two walls do not meet, so the Squeeze Theorem does not apply."
     },
     {
@@ -191,6 +205,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "Find the limit of each wall. Do they head to the same number?",
      "explain": "The two walls do not meet, so the Squeeze Theorem does not apply."
     },
     {
@@ -200,6 +215,7 @@
      "answer": 0,
      "label": "limit =",
      "level": 3,
+     "hint": "The sine or cosine part stays between $-1$ and 1. Multiply by the part in front: where do both walls go?",
      "explain": "The trig part stays between −1 and 1, so the whole thing is trapped between $-x^2$ and $x^2$, which both go to 0."
     },
     {
@@ -214,6 +230,7 @@
      ],
      "answer": 0,
      "level": 1,
+     "hint": "Start with $-1 <= sin <= 1$ (the same is true for cosine). Multiply all three parts by what is in front.",
      "explain": "Start from $-1 <=$ trig $<= 1$ and multiply by the outside factor."
     },
     {
@@ -223,6 +240,7 @@
      "answer": 0,
      "label": "limit =",
      "level": 3,
+     "hint": "The sine or cosine part stays between $-1$ and 1. Multiply by the part in front: where do both walls go?",
      "explain": "The trig part stays between −1 and 1, so the whole thing is trapped between $-|x|$ and $|x|$, which both go to 0."
     },
     {
@@ -237,6 +255,7 @@
      ],
      "answer": 0,
      "level": 1,
+     "hint": "Start with $-1 <= sin <= 1$ (the same is true for cosine). Multiply all three parts by what is in front.",
      "explain": "Start from $-1 <=$ trig $<= 1$ and multiply by the outside factor."
     },
     {
@@ -246,6 +265,7 @@
      "answer": 0,
      "label": "limit =",
      "level": 3,
+     "hint": "The sine or cosine part stays between $-1$ and 1. Multiply by the part in front: where do both walls go?",
      "explain": "The trig part stays between −1 and 1, so the whole thing is trapped between $-x^4$ and $x^4$, which both go to 0."
     },
     {
@@ -260,6 +280,7 @@
      ],
      "answer": 0,
      "level": 1,
+     "hint": "Start with $-1 <= sin <= 1$ (the same is true for cosine). Multiply all three parts by what is in front.",
      "explain": "Start from $-1 <=$ trig $<= 1$ and multiply by the outside factor."
     },
     {
@@ -269,6 +290,7 @@
      "answer": 0,
      "label": "limit =",
      "level": 3,
+     "hint": "The sine or cosine part stays between $-1$ and 1. Multiply by the part in front: where do both walls go?",
      "explain": "The trig part stays between −1 and 1, so the whole thing is trapped between $-x^2$ and $x^2$, which both go to 0."
     },
     {
@@ -283,6 +305,7 @@
      ],
      "answer": 0,
      "level": 1,
+     "hint": "Start with $-1 <= sin <= 1$ (the same is true for cosine). Multiply all three parts by what is in front.",
      "explain": "Start from $-1 <=$ trig $<= 1$ and multiply by the outside factor."
     },
     {
@@ -292,6 +315,7 @@
      "answer": 0,
      "label": "limit =",
      "level": 3,
+     "hint": "The sine or cosine part stays between $-1$ and 1. Multiply by the part in front: where do both walls go?",
      "explain": "The trig part stays between −1 and 1, so the whole thing is trapped between $-|x|$ and $|x|$, which both go to 0."
     },
     {
@@ -306,6 +330,7 @@
      ],
      "answer": 0,
      "level": 1,
+     "hint": "Start with $-1 <= sin <= 1$ (the same is true for cosine). Multiply all three parts by what is in front.",
      "explain": "Start from $-1 <=$ trig $<= 1$ and multiply by the outside factor."
     },
     {
@@ -315,6 +340,7 @@
      "answer": 0,
      "label": "limit =",
      "level": 3,
+     "hint": "The sine or cosine part stays between $-1$ and 1. Multiply by the part in front: where do both walls go?",
      "explain": "The trig part stays between −1 and 1, so the whole thing is trapped between $-|x^3|$ and $|x^3|$, which both go to 0."
     },
     {
@@ -329,6 +355,7 @@
      ],
      "answer": 0,
      "level": 1,
+     "hint": "Start with $-1 <= sin <= 1$ (the same is true for cosine). Multiply all three parts by what is in front.",
      "explain": "Start from $-1 <=$ trig $<= 1$ and multiply by the outside factor."
     },
     {
@@ -338,6 +365,7 @@
      "answer": 0,
      "label": "limit =",
      "level": 3,
+     "hint": "The sine or cosine part stays between $-1$ and 1. Multiply by the part in front: where do both walls go?",
      "explain": "The trig part stays between −1 and 1, so the whole thing is trapped between $-sqrt(x)$ and $sqrt(x)$, which both go to 0."
     },
     {
@@ -352,6 +380,7 @@
      ],
      "answer": 0,
      "level": 1,
+     "hint": "Start with $-1 <= sin <= 1$ (the same is true for cosine). Multiply all three parts by what is in front.",
      "explain": "Start from $-1 <=$ trig $<= 1$ and multiply by the outside factor."
     },
     {
@@ -361,6 +390,7 @@
      "answer": 0,
      "label": "limit =",
      "level": 3,
+     "hint": "The sine or cosine part stays between $-1$ and 1. Multiply by the part in front: where do both walls go?",
      "explain": "The trig part stays between −1 and 1, so the whole thing is trapped between $-x^2$ and $x^2$, which both go to 0."
     },
     {
@@ -375,6 +405,7 @@
      ],
      "answer": 0,
      "level": 1,
+     "hint": "Start with $-1 <= sin <= 1$ (the same is true for cosine). Multiply all three parts by what is in front.",
      "explain": "Start from $-1 <=$ trig $<= 1$ and multiply by the outside factor."
     },
     {
@@ -389,6 +420,7 @@
      ],
      "answer": 0,
      "level": 1,
+     "hint": "Do the same thing to all three parts.",
      "explain": "$-x^2 <= x^2 sin(frac{1}{x}) <= x^2$"
     },
     {
@@ -403,6 +435,7 @@
      ],
      "answer": 0,
      "level": 1,
+     "hint": "Do the same thing to all three parts.",
      "explain": "$1 <= 2 + cos(x) <= 3$"
     },
     {
@@ -417,6 +450,7 @@
      ],
      "answer": 0,
      "level": 1,
+     "hint": "Do the same thing to all three parts.",
      "explain": "$0 <= x^4 sin^2(x) <= x^4$"
     }
    ]

@@ -22,7 +22,8 @@
        "text": "Inside first.",
        "answer": 5,
        "label": "$g(2)$ =",
-       "work": "$g(2) = 5$"
+       "work": "$g(2) = 5$",
+       "hint": "Start with the innermost parentheses: find the inside function's value first."
       },
       {
        "id": "E1.2",
@@ -30,7 +31,8 @@
        "text": "Now put that into $f$.",
        "answer": 25,
        "label": "$f(g(2))$ =",
-       "work": "$f(g(2)) = f(5) = 25$"
+       "work": "$f(g(2)) = f(5) = 25$",
+       "hint": "Use your last answer as the input of the outside function."
       }
      ],
      "level": 1,
@@ -43,6 +45,7 @@
      "answer": 12,
      "label": "$g(f(3))$ =",
      "level": 1,
+     "hint": "Work from the inside out.",
      "explain": "$f(3) = 9$, then $g$ of that is $12$."
     },
     {
@@ -56,7 +59,8 @@
        "text": "Inside first.",
        "answer": 1,
        "label": "$g(1)$ =",
-       "work": "$g(1) = 1$"
+       "work": "$g(1) = 1$",
+       "hint": "Start with the innermost parentheses: find the inside function's value first."
       },
       {
        "id": "E3.2",
@@ -64,7 +68,8 @@
        "text": "Now put that into $f$.",
        "answer": 3,
        "label": "$f(g(1))$ =",
-       "work": "$f(g(1)) = f(1) = 3$"
+       "work": "$f(g(1)) = f(1) = 3$",
+       "hint": "Use your last answer as the input of the outside function."
       }
      ],
      "level": 1,
@@ -77,6 +82,7 @@
      "answer": 25,
      "label": "$g(f(2))$ =",
      "level": 1,
+     "hint": "Work from the inside out.",
      "explain": "$f(2) = 5$, then $g$ of that is $25$."
     },
     {
@@ -90,7 +96,8 @@
        "text": "Inside first.",
        "answer": 9,
        "label": "$g(2)$ =",
-       "work": "$g(2) = 9$"
+       "work": "$g(2) = 9$",
+       "hint": "Start with the innermost parentheses: find the inside function's value first."
       },
       {
        "id": "E5.2",
@@ -98,7 +105,8 @@
        "text": "Now put that into $f$.",
        "answer": 3,
        "label": "$f(g(2))$ =",
-       "work": "$f(g(2)) = f(9) = 3$"
+       "work": "$f(g(2)) = f(9) = 3$",
+       "hint": "Use your last answer as the input of the outside function."
       }
      ],
      "level": 1,
@@ -111,6 +119,7 @@
      "answer": 8.732051,
      "label": "$g(f(3))$ =",
      "level": 1,
+     "hint": "Work from the inside out.",
      "explain": "$f(3) = 1.732051$, then $g$ of that is $8.732051$."
     },
     {
@@ -124,7 +133,8 @@
        "text": "Inside first.",
        "answer": 11,
        "label": "$g(3)$ =",
-       "work": "$g(3) = 11$"
+       "work": "$g(3) = 11$",
+       "hint": "Start with the innermost parentheses: find the inside function's value first."
       },
       {
        "id": "E7.2",
@@ -132,7 +142,8 @@
        "text": "Now put that into $f$.",
        "answer": 29,
        "label": "$f(g(3))$ =",
-       "work": "$f(g(3)) = f(11) = 29$"
+       "work": "$f(g(3)) = f(11) = 29$",
+       "hint": "Use your last answer as the input of the outside function."
       }
      ],
      "level": 1,
@@ -145,6 +156,7 @@
      "answer": 21,
      "label": "$g(f(4))$ =",
      "level": 1,
+     "hint": "Work from the inside out.",
      "explain": "$f(4) = 8$, then $g$ of that is $21$."
     },
     {
@@ -158,7 +170,8 @@
        "text": "Inside first.",
        "answer": 2,
        "label": "$g(4)$ =",
-       "work": "$g(4) = 2$"
+       "work": "$g(4) = 2$",
+       "hint": "Start with the innermost parentheses: find the inside function's value first."
       },
       {
        "id": "E9.2",
@@ -166,7 +179,8 @@
        "text": "Now put that into $f$.",
        "answer": 5,
        "label": "$f(g(4))$ =",
-       "work": "$f(g(4)) = f(2) = 5$"
+       "work": "$f(g(4)) = f(2) = 5$",
+       "hint": "Use your last answer as the input of the outside function."
       }
      ],
      "level": 1,
@@ -179,6 +193,7 @@
      "answer": 24,
      "label": "$g(f(5))$ =",
      "level": 1,
+     "hint": "Work from the inside out.",
      "explain": "$f(5) = 26$, then $g$ of that is $24$."
     },
     {
@@ -192,7 +207,8 @@
        "text": "Inside first.",
        "answer": 2,
        "label": "$g(1)$ =",
-       "work": "$g(1) = 2$"
+       "work": "$g(1) = 2$",
+       "hint": "Start with the innermost parentheses: find the inside function's value first."
       },
       {
        "id": "E11.2",
@@ -200,7 +216,8 @@
        "text": "Now put that into $f$.",
        "answer": 0.5,
        "label": "$f(g(1))$ =",
-       "work": "$f(g(1)) = f(2) = 0.5$"
+       "work": "$f(g(1)) = f(2) = 0.5$",
+       "hint": "Use your last answer as the input of the outside function."
       }
      ],
      "level": 1,
@@ -213,6 +230,7 @@
      "answer": 1.5,
      "label": "$g(f(2))$ =",
      "level": 1,
+     "hint": "Work from the inside out.",
      "explain": "$f(2) = 0.5$, then $g$ of that is $1.5$."
     },
     {
@@ -226,7 +244,8 @@
        "text": "Inside first.",
        "answer": 2,
        "label": "$g(1)$ =",
-       "work": "$g(1) = 2$"
+       "work": "$g(1) = 2$",
+       "hint": "Start with the innermost parentheses: find the inside function's value first."
       },
       {
        "id": "E13.2",
@@ -234,7 +253,8 @@
        "text": "Now put that into $f$.",
        "answer": 8,
        "label": "$f(g(1))$ =",
-       "work": "$f(g(1)) = f(2) = 8$"
+       "work": "$f(g(1)) = f(2) = 8$",
+       "hint": "Use your last answer as the input of the outside function."
       }
      ],
      "level": 1,
@@ -247,6 +267,7 @@
      "answer": 16,
      "label": "$g(f(2))$ =",
      "level": 1,
+     "hint": "Work from the inside out.",
      "explain": "$f(2) = 8$, then $g$ of that is $16$."
     },
     {
@@ -260,7 +281,8 @@
        "text": "Inside first.",
        "answer": 2,
        "label": "$g(0)$ =",
-       "work": "$g(0) = 2$"
+       "work": "$g(0) = 2$",
+       "hint": "Start with the innermost parentheses: find the inside function's value first."
       },
       {
        "id": "E15.2",
@@ -268,7 +290,8 @@
        "text": "Now put that into $f$.",
        "answer": 3,
        "label": "$f(g(0))$ =",
-       "work": "$f(g(0)) = f(2) = 3$"
+       "work": "$f(g(0)) = f(2) = 3$",
+       "hint": "Use your last answer as the input of the outside function."
       }
      ],
      "level": 1,
@@ -281,6 +304,7 @@
      "answer": 18,
      "label": "$g(f(1))$ =",
      "level": 1,
+     "hint": "Work from the inside out.",
      "explain": "$f(1) = 4$, then $g$ of that is $18$."
     },
     {
@@ -290,6 +314,7 @@
      "answer": 1,
      "label": "$f(g(1))$ =",
      "level": 1,
+     "hint": "Find the inner value in the table first. Then use it as the $x$ for the outer function.",
      "explain": "$g(1) = 2$, and $f(2) = 1$."
     },
     {
@@ -299,6 +324,7 @@
      "answer": 1,
      "label": "$g(f(1))$ =",
      "level": 1,
+     "hint": "Find the inner value in the table first. Then use it as the $x$ for the outer function.",
      "explain": "$f(1) = 3$, and $g(3) = 1$."
     },
     {
@@ -308,6 +334,7 @@
      "answer": 2,
      "label": "$f(g(2))$ =",
      "level": 1,
+     "hint": "Find the inner value in the table first. Then use it as the $x$ for the outer function.",
      "explain": "$g(2) = 4$, and $f(4) = 2$."
     },
     {
@@ -317,6 +344,7 @@
      "answer": 2,
      "label": "$g(f(2))$ =",
      "level": 1,
+     "hint": "Find the inner value in the table first. Then use it as the $x$ for the outer function.",
      "explain": "$f(2) = 1$, and $g(1) = 2$."
     },
     {
@@ -326,6 +354,7 @@
      "answer": 3,
      "label": "$f(g(3))$ =",
      "level": 1,
+     "hint": "Find the inner value in the table first. Then use it as the $x$ for the outer function.",
      "explain": "$g(3) = 1$, and $f(1) = 3$."
     },
     {
@@ -335,6 +364,7 @@
      "answer": 3,
      "label": "$g(f(3))$ =",
      "level": 1,
+     "hint": "Find the inner value in the table first. Then use it as the $x$ for the outer function.",
      "explain": "$f(3) = 4$, and $g(4) = 3$."
     },
     {
@@ -344,6 +374,7 @@
      "answer": 4,
      "label": "$f(g(4))$ =",
      "level": 1,
+     "hint": "Find the inner value in the table first. Then use it as the $x$ for the outer function.",
      "explain": "$g(4) = 3$, and $f(3) = 4$."
     },
     {
@@ -353,6 +384,7 @@
      "answer": 4,
      "label": "$g(f(4))$ =",
      "level": 1,
+     "hint": "Find the inner value in the table first. Then use it as the $x$ for the outer function.",
      "explain": "$f(4) = 2$, and $g(2) = 4$."
     },
     {
@@ -371,6 +403,7 @@
      "label": "$f(g(x))$ =",
      "show": "$(x + 3)^2$",
      "level": 2,
+     "hint": "Put the whole inside function, in parentheses, in for $x$ in the outside function.",
      "explain": "$(x + 3)^2$"
     },
     {
@@ -389,6 +422,7 @@
      "label": "$f(g(x))$ =",
      "show": "$2(x^2) + 1$",
      "level": 2,
+     "hint": "Put the whole inside function, in parentheses, in for $x$ in the outside function.",
      "explain": "$2(x^2) + 1$"
     },
     {
@@ -407,6 +441,7 @@
      "label": "$f(g(x))$ =",
      "show": "$sqrt(x + 7)$",
      "level": 2,
+     "hint": "Put the whole inside function, in parentheses, in for $x$ in the outside function.",
      "explain": "$sqrt(x + 7)$"
     },
     {
@@ -425,6 +460,7 @@
      "label": "$f(g(x))$ =",
      "show": "$3(2x + 5) - 4$",
      "level": 2,
+     "hint": "Put the whole inside function, in parentheses, in for $x$ in the outside function.",
      "explain": "$3(2x + 5) - 4$"
     },
     {
@@ -443,6 +479,7 @@
      "label": "$f(g(x))$ =",
      "show": "$(x - 2)^2 + 1$",
      "level": 2,
+     "hint": "Put the whole inside function, in parentheses, in for $x$ in the outside function.",
      "explain": "$(x - 2)^2 + 1$"
     },
     {
@@ -461,6 +498,7 @@
      "label": "$f(g(x))$ =",
      "show": "$frac{1}{x + 1}$",
      "level": 2,
+     "hint": "Put the whole inside function, in parentheses, in for $x$ in the outside function.",
      "explain": "$frac{1}{x + 1}$"
     },
     {
@@ -479,6 +517,7 @@
      "label": "$f(g(x))$ =",
      "show": "$(2x)^3$",
      "level": 2,
+     "hint": "Put the whole inside function, in parentheses, in for $x$ in the outside function.",
      "explain": "$(2x)^3$"
     },
     {
@@ -497,6 +536,7 @@
      "label": "$f(g(x))$ =",
      "show": "$5 - (x^2 + 2)$",
      "level": 2,
+     "hint": "Put the whole inside function, in parentheses, in for $x$ in the outside function.",
      "explain": "$5 - (x^2 + 2)$"
     },
     {
@@ -515,6 +555,7 @@
      "label": "$g(f(x))$ =",
      "show": "$(x^2) + 3$",
      "level": 2,
+     "hint": "Put the whole inside function, in parentheses, in for $x$ in the outside function.",
      "explain": "$(x^2) + 3$"
     },
     {
@@ -533,6 +574,7 @@
      "label": "$g(f(x))$ =",
      "show": "$(2x + 1)^2$",
      "level": 2,
+     "hint": "Put the whole inside function, in parentheses, in for $x$ in the outside function.",
      "explain": "$(2x + 1)^2$"
     },
     {
@@ -551,6 +593,7 @@
      "label": "$g(f(x))$ =",
      "show": "$sqrt(x) + 7$",
      "level": 2,
+     "hint": "Put the whole inside function, in parentheses, in for $x$ in the outside function.",
      "explain": "$sqrt(x) + 7$"
     },
     {
@@ -569,6 +612,7 @@
      "label": "$g(f(x))$ =",
      "show": "$2(3x - 4) + 5$",
      "level": 2,
+     "hint": "Put the whole inside function, in parentheses, in for $x$ in the outside function.",
      "explain": "$2(3x - 4) + 5$"
     },
     {
@@ -587,6 +631,7 @@
      "label": "$g(f(x))$ =",
      "show": "$(x^2 + 1) - 2$",
      "level": 2,
+     "hint": "Put the whole inside function, in parentheses, in for $x$ in the outside function.",
      "explain": "$(x^2 + 1) - 2$"
     },
     {
@@ -605,6 +650,7 @@
      "label": "$g(f(x))$ =",
      "show": "$(1/x) + 1$",
      "level": 2,
+     "hint": "Put the whole inside function, in parentheses, in for $x$ in the outside function.",
      "explain": "$(1/x) + 1$"
     },
     {
@@ -629,6 +675,7 @@
      },
      "show": "$3x^2 + 1$",
      "level": 3,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "Inside: $3x^2 + 1$. Outside: $x^10$."
     },
     {
@@ -653,6 +700,7 @@
      },
      "show": "$x^2$",
      "level": 3,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "Inside: $x^2$. Outside: $sin(x)$."
     },
     {
@@ -677,6 +725,7 @@
      },
      "show": "$1 - x^2$",
      "level": 3,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "Inside: $1 - x^2$. Outside: $sqrt(x)$."
     },
     {
@@ -702,6 +751,7 @@
      },
      "show": "$tan(x)$",
      "level": 3,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "Inside: $tan(x)$. Outside: $x^2$."
     },
     {
@@ -726,6 +776,7 @@
      },
      "show": "$x^2 - 2x + 5$",
      "level": 3,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "Inside: $x^2 - 2x + 5$. Outside: $tan(x)$."
     },
     {
@@ -750,6 +801,7 @@
      },
      "show": "$4x^5 + 5$",
      "level": 3,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "Inside: $4x^5 + 5$. Outside: $sec(x)$."
     },
     {
@@ -774,6 +826,7 @@
      },
      "show": "$x + sin(x)$",
      "level": 3,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "Inside: $x + sin(x)$. Outside: $x^3$."
     },
     {
@@ -798,6 +851,7 @@
      },
      "show": "$3x - 1$",
      "level": 3,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "Inside: $3x - 1$. Outside: $frac{1}{x^3}$."
     },
     {
@@ -822,6 +876,7 @@
      },
      "show": "$5x$",
      "level": 3,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "Inside: $5x$. Outside: $cos(x)$."
     },
     {
@@ -846,6 +901,7 @@
      },
      "show": "$x^2 - x + 1$",
      "level": 3,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "Inside: $x^2 - x + 1$. Outside: $sqrt(x)$."
     },
     {
@@ -870,6 +926,7 @@
      },
      "show": "$2x^3 - x$",
      "level": 3,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "Inside: $2x^3 - x$. Outside: $x^4$."
     },
     {
@@ -894,6 +951,7 @@
      },
      "show": "$frac{1}{x}$",
      "level": 3,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "Inside: $frac{1}{x}$. Outside: $sin(x)$."
     },
     {
@@ -918,6 +976,7 @@
      },
      "show": "$cos(x)$",
      "level": 3,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "Inside: $cos(x)$. Outside: $x^5$."
     },
     {
@@ -942,6 +1001,7 @@
      },
      "show": "$x^3$",
      "level": 3,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "Inside: $x^3$. Outside: $cos(x)$."
     },
     {
@@ -966,6 +1026,7 @@
      },
      "show": "$3x$",
      "level": 3,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "Inside: $3x$. Outside: $tan(x)$."
     },
     {
@@ -990,6 +1051,7 @@
      },
      "show": "$x^2 + 4$",
      "level": 3,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "Inside: $x^2 + 4$. Outside: $x^(-2)$."
     }
    ]

@@ -23,6 +23,7 @@
      "label": "$sqrt(50)$ =",
      "show": "$5sqrt(2)$",
      "level": 1,
+     "hint": "Find the biggest perfect square (4, 9, 16, 25, …) that divides the number. Its root comes outside.",
      "explain": "$5sqrt(2)$"
     },
     {
@@ -37,6 +38,7 @@
      "label": "$sqrt(12)$ =",
      "show": "$2sqrt(3)$",
      "level": 1,
+     "hint": "Find the biggest perfect square (4, 9, 16, 25, …) that divides the number. Its root comes outside.",
      "explain": "$2sqrt(3)$"
     },
     {
@@ -51,6 +53,7 @@
      "label": "$sqrt(18)$ =",
      "show": "$3sqrt(2)$",
      "level": 1,
+     "hint": "Find the biggest perfect square (4, 9, 16, 25, …) that divides the number. Its root comes outside.",
      "explain": "$3sqrt(2)$"
     },
     {
@@ -65,6 +68,7 @@
      "label": "$sqrt(75)$ =",
      "show": "$5sqrt(3)$",
      "level": 1,
+     "hint": "Find the biggest perfect square (4, 9, 16, 25, …) that divides the number. Its root comes outside.",
      "explain": "$5sqrt(3)$"
     },
     {
@@ -79,6 +83,7 @@
      "label": "$sqrt(8)$ =",
      "show": "$2sqrt(2)$",
      "level": 1,
+     "hint": "Find the biggest perfect square (4, 9, 16, 25, …) that divides the number. Its root comes outside.",
      "explain": "$2sqrt(2)$"
     },
     {
@@ -93,6 +98,7 @@
      "label": "$sqrt(48)$ =",
      "show": "$4sqrt(3)$",
      "level": 1,
+     "hint": "Find the biggest perfect square (4, 9, 16, 25, …) that divides the number. Its root comes outside.",
      "explain": "$4sqrt(3)$"
     },
     {
@@ -107,6 +113,7 @@
      "label": "$sqrt(200)$ =",
      "show": "$10sqrt(2)$",
      "level": 1,
+     "hint": "Find the biggest perfect square (4, 9, 16, 25, …) that divides the number. Its root comes outside.",
      "explain": "$10sqrt(2)$"
     },
     {
@@ -121,6 +128,7 @@
      "label": "$sqrt(27)$ =",
      "show": "$3sqrt(3)$",
      "level": 1,
+     "hint": "Find the biggest perfect square (4, 9, 16, 25, …) that divides the number. Its root comes outside.",
      "explain": "$3sqrt(3)$"
     },
     {
@@ -135,6 +143,7 @@
      "label": "$sqrt(98)$ =",
      "show": "$7sqrt(2)$",
      "level": 1,
+     "hint": "Find the biggest perfect square (4, 9, 16, 25, …) that divides the number. Its root comes outside.",
      "explain": "$7sqrt(2)$"
     },
     {
@@ -149,6 +158,7 @@
      "label": "$sqrt(45)$ =",
      "show": "$3sqrt(5)$",
      "level": 1,
+     "hint": "Find the biggest perfect square (4, 9, 16, 25, …) that divides the number. Its root comes outside.",
      "explain": "$3sqrt(5)$"
     },
     {
@@ -163,6 +173,7 @@
      "label": "answer =",
      "show": "$frac{sqrt(2)}{2}$",
      "level": 2,
+     "hint": "Multiply top and bottom by the root (or the conjugate) that is on the bottom.",
      "explain": "Multiply top and bottom by the root: $frac{sqrt(2)}{2}$."
     },
     {
@@ -177,6 +188,7 @@
      "label": "answer =",
      "show": "$2sqrt(3)$",
      "level": 2,
+     "hint": "Multiply top and bottom by the root (or the conjugate) that is on the bottom.",
      "explain": "Multiply top and bottom by the root: $2sqrt(3)$."
     },
     {
@@ -191,6 +203,7 @@
      "label": "answer =",
      "show": "$sqrt(2)$",
      "level": 2,
+     "hint": "Multiply top and bottom by the root (or the conjugate) that is on the bottom.",
      "explain": "Multiply top and bottom by the root: $sqrt(2)$."
     },
     {
@@ -205,6 +218,7 @@
      "label": "answer =",
      "show": "$2sqrt(5)$",
      "level": 2,
+     "hint": "Multiply top and bottom by the root (or the conjugate) that is on the bottom.",
      "explain": "Multiply top and bottom by the root: $2sqrt(5)$."
     },
     {
@@ -219,6 +233,7 @@
      "label": "answer =",
      "show": "$frac{sqrt(6)}{2}$",
      "level": 2,
+     "hint": "Multiply top and bottom by the root (or the conjugate) that is on the bottom.",
      "explain": "Multiply top and bottom by the root: $frac{sqrt(6)}{2}$."
     },
     {
@@ -233,6 +248,7 @@
      "label": "answer =",
      "show": "$frac{sqrt(3)}{3}$",
      "level": 2,
+     "hint": "Multiply top and bottom by the root (or the conjugate) that is on the bottom.",
      "explain": "Multiply top and bottom by the root: $frac{sqrt(3)}{3}$."
     },
     {
@@ -255,6 +271,7 @@
      },
      "show": "$x - 9$",
      "level": 2,
+     "hint": "Use $(A - B)(A + B) = A^2 - B^2$. The middle terms cancel.",
      "explain": "$a^2 - b^2 = x - 9$"
     },
     {
@@ -277,6 +294,7 @@
      },
      "show": "$x + 1$",
      "level": 2,
+     "hint": "Use $(A - B)(A + B) = A^2 - B^2$. The middle terms cancel.",
      "explain": "$a^2 - b^2 = x + 1$"
     },
     {
@@ -299,6 +317,7 @@
      },
      "show": "$x - 25$",
      "level": 2,
+     "hint": "Use $(A - B)(A + B) = A^2 - B^2$. The middle terms cancel.",
      "explain": "$a^2 - b^2 = x - 25$"
     },
     {
@@ -321,6 +340,7 @@
      },
      "show": "$x - 4$",
      "level": 2,
+     "hint": "Use $(A - B)(A + B) = A^2 - B^2$. The middle terms cancel.",
      "explain": "$a^2 - b^2 = x - 4$"
     },
     {
@@ -343,6 +363,7 @@
      },
      "show": "$2x - 8$",
      "level": 2,
+     "hint": "Use $(A - B)(A + B) = A^2 - B^2$. The middle terms cancel.",
      "explain": "$a^2 - b^2 = 2x - 8$"
     },
     {
@@ -365,6 +386,7 @@
      },
      "show": "$1 - x$",
      "level": 2,
+     "hint": "Use $(A - B)(A + B) = A^2 - B^2$. The middle terms cancel.",
      "explain": "$a^2 - b^2 = 1 - x$"
     },
     {
@@ -387,6 +409,7 @@
      },
      "show": "$x^2$",
      "level": 2,
+     "hint": "Use $(A - B)(A + B) = A^2 - B^2$. The middle terms cancel.",
      "explain": "$a^2 - b^2 = x^2$"
     },
     {
@@ -409,6 +432,7 @@
      },
      "show": "$x - 2$",
      "level": 2,
+     "hint": "Use $(A - B)(A + B) = A^2 - B^2$. The middle terms cancel.",
      "explain": "$a^2 - b^2 = x - 2$"
     },
     {
@@ -418,6 +442,7 @@
      "answer": 13,
      "label": "$x$ =",
      "level": 3,
+     "hint": "Get the root alone, then square both sides.",
      "explain": "Square both sides and solve: $x = 13$."
     },
     {
@@ -427,6 +452,7 @@
      "answer": 18,
      "label": "$x$ =",
      "level": 3,
+     "hint": "Get the root alone, then square both sides.",
      "explain": "Square both sides and solve: $x = 18$."
     },
     {
@@ -436,6 +462,7 @@
      "answer": 16,
      "label": "$x$ =",
      "level": 3,
+     "hint": "Get the root alone, then square both sides.",
      "explain": "Square both sides and solve: $x = 16$."
     },
     {
@@ -445,6 +472,7 @@
      "answer": 13,
      "label": "$x$ =",
      "level": 3,
+     "hint": "Get the root alone, then square both sides.",
      "explain": "Square both sides and solve: $x = 13$."
     },
     {
@@ -454,6 +482,7 @@
      "answer": 16,
      "label": "$x$ =",
      "level": 3,
+     "hint": "Get the root alone, then square both sides.",
      "explain": "Square both sides and solve: $x = 16$."
     },
     {
@@ -463,6 +492,7 @@
      "answer": 3,
      "label": "$x$ =",
      "level": 3,
+     "hint": "Get the root alone, then square both sides.",
      "explain": "Square both sides and solve: $x = 3$."
     },
     {
@@ -477,6 +507,7 @@
      ],
      "answer": 0,
      "level": 3,
+     "hint": "Try $x = -3$. What comes out?",
      "explain": "If $x = -3$: $sqrt(9) = 3 = |-3|$."
     }
    ]

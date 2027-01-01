@@ -16,6 +16,7 @@
      "type": "tf",
      "text": "$f(g(x))$ and $g(f(x))$ are always the same function.",
      "answer": false,
+     "hint": "Try $f(x) = x^2$ and $g(x) = x + 1$ with $x = 1$, in both orders.",
      "explain": "With $f(x) = x^2$ and $g(x) = x + 3$: $(x + 3)^2$ and $x^2 + 3$ are different."
     },
     {
@@ -23,6 +24,7 @@
      "type": "tf",
      "text": "$f(g(x))$ means $f(x) · g(x)$.",
      "answer": false,
+     "hint": "$f(g(x))$ puts one function **into** the other.",
      "explain": "It is not multiplication. $g(x)$ is the **input** of $f$."
     },
     {
@@ -36,6 +38,7 @@
       "$5x$"
      ],
      "answer": 0,
+     "hint": "If $x$ were 2, what would you work out first?",
      "explain": "You compute $3x - 1$ first, then raise it to the 5th power."
     },
     {
@@ -49,6 +52,7 @@
       "$2x$"
      ],
      "answer": 0,
+     "hint": "If $x$ were 2, what would you work out first?",
      "explain": "You square $x$ first, then use it as the exponent."
     },
     {
@@ -62,6 +66,7 @@
       "$sin(x^2)$"
      ],
      "answer": 0,
+     "hint": "If $x$ were 2, what would you work out first, before squaring?",
      "explain": "Take the sine first, then square the result. The outside is $u^2$."
     },
     {
@@ -75,6 +80,7 @@
       "$u^4$"
      ],
      "answer": 0,
+     "hint": "Call the inside $u$. What is done to $u$ last?",
      "explain": "The last thing you do is take the logarithm."
     }
    ]
@@ -91,6 +97,7 @@
      "answer": 25,
      "label": "$f(g(2))$ =",
      "level": 1,
+     "hint": "Work from the inside out: find the inner function's value first, then put it into the outer one.",
      "explain": "Inside first: $g(2) = 5$. Then $f(5) = 25$."
     },
     {
@@ -100,6 +107,7 @@
      "answer": 4,
      "label": "$g(f(1))$ =",
      "level": 1,
+     "hint": "Work from the inside out: find the inner function's value first, then put it into the outer one.",
      "explain": "Inside first: $f(1) = 1$. Then $g(1) = 4$."
     },
     {
@@ -109,6 +117,7 @@
      "answer": 9,
      "label": "$f(g(2))$ =",
      "level": 1,
+     "hint": "Work from the inside out: find the inner function's value first, then put it into the outer one.",
      "explain": "Inside first: $g(2) = 4$. Then $f(4) = 9$."
     },
     {
@@ -118,6 +127,7 @@
      "answer": 9,
      "label": "$g(f(1))$ =",
      "level": 1,
+     "hint": "Work from the inside out: find the inner function's value first, then put it into the outer one.",
      "explain": "Inside first: $f(1) = 3$. Then $g(3) = 9$."
     },
     {
@@ -127,6 +137,7 @@
      "answer": 3,
      "label": "$f(g(2))$ =",
      "level": 1,
+     "hint": "Work from the inside out: find the inner function's value first, then put it into the outer one.",
      "explain": "Inside first: $g(2) = 9$. Then $f(9) = 3$."
     },
     {
@@ -136,6 +147,7 @@
      "answer": 8,
      "label": "$g(f(1))$ =",
      "level": 1,
+     "hint": "Work from the inside out: find the inner function's value first, then put it into the outer one.",
      "explain": "Inside first: $f(1) = 1$. Then $g(1) = 8$."
     },
     {
@@ -145,6 +157,7 @@
      "answer": 1,
      "label": "$f(g(2))$ =",
      "level": 1,
+     "hint": "Work from the inside out: find the inner function's value first, then put it into the outer one.",
      "explain": "Inside first: $g(2) = 1$. Then $f(1) = 1$."
     },
     {
@@ -154,6 +167,7 @@
      "answer": 0,
      "label": "$g(f(1))$ =",
      "level": 1,
+     "hint": "Work from the inside out: find the inner function's value first, then put it into the outer one.",
      "explain": "Inside first: $f(1) = 1$. Then $g(1) = 0$."
     },
     {
@@ -163,6 +177,7 @@
      "answer": 0.25,
      "label": "$f(g(2))$ =",
      "level": 1,
+     "hint": "Work from the inside out: find the inner function's value first, then put it into the outer one.",
      "explain": "Inside first: $g(2) = 4$. Then $f(4) = frac{1}{4}$."
     },
     {
@@ -172,6 +187,7 @@
      "answer": 3,
      "label": "$g(f(1))$ =",
      "level": 1,
+     "hint": "Work from the inside out: find the inner function's value first, then put it into the outer one.",
      "explain": "Inside first: $f(1) = 1$. Then $g(1) = 3$."
     },
     {
@@ -181,6 +197,7 @@
      "answer": 35,
      "label": "$f(g(2))$ =",
      "level": 1,
+     "hint": "Work from the inside out: find the inner function's value first, then put it into the outer one.",
      "explain": "Inside first: $g(2) = 6$. Then $f(6) = 35$."
     },
     {
@@ -190,6 +207,7 @@
      "answer": 0,
      "label": "$g(f(1))$ =",
      "level": 1,
+     "hint": "Work from the inside out: find the inner function's value first, then put it into the outer one.",
      "explain": "Inside first: $f(1) = 0$. Then $g(0) = 0$."
     },
     {
@@ -216,6 +234,7 @@
      },
      "show": "$3x^2 + 1$",
      "level": 1,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "You compute $3x^2 + 1$ first. The outside is $u^10$."
     },
     {
@@ -242,6 +261,7 @@
      },
      "show": "$x^2$",
      "level": 1,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "You compute $x^2$ first. The outside is $sin(u)$."
     },
     {
@@ -268,6 +288,7 @@
      },
      "show": "$1 - x^2$",
      "level": 1,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "You compute $1 - x^2$ first. The outside is $sqrt(u)$."
     },
     {
@@ -294,6 +315,7 @@
      },
      "show": "$5x$",
      "level": 1,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "You compute $5x$ first. The outside is $e^u$."
     },
     {
@@ -320,6 +342,7 @@
      },
      "show": "$x^2 + 4$",
      "level": 1,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "You compute $x^2 + 4$ first. The outside is $ln(u)$."
     },
     {
@@ -346,6 +369,7 @@
      },
      "show": "$cos(x)$",
      "level": 1,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "You compute $cos(x)$ first. The outside is $u^3$."
     },
     {
@@ -372,6 +396,7 @@
      },
      "show": "$2x + 7$",
      "level": 1,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "You compute $2x + 7$ first. The outside is $frac{1}{u}$."
     },
     {
@@ -398,6 +423,7 @@
      },
      "show": "$x^3 - x$",
      "level": 1,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "You compute $x^3 - x$ first. The outside is $u^4$."
     },
     {
@@ -424,6 +450,7 @@
      },
      "show": "$3x$",
      "level": 1,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "You compute $3x$ first. The outside is $sin(u)$."
     },
     {
@@ -450,6 +477,7 @@
      },
      "show": "$sin(x)$",
      "level": 1,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "You compute $sin(x)$ first. The outside is $sqrt(u)$."
     },
     {
@@ -476,6 +504,7 @@
      },
      "show": "$sin(x)$",
      "level": 1,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "You compute $sin(x)$ first. The outside is $e^u$."
     },
     {
@@ -502,6 +531,7 @@
      },
      "show": "$1 + sqrt(x)$",
      "level": 1,
+     "hint": "If you had a number for $x$, what would you work out first?",
      "explain": "You compute $1 + sqrt(x)$ first. The outside is $u^6$."
     },
     {
@@ -528,6 +558,7 @@
      },
      "show": "$(x + 3)^2$",
      "level": 2,
+     "hint": "Take the whole inside function, put parentheses around it, and put it in for $x$ in the outside function.",
      "explain": "Put $x + 3$ into every blank of $f$: $(x + 3)^2$."
     },
     {
@@ -554,6 +585,7 @@
      },
      "show": "$x^2 + 3$",
      "level": 2,
+     "hint": "Take the whole inside function, put parentheses around it, and put it in for $x$ in the outside function.",
      "explain": "Put $x^2$ into every blank of $g$: $x^2 + 3$."
     },
     {
@@ -580,6 +612,7 @@
      },
      "show": "$sqrt(x^2 + 1)$",
      "level": 2,
+     "hint": "Take the whole inside function, put parentheses around it, and put it in for $x$ in the outside function.",
      "explain": "Put $x^2 + 1$ into every blank of $f$: $sqrt(x^2 + 1)$."
     },
     {
@@ -606,6 +639,7 @@
      },
      "show": "$x + 1$",
      "level": 2,
+     "hint": "Take the whole inside function, put parentheses around it, and put it in for $x$ in the outside function.",
      "explain": "Put $sqrt(x)$ into every blank of $g$: $x + 1$."
     },
     {
@@ -632,6 +666,7 @@
      },
      "show": "$2x^2 + 1$",
      "level": 2,
+     "hint": "Take the whole inside function, put parentheses around it, and put it in for $x$ in the outside function.",
      "explain": "Put $x^2$ into every blank of $f$: $2x^2 + 1$."
     },
     {
@@ -658,6 +693,7 @@
      },
      "show": "$(2x + 1)^2$",
      "level": 2,
+     "hint": "Take the whole inside function, put parentheses around it, and put it in for $x$ in the outside function.",
      "explain": "Put $2x + 1$ into every blank of $g$: $(2x + 1)^2$."
     },
     {
@@ -684,6 +720,7 @@
      },
      "show": "$(x - 4)^(-1)$",
      "level": 2,
+     "hint": "Take the whole inside function, put parentheses around it, and put it in for $x$ in the outside function.",
      "explain": "Put $x - 4$ into every blank of $f$: $(x - 4)^(-1)$."
     },
     {
@@ -710,6 +747,7 @@
      },
      "show": "$-4 + x^(-1)$",
      "level": 2,
+     "hint": "Take the whole inside function, put parentheses around it, and put it in for $x$ in the outside function.",
      "explain": "Put $frac{1}{x}$ into every blank of $g$: $-4 + x^(-1)$."
     },
     {
@@ -736,6 +774,7 @@
      },
      "show": "$8x^3$",
      "level": 2,
+     "hint": "Take the whole inside function, put parentheses around it, and put it in for $x$ in the outside function.",
      "explain": "Put $2x$ into every blank of $f$: $8x^3$."
     },
     {
@@ -762,6 +801,7 @@
      },
      "show": "$2x^3$",
      "level": 2,
+     "hint": "Take the whole inside function, put parentheses around it, and put it in for $x$ in the outside function.",
      "explain": "Put $x^3$ into every blank of $g$: $2x^3$."
     },
     {
@@ -788,6 +828,7 @@
      },
      "show": "$sin(3x)$",
      "level": 2,
+     "hint": "Take the whole inside function, put parentheses around it, and put it in for $x$ in the outside function.",
      "explain": "Put $3x$ into every blank of $f$: $sin(3x)$."
     },
     {
@@ -814,6 +855,7 @@
      },
      "show": "$3sin(x)$",
      "level": 2,
+     "hint": "Take the whole inside function, put parentheses around it, and put it in for $x$ in the outside function.",
      "explain": "Put $sin(x)$ into every blank of $g$: $3sin(x)$."
     },
     {
@@ -840,6 +882,7 @@
      },
      "show": "$e^(x^2)$",
      "level": 2,
+     "hint": "Take the whole inside function, put parentheses around it, and put it in for $x$ in the outside function.",
      "explain": "Put $x^2$ into every blank of $f$: $e^(x^2)$."
     },
     {
@@ -866,6 +909,7 @@
      },
      "show": "$e^(2x)$",
      "level": 2,
+     "hint": "Take the whole inside function, put parentheses around it, and put it in for $x$ in the outside function.",
      "explain": "Put $e^x$ into every blank of $g$: $e^(2x)$."
     },
     {
@@ -892,6 +936,7 @@
      },
      "show": "$x + (x - 1)^2 - 1$",
      "level": 2,
+     "hint": "Take the whole inside function, put parentheses around it, and put it in for $x$ in the outside function.",
      "explain": "Put $x - 1$ into every blank of $f$: $x + (x - 1)^2 - 1$."
     },
     {
@@ -918,6 +963,7 @@
      },
      "show": "$x^2 + x - 1$",
      "level": 2,
+     "hint": "Take the whole inside function, put parentheses around it, and put it in for $x$ in the outside function.",
      "explain": "Put $x^2 + x$ into every blank of $g$: $x^2 + x - 1$."
     },
     {
@@ -944,6 +990,7 @@
      },
      "show": "$u^10$",
      "level": 2,
+     "hint": "Cover the inside with your thumb and call it $u$. What is being done to $u$?",
      "explain": "Once you have $u$, the last step is $u^10$."
     },
     {
@@ -970,6 +1017,7 @@
      },
      "show": "$sin(u)$",
      "level": 2,
+     "hint": "Cover the inside with your thumb and call it $u$. What is being done to $u$?",
      "explain": "Once you have $u$, the last step is $sin(u)$."
     },
     {
@@ -996,6 +1044,7 @@
      },
      "show": "$sqrt(u)$",
      "level": 2,
+     "hint": "Cover the inside with your thumb and call it $u$. What is being done to $u$?",
      "explain": "Once you have $u$, the last step is $sqrt(u)$."
     },
     {
@@ -1022,6 +1071,7 @@
      },
      "show": "$e^u$",
      "level": 2,
+     "hint": "Cover the inside with your thumb and call it $u$. What is being done to $u$?",
      "explain": "Once you have $u$, the last step is $e^u$."
     },
     {
@@ -1048,6 +1098,7 @@
      },
      "show": "$ln(u)$",
      "level": 2,
+     "hint": "Cover the inside with your thumb and call it $u$. What is being done to $u$?",
      "explain": "Once you have $u$, the last step is $ln(u)$."
     },
     {
@@ -1074,6 +1125,7 @@
      },
      "show": "$u^3$",
      "level": 2,
+     "hint": "Cover the inside with your thumb and call it $u$. What is being done to $u$?",
      "explain": "Once you have $u$, the last step is $u^3$."
     },
     {
@@ -1100,6 +1152,7 @@
      },
      "show": "$frac{1}{u}$",
      "level": 2,
+     "hint": "Cover the inside with your thumb and call it $u$. What is being done to $u$?",
      "explain": "Once you have $u$, the last step is $frac{1}{u}$."
     },
     {
@@ -1126,6 +1179,7 @@
      },
      "show": "$u^4$",
      "level": 2,
+     "hint": "Cover the inside with your thumb and call it $u$. What is being done to $u$?",
      "explain": "Once you have $u$, the last step is $u^4$."
     },
     {
@@ -1156,7 +1210,8 @@
         ]
        },
        "show": "$x^2 + 9$",
-       "work": "inside: $u = x^2 + 9$"
+       "work": "inside: $u = x^2 + 9$",
+       "hint": "If you had a number for $x$, what would you work out first?"
       },
       {
        "id": "D49.2",
@@ -1181,7 +1236,8 @@
         ]
        },
        "show": "$sqrt(u)$",
-       "work": "outside: $f(u) = sqrt(u)$"
+       "work": "outside: $f(u) = sqrt(u)$",
+       "hint": "Call the inside $u$. What is the last thing done to $u$?"
       }
      ],
      "level": 3,
@@ -1215,7 +1271,8 @@
         ]
        },
        "show": "$5x - 2$",
-       "work": "inside: $u = 5x - 2$"
+       "work": "inside: $u = 5x - 2$",
+       "hint": "If you had a number for $x$, what would you work out first?"
       },
       {
        "id": "D50.2",
@@ -1240,7 +1297,8 @@
         ]
        },
        "show": "$u^7$",
-       "work": "outside: $f(u) = u^7$"
+       "work": "outside: $f(u) = u^7$",
+       "hint": "Call the inside $u$. What is the last thing done to $u$?"
       }
      ],
      "level": 3,
@@ -1274,7 +1332,8 @@
         ]
        },
        "show": "$x^3$",
-       "work": "inside: $u = x^3$"
+       "work": "inside: $u = x^3$",
+       "hint": "If you had a number for $x$, what would you work out first?"
       },
       {
        "id": "D51.2",
@@ -1299,7 +1358,8 @@
         ]
        },
        "show": "$cos(u)$",
-       "work": "outside: $f(u) = cos(u)$"
+       "work": "outside: $f(u) = cos(u)$",
+       "hint": "Call the inside $u$. What is the last thing done to $u$?"
       }
      ],
      "level": 3,
@@ -1333,7 +1393,8 @@
         ]
        },
        "show": "$-x^2$",
-       "work": "inside: $u = -x^2$"
+       "work": "inside: $u = -x^2$",
+       "hint": "If you had a number for $x$, what would you work out first?"
       },
       {
        "id": "D52.2",
@@ -1358,7 +1419,8 @@
         ]
        },
        "show": "$e^u$",
-       "work": "outside: $f(u) = e^u$"
+       "work": "outside: $f(u) = e^u$",
+       "hint": "Call the inside $u$. What is the last thing done to $u$?"
       }
      ],
      "level": 3,
@@ -1392,7 +1454,8 @@
         ]
        },
        "show": "$sin(x)$",
-       "work": "inside: $u = sin(x)$"
+       "work": "inside: $u = sin(x)$",
+       "hint": "If you had a number for $x$, what would you work out first?"
       },
       {
        "id": "D53.2",
@@ -1417,7 +1480,8 @@
         ]
        },
        "show": "$ln(u)$",
-       "work": "outside: $f(u) = ln(u)$"
+       "work": "outside: $f(u) = ln(u)$",
+       "hint": "Call the inside $u$. What is the last thing done to $u$?"
       }
      ],
      "level": 3,
@@ -1451,7 +1515,8 @@
         ]
        },
        "show": "$sin(x)$",
-       "work": "inside: $u = sin(x)$"
+       "work": "inside: $u = sin(x)$",
+       "hint": "If you had a number for $x$, what would you work out first?"
       },
       {
        "id": "D54.2",
@@ -1476,7 +1541,8 @@
         ]
        },
        "show": "$u^4$",
-       "work": "outside: $f(u) = u^4$"
+       "work": "outside: $f(u) = u^4$",
+       "hint": "Call the inside $u$. What is the last thing done to $u$?"
       }
      ],
      "level": 3,
@@ -1510,7 +1576,8 @@
         ]
        },
        "show": "$x^2 + 1$",
-       "work": "inside: $u = x^2 + 1$"
+       "work": "inside: $u = x^2 + 1$",
+       "hint": "If you had a number for $x$, what would you work out first?"
       },
       {
        "id": "D55.2",
@@ -1535,7 +1602,8 @@
         ]
        },
        "show": "$frac{1}{u^3}$",
-       "work": "outside: $f(u) = frac{1}{u^3}$"
+       "work": "outside: $f(u) = frac{1}{u^3}$",
+       "hint": "Call the inside $u$. What is the last thing done to $u$?"
       }
      ],
      "level": 3,
@@ -1569,7 +1637,8 @@
         ]
        },
        "show": "$e^x + 1$",
-       "work": "inside: $u = e^x + 1$"
+       "work": "inside: $u = e^x + 1$",
+       "hint": "If you had a number for $x$, what would you work out first?"
       },
       {
        "id": "D56.2",
@@ -1594,7 +1663,8 @@
         ]
        },
        "show": "$sqrt(u)$",
-       "work": "outside: $f(u) = sqrt(u)$"
+       "work": "outside: $f(u) = sqrt(u)$",
+       "hint": "Call the inside $u$. What is the last thing done to $u$?"
       }
      ],
      "level": 3,
@@ -1612,6 +1682,7 @@
      ],
      "answer": 0,
      "level": 3,
+     "hint": "Pretend $x$ is a number and count each separate thing you would do to it, in order.",
      "explain": "In order: $2x + 1$, then cube it, then take the sine."
     },
     {
@@ -1626,6 +1697,7 @@
      ],
      "answer": 0,
      "level": 3,
+     "hint": "Pretend $x$ is a number and count each separate thing you would do to it, in order.",
      "explain": "In order: $2x$, then $e$ to that power (plus 1), then the square root."
     },
     {
@@ -1640,6 +1712,7 @@
      ],
      "answer": 0,
      "level": 3,
+     "hint": "Pretend $x$ is a number and count each separate thing you would do to it, in order.",
      "explain": "In order: $x^2 + 1$, then the 5th power."
     },
     {
@@ -1654,6 +1727,7 @@
      ],
      "answer": 0,
      "level": 3,
+     "hint": "Pretend $x$ is a number and count each separate thing you would do to it, in order.",
      "explain": "In order: $x^2$, then cosine, then the logarithm."
     }
    ]

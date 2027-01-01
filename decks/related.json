@@ -118,6 +118,7 @@
      "keys": [
       "pi"
      ],
+     "hint": "Everything depends on $t$. Differentiate as usual, and multiply by that variable's rate each time.",
      "explain": "$A' = 2pi r r'$. The chain rule puts an $r'$ on the end.",
      "id": "D1",
      "level": 1
@@ -134,6 +135,7 @@
      "keys": [
       "pi"
      ],
+     "hint": "Everything depends on $t$. Differentiate as usual, and multiply by that variable's rate each time.",
      "explain": "$C' = 2pi r'$.",
      "id": "D2",
      "level": 1
@@ -150,6 +152,7 @@
      "keys": [
       "pi"
      ],
+     "hint": "Everything depends on $t$. Differentiate as usual, and multiply by that variable's rate each time.",
      "explain": "$V' = 3s^2 s'$.",
      "id": "D3",
      "level": 1
@@ -166,6 +169,7 @@
      "keys": [
       "pi"
      ],
+     "hint": "Everything depends on $t$. Differentiate as usual, and multiply by that variable's rate each time.",
      "explain": "$S' = 12s s'$.",
      "id": "D4",
      "level": 1
@@ -182,6 +186,7 @@
      "keys": [
       "pi"
      ],
+     "hint": "Everything depends on $t$. Differentiate as usual, and multiply by that variable's rate each time.",
      "explain": "$V' = 4pi r^2 r'$.",
      "id": "D5",
      "level": 1
@@ -198,6 +203,7 @@
      "keys": [
       "pi"
      ],
+     "hint": "Everything depends on $t$. Differentiate as usual, and multiply by that variable's rate each time.",
      "explain": "$S' = 8pi r r'$.",
      "id": "D6",
      "level": 1
@@ -214,6 +220,7 @@
      "keys": [
       "pi"
      ],
+     "hint": "Everything depends on $t$. Differentiate as usual, and multiply by that variable's rate each time.",
      "explain": "$y' = 3x^2 x'$.",
      "id": "D7",
      "level": 1
@@ -230,6 +237,7 @@
      "keys": [
       "sqrt("
      ],
+     "hint": "Everything depends on $t$. Differentiate as usual, and multiply by that variable's rate each time.",
      "explain": "$y' = frac{x'}{2sqrt x}$.",
      "id": "D8",
      "level": 1
@@ -246,6 +254,7 @@
      "keys": [
       "pi"
      ],
+     "hint": "Everything depends on $t$. Differentiate as usual, and multiply by that variable's rate each time.",
      "explain": "$y' = -frac{x'}{x^2}$.",
      "id": "D9",
      "level": 1
@@ -262,6 +271,7 @@
      "keys": [
       "pi"
      ],
+     "hint": "Everything depends on $t$. Differentiate as usual, and multiply by that variable's rate each time.",
      "explain": "$y' = (2x + 3)x'$.",
      "id": "D10",
      "level": 1
@@ -278,6 +288,7 @@
      "keys": [
       "pi"
      ],
+     "hint": "Everything depends on $t$. Differentiate as usual, and multiply by that variable's rate each time.",
      "explain": "$S' = 2pi D D'$.",
      "id": "D11",
      "level": 1
@@ -294,6 +305,7 @@
      "keys": [
       "pi"
      ],
+     "hint": "Everything depends on $t$. Differentiate as usual, and multiply by that variable's rate each time.",
      "explain": "$V' = frac{pi}{4}h^2 h'$.",
      "id": "D12",
      "level": 1
@@ -310,6 +322,7 @@
      "keys": [
       "pi"
      ],
+     "hint": "Everything depends on $t$. Differentiate as usual, and multiply by that variable's rate each time.",
      "explain": "$V' = 9pi h'$. The radius is constant, so only $h$ changes.",
      "id": "D13",
      "level": 1
@@ -323,6 +336,7 @@
       "z'"
      ],
      "label": "Right side →",
+     "hint": "Everything depends on $t$. Differentiate as usual, and multiply by that variable's rate each time.",
      "explain": "$2z z'$.",
      "id": "D23",
      "level": 1
@@ -341,6 +355,7 @@
       "tan(",
       "^"
      ],
+     "hint": "Everything depends on $t$. Differentiate as usual, and multiply by that variable's rate each time.",
      "explain": "$sec^2 θ · θ'$. The chain rule still applies to angles.",
      "id": "D24",
      "level": 1
@@ -354,6 +369,7 @@
       "x'"
      ],
      "label": "Right side →",
+     "hint": "Everything depends on $t$. Differentiate as usual, and multiply by that variable's rate each time.",
      "explain": "$-frac{100x'}{x^2}$.",
      "id": "D25",
      "level": 1
@@ -371,6 +387,7 @@
       "cos(",
       "sin("
      ],
+     "hint": "Everything depends on $t$. Differentiate as usual, and multiply by that variable's rate each time.",
      "explain": "$cos θ · θ'$.",
      "id": "D26",
      "level": 1
@@ -527,6 +544,7 @@
         "$frac{dV}{dt}$"
        ],
        "answer": 2,
+       "hint": "Look for the words \"how fast\". Which quantity is that about?",
        "explain": "You know $frac{ds}{dt}$ = 10 and want $frac{dV}{dt}$."
       },
       {
@@ -538,6 +556,7 @@
         "$V = 6s^2$"
        ],
        "answer": 0,
+       "hint": "Draw the picture and label it. Look for a right triangle, or a formula for an area or volume.",
        "explain": "Volume of a cube."
       },
       {
@@ -549,6 +568,7 @@
         "s'"
        ],
        "label": "$V'$ =",
+       "hint": "Everything changes with time, so each variable you differentiate brings its own rate, like $r'$.",
        "explain": "$V' = 3s^2 s'$."
       },
       {
@@ -556,6 +576,7 @@
        "text": "Plug in $s$ = 30 and $s'$ = 10.",
        "answer": 27000,
        "label": "$V'$ =",
+       "hint": "Put the numbers in now, after differentiating. Watch the signs of the rates.",
        "explain": "$3(900)(10)$ = 27,000 cm³/s."
       }
      ],
@@ -576,6 +597,7 @@
         "$frac{dA}{dt}$"
        ],
        "answer": 2,
+       "hint": "Look for the words \"how fast\". Which quantity is that about?",
        "explain": "The question asks how fast that quantity is changing."
       },
       {
@@ -590,6 +612,7 @@
        "keys": [
         "pi"
        ],
+       "hint": "Everything changes with time, so each variable you differentiate brings its own rate, like $r'$.",
        "explain": "$A' = 2pi r r'$."
       },
       {
@@ -598,6 +621,7 @@
        "answer": 150.796447,
        "label": "$A'$ ≈",
        "tol": 0.05,
+       "hint": "Put the numbers in now, after differentiating. Watch the signs of the rates.",
        "explain": "$2pi(8)(3) = 48pi$ ≈ 150.8 cm²/s."
       }
      ],
@@ -619,6 +643,7 @@
         "$frac{dr}{dt}$"
        ],
        "answer": 2,
+       "hint": "Look for the words \"how fast\". Which quantity is that about?",
        "explain": "The volume rate is given; the radius rate is asked."
       },
       {
@@ -626,6 +651,7 @@
        "text": "\"10 cm across\" is the diameter. What is $r$?",
        "answer": 5,
        "label": "$r$ =",
+       "hint": "The radius is half of the diameter.",
        "explain": "Radius is half the diameter: 5 cm. A classic trap."
       },
       {
@@ -640,6 +666,7 @@
        "keys": [
         "pi"
        ],
+       "hint": "Everything changes with time, so each variable you differentiate brings its own rate, like $r'$.",
        "explain": "$V' = 4pi r^2 r'$."
       },
       {
@@ -648,6 +675,7 @@
        "answer": 0.006366,
        "label": "$r'$ ≈",
        "tol": 0.0001,
+       "hint": "Put the numbers in now, after differentiating. Watch the signs of the rates.",
        "explain": "$2 = 4pi(25)r'$, so $r' = frac{1}{50pi}$ ≈ 0.00637 cm/s."
       }
      ],
@@ -672,6 +700,7 @@
        "keys": [
         "pi"
        ],
+       "hint": "Everything changes with time, so each variable you differentiate brings its own rate, like $r'$.",
        "explain": "$V' = 4pi r^2 r'$."
       },
       {
@@ -680,6 +709,7 @@
        "answer": 0.31831,
        "label": "$r'$ ≈",
        "tol": 0.001,
+       "hint": "Put in the numbers you know, then divide to get the rate alone.",
        "explain": "$100 = 100pi r'$, so $r' = frac{1}{pi}$ ≈ 0.318 cm/s."
       },
       {
@@ -694,6 +724,7 @@
        "keys": [
         "pi"
        ],
+       "hint": "Everything changes with time, so each variable you differentiate brings its own rate, like $r'$.",
        "explain": "$S' = 8pi r r'$."
       },
       {
@@ -701,6 +732,7 @@
        "text": "Plug in $r$ = 5 and the $r'$ you just found.",
        "answer": 40,
        "label": "$S'$ =",
+       "hint": "Put the numbers in now, after differentiating. Watch the signs of the rates.",
        "explain": "$8pi(5)(frac{1}{pi})$ = 40 cm²/s. Part 2 needed the answer to part 1."
       }
      ],
@@ -722,6 +754,7 @@
         "$frac{dy}{dt}$"
        ],
        "answer": 2,
+       "hint": "Look for the words \"how fast\". Which quantity is that about?",
        "explain": "$x$ is the bottom (rate given), $y$ is the top (rate asked)."
       },
       {
@@ -733,6 +766,7 @@
         "$x^2 + y^2 = 169$"
        ],
        "answer": 2,
+       "hint": "Draw the picture and label it. Look for a right triangle, or a formula for an area or volume.",
        "explain": "Pythagoras: the ladder is the hypotenuse."
       },
       {
@@ -746,6 +780,7 @@
         "y'"
        ],
        "label": "Left side →",
+       "hint": "Everything changes with time, so each variable you differentiate brings its own rate, like $r'$.",
        "explain": "$2x x' + 2y y'$ = 0."
       },
       {
@@ -753,6 +788,7 @@
        "text": "When $x$ = 5, what is $y$?",
        "answer": 12,
        "label": "$y$ =",
+       "hint": "Use the right triangle: $a^2 + b^2 = c^2$.",
        "explain": "$sqrt(169 - 25)$ = 12."
       },
       {
@@ -761,6 +797,7 @@
        "answer": -0.833333,
        "label": "$y'$ ≈",
        "tol": 0.002,
+       "hint": "Put the numbers in now, after differentiating. Watch the signs of the rates.",
        "explain": "$2(5)(2) + 2(12)y' = 0$, so $y' = -frac{20}{24} = -frac{5}{6}$ ft/s. Negative: the top is sliding **down**."
       }
      ],
@@ -782,6 +819,7 @@
         "Yes, it shrinks"
        ],
        "answer": 0,
+       "hint": "Picture the tank. As water leaves, which measurement stays the same?",
        "explain": "The tank is a cylinder: the water always has radius 3."
       },
       {
@@ -793,6 +831,7 @@
         "−2"
        ],
        "answer": 2,
+       "hint": "Is the water going in or out? That decides the sign.",
        "explain": "The volume is **decreasing**, so the rate is negative."
       },
       {
@@ -807,6 +846,7 @@
        "keys": [
         "pi"
        ],
+       "hint": "Everything changes with time, so each variable you differentiate brings its own rate, like $r'$.",
        "explain": "$V' = 9pi h'$."
       },
       {
@@ -815,6 +855,7 @@
        "answer": -0.070736,
        "label": "$h'$ ≈",
        "tol": 0.0005,
+       "hint": "Put in the numbers you know, then divide to get the rate alone.",
        "explain": "$h' = frac{-2}{9pi}$ ≈ −0.0707 m/min."
       }
      ],
@@ -836,6 +877,7 @@
         "$y'$ = 30 and $x'$ = 20"
        ],
        "answer": 2,
+       "hint": "A rate has \"per\" in its units. Something growing has a positive rate, something shrinking a negative one.",
        "explain": "Speeds are rates of change."
       },
       {
@@ -844,6 +886,7 @@
        "answer": 18.027756,
        "label": "$z$ ≈",
        "tol": 0.01,
+       "hint": "Use the right triangle: $a^2 + b^2 = c^2$.",
        "explain": "$sqrt(15^2 + 10^2) = sqrt 325$ ≈ 18.03 mi."
       },
       {
@@ -852,6 +895,7 @@
        "answer": 36.055513,
        "label": "$z'$ ≈",
        "tol": 0.02,
+       "hint": "Put the numbers in now, after differentiating. Watch the signs of the rates.",
        "explain": "$frac{10(20) + 15(30)}{18.03}$ ≈ 36.06 mi/h."
       }
      ],
@@ -873,6 +917,7 @@
         "$S = frac{4}{3}pi D^3$"
        ],
        "answer": 1,
+       "hint": "Start with $S = 4pi r^2$ and replace $r$ with $frac{D}{2}$.",
        "explain": "$4pi r^2$ with $r = frac{D}{2}$ gives $pi D^2$."
       },
       {
@@ -887,6 +932,7 @@
        "keys": [
         "pi"
        ],
+       "hint": "Everything changes with time, so each variable you differentiate brings its own rate, like $r'$.",
        "explain": "$S' = 2pi D D'$."
       },
       {
@@ -895,6 +941,7 @@
        "answer": -0.015915,
        "label": "$D'$ ≈",
        "tol": 0.0001,
+       "hint": "Put in the numbers you know, then divide to get the rate alone.",
        "explain": "$D' = frac{-1}{20pi}$ ≈ −0.0159 cm/min."
       }
      ],
@@ -916,9 +963,11 @@
         "$w' = d' = 2$, $h' = 1$"
        ],
        "answer": 1,
+       "hint": "A rate has \"per\" in its units. Something growing has a positive rate, something shrinking a negative one.",
        "explain": "Shrinking means negative."
       },
       {
+       "hint": "Everything changes with time, so each variable you differentiate brings its own rate, like $r'$.",
        "explain": "$V' = w'dh + wd'h + wdh'$.",
        "type": "mc",
        "text": "$V = wdh$. Differentiate with respect to $t$.\n$V'$ =",
@@ -935,6 +984,7 @@
        "text": "Plug in.",
        "answer": -700,
        "label": "$V'$ =",
+       "hint": "Put the numbers in now, after differentiating. Watch the signs of the rates.",
        "explain": "$-2(10)(20) + 10(-2)(20) + 10(10)(1)$ = −700 cm³/min."
       }
      ],

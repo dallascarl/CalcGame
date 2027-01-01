@@ -62,6 +62,7 @@
      "type": "tf",
      "text": "If $f$ is differentiable at $a$, then $f$ is continuous at $a$.",
      "answer": true,
+     "hint": "To have a slope at a point, the graph cannot be broken there.",
      "explain": "Differentiable implies continuous."
     },
     {
@@ -69,6 +70,7 @@
      "type": "tf",
      "text": "If $f$ is continuous at $a$, then $f$ is differentiable at $a$.",
      "answer": false,
+     "hint": "Think of $|x|$ at 0: no break, but what about the slope?",
      "explain": "$|x|$ is continuous at 0 but has a corner there, so it is not differentiable. The converse is not true."
     },
     {
@@ -89,6 +91,7 @@
       2,
       3
      ],
+     "hint": "Where could you not draw one clear tangent line with an ordinary slope?",
      "explain": "Corners, cusps, vertical tangents and breaks have no single slope. A smooth hilltop has slope 0, and $f(x) = 0$ says nothing about the slope."
     },
     {
@@ -102,6 +105,7 @@
       "increasing"
      ],
      "answer": 0,
+     "hint": "Going uphill, what sign do the slopes have?",
      "explain": "Rising graph, positive slopes."
     },
     {
@@ -115,6 +119,7 @@
       "decreasing"
      ],
      "answer": 0,
+     "hint": "Going downhill, the slopes are negative. Where does a graph sit when its heights are negative?",
      "explain": "Falling graph, negative slopes."
     },
     {
@@ -135,6 +140,7 @@
        "jerk"
       ]
      ],
+     "hint": "Each derivative asks how fast the one before it is changing.",
      "explain": "Each is the rate of change of the one before."
     },
     {
@@ -148,6 +154,7 @@
       "the derivative of $x^2$"
      ],
      "answer": 0,
+     "hint": "The little 2 means \"do it twice\".",
      "explain": "$frac{d^2y}{dx^2} = y''$: the derivative of the derivative."
     },
     {
@@ -161,6 +168,7 @@
       "neither"
      ],
      "answer": 0,
+     "hint": "$h$ shrinks away to 0. Which letter is left?",
      "explain": "$h$ goes away in the limit. What is left depends on $x$: a slope for every $x$."
     }
    ]
@@ -182,6 +190,7 @@
      "graph": "cubic",
      "fixed": true,
      "level": 1,
+     "hint": "Picture the tangent line there. Uphill is positive, downhill is negative, flat is zero.",
      "explain": "The graph is rising there, so the slope is positive."
     },
     {
@@ -197,6 +206,7 @@
      "graph": "cubic",
      "fixed": true,
      "level": 1,
+     "hint": "Picture the tangent line there. Uphill is positive, downhill is negative, flat is zero.",
      "explain": "The tangent line is flat there, so the slope is 0."
     },
     {
@@ -212,6 +222,7 @@
      "graph": "cubic",
      "fixed": true,
      "level": 1,
+     "hint": "Picture the tangent line there. Uphill is positive, downhill is negative, flat is zero.",
      "explain": "The graph is falling there, so the slope is negative."
     },
     {
@@ -227,6 +238,7 @@
      "graph": "cubic",
      "fixed": true,
      "level": 1,
+     "hint": "Picture the tangent line there. Uphill is positive, downhill is negative, flat is zero.",
      "explain": "The tangent line is flat there, so the slope is 0."
     },
     {
@@ -242,6 +254,7 @@
      "graph": "cubic",
      "fixed": true,
      "level": 1,
+     "hint": "Picture the tangent line there. Uphill is positive, downhill is negative, flat is zero.",
      "explain": "The graph is rising there, so the slope is positive."
     },
     {
@@ -257,6 +270,7 @@
      "graph": "cubic",
      "fixed": true,
      "level": 1,
+     "hint": "Picture the tangent line there. Uphill is positive, downhill is negative, flat is zero.",
      "explain": "The graph is rising there, so the slope is positive."
     },
     {
@@ -272,6 +286,7 @@
      "graph": "cubic",
      "fixed": true,
      "level": 1,
+     "hint": "Picture the tangent line there. Uphill is positive, downhill is negative, flat is zero.",
      "explain": "The graph is rising there, so the slope is positive."
     },
     {
@@ -287,6 +302,7 @@
      "graph": "hill",
      "fixed": true,
      "level": 1,
+     "hint": "Picture the tangent line there. Uphill is positive, downhill is negative, flat is zero.",
      "explain": "The graph is rising there, so the slope is positive."
     },
     {
@@ -302,6 +318,7 @@
      "graph": "hill",
      "fixed": true,
      "level": 1,
+     "hint": "Picture the tangent line there. Uphill is positive, downhill is negative, flat is zero.",
      "explain": "The graph is rising there, so the slope is positive."
     },
     {
@@ -317,6 +334,7 @@
      "graph": "hill",
      "fixed": true,
      "level": 1,
+     "hint": "Picture the tangent line there. Uphill is positive, downhill is negative, flat is zero.",
      "explain": "The tangent line is flat there, so the slope is 0."
     },
     {
@@ -332,6 +350,7 @@
      "graph": "hill",
      "fixed": true,
      "level": 1,
+     "hint": "Picture the tangent line there. Uphill is positive, downhill is negative, flat is zero.",
      "explain": "The graph is falling there, so the slope is negative."
     },
     {
@@ -347,6 +366,7 @@
      "graph": "hill",
      "fixed": true,
      "level": 1,
+     "hint": "Picture the tangent line there. Uphill is positive, downhill is negative, flat is zero.",
      "explain": "The graph is falling there, so the slope is negative."
     },
     {
@@ -362,6 +382,7 @@
      "graph": "wave",
      "fixed": true,
      "level": 1,
+     "hint": "Picture the tangent line there. Uphill is positive, downhill is negative, flat is zero.",
      "explain": "The tangent line is flat there, so the slope is 0."
     },
     {
@@ -377,6 +398,7 @@
      "graph": "wave",
      "fixed": true,
      "level": 1,
+     "hint": "Picture the tangent line there. Uphill is positive, downhill is negative, flat is zero.",
      "explain": "The graph is falling there, so the slope is negative."
     },
     {
@@ -392,6 +414,7 @@
      "graph": "wave",
      "fixed": true,
      "level": 1,
+     "hint": "Picture the tangent line there. Uphill is positive, downhill is negative, flat is zero.",
      "explain": "The tangent line is flat there, so the slope is 0."
     },
     {
@@ -407,6 +430,7 @@
      "graph": "wave",
      "fixed": true,
      "level": 1,
+     "hint": "Picture the tangent line there. Uphill is positive, downhill is negative, flat is zero.",
      "explain": "The graph is rising there, so the slope is positive."
     },
     {
@@ -422,6 +446,7 @@
      "graph": "wave",
      "fixed": true,
      "level": 1,
+     "hint": "Picture the tangent line there. Uphill is positive, downhill is negative, flat is zero.",
      "explain": "The tangent line is flat there, so the slope is 0."
     },
     {
@@ -437,6 +462,7 @@
      "graph": "wave",
      "fixed": true,
      "level": 1,
+     "hint": "Picture the tangent line there. Uphill is positive, downhill is negative, flat is zero.",
      "explain": "The graph is falling there, so the slope is negative."
     },
     {
@@ -452,6 +478,7 @@
      "graph": "wave",
      "fixed": true,
      "level": 1,
+     "hint": "Picture the tangent line there. Uphill is positive, downhill is negative, flat is zero.",
      "explain": "The tangent line is flat there, so the slope is 0."
     },
     {
@@ -466,11 +493,13 @@
      "label": "$f(x + h)$ =",
      "show": "$h^2 + 2hx + x^2$",
      "level": 1,
+     "hint": "Replace every $x$ with $(x + h)$ in parentheses, then multiply out.",
      "explain": "Replace every $x$ with $(x + h)$: $h^2 + 2hx + x^2$."
     },
     {
      "id": "A21",
      "level": 1,
+     "hint": "Replace every $x$ with $(x + h)$ in parentheses, then multiply out.",
      "explain": "Replace every $x$ with $(x + h)$: $h^2 + 2hx - 2h + x^2 - 2x + 3$.",
      "type": "mc",
      "text": "For $f(x) = x^2 - 2x + 3$, find $f(x + h)$. Multiply it out.",
@@ -485,6 +514,7 @@
     {
      "id": "A22",
      "level": 1,
+     "hint": "Replace every $x$ with $(x + h)$ in parentheses, then multiply out.",
      "explain": "Replace every $x$ with $(x + h)$: $-h^2 - 2hx + 2h - x^2 + 2x$.",
      "type": "mc",
      "text": "For $f(x) = -x^2 + 2x$, find $f(x + h)$. Multiply it out.",
@@ -499,6 +529,7 @@
     {
      "id": "A23",
      "level": 1,
+     "hint": "Replace every $x$ with $(x + h)$ in parentheses, then multiply out.",
      "explain": "Replace every $x$ with $(x + h)$: $-2h^2 - 4hx - 2x^2 + 5$.",
      "type": "mc",
      "text": "For $f(x) = -2x^2 + 5$, find $f(x + h)$. Multiply it out.",
@@ -522,6 +553,7 @@
      "label": "$f(x + h)$ =",
      "show": "$4h^2 + 8hx + 4x^2 - 3$",
      "level": 1,
+     "hint": "Replace every $x$ with $(x + h)$ in parentheses, then multiply out.",
      "explain": "Replace every $x$ with $(x + h)$: $4h^2 + 8hx + 4x^2 - 3$."
     },
     {
@@ -536,11 +568,13 @@
      "label": "$f(x + h)$ =",
      "show": "$h^2 + 2hx + h + x^2 + x$",
      "level": 1,
+     "hint": "Replace every $x$ with $(x + h)$ in parentheses, then multiply out.",
      "explain": "Replace every $x$ with $(x + h)$: $h^2 + 2hx + h + x^2 + x$."
     },
     {
      "id": "A26",
      "level": 1,
+     "hint": "Replace every $x$ with $(x + h)$ in parentheses, then multiply out.",
      "explain": "Replace every $x$ with $(x + h)$: $3h^2 + 6hx - 4h + 3x^2 - 4x + 1$.",
      "type": "mc",
      "text": "For $f(x) = 3x^2 - 4x + 1$, find $f(x + h)$. Multiply it out.",
@@ -555,6 +589,7 @@
     {
      "id": "A27",
      "level": 1,
+     "hint": "Replace every $x$ with $(x + h)$ in parentheses, then multiply out.",
      "explain": "Replace every $x$ with $(x + h)$: $2h^2 + 4hx - h + 2x^2 - x$.",
      "type": "mc",
      "text": "For $f(x) = 2x^2 - x$, find $f(x + h)$. Multiply it out.",
@@ -578,6 +613,7 @@
      "label": "$frac{f(x+h) - f(x)}{h}$ =",
      "show": "$h + 2x + 1$",
      "level": 2,
+     "hint": "Every term has an $h$. Cancel one from each.",
      "explain": "Divide each term by $h$: $h + 2x + 1$."
     },
     {
@@ -592,6 +628,7 @@
      "label": "$frac{f(x+h) - f(x)}{h}$ =",
      "show": "$-h - 2x + 2$",
      "level": 2,
+     "hint": "Every term has an $h$. Cancel one from each.",
      "explain": "Divide each term by $h$: $-h - 2x + 2$."
     },
     {
@@ -606,6 +643,7 @@
      "label": "$frac{f(x+h) - f(x)}{h}$ =",
      "show": "$-2$",
      "level": 2,
+     "hint": "Every term has an $h$. Cancel one from each.",
      "explain": "Divide each term by $h$: $-2$."
     },
     {
@@ -620,6 +658,7 @@
      "label": "$frac{f(x+h) - f(x)}{h}$ =",
      "show": "$2h + 4x$",
      "level": 2,
+     "hint": "Every term has an $h$. Cancel one from each.",
      "explain": "Divide each term by $h$: $2h + 4x$."
     },
     {
@@ -634,6 +673,7 @@
      "label": "$frac{f(x+h) - f(x)}{h}$ =",
      "show": "$2h + 4x - 1$",
      "level": 2,
+     "hint": "Every term has an $h$. Cancel one from each.",
      "explain": "Divide each term by $h$: $2h + 4x - 1$."
     },
     {
@@ -648,6 +688,7 @@
      "label": "$frac{f(x+h) - f(x)}{h}$ =",
      "show": "$4h + 8x$",
      "level": 2,
+     "hint": "Every term has an $h$. Cancel one from each.",
      "explain": "Divide each term by $h$: $4h + 8x$."
     },
     {
@@ -662,6 +703,7 @@
      "label": "$frac{f(x+h) - f(x)}{h}$ =",
      "show": "$h + 2x - 2$",
      "level": 2,
+     "hint": "Every term has an $h$. Cancel one from each.",
      "explain": "Divide each term by $h$: $h + 2x - 2$."
     },
     {
@@ -676,6 +718,7 @@
      "label": "$frac{f(x+h) - f(x)}{h}$ =",
      "show": "$h + 2x + 3$",
      "level": 2,
+     "hint": "Every term has an $h$. Cancel one from each.",
      "explain": "Divide each term by $h$: $h + 2x + 3$."
     },
     {
@@ -690,6 +733,7 @@
      "label": "$frac{f(x+h) - f(x)}{h}$ =",
      "show": "$h + 2x - 1$",
      "level": 2,
+     "hint": "Every term has an $h$. Cancel one from each.",
      "explain": "Divide each term by $h$: $h + 2x - 1$."
     },
     {
@@ -704,6 +748,7 @@
      "label": "$frac{f(x+h) - f(x)}{h}$ =",
      "show": "$3h + 6x - 4$",
      "level": 2,
+     "hint": "Every term has an $h$. Cancel one from each.",
      "explain": "Divide each term by $h$: $3h + 6x - 4$."
     },
     {
@@ -717,6 +762,7 @@
      "label": "$f'(x)$ =",
      "show": "$3x$",
      "level": 2,
+     "hint": "Let $h$ shrink to 0 and keep what is left.",
      "explain": "Every term with an $h$ goes to 0: $3x$."
     },
     {
@@ -730,6 +776,7 @@
      "label": "$f'(x)$ =",
      "show": "$6x - 5$",
      "level": 2,
+     "hint": "Let $h$ shrink to 0 and keep what is left.",
      "explain": "Every term with an $h$ goes to 0: $6x - 5$."
     },
     {
@@ -743,6 +790,7 @@
      "label": "$f'(x)$ =",
      "show": "$2 - 2x$",
      "level": 2,
+     "hint": "Let $h$ shrink to 0 and keep what is left.",
      "explain": "Every term with an $h$ goes to 0: $2 - 2x$."
     },
     {
@@ -756,6 +804,7 @@
      "label": "$f'(x)$ =",
      "show": "$4x + 2$",
      "level": 2,
+     "hint": "Let $h$ shrink to 0 and keep what is left.",
      "explain": "Every term with an $h$ goes to 0: $4x + 2$."
     },
     {
@@ -769,6 +818,7 @@
      "label": "$f'(x)$ =",
      "show": "$2x + 2$",
      "level": 2,
+     "hint": "Let $h$ shrink to 0 and keep what is left.",
      "explain": "Every term with an $h$ goes to 0: $2x + 2$."
     },
     {
@@ -782,6 +832,7 @@
      "label": "$f'(x)$ =",
      "show": "$6x - 1$",
      "level": 2,
+     "hint": "Let $h$ shrink to 0 and keep what is left.",
      "explain": "Every term with an $h$ goes to 0: $6x - 1$."
     },
     {
@@ -795,6 +846,7 @@
      "label": "$f'(x)$ =",
      "show": "$2 - 2x$",
      "level": 2,
+     "hint": "Let $h$ shrink to 0 and keep what is left.",
      "explain": "Every term with an $h$ goes to 0: $2 - 2x$."
     },
     {
@@ -808,6 +860,7 @@
      "label": "$f'(x)$ =",
      "show": "$2x - 5$",
      "level": 2,
+     "hint": "Let $h$ shrink to 0 and keep what is left.",
      "explain": "Every term with an $h$ goes to 0: $2x - 5$."
     },
     {
@@ -822,6 +875,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "The derivative of position is velocity, and the derivative of velocity is acceleration.",
      "explain": "$s'$ is velocity, $s''$ (or $v'$) is acceleration."
     },
     {
@@ -836,6 +890,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "The derivative of position is velocity, and the derivative of velocity is acceleration.",
      "explain": "$s'$ is velocity, $s''$ (or $v'$) is acceleration."
     },
     {
@@ -850,6 +905,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "The derivative of position is velocity, and the derivative of velocity is acceleration.",
      "explain": "$s'$ is velocity, $s''$ (or $v'$) is acceleration."
     },
     {
@@ -864,6 +920,7 @@
      ],
      "answer": 0,
      "level": 2,
+     "hint": "The derivative of position is velocity, and the derivative of velocity is acceleration.",
      "explain": "$s'$ is velocity, $s''$ (or $v'$) is acceleration."
     },
     {
@@ -882,7 +939,8 @@
        ],
        "label": "$f(x + h)$ =",
        "show": "$2h^2 + 4hx + 2x^2 + 1$",
-       "work": "$f(x + h) = 2h^2 + 4hx + 2x^2 + 1$"
+       "work": "$f(x + h) = 2h^2 + 4hx + 2x^2 + 1$",
+       "hint": "Replace every $x$ with $(x + h)$, in parentheses, then multiply out."
       },
       {
        "id": "W50.2",
@@ -895,7 +953,8 @@
        ],
        "label": "$f(x+h) - f(x)$ =",
        "show": "$2h^2 + 4hx$",
-       "work": "$f(x+h) - f(x) = 2h^2 + 4hx$"
+       "work": "$f(x+h) - f(x) = 2h^2 + 4hx$",
+       "hint": "Put $f$ of the point in parentheses so the minus sign reaches every term. Everything without an $h$ should cancel."
       },
       {
        "id": "W50.3",
@@ -908,7 +967,8 @@
        ],
        "label": "$frac{f(x+h) - f(x)}{h}$ =",
        "show": "$2h + 4x$",
-       "work": "$frac{f(x+h) - f(x)}{h} = 2h + 4x$"
+       "work": "$frac{f(x+h) - f(x)}{h} = 2h + 4x$",
+       "hint": "Every term left has an $h$ in it. Factor out one $h$ and cancel it."
       },
       {
        "id": "W50.4",
@@ -920,7 +980,8 @@
        ],
        "label": "$f'(x)$ =",
        "show": "$4x$",
-       "work": "$f'(x) = 4x$"
+       "work": "$f'(x) = 4x$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,
@@ -942,7 +1003,8 @@
         "$-h^1 - 2hx + 2h - x^2 + 2x$",
         "$-h^2 - 2hx + 2h - x^2$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Replace every $x$ with $(x + h)$, in parentheses, then multiply out."
       },
       {
        "id": "W51.2",
@@ -955,7 +1017,8 @@
        ],
        "label": "$f(x+h) - f(x)$ =",
        "show": "$-h^2 - 2hx + 2h$",
-       "work": "$f(x+h) - f(x) = -h^2 - 2hx + 2h$"
+       "work": "$f(x+h) - f(x) = -h^2 - 2hx + 2h$",
+       "hint": "Put $f$ of the point in parentheses so the minus sign reaches every term. Everything without an $h$ should cancel."
       },
       {
        "id": "W51.3",
@@ -968,7 +1031,8 @@
        ],
        "label": "$frac{f(x+h) - f(x)}{h}$ =",
        "show": "$-h - 2x + 2$",
-       "work": "$frac{f(x+h) - f(x)}{h} = -h - 2x + 2$"
+       "work": "$frac{f(x+h) - f(x)}{h} = -h - 2x + 2$",
+       "hint": "Every term left has an $h$ in it. Factor out one $h$ and cancel it."
       },
       {
        "id": "W51.4",
@@ -980,7 +1044,8 @@
        ],
        "label": "$f'(x)$ =",
        "show": "$2 - 2x$",
-       "work": "$f'(x) = 2 - 2x$"
+       "work": "$f'(x) = 2 - 2x$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,
@@ -1002,7 +1067,8 @@
        ],
        "label": "$f(x + h)$ =",
        "show": "$3h + 3x + 1$",
-       "work": "$f(x + h) = 3h + 3x + 1$"
+       "work": "$f(x + h) = 3h + 3x + 1$",
+       "hint": "Replace every $x$ with $(x + h)$, in parentheses, then multiply out."
       },
       {
        "id": "W52.2",
@@ -1015,7 +1081,8 @@
        ],
        "label": "$f(x+h) - f(x)$ =",
        "show": "$3h$",
-       "work": "$f(x+h) - f(x) = 3h$"
+       "work": "$f(x+h) - f(x) = 3h$",
+       "hint": "Put $f$ of the point in parentheses so the minus sign reaches every term. Everything without an $h$ should cancel."
       },
       {
        "id": "W52.3",
@@ -1028,7 +1095,8 @@
        ],
        "label": "$frac{f(x+h) - f(x)}{h}$ =",
        "show": "$3$",
-       "work": "$frac{f(x+h) - f(x)}{h} = 3$"
+       "work": "$frac{f(x+h) - f(x)}{h} = 3$",
+       "hint": "Every term left has an $h$ in it. Factor out one $h$ and cancel it."
       },
       {
        "id": "W52.4",
@@ -1040,7 +1108,8 @@
        ],
        "label": "$f'(x)$ =",
        "show": "$3$",
-       "work": "$f'(x) = 3$"
+       "work": "$f'(x) = 3$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,
@@ -1062,7 +1131,8 @@
        ],
        "label": "$f(x + h)$ =",
        "show": "$h^2 + 2hx + x^2$",
-       "work": "$f(x + h) = h^2 + 2hx + x^2$"
+       "work": "$f(x + h) = h^2 + 2hx + x^2$",
+       "hint": "Replace every $x$ with $(x + h)$, in parentheses, then multiply out."
       },
       {
        "id": "W53.2",
@@ -1075,7 +1145,8 @@
        ],
        "label": "$f(x+h) - f(x)$ =",
        "show": "$h^2 + 2hx$",
-       "work": "$f(x+h) - f(x) = h^2 + 2hx$"
+       "work": "$f(x+h) - f(x) = h^2 + 2hx$",
+       "hint": "Put $f$ of the point in parentheses so the minus sign reaches every term. Everything without an $h$ should cancel."
       },
       {
        "id": "W53.3",
@@ -1088,7 +1159,8 @@
        ],
        "label": "$frac{f(x+h) - f(x)}{h}$ =",
        "show": "$h + 2x$",
-       "work": "$frac{f(x+h) - f(x)}{h} = h + 2x$"
+       "work": "$frac{f(x+h) - f(x)}{h} = h + 2x$",
+       "hint": "Every term left has an $h$ in it. Factor out one $h$ and cancel it."
       },
       {
        "id": "W53.4",
@@ -1100,7 +1172,8 @@
        ],
        "label": "$f'(x)$ =",
        "show": "$2x$",
-       "work": "$f'(x) = 2x$"
+       "work": "$f'(x) = 2x$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,
@@ -1122,7 +1195,8 @@
         "$3h^2 + 5hx - 4h + 3x^2 - 4x + 1$",
         "$3h^2 + 6hx - 4h + 3x - 4x + 1$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Replace every $x$ with $(x + h)$, in parentheses, then multiply out."
       },
       {
        "id": "W54.2",
@@ -1135,7 +1209,8 @@
        ],
        "label": "$f(x+h) - f(x)$ =",
        "show": "$3h^2 + 6hx - 4h$",
-       "work": "$f(x+h) - f(x) = 3h^2 + 6hx - 4h$"
+       "work": "$f(x+h) - f(x) = 3h^2 + 6hx - 4h$",
+       "hint": "Put $f$ of the point in parentheses so the minus sign reaches every term. Everything without an $h$ should cancel."
       },
       {
        "id": "W54.3",
@@ -1148,7 +1223,8 @@
        ],
        "label": "$frac{f(x+h) - f(x)}{h}$ =",
        "show": "$3h + 6x - 4$",
-       "work": "$frac{f(x+h) - f(x)}{h} = 3h + 6x - 4$"
+       "work": "$frac{f(x+h) - f(x)}{h} = 3h + 6x - 4$",
+       "hint": "Every term left has an $h$ in it. Factor out one $h$ and cancel it."
       },
       {
        "id": "W54.4",
@@ -1160,7 +1236,8 @@
        ],
        "label": "$f'(x)$ =",
        "show": "$6x - 4$",
-       "work": "$f'(x) = 6x - 4$"
+       "work": "$f'(x) = 6x - 4$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,
@@ -1182,7 +1259,8 @@
         "$h^2 + 2hx + 3h + x^1 + 3x - 2$",
         "$h^2 + 2hx + 3h + x^2 + 3x$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Replace every $x$ with $(x + h)$, in parentheses, then multiply out."
       },
       {
        "id": "W55.2",
@@ -1195,7 +1273,8 @@
        ],
        "label": "$f(x+h) - f(x)$ =",
        "show": "$h^2 + 2hx + 3h$",
-       "work": "$f(x+h) - f(x) = h^2 + 2hx + 3h$"
+       "work": "$f(x+h) - f(x) = h^2 + 2hx + 3h$",
+       "hint": "Put $f$ of the point in parentheses so the minus sign reaches every term. Everything without an $h$ should cancel."
       },
       {
        "id": "W55.3",
@@ -1208,7 +1287,8 @@
        ],
        "label": "$frac{f(x+h) - f(x)}{h}$ =",
        "show": "$h + 2x + 3$",
-       "work": "$frac{f(x+h) - f(x)}{h} = h + 2x + 3$"
+       "work": "$frac{f(x+h) - f(x)}{h} = h + 2x + 3$",
+       "hint": "Every term left has an $h$ in it. Factor out one $h$ and cancel it."
       },
       {
        "id": "W55.4",
@@ -1220,7 +1300,8 @@
        ],
        "label": "$f'(x)$ =",
        "show": "$2x + 3$",
-       "work": "$f'(x) = 2x + 3$"
+       "work": "$f'(x) = 2x + 3$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,
@@ -1242,7 +1323,8 @@
        ],
        "label": "$f(x + h)$ =",
        "show": "$4h^2 + 8hx + 4x^2 - 3$",
-       "work": "$f(x + h) = 4h^2 + 8hx + 4x^2 - 3$"
+       "work": "$f(x + h) = 4h^2 + 8hx + 4x^2 - 3$",
+       "hint": "Replace every $x$ with $(x + h)$, in parentheses, then multiply out."
       },
       {
        "id": "W56.2",
@@ -1255,7 +1337,8 @@
        ],
        "label": "$f(x+h) - f(x)$ =",
        "show": "$4h^2 + 8hx$",
-       "work": "$f(x+h) - f(x) = 4h^2 + 8hx$"
+       "work": "$f(x+h) - f(x) = 4h^2 + 8hx$",
+       "hint": "Put $f$ of the point in parentheses so the minus sign reaches every term. Everything without an $h$ should cancel."
       },
       {
        "id": "W56.3",
@@ -1268,7 +1351,8 @@
        ],
        "label": "$frac{f(x+h) - f(x)}{h}$ =",
        "show": "$4h + 8x$",
-       "work": "$frac{f(x+h) - f(x)}{h} = 4h + 8x$"
+       "work": "$frac{f(x+h) - f(x)}{h} = 4h + 8x$",
+       "hint": "Every term left has an $h$ in it. Factor out one $h$ and cancel it."
       },
       {
        "id": "W56.4",
@@ -1280,7 +1364,8 @@
        ],
        "label": "$f'(x)$ =",
        "show": "$8x$",
-       "work": "$f'(x) = 8x$"
+       "work": "$f'(x) = 8x$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,
@@ -1302,7 +1387,8 @@
        ],
        "label": "$f(x + h)$ =",
        "show": "$2h^2 + 4hx + 2x^2 + 1$",
-       "work": "$f(x + h) = 2h^2 + 4hx + 2x^2 + 1$"
+       "work": "$f(x + h) = 2h^2 + 4hx + 2x^2 + 1$",
+       "hint": "Replace every $x$ with $(x + h)$, in parentheses, then multiply out."
       },
       {
        "id": "W57.2",
@@ -1315,7 +1401,8 @@
        ],
        "label": "$f(x+h) - f(x)$ =",
        "show": "$2h^2 + 4hx$",
-       "work": "$f(x+h) - f(x) = 2h^2 + 4hx$"
+       "work": "$f(x+h) - f(x) = 2h^2 + 4hx$",
+       "hint": "Put $f$ of the point in parentheses so the minus sign reaches every term. Everything without an $h$ should cancel."
       },
       {
        "id": "W57.3",
@@ -1328,7 +1415,8 @@
        ],
        "label": "$frac{f(x+h) - f(x)}{h}$ =",
        "show": "$2h + 4x$",
-       "work": "$frac{f(x+h) - f(x)}{h} = 2h + 4x$"
+       "work": "$frac{f(x+h) - f(x)}{h} = 2h + 4x$",
+       "hint": "Every term left has an $h$ in it. Factor out one $h$ and cancel it."
       },
       {
        "id": "W57.4",
@@ -1340,7 +1428,8 @@
        ],
        "label": "$f'(x)$ =",
        "show": "$4x$",
-       "work": "$f'(x) = 4x$"
+       "work": "$f'(x) = 4x$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,
@@ -1362,7 +1451,8 @@
         "$-h^2 - 2hx + 2h - x^2 + 1x$",
         "$- 2hx + 2h - x^2 + 2x$"
        ],
-       "answer": 0
+       "answer": 0,
+       "hint": "Replace every $x$ with $(x + h)$, in parentheses, then multiply out."
       },
       {
        "id": "W58.2",
@@ -1375,7 +1465,8 @@
        ],
        "label": "$f(x+h) - f(x)$ =",
        "show": "$-h^2 - 2hx + 2h$",
-       "work": "$f(x+h) - f(x) = -h^2 - 2hx + 2h$"
+       "work": "$f(x+h) - f(x) = -h^2 - 2hx + 2h$",
+       "hint": "Put $f$ of the point in parentheses so the minus sign reaches every term. Everything without an $h$ should cancel."
       },
       {
        "id": "W58.3",
@@ -1388,7 +1479,8 @@
        ],
        "label": "$frac{f(x+h) - f(x)}{h}$ =",
        "show": "$-h - 2x + 2$",
-       "work": "$frac{f(x+h) - f(x)}{h} = -h - 2x + 2$"
+       "work": "$frac{f(x+h) - f(x)}{h} = -h - 2x + 2$",
+       "hint": "Every term left has an $h$ in it. Factor out one $h$ and cancel it."
       },
       {
        "id": "W58.4",
@@ -1400,7 +1492,8 @@
        ],
        "label": "$f'(x)$ =",
        "show": "$2 - 2x$",
-       "work": "$f'(x) = 2 - 2x$"
+       "work": "$f'(x) = 2 - 2x$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,
@@ -1422,7 +1515,8 @@
        ],
        "label": "$f(x + h)$ =",
        "show": "$3h + 3x + 1$",
-       "work": "$f(x + h) = 3h + 3x + 1$"
+       "work": "$f(x + h) = 3h + 3x + 1$",
+       "hint": "Replace every $x$ with $(x + h)$, in parentheses, then multiply out."
       },
       {
        "id": "W59.2",
@@ -1435,7 +1529,8 @@
        ],
        "label": "$f(x+h) - f(x)$ =",
        "show": "$3h$",
-       "work": "$f(x+h) - f(x) = 3h$"
+       "work": "$f(x+h) - f(x) = 3h$",
+       "hint": "Put $f$ of the point in parentheses so the minus sign reaches every term. Everything without an $h$ should cancel."
       },
       {
        "id": "W59.3",
@@ -1448,7 +1543,8 @@
        ],
        "label": "$frac{f(x+h) - f(x)}{h}$ =",
        "show": "$3$",
-       "work": "$frac{f(x+h) - f(x)}{h} = 3$"
+       "work": "$frac{f(x+h) - f(x)}{h} = 3$",
+       "hint": "Every term left has an $h$ in it. Factor out one $h$ and cancel it."
       },
       {
        "id": "W59.4",
@@ -1460,7 +1556,8 @@
        ],
        "label": "$f'(x)$ =",
        "show": "$3$",
-       "work": "$f'(x) = 3$"
+       "work": "$f'(x) = 3$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,
@@ -1482,7 +1579,8 @@
         "$0$"
        ],
        "answer": 0,
-       "work": "$f(x+h) - f(x) = frac{-1h}{x(x + h)}$"
+       "work": "$f(x+h) - f(x) = frac{-1h}{x(x + h)}$",
+       "hint": "Multiply the small bottoms together to get a common denominator."
       },
       {
        "id": "R60.2",
@@ -1495,7 +1593,8 @@
        ],
        "label": "$frac{f(x+h) - f(x)}{h}$ =",
        "show": "$-frac{1}{x(x + h)}$",
-       "work": "$frac{f(x+h) - f(x)}{h} = frac{-1}{x(x + h)}$"
+       "work": "$frac{f(x+h) - f(x)}{h} = frac{-1}{x(x + h)}$",
+       "hint": "Every term left has an $h$ in it. Factor out one $h$ and cancel it."
       },
       {
        "id": "R60.3",
@@ -1507,7 +1606,8 @@
        ],
        "label": "$f'(x)$ =",
        "show": "$-frac{1}{x^2}$",
-       "work": "$f'(x) = -frac{1}{x^2}$"
+       "work": "$f'(x) = -frac{1}{x^2}$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,
@@ -1529,7 +1629,8 @@
         "$0$"
        ],
        "answer": 0,
-       "work": "$f(x+h) - f(x) = frac{-2h}{x(x + h)}$"
+       "work": "$f(x+h) - f(x) = frac{-2h}{x(x + h)}$",
+       "hint": "Multiply the small bottoms together to get a common denominator."
       },
       {
        "id": "R61.2",
@@ -1542,7 +1643,8 @@
        ],
        "label": "$frac{f(x+h) - f(x)}{h}$ =",
        "show": "$-frac{2}{x(x + h)}$",
-       "work": "$frac{f(x+h) - f(x)}{h} = frac{-2}{x(x + h)}$"
+       "work": "$frac{f(x+h) - f(x)}{h} = frac{-2}{x(x + h)}$",
+       "hint": "Every term left has an $h$ in it. Factor out one $h$ and cancel it."
       },
       {
        "id": "R61.3",
@@ -1554,7 +1656,8 @@
        ],
        "label": "$f'(x)$ =",
        "show": "$-frac{2}{x^2}$",
-       "work": "$f'(x) = -frac{2}{x^2}$"
+       "work": "$f'(x) = -frac{2}{x^2}$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,
@@ -1576,7 +1679,8 @@
         "$0$"
        ],
        "answer": 0,
-       "work": "$f(x+h) - f(x) = frac{-3h}{x(x + h)}$"
+       "work": "$f(x+h) - f(x) = frac{-3h}{x(x + h)}$",
+       "hint": "Multiply the small bottoms together to get a common denominator."
       },
       {
        "id": "R62.2",
@@ -1589,7 +1693,8 @@
        ],
        "label": "$frac{f(x+h) - f(x)}{h}$ =",
        "show": "$-frac{3}{x(x + h)}$",
-       "work": "$frac{f(x+h) - f(x)}{h} = frac{-3}{x(x + h)}$"
+       "work": "$frac{f(x+h) - f(x)}{h} = frac{-3}{x(x + h)}$",
+       "hint": "Every term left has an $h$ in it. Factor out one $h$ and cancel it."
       },
       {
        "id": "R62.3",
@@ -1601,7 +1706,8 @@
        ],
        "label": "$f'(x)$ =",
        "show": "$-frac{3}{x^2}$",
-       "work": "$f'(x) = -frac{3}{x^2}$"
+       "work": "$f'(x) = -frac{3}{x^2}$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,
@@ -1623,7 +1729,8 @@
         "$h^2$"
        ],
        "answer": 0,
-       "work": "$(sqrt(x+h) - sqrt(x))(sqrt(x+h) + sqrt(x)) = h$"
+       "work": "$(sqrt(x+h) - sqrt(x))(sqrt(x+h) + sqrt(x)) = h$",
+       "hint": "Use $(A - B)(A + B) = A^2 - B^2$. Squaring a square root removes it."
       },
       {
        "id": "R63.2",
@@ -1636,7 +1743,8 @@
         "$1$"
        ],
        "answer": 0,
-       "work": "$frac{1}{sqrt(x+h) + sqrt(x)}$"
+       "work": "$frac{1}{sqrt(x+h) + sqrt(x)}$",
+       "hint": "Each term has an $h$. Cancel one from each, and leave everything else."
       },
       {
        "id": "R63.3",
@@ -1651,7 +1759,8 @@
        ],
        "label": "$f'(x)$ =",
        "show": "$frac{1}{2sqrt(x)}$",
-       "work": "$f'(x) = frac{1}{2sqrt(x)}$"
+       "work": "$f'(x) = frac{1}{2sqrt(x)}$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,
@@ -1673,7 +1782,8 @@
         "$h^2$"
        ],
        "answer": 0,
-       "work": "$(sqrt(x+h) - sqrt(x))(sqrt(x+h) + sqrt(x)) = h$"
+       "work": "$(sqrt(x+h) - sqrt(x))(sqrt(x+h) + sqrt(x)) = h$",
+       "hint": "Use $(A - B)(A + B) = A^2 - B^2$. Squaring a square root removes it."
       },
       {
        "id": "R64.2",
@@ -1686,7 +1796,8 @@
         "$1$"
        ],
        "answer": 0,
-       "work": "$frac{1}{sqrt(x+h) + sqrt(x)}$"
+       "work": "$frac{1}{sqrt(x+h) + sqrt(x)}$",
+       "hint": "Each term has an $h$. Cancel one from each, and leave everything else."
       },
       {
        "id": "R64.3",
@@ -1701,7 +1812,8 @@
        ],
        "label": "$f'(x)$ =",
        "show": "$frac{3}{2sqrt(x)}$",
-       "work": "$f'(x) = frac{3}{2sqrt(x)}$"
+       "work": "$f'(x) = frac{3}{2sqrt(x)}$",
+       "hint": "Nothing is divided by $h$ any more, so put in $h = 0$."
       }
      ],
      "level": 3,

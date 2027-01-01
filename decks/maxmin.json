@@ -276,6 +276,7 @@
      "type": "tf",
      "text": "The absolute maximum of a function is an $x$-value.",
      "answer": false,
+     "hint": "Is the maximum the height or the place where it happens?",
      "explain": "The absolute maximum is a height, a $y$-value. The $x$-value is where it **occurs**."
     },
     {
@@ -289,6 +290,7 @@
       "$f$ is increasing on the interval"
      ],
      "answer": 0,
+     "hint": "There is one condition on the function and one on the interval.",
      "explain": "The EVT needs a continuous function on a closed interval $[a, b]$."
     },
     {
@@ -296,6 +298,7 @@
      "type": "tf",
      "text": "The EVT applies to $f(x) = x^2$ on the open interval $(0, 3)$.",
      "answer": false,
+     "hint": "Check the brackets. Are the endpoints included?",
      "explain": "The interval is open, not closed, so the theorem does not apply."
     },
     {
@@ -303,6 +306,7 @@
      "type": "tf",
      "text": "If the conditions of the EVT are not met, the function cannot have an absolute maximum.",
      "answer": false,
+     "hint": "If a guarantee does not apply, does that mean it can never happen?",
      "explain": "The theorem only promises something when its conditions hold. Without them, a function may or may not have a maximum."
     },
     {
@@ -316,6 +320,7 @@
       "$f''(x) = 0$"
      ],
      "answer": 0,
+     "hint": "A max or min can be at a flat spot or at a sharp point.",
      "explain": "Critical points are where the derivative is 0 or does not exist."
     },
     {
@@ -323,6 +328,7 @@
      "type": "tf",
      "text": "If $f'(c) = 0$, then $f$ has a local maximum or local minimum at $c$.",
      "answer": false,
+     "hint": "Think of $x^3$ at 0: flat, but is it a high or low point?",
      "explain": "Fermat's Theorem does not work in reverse. $f(x) = x^3$ has $f'(0) = 0$ and no max or min."
     },
     {
@@ -330,6 +336,7 @@
      "type": "tf",
      "text": "$f(x) = |x|$ has a local minimum at $x = 0$, so Fermat's Theorem says $f'(0) = 0$.",
      "answer": false,
+     "hint": "Fermat's Theorem needs $f'(c)$ to exist. Does $|x|$ have a slope at 0?",
      "explain": "$|x|$ is not differentiable at 0, so Fermat's Theorem does not apply. The point $x = 0$ is critical because $f'(0)$ does not exist."
     },
     {
@@ -337,6 +344,7 @@
      "type": "tf",
      "text": "To find the absolute maximum on $[a, b]$, you only need to check the critical points. The endpoints do not matter.",
      "answer": false,
+     "hint": "Picture a line going uphill. Where is its highest point?",
      "explain": "The highest point can be at an endpoint, so you must test the endpoints too."
     }
    ]
@@ -350,6 +358,7 @@
      "type": "tf",
      "text": "Global maximum and absolute maximum mean the same thing.",
      "answer": true,
+     "hint": "\"Absolute\" and \"global\" both mean compared with every other point.",
      "explain": "They are two names for the highest point on the graph.",
      "level": 1
     },
@@ -364,6 +373,7 @@
       "$f(x) = tan x$ on $[0, pi]$"
      ],
      "answer": 2,
+     "hint": "Check both conditions: continuous, and a closed interval.",
      "explain": "$x^3$ is continuous on the closed interval $[-2, 2]$. The first has an open interval, $1/x$ is undefined at 0, and $tan x$ is undefined at $pi/2$.",
      "level": 1
     },
@@ -372,6 +382,7 @@
      "type": "tf",
      "text": "A function that is continuous on $[a, b]$ must have both an absolute maximum and an absolute minimum on $[a, b]$.",
      "answer": true,
+     "hint": "This is what the Extreme Value Theorem promises.",
      "explain": "That is exactly the Extreme Value Theorem.",
      "level": 1
     },
@@ -380,6 +391,7 @@
      "type": "tf",
      "text": "A local maximum is always the highest point on the whole graph.",
      "answer": false,
+     "hint": "\"Local\" means compared with nearby points.",
      "explain": "A local maximum only has to be higher than the points near it.",
      "level": 1
     },
@@ -388,6 +400,7 @@
      "type": "tf",
      "text": "The absolute maximum of a continuous function on $[a, b]$ can occur at an endpoint.",
      "answer": true,
+     "hint": "Picture a line going uphill on $[0, 1]$. Where is it highest?",
      "explain": "The highest point can be at either end, as with $f(x) = x^2 + 1$ on $[-2, 2]$.",
      "level": 1
     },
@@ -396,6 +409,7 @@
      "type": "tf",
      "text": "A critical point can occur where $f'(x)$ does not exist.",
      "answer": true,
+     "hint": "Think of $|x|$ at 0.",
      "explain": "Sharp corners, cusps, and vertical tangents are critical points as long as $f$ is defined there.",
      "level": 1
     },
@@ -404,6 +418,7 @@
      "type": "tf",
      "text": "If $f$ has a local minimum at $c$ and $f$ is differentiable at $c$, then $f'(c) = 0$.",
      "answer": true,
+     "hint": "This is Fermat's Theorem. Are its conditions met?",
      "explain": "That is Fermat's Theorem.",
      "level": 1
     },
@@ -418,6 +433,7 @@
       "$x = 0$ is not a critical point"
      ],
      "answer": 0,
+     "hint": "Look at $x^3$ just left and just right of 0.",
      "explain": "A flat tangent makes it a critical point, but that is only a suspect. For $x^3$ the graph keeps climbing, so it is neither.",
      "level": 1
     },
@@ -432,6 +448,7 @@
       "jumps in the graph"
      ],
      "answer": 0,
+     "hint": "Peaks and valleys happen where the slope is 0 or does not exist.",
      "explain": "Local maxes and mins can only hide at critical points.",
      "level": 1
     },
@@ -449,6 +466,7 @@
       "local",
       "zeros"
      ],
+     "hint": "Which $x$-values are on the list of candidates? What do you compare at the end?",
      "explain": "Test every critical point and both endpoints. The largest value is the max and the smallest value is the min.",
      "level": 1
     },
@@ -464,6 +482,7 @@
       "Neither one"
      ],
      "answer": 0,
+     "hint": "Picture the graph. Is there a highest height it actually reaches? A lowest?",
      "explain": "The graph rises to 1 and falls to $-1$ over and over. The absolute maximum is 1 and the absolute minimum is $-1$.",
      "level": 1
     },
@@ -479,6 +498,7 @@
       "Neither one"
      ],
      "answer": 3,
+     "hint": "Picture the graph. Is there a highest height it actually reaches? A lowest?",
      "explain": "The graph climbs forever to the right and falls forever to the left.",
      "level": 1
     },
@@ -494,6 +514,7 @@
       "Neither one"
      ],
      "answer": 1,
+     "hint": "Picture the graph. Is there a highest height it actually reaches? A lowest?",
      "explain": "The highest point is $(0, 1)$. The graph only gets closer to 0 on the sides, so there is no lowest point.",
      "level": 1
     },
@@ -503,6 +524,7 @@
      "graph": "Eb",
      "ask": "absmax",
      "answer": 1,
+     "hint": "Find the highest or lowest point the graph actually reaches. An open circle is not reached. Check if the question wants the height or the $x$-value.",
      "explain": "The top of the hill is $(0, 1)$. The maximum is a height, so the answer is 1.",
      "level": 1
     },
@@ -512,6 +534,7 @@
      "graph": "Ec",
      "ask": "absmax",
      "answer": 1,
+     "hint": "Find the highest or lowest point the graph actually reaches. An open circle is not reached. Check if the question wants the height or the $x$-value.",
      "explain": "The graph peaks at height 1 many times. The absolute maximum is 1.",
      "level": 1
     },
@@ -521,6 +544,7 @@
      "graph": "Ec",
      "ask": "absmin",
      "answer": -1,
+     "hint": "Find the highest or lowest point the graph actually reaches. An open circle is not reached. Check if the question wants the height or the $x$-value.",
      "explain": "The graph bottoms out at height $-1$ many times. The absolute minimum is $-1$.",
      "level": 1
     },
@@ -530,6 +554,7 @@
      "graph": "Ee",
      "ask": "argmax",
      "answer": 5,
+     "hint": "Find the highest or lowest point the graph actually reaches. An open circle is not reached. Check if the question wants the height or the $x$-value.",
      "explain": "The highest point is $(5, 9)$. It occurs at $x = 5$.",
      "level": 1
     },
@@ -539,6 +564,7 @@
      "graph": "Ee",
      "ask": "argmin",
      "answer": 2,
+     "hint": "Find the highest or lowest point the graph actually reaches. An open circle is not reached. Check if the question wants the height or the $x$-value.",
      "explain": "The lowest point is $(2, 0)$. It occurs at $x = 2$.",
      "level": 1
     },
@@ -548,6 +574,7 @@
      "graph": "P1",
      "ask": "absmax",
      "answer": 3,
+     "hint": "Find the highest or lowest point the graph actually reaches. An open circle is not reached. Check if the question wants the height or the $x$-value.",
      "explain": "The top of the hill is $(1, 3)$. The absolute maximum is 3.",
      "level": 1
     },
@@ -557,6 +584,7 @@
      "graph": "P1",
      "ask": "argmax",
      "answer": 1,
+     "hint": "Find the highest or lowest point the graph actually reaches. An open circle is not reached. Check if the question wants the height or the $x$-value.",
      "explain": "The top of the hill is $(1, 3)$. It occurs at $x = 1$.",
      "level": 1
     },
@@ -566,6 +594,7 @@
      "graph": "P1",
      "ask": "absmin",
      "answer": -1,
+     "hint": "Find the highest or lowest point the graph actually reaches. An open circle is not reached. Check if the question wants the height or the $x$-value.",
      "explain": "The left end $(-1, -1)$ is lower than the right end. The absolute minimum is $-1$.",
      "level": 1
     },
@@ -575,6 +604,7 @@
      "graph": "P1",
      "ask": "argmin",
      "answer": -1,
+     "hint": "Find the highest or lowest point the graph actually reaches. An open circle is not reached. Check if the question wants the height or the $x$-value.",
      "explain": "The lowest point is the left end $(-1, -1)$. It occurs at $x = -1$.",
      "level": 1
     },
@@ -584,6 +614,7 @@
      "graph": "P2",
      "ask": "absmin",
      "answer": "NONE",
+     "hint": "Find the highest or lowest point the graph actually reaches. An open circle is not reached. Check if the question wants the height or the $x$-value.",
      "explain": "The graph heads toward the open circle at $(0, 0)$ but never reaches it. There is no absolute minimum.",
      "level": 1
     },
@@ -593,6 +624,7 @@
      "graph": "P2",
      "ask": "absmax",
      "answer": "NONE",
+     "hint": "Find the highest or lowest point the graph actually reaches. An open circle is not reached. Check if the question wants the height or the $x$-value.",
      "explain": "The graph heads toward the open circle at height 9 but never reaches it. There is no absolute maximum.",
      "level": 1
     },
@@ -602,6 +634,7 @@
      "graph": "Ed",
      "ask": "absmax",
      "answer": 2,
+     "hint": "Find the highest or lowest point the graph actually reaches. An open circle is not reached. Check if the question wants the height or the $x$-value.",
      "explain": "The highest point is the filled point $(0, 2)$. The absolute maximum is 2.",
      "level": 1
     },
@@ -611,6 +644,7 @@
      "graph": "Ed",
      "ask": "argmax",
      "answer": 0,
+     "hint": "Find the highest or lowest point the graph actually reaches. An open circle is not reached. Check if the question wants the height or the $x$-value.",
      "explain": "The highest point is $(0, 2)$. It occurs at $x = 0$.",
      "level": 1
     },
@@ -620,6 +654,7 @@
      "graph": "Ed",
      "ask": "absmin",
      "answer": "NONE",
+     "hint": "Find the highest or lowest point the graph actually reaches. An open circle is not reached. Check if the question wants the height or the $x$-value.",
      "explain": "The left piece heads down toward the open circle at height $-2$ but never reaches it, and the filled point is higher. There is no absolute minimum.",
      "level": 1
     },
@@ -629,6 +664,7 @@
      "graph": "Ef",
      "ask": "absmin",
      "answer": 0,
+     "hint": "Find the highest or lowest point the graph actually reaches. An open circle is not reached. Check if the question wants the height or the $x$-value.",
      "explain": "The lowest point is $(0, 0)$ where the graph starts.",
      "level": 1
     },
@@ -638,6 +674,7 @@
      "graph": "Ef",
      "ask": "absmax",
      "answer": "NONE",
+     "hint": "Find the highest or lowest point the graph actually reaches. An open circle is not reached. Check if the question wants the height or the $x$-value.",
      "explain": "The graph shoots upward near the dashed line, so there is no highest point.",
      "level": 1
     },
@@ -647,6 +684,7 @@
      "graph": "Ea",
      "ask": "absmax",
      "answer": "NONE",
+     "hint": "Find the highest or lowest point the graph actually reaches. An open circle is not reached. Check if the question wants the height or the $x$-value.",
      "explain": "The graph climbs forever to the right, so there is no absolute maximum.",
      "level": 1
     },
@@ -656,6 +694,7 @@
      "graph": "H1",
      "ask": "absmax",
      "answer": "NONE",
+     "hint": "Find the highest or lowest point the graph actually reaches. An open circle is not reached. Check if the question wants the height or the $x$-value.",
      "explain": "The graph keeps climbing to the right. The hilltop is only a local maximum, so there is no absolute maximum.",
      "level": 1
     },
@@ -666,6 +705,7 @@
      "answers": [
       3
      ],
+     "hint": "Set the derivative equal to 0 and solve. Also check for places where it does not exist.",
      "explain": "$2x - 6 = 0$ gives $x = 3$.",
      "verify": {
       "expr": "x^2-6*x",
@@ -685,6 +725,7 @@
       -2,
       2
      ],
+     "hint": "Set the derivative equal to 0 and solve. Also check for places where it does not exist.",
      "explain": "$3x^2 - 12 = 0$ gives $x^2 = 4$, so $x = -2$ and $x = 2$.",
      "verify": {
       "expr": "x^3-12*x",
@@ -705,6 +746,7 @@
       0,
       1
      ],
+     "hint": "Set the derivative equal to 0 and solve. Also check for places where it does not exist.",
      "explain": "$4x(x - 1)(x + 1) = 0$ at $x = -1, 0, 1$.",
      "verify": {
       "expr": "x^4-2*x^2",
@@ -723,6 +765,7 @@
      "answers": [
       -1
      ],
+     "hint": "Set the derivative equal to 0 and solve. Also check for places where it does not exist.",
      "explain": "The derivative is never 0, but it does not exist at the corner $x = -1$.",
      "verify": {
       "expr": "abs(x+1)",
@@ -738,6 +781,7 @@
      "type": "crit",
      "text": "Find the critical points of $f(x) = x^3 + 3x$.\n\nIts derivative is $f'(x) = 3x^2 + 3$.",
      "answers": [],
+     "hint": "Set the derivative equal to 0 and solve. Also check for places where it does not exist.",
      "explain": "$3x^2 + 3 = 0$ has no solutions, and the derivative exists everywhere. There are no critical points.",
      "verify": {
       "expr": "x^3+3*x",
@@ -756,6 +800,7 @@
      "answers": [
       0
      ],
+     "hint": "Set the derivative equal to 0 and solve. Also check for places where it does not exist.",
      "explain": "The derivative is never 0, but it does not exist at $x = 0$ while $f(0)$ does. So $x = 0$ is a critical point.",
      "verify": {
       "expr": "x^(2/3)",
@@ -774,6 +819,7 @@
       1,
       3
      ],
+     "hint": "Set the derivative equal to 0 and solve. Also check for places where it does not exist.",
      "explain": "$3x^2 - 12x + 9 = 3(x - 1)(x - 3)$, which is 0 at $x = 1$ and $x = 3$.",
      "verify": {
       "expr": "x^3-6*x^2+9*x",
@@ -793,6 +839,7 @@
       -1,
       1
      ],
+     "hint": "Set the derivative equal to 0 and solve. Also check for places where it does not exist.",
      "explain": "The bottom is never 0. The top $1 - x^2$ is 0 at $x = -1$ and $x = 1$.",
      "verify": {
       "expr": "x/(1+x^2)",
@@ -818,6 +865,7 @@
      "text": "Find the absolute **maximum** of $f(x) = 3x^2 - 9x$ on $[-1, 2]$.",
      "label": "Absolute max =",
      "answer": 12,
+     "hint": "Find the critical points inside the interval and add the two endpoints. Plug them all into $f$ and compare.",
      "explain": "$f'(x) = 6x - 9 = 0$ at $x = 1.5$. The critical point: $x = 1.5$. Test the endpoints too: $f(-1) = 12$; $f(1.5) = -6.75$; $f(2) = -6$. The largest is 12.",
      "level": 3
     },
@@ -835,6 +883,7 @@
      "text": "Find the absolute **minimum** of $f(x) = 3x^2 - 9x$ on $[-1, 2]$.",
      "label": "Absolute min =",
      "answer": -6.75,
+     "hint": "Find the critical points inside the interval and add the two endpoints. Plug them all into $f$ and compare.",
      "explain": "$f'(x) = 6x - 9 = 0$ at $x = 1.5$. The critical point: $x = 1.5$. Test the endpoints too: $f(-1) = 12$; $f(1.5) = -6.75$; $f(2) = -6$. The smallest is -6.75.",
      "level": 3
     },
@@ -852,6 +901,7 @@
      "text": "Find the absolute **maximum** of $f(x) = x^2 - 4x + 3$ on $[1, 4]$.",
      "label": "Absolute max =",
      "answer": 3,
+     "hint": "Find the critical points inside the interval and add the two endpoints. Plug them all into $f$ and compare.",
      "explain": "$f'(x) = 2x - 4 = 0$ at $x = 2$. The critical point: $x = 2$. Test the endpoints too: $f(1) = 0$; $f(2) = -1$; $f(4) = 3$. The largest is 3.",
      "level": 3
     },
@@ -869,6 +919,7 @@
      "text": "Find the absolute **minimum** of $f(x) = x^2 - 4x + 3$ on $[1, 4]$.",
      "label": "Absolute min =",
      "answer": -1,
+     "hint": "Find the critical points inside the interval and add the two endpoints. Plug them all into $f$ and compare.",
      "explain": "$f'(x) = 2x - 4 = 0$ at $x = 2$. The critical point: $x = 2$. Test the endpoints too: $f(1) = 0$; $f(2) = -1$; $f(4) = 3$. The smallest is -1.",
      "level": 3
     },
@@ -886,6 +937,7 @@
      "text": "Find the absolute **maximum** of $f(x) = -x^2 + 3x - 2$ on $[1, 3]$.",
      "label": "Absolute max =",
      "answer": 0.25,
+     "hint": "Find the critical points inside the interval and add the two endpoints. Plug them all into $f$ and compare.",
      "explain": "$f'(x) = -2x + 3 = 0$ at $x = 1.5$. The critical point: $x = 1.5$. Test the endpoints too: $f(1) = 0$; $f(1.5) = 0.25$; $f(3) = -2$. The largest is 0.25.",
      "level": 3
     },
@@ -903,6 +955,7 @@
      "text": "Find the absolute **minimum** of $f(x) = -x^2 + 3x - 2$ on $[1, 3]$.",
      "label": "Absolute min =",
      "answer": -2,
+     "hint": "Find the critical points inside the interval and add the two endpoints. Plug them all into $f$ and compare.",
      "explain": "$f'(x) = -2x + 3 = 0$ at $x = 1.5$. The critical point: $x = 1.5$. Test the endpoints too: $f(1) = 0$; $f(1.5) = 0.25$; $f(3) = -2$. The smallest is -2.",
      "level": 3
     },
@@ -920,6 +973,7 @@
      "text": "Find the absolute **maximum** of $f(x) = 3x^4 - 4x^3 - 12x^2 + 1$ on $[-2, 3]$.",
      "label": "Absolute max =",
      "answer": 33,
+     "hint": "Find the critical points inside the interval and add the two endpoints. Plug them all into $f$ and compare.",
      "explain": "$f'(x) = 12x(x - 2)(x + 1)$, which is 0 at $x = -1, 0, 2$. The critical points: $x = -1$ and $x = 0$ and $x = 2$. Test the endpoints too: $f(-2) = 33$; $f(-1) = -4$; $f(0) = 1$; $f(2) = -31$; $f(3) = 28$. The largest is 33.",
      "level": 3
     },
@@ -937,6 +991,7 @@
      "text": "Find the absolute **minimum** of $f(x) = 3x^4 - 4x^3 - 12x^2 + 1$ on $[-2, 3]$.",
      "label": "Absolute min =",
      "answer": -31,
+     "hint": "Find the critical points inside the interval and add the two endpoints. Plug them all into $f$ and compare.",
      "explain": "$f'(x) = 12x(x - 2)(x + 1)$, which is 0 at $x = -1, 0, 2$. The critical points: $x = -1$ and $x = 0$ and $x = 2$. Test the endpoints too: $f(-2) = 33$; $f(-1) = -4$; $f(0) = 1$; $f(2) = -31$; $f(3) = 28$. The smallest is -31.",
      "level": 3
     },
@@ -954,6 +1009,7 @@
      "text": "Find the absolute **maximum** of $f(x) = x^3 - 12x - 5$ on $[-4, 6]$.",
      "label": "Absolute max =",
      "answer": 139,
+     "hint": "Find the critical points inside the interval and add the two endpoints. Plug them all into $f$ and compare.",
      "explain": "$f'(x) = 3x^2 - 12 = 0$ at $x = -2, 2$. The critical points: $x = -2$ and $x = 2$. Test the endpoints too: $f(-4) = -21$; $f(-2) = 11$; $f(2) = -21$; $f(6) = 139$. The largest is 139.",
      "level": 3
     },
@@ -971,6 +1027,7 @@
      "text": "Find the absolute **minimum** of $f(x) = x^3 - 12x - 5$ on $[-4, 6]$.",
      "label": "Absolute min =",
      "answer": -21,
+     "hint": "Find the critical points inside the interval and add the two endpoints. Plug them all into $f$ and compare.",
      "explain": "$f'(x) = 3x^2 - 12 = 0$ at $x = -2, 2$. The critical points: $x = -2$ and $x = 2$. Test the endpoints too: $f(-4) = -21$; $f(-2) = 11$; $f(2) = -21$; $f(6) = 139$. The smallest is -21.",
      "level": 3
     },
@@ -988,6 +1045,7 @@
      "text": "Find the absolute **maximum** of $f(x) = x^3 - 3x$ on $[0, 2]$.",
      "label": "Absolute max =",
      "answer": 2,
+     "hint": "Find the critical points inside the interval and add the two endpoints. Plug them all into $f$ and compare.",
      "explain": "$f'(x) = 3x^2 - 3 = 0$ at $x = 1$ (and $x = -1$, which is outside the interval). The critical point: $x = 1$. Test the endpoints too: $f(0) = 0$; $f(1) = -2$; $f(2) = 2$. The largest is 2.",
      "level": 3
     },
@@ -1005,6 +1063,7 @@
      "text": "At what $x$-value does the absolute **minimum** of $f(x) = x^3 - 3x$ on $[0, 2]$ occur?",
      "label": "$x$ =",
      "answer": 1,
+     "hint": "Find the critical points inside the interval and add the two endpoints. Plug them all into $f$ and compare.",
      "explain": "$f'(x) = 3x^2 - 3 = 0$ at $x = 1$ (and $x = -1$, which is outside the interval). The critical point: $x = 1$. Test the endpoints too: $f(0) = 0$; $f(1) = -2$; $f(2) = 2$. The smallest value is at $x = 1$.",
      "level": 3
     },
@@ -1022,6 +1081,7 @@
      "text": "Find the absolute **minimum** of $f(x) = x^4 - 8x^2$ on $[-1, 3]$.",
      "label": "Absolute min =",
      "answer": -16,
+     "hint": "Find the critical points inside the interval and add the two endpoints. Plug them all into $f$ and compare.",
      "explain": "$f'(x) = 4x^3 - 16x = 4x(x - 2)(x + 2)$, which is 0 at $x = 0, 2$ inside the interval. The critical points: $x = 0$ and $x = 2$. Test the endpoints too: $f(-1) = -7$; $f(0) = 0$; $f(2) = -16$; $f(3) = 9$. The smallest is -16.",
      "level": 3
     },
@@ -1039,6 +1099,7 @@
      "text": "At what $x$-value does the absolute **maximum** of $f(x) = x^4 - 8x^2$ on $[-1, 3]$ occur?",
      "label": "$x$ =",
      "answer": 3,
+     "hint": "Find the critical points inside the interval and add the two endpoints. Plug them all into $f$ and compare.",
      "explain": "$f'(x) = 4x^3 - 16x = 4x(x - 2)(x + 2)$, which is 0 at $x = 0, 2$ inside the interval. The critical points: $x = 0$ and $x = 2$. Test the endpoints too: $f(-1) = -7$; $f(0) = 0$; $f(2) = -16$; $f(3) = 9$. The largest value is at $x = 3$.",
      "level": 3
     }
